@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-28T20:51:57Z",
+  "attemptedAt": "2026-11-28T20:51:57Z",
+  "ok": true,
+  "events": 173,
+  "source": "https://www.painiliitto.fi/tapahtumia/",
+  "status": "ok",
+  "complete": true,
+  "years": [
+    2026,
+    2027
+  ],
+  "months": [
+    {
+      "year": 2026,
+      "month": 1,
+      "count": 13
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "count": 11
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "count": 8
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "count": 11
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "count": 10
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "count": 3
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "count": 5
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "count": 8
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "count": 10
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "count": 14
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "count": 13
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "count": 8
+    },
+    {
+      "year": 2027,
+      "month": 1,
+      "count": 7
+    },
+    {
+      "year": 2027,
+      "month": 2,
+      "count": 7
+    },
+    {
+      "year": 2027,
+      "month": 3,
+      "count": 4
+    },
+    {
+      "year": 2027,
+      "month": 4,
+      "count": 10
+    },
+    {
+      "year": 2027,
+      "month": 5,
+      "count": 4
+    },
+    {
+      "year": 2027,
+      "month": 6,
+      "count": 4
+    },
+    {
+      "year": 2027,
+      "month": 7,
+      "count": 1
+    },
+    {
+      "year": 2027,
+      "month": 8,
+      "count": 4
+    },
+    {
+      "year": 2027,
+      "month": 9,
+      "count": 10
+    },
+    {
+      "year": 2027,
+      "month": 10,
+      "count": 8
+    },
+    {
+      "year": 2027,
+      "month": 11,
+      "count": 4
+    },
+    {
+      "year": 2027,
+      "month": 12,
+      "count": 2
+    }
+  ],
+  "errors": [],
+  "retainedCount": 173,
+  "fetchedCount": 173,
+  "publishedCount": 173
+}

@@ -1,0 +1,3248 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28T20:51:57Z",
+  "source": "https://www.painiliitto.fi/tapahtumia/",
+  "events": [
+    {
+      "id": "painiliitto-19293-0r",
+      "title": "Himberg-maajoukkueleiri",
+      "start": "2026-01-02",
+      "end": "2026-01-06",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Himberg-maajoukkueleiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-maajoukkueleiri-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19292-0r",
+      "title": "Miesten maajoukkueleiri, kr",
+      "start": "2026-01-02",
+      "end": "2026-01-09",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [
+        "Miehet",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/miesten-maajoukkueleiri-kr-10/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/12/02-09012026_maajoukkueleiri_miehet_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19079-0r",
+      "title": "Avoin Nordic training camp",
+      "start": "2026-01-03",
+      "end": "2026-01-06",
+      "location": "Hakan painisali (Sturenkatu 27, Helsinki)",
+      "category": "camp",
+      "tags": [],
+      "description": "",
+      "sourceUrl": "https://www.painiliitto.fi/events/avoin-nordic-training-camp/",
+      "links": [
+        {
+          "label": "Lisätiedot",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/IMG-20251105-WA0001.jpg"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19094-0r",
+      "title": "Loppiaispainit",
+      "start": "2026-01-03",
+      "end": "2026-01-03",
+      "location": "Järvenpää (JäVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/loppiaispainit-13/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/12/03012026_Loppiaispainit_Jarvenpaa_muokattu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17732-0r",
+      "title": "Mannin matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup 2026",
+      "start": "2026-01-10",
+      "end": "2026-01-10",
+      "location": "Peräseinäjoki (PeTo)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/mannin-matsit-ja-lansi-suomen-aluemestaruuskilpailut-5/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/12/10012026_ManninMatsit_kilpailukutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19336-0r",
+      "title": "Maajoukkueleiri 12.-16.1.2026 Tallinnassa",
+      "start": "2026-01-12",
+      "end": "2026-01-16",
+      "location": "",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/maajoukkueleiri-12-16-1-2026-tallinnassa/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/12/12-16012026_Maajoukkueleiri_kr_Tallinna.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19478-0r",
+      "title": "Himberg-haastajaryhmän leiri",
+      "start": "2026-01-16",
+      "end": "2026-01-18",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-13/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/16.-18.01.2026_Himberg_haastajat_leirikutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18498-0r",
+      "title": "SM-kilpailut, miehet kr / naiset",
+      "start": "2026-01-23",
+      "end": "2026-01-24",
+      "location": "Jyväskylä (VaaKu)",
+      "category": "sm",
+      "tags": [
+        "Naiset",
+        "Miehet",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailukutsu (päivitetty 8.12.2025) Tulospalvelu Livestream",
+      "sourceUrl": "https://www.painiliitto.fi/events/sm-kilpailut-miehet-kr-naiset/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/12/23-24012026_SM-kilpailut_KR_Jyvaskyla_KUTSU_paivitetty8.12.2025.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/DM/2026/FI/260123_Vaajakoski/indexFIN.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19584-0r",
+      "title": "Naispainin (yleinen, U20, U17) maajoukkueleiri ja U15 ryhmän leiri",
+      "start": "2026-01-30",
+      "end": "2026-02-01",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "U15",
+        "U17",
+        "U20",
+        "Naiset"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/naispainin-yleinen-u20-u17-ja-u15-maajoukkueleiri/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/3001-01022026_MJ-leiri_naispaini_Kuortane_Tammikuu2.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19137-0r",
+      "title": "Av. TUL:n mestaruuskilpailut",
+      "start": "2026-01-31",
+      "end": "2026-01-31",
+      "location": "Kouvola (VoVi)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 5.1.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-tuln-mestaruuskilpailut/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/31012026_av.TUL_VoVi_kutsu2.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Kouvola/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19544-0r",
+      "title": "Avoin U15 alueleiri (kr)",
+      "start": "2026-01-31",
+      "end": "2026-02-01",
+      "location": "Hakan painisali (Sturenkatu 27, Helsinki)",
+      "category": "youth-camp",
+      "tags": [
+        "U15",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Avoin U15 leiri (kr) 31.1.-1.2.2026 Helsingin Hakan salilla Vallilassa. Leiri on tarkoitettu 2011-2015 syntyneille kilpaileville painijoille.",
+      "sourceUrl": "https://www.painiliitto.fi/events/avoin-u15-alueleiri-kr/",
+      "links": [
+        {
+          "label": "Lisätiedot",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/3101-01022026_alueleiri_Helsinki.jpg"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19552-0r",
+      "title": "Champions Cupin 2025-2026 4. osakilpailu",
+      "start": "2026-01-31",
+      "end": "2026-01-31",
+      "location": "Urhea, Helsinki (HPM)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/champions-cupin-2025-2026-4-osakilpailu/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/31012026_Champions_Cup_2026_kisakutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18424-0r",
+      "title": "Laihian Lujan 30v painit",
+      "start": "2026-01-31",
+      "end": "2026-01-31",
+      "location": "Laihia (LaihLu)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 9.1.2026)",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausikilpailut-18/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/31012026_Luja30v_kisakutsu2.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19479-0r",
+      "title": "Himberg-haastajaryhmän leiri",
+      "start": "2026-02-06",
+      "end": "2026-02-08",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-14/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/6.-8.2.2026_Himberg-haastajat.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17937-0r",
+      "title": "Raimo ja Esko Taskisen muistopainit",
+      "start": "2026-02-07",
+      "end": "2026-02-07",
+      "location": "Kemi (KI)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 9.12.2025)",
+      "sourceUrl": "https://www.painiliitto.fi/events/raimo-ja-esko-taskisen-muistopainit-3/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/04/07022026_Raimo_Esko_Taskisen_muistopainit_Kilpailukutsu_korjattu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19406-0r",
+      "title": "Yläkoululeiri",
+      "start": "2026-02-08",
+      "end": "2026-02-12",
+      "location": "Kuortane OTC",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Ilmoittautuminen ja lisätiedot",
+      "sourceUrl": "https://www.painiliitto.fi/events/ylakoululeiri-26/",
+      "links": [
+        {
+          "label": "Ilmoittautuminen ja lisätiedot",
+          "href": "https://shop.kuortane.com/tilaus/lisaa_tuote/959"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17733-0r",
+      "title": "Taisto Kangasniemen XXVI muistopainit",
+      "start": "2026-02-14",
+      "end": "2026-02-14",
+      "location": "Tampere (TaPs)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 2.1.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/taisto-kangasniemen-xxvi-muistopainit/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/14022026_TaistoKangasniemenMuistopainit_kilpailukutsu2.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://www.liga-db.de/Turniere/VT/2026/FI/260214_Tampere/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19482-0r",
+      "title": "Maajoukkueleiri, kv",
+      "start": "2026-02-18",
+      "end": "2026-02-25",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Maajoukkueleiri, kv",
+      "sourceUrl": "https://www.painiliitto.fi/events/maajoukkueleiri-kv/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19722-0r",
+      "title": "Himberg-maajoukkueleiri kr",
+      "start": "2026-02-19",
+      "end": "2026-02-24",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-maajoukkueleiri-kr/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/19-24022026_Himberg_maajoukkueleiri_KuortaneOTC.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18645-0r",
+      "title": "Myhi-turnaus - Nuorten Suomi Cup 2026",
+      "start": "2026-02-21",
+      "end": "2026-02-21",
+      "location": "Ilmajoki (IK)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu Invitation",
+      "sourceUrl": "https://www.painiliitto.fi/events/myhi-turnaus-12/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/21022026_myhi_turnaus_2026_1.1_fin.pdf"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/21022026_myhi_tournament_2026_1.0_eng.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17985-0r",
+      "title": "Revontulipainit",
+      "start": "2026-02-21",
+      "end": "2026-02-21",
+      "location": "Sodankylä (LapinV)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kutsu Invitation",
+      "sourceUrl": "https://www.painiliitto.fi/events/revontulipainit/",
+      "links": [
+        {
+          "label": "Kutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/21022026_Revontulipainit_LapinV_kutsu.pdf"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/21022026_Revontulipainit_LapinV_Invitation.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17981-0r",
+      "title": "Hyvinkää Open",
+      "start": "2026-02-28",
+      "end": "2026-02-28",
+      "location": "Hyvinkää (HyPK)",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/hyvinkaa-open-3/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/02/28022026_HyvinkaaOpen2026_kutsu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260228_Hyvinkaeae/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18499-0r",
+      "title": "U15/U20 SM-kilpailut, kr",
+      "start": "2026-03-07",
+      "end": "2026-03-07",
+      "location": "Kajaani (KaJu)",
+      "category": "sm",
+      "tags": [
+        "U15",
+        "U20",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailukutsu Tulospalvelu Livestream",
+      "sourceUrl": "https://www.painiliitto.fi/events/u15-u20-sm-kilpailut-kr/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/07/07032026_SM-kisat_KaJu_kutsu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/DM/2026/FI/260307_Kajaani/indexFIN.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17734-0r",
+      "title": "U23 EM-kilpailut",
+      "start": "2026-03-09",
+      "end": "2026-03-15",
+      "location": "Zrenjanin, Serbia",
+      "category": "em",
+      "tags": [
+        "U23"
+      ],
+      "description": "U23 EM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u23-em-kilpailut-9/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17750-0r",
+      "title": "Yläkoululeiri",
+      "start": "2026-03-09",
+      "end": "2026-03-13",
+      "location": "Pajulahti",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Yläkoululeiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/ylakoululeiri-22/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18923-0r",
+      "title": "Av. EP:n piirinmestaruuskilpailut",
+      "start": "2026-03-14",
+      "end": "2026-03-14",
+      "location": "PowerPark, Alahärmä/Kauhava (KvaPM)",
+      "category": "regional",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 3.3.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-epn-piirinmestaruuskilpailut/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/14032026_EP_pm-kilpailut_kutsu_muokattu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260314_Kauhava/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19740-0r",
+      "title": "Ikäkausikilpailut",
+      "start": "2026-03-14",
+      "end": "2026-03-14",
+      "location": "Tampere (TaVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu Ilmoittautuneet: U9 pojat U11 pojat U11 tytöt U13 pojat vp U13 pojat kr U13 tytöt U15 pojat U15 tytöt U17 pojat U17 tytöt veteraanit",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausikilpailut-ei-viela-myonnetty-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/02/14032026_Ikakausipainit_TaVo_kutsu.pdf"
+        },
+        {
+          "label": "U9 pojat",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U9-pojat.png"
+        },
+        {
+          "label": "U11 pojat",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U11-pojat.png"
+        },
+        {
+          "label": "U11 tytöt",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U11-tytot.png"
+        },
+        {
+          "label": "U13 pojat vp",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U13-pojat-VP.png"
+        },
+        {
+          "label": "U13 pojat kr",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U13-pojat.png"
+        },
+        {
+          "label": "U13 tytöt",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U13-tytot.png"
+        },
+        {
+          "label": "U15 pojat",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U15-pojat.png"
+        },
+        {
+          "label": "U15 tytöt",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U15-tytot.png"
+        },
+        {
+          "label": "U17 pojat",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U17-pojat.png"
+        },
+        {
+          "label": "U17 tytöt",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U17-tytot.png"
+        },
+        {
+          "label": "veteraanit",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/miehet-veteraanit.png"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19407-0r",
+      "title": "Painileiri 7-12 -vuotiaille",
+      "start": "2026-03-15",
+      "end": "2026-03-18",
+      "location": "Kuortane OTC",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Ilmoittautuminen (8.3.2026 mennessä) Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/painileiri-7-12-vuotiaille-2/",
+      "links": [
+        {
+          "label": "Ilmoittautuminen",
+          "href": "https://shop.kuortane.com/tilaus/lisaa_tuote/1104"
+        },
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/01/15-18032026_Painileiri_7-12v_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18500-0r",
+      "title": "U17 SM-kilpailut, kr",
+      "start": "2026-03-21",
+      "end": "2026-03-21",
+      "location": "Haukipudas (HaHe)",
+      "category": "sm",
+      "tags": [
+        "U17",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailukutsu (päivitetty 13.3.2026) Tulospalvelu Livestream",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-sm-kilpailut-kr-3/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/U17-SM-kilpailukutsu-2026_13032026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/DM/2026/FI/260321_Haukipudas/indexFIN.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "http://www.painitv.fi/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19273-0r",
+      "title": "Eero Tapio turnaus",
+      "start": "2026-03-22",
+      "end": "2026-03-22",
+      "location": "Haukipudas (HaHe)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 13.3.2026) Tulospalvelu Livestream",
+      "sourceUrl": "https://www.painiliitto.fi/events/eero-tapio-turnaus-11/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/22032026_EeroTapio_kilpailukutsu2026_paivitetty13032026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260322_Haukipudas/indexFIN.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19196-0r",
+      "title": "Itä-Suomen aluemestaruuskilpailut, kr",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "location": "Lappeenranta (LrTU)",
+      "category": "regional",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailukutsu (päivitetty 7.4.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/ita-suomen-aluemestaruuskilpailut-kr-6/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/11042026_aluemestaruus_LrTU_kisakutsu_paivitetty.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/LM/2026/FI/260411_Lappeenranta/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17994-0r",
+      "title": "Omasportti-ikäkausikilpailut",
+      "start": "2026-04-11",
+      "end": "2026-04-11",
+      "location": "Nurmo (NJ)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/omasportti-ikakausikilpailut-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/11042026_Omasportti_NJ_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18919-0r",
+      "title": "U17 & U20 PM-kilpailut",
+      "start": "2026-04-11",
+      "end": "2026-04-12",
+      "location": "Nykobing Falster, Tanska",
+      "category": "pm",
+      "tags": [
+        "U17",
+        "U20"
+      ],
+      "description": "Kisa-info",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-u20-pm-kilpailut-3/",
+      "links": [
+        {
+          "label": "Kisa-info",
+          "href": "https://cdn.uww.org/2025-10/infos_04_nykobing_falster.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18881-0r",
+      "title": "Olavi Niemen muistopainit ja av. Lounais-Suomen aluemestaruuskilpailut",
+      "start": "2026-04-18",
+      "end": "2026-04-18",
+      "location": "Pori (PPM)",
+      "category": "regional",
+      "tags": [],
+      "description": "Kilpailukutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/olavi-niemen-muistopainit-12/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/18042026_OlaviNiemi_PPM_kutsu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260418_Pori/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19020-0r",
+      "title": "Yläkoululeiri",
+      "start": "2026-04-19",
+      "end": "2026-04-23",
+      "location": "Kuortane OTC",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Lisätiedot ja ilmoittautuminen Ilmoittautuminen avoinna 5.4.2026 saakka",
+      "sourceUrl": "https://www.painiliitto.fi/events/ylakoululeiri-25/",
+      "links": [
+        {
+          "label": "Lisätiedot ja ilmoittautuminen",
+          "href": "https://shop.kuortane.com/tilaus/lisaa_tuote/960"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17735-0r",
+      "title": "EM-kilpailut",
+      "start": "2026-04-20",
+      "end": "2026-04-26",
+      "location": "Tirana, Albania",
+      "category": "em",
+      "tags": [],
+      "description": "Kisa-info",
+      "sourceUrl": "https://www.painiliitto.fi/events/em-kilpailut-9/",
+      "links": [
+        {
+          "label": "Kisa-info",
+          "href": "https://cdn.uww.org/2026-03/infos_04_tirana_v2.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20238-0r",
+      "title": "Naispainin maajoukkue- ja U15 leiriryhmän leiri",
+      "start": "2026-04-23",
+      "end": "2026-04-26",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "U15",
+        "Naiset"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/naispainin-maajoukkue-ja-u15-leiriryhman-leiri/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/23-26042026_Maajoukkueleiri_np_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17942-0r",
+      "title": "Kokko Kalle Games",
+      "start": "2026-04-25",
+      "end": "2026-04-25",
+      "location": "Kokkola (KoKi)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 8.4.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/kokko-kalle-games-5/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/25042026_KokkoKalleGames_kutsu_paivitetty8.4.2026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260425_Kokkola/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19377-0r",
+      "title": "Lahti Junior Open",
+      "start": "2026-04-25",
+      "end": "2026-04-25",
+      "location": "Lahti (LA)",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 13.4.2026)",
+      "sourceUrl": "https://www.painiliitto.fi/events/lahti-junior-open/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/25042026_LahtiJuniorOpen_kutsu_paivitetty13.4.2026.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19480-0r",
+      "title": "Himberg-haastajaryhmän leiri (KR)",
+      "start": "2026-04-27",
+      "end": "2026-04-30",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-15/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/27-30042026_Leirikutsu_Haastajat_EM-valmistava_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19483-0r",
+      "title": "U17 EM-kisoihin valmistava leiri",
+      "start": "2026-04-27",
+      "end": "2026-04-30",
+      "location": "Kuortane OTC",
+      "category": "youth-camp",
+      "tags": [
+        "U17"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/maajoukkueleiri-10/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/27-30042026_Leirikutsu_Haastajat_EM-valmistava_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19366-0r",
+      "title": "Itä-Suomen ja Uudenmaan avoin alueleiri",
+      "start": "2026-05-01",
+      "end": "2026-05-03",
+      "location": "Pajulahti",
+      "category": "camp",
+      "tags": [],
+      "description": "Lisätiedot ja ilmoittautuminen",
+      "sourceUrl": "https://www.painiliitto.fi/events/ita-suomen-ja-uudenmaan-avoin-alueleiri-3/",
+      "links": [
+        {
+          "label": "Lisätiedot ja ilmoittautuminen",
+          "href": "https://kolmekampusta.willba.store/event/pl157933"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17980-0r",
+      "title": "Pertti Ukkola turnaus",
+      "start": "2026-05-02",
+      "end": "2026-05-02",
+      "location": "Tampere (Koovee)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 16.4.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/pertti-ukkola-turnaus-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/02052026_PerttiUkkola-turnaus_2026_kutsu_paivitetty16.4.2026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260502_Tampere/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19932-0r",
+      "title": "Miesten, U23 ja U20 kr maajoukkueleiri",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "location": "Kuortane OTC",
+      "category": "youth-camp",
+      "tags": [
+        "U20",
+        "U23",
+        "Miehet",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/miesten-kr-maajoukkueleiri-4/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/04-08052026_leirikutsu_maajoukkue_kr.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17987-0r",
+      "title": "ViVo Cup",
+      "start": "2026-05-09",
+      "end": "2026-05-09",
+      "location": "Ylivieska (ViVo)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 22.4.2026)",
+      "sourceUrl": "https://www.painiliitto.fi/events/vivo-cup-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/09052026_ViVoCup2026_Kutsu_paivitetty.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19175-0r",
+      "title": "XXXII Ollin Painit",
+      "start": "2026-05-09",
+      "end": "2026-05-09",
+      "location": "Kouvola (Pilke)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/xxxii-ollin-painit/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/09052026_Pilke_OllinPainit2026_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17736-0r",
+      "title": "U17 EM-kilpailut",
+      "start": "2026-05-11",
+      "end": "2026-05-17",
+      "location": "Samokov, Bulgaria",
+      "category": "em",
+      "tags": [
+        "U17"
+      ],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-em-kilpailut-4/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1026/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18501-0r",
+      "title": "KLL-mestaruuskilpailut, kr",
+      "start": "2026-05-16",
+      "end": "2026-05-16",
+      "location": "Vantaa (VaSa & YTK)",
+      "category": "kll",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailukutsu Livestream (striimi on katsottavissa Ylä-Tikkurilan Kipinän YouTube-kanavalta. Striimin toteuttaa Striimaamo.fi Jarno Fabritius.",
+      "sourceUrl": "https://www.painiliitto.fi/events/kll-mestaruuskilpailut-kr-4/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/03/16052026_KLL-kilpailut_KR_Vantaa_kutsu.pdf"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/kll2026/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17751-0r",
+      "title": "Yläkoululeiri",
+      "start": "2026-05-18",
+      "end": "2026-05-22",
+      "location": "Pajulahti",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Yläkoululeiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/ylakoululeiri-23/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17737-0r",
+      "title": "U15 EM-kilpailut",
+      "start": "2026-05-20",
+      "end": "2026-05-24",
+      "location": "Samokov, Bulgaria",
+      "category": "em",
+      "tags": [
+        "U15"
+      ],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/u15-em-kilpailut-6/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1028/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20243-0r",
+      "title": "Champions Cupin 5. osakilpailu",
+      "start": "2026-05-23",
+      "end": "2026-05-23",
+      "location": "Kirkkonummi",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/champions-cupin-6-osakilpailu/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/04/23052026_ChampionsCup_Kirkkonummi.png"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17983-0r",
+      "title": "TWM Ikäkausipainit",
+      "start": "2026-06-06",
+      "end": "2026-06-06",
+      "location": "Turku (TWM)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 4.5.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/twm-ikakausipainit-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/05/06062026_TWM_ikakausipainit_kutsu_paivitetty.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260606_Turku/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19095-0r",
+      "title": "Finlandia Freestyle Cup ja Champions Cup",
+      "start": "2026-06-13",
+      "end": "2026-06-13",
+      "location": "Järvenpää (JäVo)",
+      "category": "cup",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/finlandia-freestyle-cup-26/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/13062026_FFC_ChampionsCup_JaVo.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260613_Jaervenpaeae/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20520-0r",
+      "title": "Naispainin maajoukkue- ja U15 leiriryhmän leiri",
+      "start": "2026-06-22",
+      "end": "2026-06-25",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "U15",
+        "Naiset"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/naispainin-maajoukkue-ja-u15-leiriryhman-leiri-2/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/05/22-25062026_maajoukkueleiri_naispaini_U20_U17_leiriryhma_U15_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20685-0r",
+      "title": "IK:n kesäleiri",
+      "start": "2026-07-04",
+      "end": "2026-07-07",
+      "location": "Ilmajoki (IK)",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikn-kesaleiri-2/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/04-07072026_Kesaleiri_IK.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17738-0r",
+      "title": "U20 EM-kilpailut",
+      "start": "2026-07-06",
+      "end": "2026-07-12",
+      "location": "Skopje, Pohjois-Makedonia",
+      "category": "em",
+      "tags": [
+        "U20"
+      ],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/u20-em-kilpailut-4/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1038/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19484-0r",
+      "title": "Maajoukkueleiri, kv",
+      "start": "2026-07-24",
+      "end": "2026-07-31",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Maajoukkueleiri, kv",
+      "sourceUrl": "https://www.painiliitto.fi/events/maajoukkueleiri-kv-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20676-0r",
+      "title": "Avoimet Rantapainin Viron mestaruuskilpailut",
+      "start": "2026-07-25",
+      "end": "2026-07-25",
+      "location": "Pärnu, Viro",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/avoimet-rantapainin-viron-mestaruuskilpailut/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/25072026_Rannamaadlus-Parnu_EST_2026.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17739-0r",
+      "title": "U17 MM-kilpailut",
+      "start": "2026-07-27",
+      "end": "2026-08-02",
+      "location": "Baku, Azerbaidzhan",
+      "category": "mm",
+      "tags": [
+        "U17"
+      ],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-mm-kilpailut-3/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1044/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20827-0r",
+      "title": "Back To School -leiri",
+      "start": "2026-08-07",
+      "end": "2026-08-09",
+      "location": "Hakan painisali (Sturenkatu 27, Helsinki)",
+      "category": "camp",
+      "tags": [],
+      "description": "Back To School -leiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/back-to-school-leiri/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20277-0r",
+      "title": "Avoimet Rantapainin SM-kilpailut",
+      "start": "2026-08-08",
+      "end": "2026-08-08",
+      "location": "Hietaniemen ranta, Helsinki (HPM)",
+      "category": "sm",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/rantapainin-sm-kilpailut-6/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painimiehet.fi/beach-wrestling-sm-hietsussa-kilpailukutsu/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17740-0r",
+      "title": "U20 MM-kilpailut",
+      "start": "2026-08-17",
+      "end": "2026-08-23",
+      "location": "Bratislava, Slovakia",
+      "category": "mm",
+      "tags": [
+        "U20"
+      ],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/u20-mm-kilpailut-3/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1046/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18712-0r",
+      "title": "Aluejoukkuekisa (U17, kr) - peruttu",
+      "start": "2026-08-22",
+      "end": "2026-08-22",
+      "location": "Vantaa (Haka & VaSa)",
+      "category": "competition",
+      "tags": [
+        "U17",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/aluejoukkuekisa-u17-kr/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/05/22082026_Aluekilpailu_Vantaa.pdf"
+        }
+      ],
+      "status": "cancelled"
+    },
+    {
+      "id": "painiliitto-20601-0r",
+      "title": "Ohjaajakoulutusviikonloppu",
+      "start": "2026-08-22",
+      "end": "2026-08-23",
+      "location": "Woimanpesä, Jyväskylä",
+      "category": "course",
+      "tags": [],
+      "description": "La 22.8. Nallepainin ohjaajakoulutus Painikoulun ohjaajakoulutus Su 23.8. Nassikkapainin ohjaajakoulutus",
+      "sourceUrl": "https://www.painiliitto.fi/events/ohjaajakoulutusviikonloppu-7/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21043-0r",
+      "title": "Haastajaleiri",
+      "start": "2026-08-28",
+      "end": "2026-08-30",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/haastajaleiri/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/28.-30.8.2026_Haastajaleiri.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18713-0r",
+      "title": "Seuravalmentajapäivät",
+      "start": "2026-08-29",
+      "end": "2026-08-30",
+      "location": "Kuortane OTC",
+      "category": "course",
+      "tags": [],
+      "description": "Seuravalmentajapäivät",
+      "sourceUrl": "https://www.painiliitto.fi/events/seuravalmentajapaivat-7/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17984-0r",
+      "title": "Kalle Mäkinen turnaus - Nuorten Suomi Cup 2026",
+      "start": "2026-09-05",
+      "end": "2026-09-05",
+      "location": "Turku (TWM)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu (fin) Invitation (eng)",
+      "sourceUrl": "https://www.painiliitto.fi/events/kalle-makinen-turnaus-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu (fin)",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/05092026_KalleMakinen_KILPAILUKUTSU_2026.pdf"
+        },
+        {
+          "label": "Invitation (eng)",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/05092026_KalleMakinen_INVITATION_2026.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20710-0r",
+      "title": "Itä-Suomen ja Uudenmaan avoin alueleiri",
+      "start": "2026-09-11",
+      "end": "2026-09-13",
+      "location": "Liikuntakeskus Pajulahti",
+      "category": "camp",
+      "tags": [],
+      "description": "Lisätiedot ja ilmoittautuminen",
+      "sourceUrl": "https://www.painiliitto.fi/events/ita-suomen-ja-uudenmaan-avoin-alueleiri-4/",
+      "links": [
+        {
+          "label": "Lisätiedot ja ilmoittautuminen",
+          "href": "https://kolmekampusta.willba.store/event/PL651041?locationId=1"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18849-0r",
+      "title": "Kemi Cup",
+      "start": "2026-09-12",
+      "end": "2026-09-12",
+      "location": "Kemi (KI)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/kemi-cup-6/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/12.9.2026_KI.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19184-0r",
+      "title": "Luoman Cup",
+      "start": "2026-09-12",
+      "end": "2026-09-12",
+      "location": "Ylistaro (YKV)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/luoman-cup-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/12092026_LuomanCup_YKV.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21089-0r",
+      "title": "Naisten ja tyttöjen maajoukkueleiri",
+      "start": "2026-09-18",
+      "end": "2026-09-20",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "Naiset",
+        "Tytöt"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-2/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/18-20092026_mjleiri_naiset_tytot_Kuortane_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20681-0r",
+      "title": "Tuomarikoulutus",
+      "start": "2026-09-18",
+      "end": "2026-09-19",
+      "location": "Tampere",
+      "category": "course",
+      "tags": [],
+      "description": "Teoriaosuus pe 18.9.2026 Käytännön osuus la 19.9.2026 TaPS:n kilpailujen yhteydessä Koulutusinfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/tuomarikoulutus-2/",
+      "links": [
+        {
+          "label": "Koulutusinfo",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/18.-19.9.2026_Tuomarikoulutus_Tampere.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17848-0r",
+      "title": "TUL:n av. mestaruuskilpailut & ikäkausikilpailut, vp",
+      "start": "2026-09-19",
+      "end": "2026-09-19",
+      "location": "Tampere (TaPs)",
+      "category": "competition",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/tuln-av-mestaruuskilpailut-ikakausikilpailut-vp-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/19.9.2026_TaPs-kilpailukutsu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://www.liga-db.de/Turniere/VT/2026/FI/260919_Tampere/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19212-0r",
+      "title": "Tapsan painit",
+      "start": "2026-09-19",
+      "end": "2026-09-19",
+      "location": "Muhos (MuVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/tapsan-painit-13/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/19092026_TapsanPainit_MuVo_2026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Muhos/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18920-0r",
+      "title": "Pohjoismainen nuorisoturnaus",
+      "start": "2026-09-25",
+      "end": "2026-09-27",
+      "location": "",
+      "category": "international",
+      "tags": [],
+      "description": "Pohjoismainen nuorisoturnaus",
+      "sourceUrl": "https://www.painiliitto.fi/events/pohjoismainen-nuorisoturnaus-3/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19699-0r",
+      "title": "Nuorisoturnaus",
+      "start": "2026-09-26",
+      "end": "2026-09-26",
+      "location": "Ilmajoki (IK)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu (päiv. 18.9.) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/nuorisoturnaus-6/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/26.9.2026_Nuorisoturnaus_paiv_180926.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18502-0r",
+      "title": "KLL SM-kilpailut, vp",
+      "start": "2026-10-03",
+      "end": "2026-10-04",
+      "location": "Hollola (MuRi)",
+      "category": "sm",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu (päivitetty 8.9.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/kll-mestaruuskilpailut-vp-4/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/03-04102026_KLL_vp_kilpailukutsu5_MuRi.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/ST/2026/FI/261003_Hollola/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17742-0r",
+      "title": "VMM-kilpailut",
+      "start": "2026-10-06",
+      "end": "2026-10-11",
+      "location": "Amman, Jordania",
+      "category": "mm",
+      "tags": [],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/vmm-kilpailut-5/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1054/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17982-0r",
+      "title": "Finlandia Freestyle Cup",
+      "start": "2026-10-10",
+      "end": "2026-10-10",
+      "location": "Hyvinkää (HyPK)",
+      "category": "cup",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/finlandia-freestyle-cup-25/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/10102026_FFC_Hyvinkaa_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19566-0r",
+      "title": "Lohi-painit - PERUTTU",
+      "start": "2026-10-10",
+      "end": "2026-10-10",
+      "location": "Kotka (PopI)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/lohi-painit-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/10.10.2026_Lohi-painit_kilpailukutsu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm"
+        }
+      ],
+      "status": "cancelled"
+    },
+    {
+      "id": "painiliitto-21222-0r",
+      "title": "Avoin Uudenmaan alueleiri",
+      "start": "2026-10-12",
+      "end": "2026-10-13",
+      "location": "Hakan painisali (Sturenkatu 27, Helsinki)",
+      "category": "camp",
+      "tags": [],
+      "description": "Avoin Uudenmaan alueleiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/avoin-uudenmaan-alueleiri/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19486-0r",
+      "title": "Himberg-haastajaryhmän leiri, kv",
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Himberg-haastajaryhmän leiri, kv",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-kv/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17743-0r",
+      "title": "U23 MM-kilpailut",
+      "start": "2026-10-12",
+      "end": "2026-10-18",
+      "location": "Las Vegas, USA",
+      "category": "mm",
+      "tags": [
+        "U23"
+      ],
+      "description": "Kisainfo",
+      "sourceUrl": "https://www.painiliitto.fi/events/u23-mm-kilpailut-8/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://athena.uww.org/api/public/competitions/1056/schedules.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19567-0r",
+      "title": "Hakan ikäkausikilpailu - Nuorten Suomi Cup 2026",
+      "start": "2026-10-17",
+      "end": "2026-10-17",
+      "location": "Helsinki (Haka)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu: sivu 1 sivu 2 Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/hakan-ikakausikilpailu-nuorten-suomi-cup-2026/",
+      "links": [
+        {
+          "label": "sivu 1",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/17102026_NSC_Haka.png"
+        },
+        {
+          "label": "sivu 2",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/17102026_NSC_Haka2.png"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19136-0r",
+      "title": "VVV-Cup 2026",
+      "start": "2026-10-17",
+      "end": "2026-10-17",
+      "location": "Vaasa (VVV)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu Invitation Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-2026-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/07/17.10.2026_VVV-Cup_FIN.pdf"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/07/17.10.2026_VVV-Cup_ENG.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21234-0r",
+      "title": "Painileiri 7-12 vuotiaille",
+      "start": "2026-10-18",
+      "end": "2026-10-21",
+      "location": "Kuortane OTC",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Leirikutsu Ilmoittautuminen (13.9.2026 mennessä)",
+      "sourceUrl": "https://www.painiliitto.fi/events/painileiri-7-12-vuotiaille-3/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/18-21102026_painileiri_Kuortane.pdf"
+        },
+        {
+          "label": "Ilmoittautuminen",
+          "href": "https://shop.kuortane.com/tilaus/lisaa_tuote/1242"
+        },
+        {
+          "label": "Lisätiedot",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/08/18-21102026_painileiri_Kuortane.jpg"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19370-0r",
+      "title": "MM-kilpailut",
+      "start": "2026-10-24",
+      "end": "2026-11-01",
+      "location": "Astana, Kazakstan",
+      "category": "mm",
+      "tags": [],
+      "description": "Kisainfo (, jossa paikkana näkyy olevan vielä Manama, mutta Astanassa on sama ohjelma)",
+      "sourceUrl": "https://www.painiliitto.fi/events/mm-kilpailut-11/",
+      "links": [
+        {
+          "label": "Kisainfo",
+          "href": "https://cdn.uww.org/2026-01/program_10_manama.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17986-0r",
+      "title": "Pertsan painit ja leiri",
+      "start": "2026-10-24",
+      "end": "2026-10-24",
+      "location": "Sodankylä (LapinV)",
+      "category": "camp",
+      "tags": [],
+      "description": "Kilpailu- ja leirikutsu Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/pertsan-painit-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailu- ja leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/23-25102026_PertsanPainit_leiri_LapinV_kutsu.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Sodankylae/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18100-0r",
+      "title": "Tampere Cup",
+      "start": "2026-10-24",
+      "end": "2026-10-24",
+      "location": "Ideapark, Lempäälä (Koovee ja TaVo)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu (päivitetty 16.10.2026) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/tampere-cup-6/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/24102026_TampereCup_kutsu_paivitetty16.10.2026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Lempaeaelae/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19274-0r",
+      "title": "Alavus Hehku-painit",
+      "start": "2026-10-31",
+      "end": "2026-10-31",
+      "location": "Alavus (AU)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/alavus-painit-5/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/31102026_AlavusHehku-painit_kutsu2026.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21090-0r",
+      "title": "Naispainin (naiset, U20, U17) maajoukkueleiri ja U15 leiriryhmän leiri",
+      "start": "2026-11-06",
+      "end": "2026-11-08",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "U15",
+        "U17",
+        "U20",
+        "Naiset"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-3/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/06-08112026_mjleiri_naiset_tytot_Kuortane_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21434-0r",
+      "title": "Av. Itä-Suomen aluemestaruuskilpailut, vp",
+      "start": "2026-11-07",
+      "end": "2026-11-07",
+      "location": "Lahti (LA)",
+      "category": "regional",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/ita-suomen-aluemestaruuskilpailut-vp-8/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/07112026_LA_Ita-Suomi_avoimet_aluemestaruuspainit_2026.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21520-0r",
+      "title": "Av. Länsi-Suomen aluemestaruuskilpailut, vp",
+      "start": "2026-11-07",
+      "end": "2026-11-07",
+      "location": "Vaasa (VaaTo)",
+      "category": "regional",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-lansi-suomen-aluemestaruuskilpailut-vp/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/7.11.2026_VaaTo.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19241-0r",
+      "title": "Av. Pohjois-Suomen aluemestaruuskilpailut, vp",
+      "start": "2026-11-07",
+      "end": "2026-11-07",
+      "location": "Liminka (LaKePa)",
+      "category": "regional",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu (päivitetty 28.10.2026)",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-pohjois-suomen-aluemestaruuskilpailut-vp/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/07112026_LaKePa_av_aluemestaruus_vp_2026_paivitetty28102026.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-17847-0r",
+      "title": "Av. Uudenmaan, Lounais-Suomen ja Hämeen aluemestaruuskilpailut",
+      "start": "2026-11-07",
+      "end": "2026-11-07",
+      "location": "Aura (AuPs)",
+      "category": "regional",
+      "tags": [],
+      "description": "Kilpailukutsu Kilpailukutsu (engl.) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-uudenmaan-lounais-suomen-ja-hameen-aluemestaruuskilpailut/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/07112026_aluemestaruuskilpailut_Aura_FIN.pdf"
+        },
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/07112026_aluemestaruuskilpailut_Aura_ENG.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Aura/indexFIN.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21599-0r",
+      "title": "U15 SM-kisoihin valmistava leiri",
+      "start": "2026-11-08",
+      "end": "2026-11-09",
+      "location": "Vantaa (VaSa:n painisali)",
+      "category": "youth-camp",
+      "tags": [
+        "U15"
+      ],
+      "description": "",
+      "sourceUrl": "https://www.painiliitto.fi/events/u15-sm-kisoihin-valmistava-leiri/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18503-0r",
+      "title": "U15 t+p / U20 m SM-kilpailut, vp",
+      "start": "2026-11-14",
+      "end": "2026-11-14",
+      "location": "Järvenpää (JäVo)",
+      "category": "sm",
+      "tags": [
+        "U15",
+        "U20",
+        "Tytöt",
+        "Pojat",
+        "Miehet",
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu (päivitetty 20.10.2026) Tulospalvelu Livestream / PainiTV",
+      "sourceUrl": "https://www.painiliitto.fi/events/u15-tp-u20-m-sm-kilpailut-vp/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/14112026_SM-kisat_U15_U20_Jarvenpaa_kutsu_updated20102026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/indexFIN.htm"
+        },
+        {
+          "label": "Livestream / PainiTV",
+          "href": "https://painitv.fi/jarvenpaa2026/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21507-0r",
+      "title": "Kreikkalais-roomalaisen painin maajoukkueleiri",
+      "start": "2026-11-16",
+      "end": "2026-11-20",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/kreikkalais-roomalaisen-painin-maajoukkueleiri/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/16-20112026_maajoukkueleiri_miehet_KR_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19649-0r",
+      "title": "Joulumaapainit",
+      "start": "2026-11-21",
+      "end": "2026-11-21",
+      "location": "Rovaniemi (LaLu)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/joulumaapainit-ei-viela-myonnetty/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/21.11.2026_Joulumaapainit.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18210-0r",
+      "title": "K-S OP-painit - Nuorten Suomi Cup 2026",
+      "start": "2026-11-21",
+      "end": "2026-11-21",
+      "location": "Vaajakoski (VaaKu)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kilpailukutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/k-s-op-painit/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/21112026_VaaKu_OP-Keski-Suomi_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-18504-0r",
+      "title": "U17 t+p / U20 n / miesten SM-kilpailut, vp",
+      "start": "2026-11-28",
+      "end": "2026-11-29",
+      "location": "Rauma (RV)",
+      "category": "sm",
+      "tags": [
+        "U17",
+        "U20",
+        "Naiset",
+        "Tytöt",
+        "Pojat",
+        "Miehet",
+        "Vapaapaini"
+      ],
+      "description": "Kilpailukutsu (päivitetty 30.10.2026) Tulospalvelu Livestream",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-tp-u20-n-miesten-sm-kilpailut-vp/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/28-29112026_SM-kilpailut_RV_Rauma_kilpailukutsu_paivitetty30.10.2026.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/sm-vapaapaini-u17-ja-miehet-naispaini-u17-ja-u20-rauma/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19485-0r",
+      "title": "Maajoukkueleiri",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "location": "",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/maajoukkueleiri-11/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/3011-04122026_Maajoukkueleiri_KR_Kuortane3.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19186-0r",
+      "title": "Arvo Haavisto (UWW)",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "Ilmajoki (IK)",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu Invitation",
+      "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-uww-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/02122026_Haavisto-turnaus_kutsu.pdf"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/05122026_Haavisto-tournament_ENG.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21523-0r",
+      "title": "Seurainfo",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "location": "Teams",
+      "category": "meeting",
+      "tags": [],
+      "description": "Perinteinen Painiliiton seurapalveluvaliokunnan järjestämä syksyn Seurainfo järjestetään keskiviikkona 9.12.2026 klo 19:30 Teams-kokouksena. I lmoittautumiset ke 9.12. klo 14 mennessä osoitteeseen info@painiliitto.net . Seurainfon aiheet varmistuvat lähempänä tilaisuutta.",
+      "sourceUrl": "https://www.painiliitto.fi/events/seurainfo-ke-9-12-klo-1930/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19067-0r",
+      "title": "Helsinki Open",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "location": "Helsinki (HPM)",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu (suomenkielinen) Invitation (in English) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19481-0r",
+      "title": "Himberg-haastajaryhmän leiri",
+      "start": "2026-12-14",
+      "end": "2026-12-17",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21091-0r",
+      "title": "Naisten ja tyttöjen maajoukkueleiri",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "Naiset",
+        "Tytöt"
+      ],
+      "description": "LEIRIKUTSU",
+      "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
+      "links": [
+        {
+          "label": "LEIRIKUTSU",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21696-0r",
+      "title": "Tyttöjen haastajaleiri",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "location": "Kuortane OTC",
+      "category": "girls-camp",
+      "tags": [
+        "Tytöt"
+      ],
+      "description": "Leirikutsu Leirin vastuuvalmentaja: Esa Ilkka Ilmoittautuminen 1.12.2026 klo 12 mennessä",
+      "sourceUrl": "https://www.painiliitto.fi/events/tyttojen-haastajaleiri-8/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_haastajaleiri_tytot_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21472-0r",
+      "title": "Uudenmaan ja Itä-Suomen avoin alueleiri",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "location": "Liikuntakeskus Pajulahti",
+      "category": "camp",
+      "tags": [],
+      "description": "Uudenmaan ja Itä-Suomen avoin alueleiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/uudenmaan-ja-ita-suomen-avoin-alueleiri/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21673-0r",
+      "title": "Avoin painileiri \"Wrestling Camp Kickstart 2027\"",
+      "start": "2027-01-03",
+      "end": "2027-01-06",
+      "location": "Hakan painisali (Sturenkatu 27, Helsinki)",
+      "category": "camp",
+      "tags": [],
+      "description": "",
+      "sourceUrl": "https://www.painiliitto.fi/events/avoin-painileiri-wrestling-camp-kickstart-2027/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20376-0r",
+      "title": "Loppiaispainit",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Järvenpää (JäVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Loppiaispainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/loppiaispainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19570-0r",
+      "title": "Mannin Matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Peräseinäjoki (PeTo)",
+      "category": "cup",
+      "tags": [],
+      "description": "Mannin Matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/mannin-matsit-ja-lansi-suomen-aluemestaruuskilpailut-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20242-0r",
+      "title": "Kajaanin Juntan ikäkausipainit",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Kajaani (KaJu)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kajaanin Juntan ikäkausipainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/kajaanin-juntan-ikakausipainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21692-0r",
+      "title": "Naispainin (naiset, U20, U17) maajoukkueleiri ja U15 leiriryhmän leiri",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "U15",
+        "U17",
+        "U20",
+        "Naiset"
+      ],
+      "description": "Naispainin (naiset, U20, U17) maajoukkueleiri ja U15 leiriryhmän leiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/naispainin-naiset-u20-u17-maajoukkueleiri-ja-u15-leiriryhman-leiri/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20372-0r",
+      "title": "Etelä-Pohjanmaan piirinmestaruuspainit",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "location": "Ylistaro (YKV)",
+      "category": "regional",
+      "tags": [],
+      "description": "Etelä-Pohjanmaan piirinmestaruuspainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/etela-pohjanmaan-piirinmestaruuspainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20271-0r",
+      "title": "Ikäkausikilpailut",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "location": "Laihia (LaihLu)",
+      "category": "competition",
+      "tags": [],
+      "description": "Ikäkausikilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausikilpailut-ei-viela-myonnetty-5/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20234-0r",
+      "title": "Raimo ja Esko Taskisen muistopainit",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "location": "Kemi (KI)",
+      "category": "competition",
+      "tags": [],
+      "description": "Raimo ja Esko Taskisen muistopainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/raimo-ja-esko-taskisen-muistopainit-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19933-0r",
+      "title": "Taisto Kangasniemen XXVII muistopainit",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "location": "Tampere (TaPS)",
+      "category": "competition",
+      "tags": [],
+      "description": "Taisto Kangasniemen XXVII muistopainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/taisto-kangasniemen-xxvii-muistopainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19569-0r",
+      "title": "Kotka-painit - Nuorten Suomi Cup",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "location": "Kotka (PopI)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kotka-painit - Nuorten Suomi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/kotka-painit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20389-0r",
+      "title": "Revontulipainit",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "location": "Sodankylä (LapinV)",
+      "category": "competition",
+      "tags": [],
+      "description": "Revontulipainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/revontulipainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21693-0r",
+      "title": "Naispainin (naiset, U20, U17) maajoukkueleiri ja U15 leiriryhmän leiri",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "U15",
+        "U17",
+        "U20",
+        "Naiset"
+      ],
+      "description": "Naispainin (naiset, U20, U17) maajoukkueleiri ja U15 leiriryhmän leiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/naispainin-naiset-u20-u17-maajoukkueleiri-ja-u15-leiriryhman-leiri-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21787-0r",
+      "title": "Av. Itä-Suomen aluemestaruuskilpailut, kr",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "location": "Lappeenranta (LrTU)",
+      "category": "regional",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Av. Itä-Suomen aluemestaruuskilpailut, kr",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-ita-suomen-aluemestaruuskilpailut-kr-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20187-0r",
+      "title": "Myhi-turnaus - Nuorten Suomi Cup",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "location": "Ilmajoki (IK)",
+      "category": "cup",
+      "tags": [],
+      "description": "Myhi-turnaus - Nuorten Suomi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/myhi-turnaus-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20236-0r",
+      "title": "Ikäkausikilpailut",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "location": "Tampere (TaVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Ikäkausikilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausikilpailut-ei-viela-myonnetty-3/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20038-0r",
+      "title": "U23 EM-kilpailut",
+      "start": "2027-03-08",
+      "end": "2027-03-14",
+      "location": "Batumi (GEO)",
+      "category": "em",
+      "tags": [
+        "U23"
+      ],
+      "description": "U23 EM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u23-em-kilpailut-10/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20165-0r",
+      "title": "Vapaapainin SM-tapahtuma",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "location": "Helsinki (HPM)",
+      "category": "sm",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Kilpailuissa ratkotaan SM-mitalit Miesten vapaapainissa, U20 nais- ja vapaapainissa, U17 nais- ja vapaapainissa sekä U15 nais- ja vapaapainissa",
+      "sourceUrl": "https://www.painiliitto.fi/events/vapaapainin-sm-tapahtuma/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20735-0r",
+      "title": "Tallinn Open",
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "location": "Tallinna (EST)",
+      "category": "international",
+      "tags": [],
+      "description": "",
+      "sourceUrl": "https://www.painiliitto.fi/events/tallinn-open-2/",
+      "links": [
+        {
+          "label": "Lisätiedot",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/06/18-21032027_TallinnOpen_schedule.png"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21773-0r",
+      "title": "Lahti Junior Open",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "location": "Lahti (LA)",
+      "category": "international",
+      "tags": [],
+      "description": "Lahti Junior Open",
+      "sourceUrl": "https://www.painiliitto.fi/events/lahti-junior-open-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21162-0r",
+      "title": "Olavi Niemen muistopainit",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "location": "Pori (PPM)",
+      "category": "competition",
+      "tags": [],
+      "description": "Olavi Niemen muistopainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/olavi-niemen-muistopainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20039-0r",
+      "title": "EM-kilpailut",
+      "start": "2027-04-05",
+      "end": "2027-04-11",
+      "location": "Budapest (HUN)",
+      "category": "em",
+      "tags": [],
+      "description": "EM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/em-kilpailut-10/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20373-0r",
+      "title": "Hyvinkää Open",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "location": "Hyvinkää (HyPK)",
+      "category": "international",
+      "tags": [],
+      "description": "Hyvinkää Open",
+      "sourceUrl": "https://www.painiliitto.fi/events/hyvinkaa-open-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20269-0r",
+      "title": "Ikäkausikilpailut",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "location": "Nurmo (NJ)",
+      "category": "competition",
+      "tags": [],
+      "description": "Ikäkausikilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausikilpailut-ei-viela-myonnetty-4/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20167-0r",
+      "title": "Nuorten PM-kilpailut (UWW)",
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "location": "Turku (TWM)",
+      "category": "pm",
+      "tags": [],
+      "description": "Nuorten PM-kilpailut (UWW)",
+      "sourceUrl": "https://www.painiliitto.fi/events/nuorten-pm-kilpailut-uww/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20206-0r",
+      "title": "Ikäkausipainit",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "location": "Simpele (SimVe)",
+      "category": "competition",
+      "tags": [],
+      "description": "Ikäkausipainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausipainit-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20228-0r",
+      "title": "Kokko Kalle Games",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "location": "Kokkola (KoKi)",
+      "category": "competition",
+      "tags": [],
+      "description": "Kokko Kalle Games",
+      "sourceUrl": "https://www.painiliitto.fi/events/kokko-kalle-games-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20166-0r",
+      "title": "Kreikkalais-roomalaisen painin ja naispainin yleisen sarjan SM-tapahtuma",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "location": "Kuortane (AU ja KuKu)",
+      "category": "sm",
+      "tags": [
+        "Naiset",
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "Kilpailuissa ratkotaan SM-mitalit naispainin yleisessä sarjassa sekä kreikkalais-roomalaisen painin kaikissa ikäluokissa (yleinen, U20, U17, U15)",
+      "sourceUrl": "https://www.painiliitto.fi/events/kreikkalais-roomalaisen-painin-ja-naispainin-yleisen-sarjan-sm-tapahtuma/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20397-0r",
+      "title": "Eero Tapio turnaus - kisoille etsittävä uusi ajankohta",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "location": "Haukipudas (HaHe)",
+      "category": "competition",
+      "tags": [],
+      "description": "Eero Tapio turnaus - kisoille etsittävä uusi ajankohta",
+      "sourceUrl": "https://www.painiliitto.fi/events/eero-tapio-turnaus-kisoille-etsittava-uusi-ajankohta/",
+      "links": [],
+      "status": "postponed"
+    },
+    {
+      "id": "painiliitto-20164-0r",
+      "title": "XXXIII Ollin Painit",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "location": "Kouvola (Pilke)",
+      "category": "competition",
+      "tags": [],
+      "description": "XXXIII Ollin Painit",
+      "sourceUrl": "https://www.painiliitto.fi/events/xxxiii-ollin-painit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20040-0r",
+      "title": "U17 EM-kilpailut",
+      "start": "2027-05-10",
+      "end": "2027-05-16",
+      "location": "Tirana (ALB)",
+      "category": "em",
+      "tags": [
+        "U17"
+      ],
+      "description": "U17 EM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-em-kilpailut-5/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20395-0r",
+      "title": "ViVo Cup",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "location": "Ylivieska (ViVo)",
+      "category": "cup",
+      "tags": [],
+      "description": "ViVo Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/vivo-cup-3/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20272-0r",
+      "title": "KLL SM-kilpailut, kr",
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "location": "Tampere (Koovee)",
+      "category": "sm",
+      "tags": [
+        "Kreikkalais-roomalainen"
+      ],
+      "description": "KLL SM-kilpailut, kr",
+      "sourceUrl": "https://www.painiliitto.fi/events/kll-mestaruuskilpailut-kr-5/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20163-0r",
+      "title": "TWM ikäkausipainit",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "location": "Turku (TWM)",
+      "category": "competition",
+      "tags": [],
+      "description": "TWM ikäkausipainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/twm-ikakausipainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20378-0r",
+      "title": "Finlandia Freestyle Cup",
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "location": "Järvenpää (JäVo)",
+      "category": "cup",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Finlandia Freestyle Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/finlandia-freestyle-cup-ei-viela-myonnetty-3/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21606-0r",
+      "title": "European Games",
+      "start": "2027-06-22",
+      "end": "2027-06-27",
+      "location": "Istanbul (TUR)",
+      "category": "international",
+      "tags": [],
+      "description": "European Games",
+      "sourceUrl": "https://www.painiliitto.fi/events/european-games-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20041-0r",
+      "title": "U20 EM-kilpailut",
+      "start": "2027-06-28",
+      "end": "2027-07-04",
+      "location": "Craiova (ROU)",
+      "category": "em",
+      "tags": [
+        "U20"
+      ],
+      "description": "U20 EM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u20-em-kilpailut-5/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20042-0r",
+      "title": "U17 MM-kilpailut",
+      "start": "2027-08-02",
+      "end": "2027-08-08",
+      "location": "Amman (JOR)",
+      "category": "mm",
+      "tags": [
+        "U17"
+      ],
+      "description": "U17 MM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u17-mm-kilpailut-4/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21609-0r",
+      "title": "U15 EM-kilpailut",
+      "start": "2027-08-11",
+      "end": "2027-08-15",
+      "location": "Varazdin (CRO)",
+      "category": "em",
+      "tags": [
+        "U15"
+      ],
+      "description": "U15 EM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u15-em-kilpailut-7/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19571-0r",
+      "title": "Luoman Cup",
+      "start": "2027-08-21",
+      "end": "2027-08-21",
+      "location": "Ylistaro (YKV)",
+      "category": "cup",
+      "tags": [],
+      "description": "Luoman Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/luoman-cup-3/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20043-0r",
+      "title": "U20 MM-kilpailut",
+      "start": "2027-08-23",
+      "end": "2027-08-29",
+      "location": "Novi Sad (SRB)",
+      "category": "mm",
+      "tags": [
+        "U20"
+      ],
+      "description": "U20 MM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u20-mm-kilpailut-4/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20375-0r",
+      "title": "Paavon viännöt",
+      "start": "2027-09-04",
+      "end": "2027-09-04",
+      "location": "Kuopio (KKV)",
+      "category": "competition",
+      "tags": [],
+      "description": "Paavon viännöt",
+      "sourceUrl": "https://www.painiliitto.fi/events/paavon-viannot-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20369-0r",
+      "title": "West Coast Freestyle tournament",
+      "start": "2027-09-04",
+      "end": "2027-09-04",
+      "location": "Rauma (RV)",
+      "category": "competition",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "West Coast Freestyle tournament",
+      "sourceUrl": "https://www.painiliitto.fi/events/west-coast-freestyle-tournament-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20162-0r",
+      "title": "Kalle Mäkinen turnaus - Nuorten Suomi Cup",
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "location": "Turku (TWM)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kalle Mäkinen turnaus - Nuorten Suomi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/kalle-makinen-turnaus-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20235-0r",
+      "title": "Kemi Cup",
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "location": "Kemi (KI)",
+      "category": "cup",
+      "tags": [],
+      "description": "Kemi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/kemi-cup-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20044-0r",
+      "title": "MM-kilpailut",
+      "start": "2027-09-11",
+      "end": "2027-09-19",
+      "location": "Las Vegas (USA)",
+      "category": "mm",
+      "tags": [],
+      "description": "MM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/mm-kilpailut-10/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19934-0r",
+      "title": "Ikäkausipainit",
+      "start": "2027-09-18",
+      "end": "2027-09-18",
+      "location": "Tampere (TaPS)",
+      "category": "competition",
+      "tags": [],
+      "description": "Ikäkausipainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/ikakausipainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20358-0r",
+      "title": "Tapsan Painit",
+      "start": "2027-09-18",
+      "end": "2027-09-18",
+      "location": "Muhos (MuVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Tapsan Painit",
+      "sourceUrl": "https://www.painiliitto.fi/events/tapsan-painit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20188-0r",
+      "title": "Nuorisoturnaus",
+      "start": "2027-09-25",
+      "end": "2027-09-25",
+      "location": "Ilmajoki (IK)",
+      "category": "competition",
+      "tags": [],
+      "description": "Nuorisoturnaus",
+      "sourceUrl": "https://www.painiliitto.fi/events/nuorisoturnaus-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20380-0r",
+      "title": "Pentti Asikaniuksen muistopainit",
+      "start": "2027-09-25",
+      "end": "2027-09-25",
+      "location": "Järvenpää (JäVo)",
+      "category": "competition",
+      "tags": [],
+      "description": "Pentti Asikaniuksen muistopainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/pentti-asikaniuksen-muistopainit-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20377-0r",
+      "title": "Said Tasukhanov Memorial team competition - ei vielä myönnetty",
+      "start": "2027-09-25",
+      "end": "2027-09-25",
+      "location": "Helsinki (HPM)",
+      "category": "international",
+      "tags": [],
+      "description": "Said Tasukhanov Memorial team competition - ei vielä myönnetty",
+      "sourceUrl": "https://www.painiliitto.fi/events/said-tasukhanov-memorial-team-competition-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20037-0r",
+      "title": "Lohi-painit",
+      "start": "2027-10-02",
+      "end": "2027-10-02",
+      "location": "Kotka (PopI)",
+      "category": "competition",
+      "tags": [],
+      "description": "Lohi-painit",
+      "sourceUrl": "https://www.painiliitto.fi/events/lohi-painit-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20045-0r",
+      "title": "VMM-kilpailut",
+      "start": "2027-10-05",
+      "end": "2027-10-10",
+      "location": "Porec (CRO)",
+      "category": "mm",
+      "tags": [],
+      "description": "VMM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/vmm-kilpailut-6/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20374-0r",
+      "title": "Finlandia Freestyle Cup",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "location": "Hyvinkää (HyPK)",
+      "category": "cup",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Finlandia Freestyle Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/finlandia-freestyle-cup-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19844-0r",
+      "title": "VVV-Cup - Nuorten Suomi Cup",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "location": "Vaasa (VVV)",
+      "category": "cup",
+      "tags": [],
+      "description": "VVV-Cup - Nuorten Suomi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21301-0r",
+      "title": "Hakan ikäkausikilpailut ja leiri - Nuorten Suomi Cup",
+      "start": "2027-10-16",
+      "end": "2027-10-16",
+      "location": "Helsinki (Haka)",
+      "category": "youth-camp",
+      "tags": [],
+      "description": "Kisa- ja leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/hakan-ikakausikilpailut/",
+      "links": [
+        {
+          "label": "Kisa- ja leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/10/finland-estonia-2027-A5-luonnos.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20046-0r",
+      "title": "U23 MM-kilpailut",
+      "start": "2027-10-18",
+      "end": "2027-10-24",
+      "location": "Brasov (ROU)",
+      "category": "mm",
+      "tags": [
+        "U23"
+      ],
+      "description": "U23 MM-kilpailut",
+      "sourceUrl": "https://www.painiliitto.fi/events/u23-mm-kilpailut-9/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20390-0r",
+      "title": "Pertsan Painit ja leiri",
+      "start": "2027-10-23",
+      "end": "2027-10-23",
+      "location": "Sodankylä (LapinV)",
+      "category": "camp",
+      "tags": [],
+      "description": "Pertsan Painit ja leiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/pertsan-painit-ja-leiri-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20233-0r",
+      "title": "Aluemestaruuskilpailut, vp",
+      "start": "2027-10-30",
+      "end": "2027-10-30",
+      "location": "Liminka (LaKePa)",
+      "category": "regional",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Aluemestaruuskilpailut, vp",
+      "sourceUrl": "https://www.painiliitto.fi/events/aluemestaruuskilpailut-vp-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20161-0r",
+      "title": "Av. Länsi-Suomen aluemestaruuskilpailut, vp",
+      "start": "2027-11-06",
+      "end": "2027-11-06",
+      "location": "Vaasa (VaaTo)",
+      "category": "regional",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "Av. Länsi-Suomen aluemestaruuskilpailut, vp",
+      "sourceUrl": "https://www.painiliitto.fi/events/av-lansi-suomen-aluemestaruuskilpailut-vp-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20345-0r",
+      "title": "Tampere Cup - Nuorten Suomi Cup",
+      "start": "2027-11-13",
+      "end": "2027-11-13",
+      "location": "Tampere (Koovee & TaVo)",
+      "category": "cup",
+      "tags": [],
+      "description": "Tampere Cup - Nuorten Suomi Cup",
+      "sourceUrl": "https://www.painiliitto.fi/events/tampere-cup-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20273-0r",
+      "title": "KLL SM-kilpailut, vp",
+      "start": "2027-11-20",
+      "end": "2027-11-20",
+      "location": "Lahti (LA)",
+      "category": "sm",
+      "tags": [
+        "Vapaapaini"
+      ],
+      "description": "KLL SM-kilpailut, vp",
+      "sourceUrl": "https://www.painiliitto.fi/events/kll-mestaruuskilpailut-vp-5/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20263-0r",
+      "title": "Joulumaapainit",
+      "start": "2027-11-27",
+      "end": "2027-11-27",
+      "location": "Rovaniemi (LaLu)",
+      "category": "competition",
+      "tags": [],
+      "description": "Joulumaapainit",
+      "sourceUrl": "https://www.painiliitto.fi/events/joulumaapainit-ei-viela-myonnetty-2/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20379-0r",
+      "title": "21. Helsinki Open",
+      "start": "2027-12-03",
+      "end": "2027-12-05",
+      "location": "Urhea, Helsinki (HPM)",
+      "category": "international",
+      "tags": [],
+      "description": "21. Helsinki Open",
+      "sourceUrl": "https://www.painiliitto.fi/events/21-helsinki-open-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-20189-0r",
+      "title": "Arvo Haavisto -turnaus (UWW)",
+      "start": "2027-12-04",
+      "end": "2027-12-04",
+      "location": "Ilmajoki (IK)",
+      "category": "international",
+      "tags": [],
+      "description": "Arvo Haavisto -turnaus (UWW)",
+      "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-turnaus-uww-4/",
+      "links": [],
+      "status": "scheduled"
+    }
+  ],
+  "coverage": {
+    "complete": true,
+    "start": "2026-01-01",
+    "end": "2027-12-31",
+    "years": [
+      2026,
+      2027
+    ],
+    "months": 24,
+    "monthResults": [
+      {
+        "year": 2026,
+        "month": 1,
+        "count": 13
+      },
+      {
+        "year": 2026,
+        "month": 2,
+        "count": 11
+      },
+      {
+        "year": 2026,
+        "month": 3,
+        "count": 8
+      },
+      {
+        "year": 2026,
+        "month": 4,
+        "count": 11
+      },
+      {
+        "year": 2026,
+        "month": 5,
+        "count": 10
+      },
+      {
+        "year": 2026,
+        "month": 6,
+        "count": 3
+      },
+      {
+        "year": 2026,
+        "month": 7,
+        "count": 5
+      },
+      {
+        "year": 2026,
+        "month": 8,
+        "count": 8
+      },
+      {
+        "year": 2026,
+        "month": 9,
+        "count": 10
+      },
+      {
+        "year": 2026,
+        "month": 10,
+        "count": 14
+      },
+      {
+        "year": 2026,
+        "month": 11,
+        "count": 13
+      },
+      {
+        "year": 2026,
+        "month": 12,
+        "count": 8
+      },
+      {
+        "year": 2027,
+        "month": 1,
+        "count": 7
+      },
+      {
+        "year": 2027,
+        "month": 2,
+        "count": 7
+      },
+      {
+        "year": 2027,
+        "month": 3,
+        "count": 4
+      },
+      {
+        "year": 2027,
+        "month": 4,
+        "count": 10
+      },
+      {
+        "year": 2027,
+        "month": 5,
+        "count": 4
+      },
+      {
+        "year": 2027,
+        "month": 6,
+        "count": 4
+      },
+      {
+        "year": 2027,
+        "month": 7,
+        "count": 1
+      },
+      {
+        "year": 2027,
+        "month": 8,
+        "count": 4
+      },
+      {
+        "year": 2027,
+        "month": 9,
+        "count": 10
+      },
+      {
+        "year": 2027,
+        "month": 10,
+        "count": 8
+      },
+      {
+        "year": 2027,
+        "month": 11,
+        "count": 4
+      },
+      {
+        "year": 2027,
+        "month": 12,
+        "count": 2
+      }
+    ],
+    "fetchedCount": 173,
+    "note": "Kattavuus tarkoittaa onnistunutta lähdehakua. Painiliitto voi julkaista uusia tapahtumia myöhemmin. Vuositaulukoita ei käytetä; tapahtumakortit ovat ajantasaisempi lähde."
+  }
+}

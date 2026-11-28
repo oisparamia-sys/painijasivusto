@@ -1,0 +1,97 @@
+KISAKALENTERI – 28.11.2026
+
+Commit-viesti: Lisää Painiliiton kisakalenteri ja oma automaattihaku
+
+Käyttö
+Avaa julkisen sivuston Kalenteri-välilehti tai etusivun Avaa kisakalenteri.
+Yksi sivu näyttää yhden kuukauden. Nuolilla vaihdetaan kuukautta,
+kuukausivalikosta siirrytään suoraan valittuun kuukauteen.
+Puhelimessa haku ja tapahtumatyypit avataan Rajaa tapahtumia -kohdasta.
+Paina tapahtumaa: lisätiedoista avautuvat lähteen julkaisemat kutsut,
+tulospalvelut ja muut linkit. Ne avautuvat uuteen välilehteen.
+
+Lähde ja erillinen automaattihaku
+https://www.painiliitto.fi/tapahtumia/
+Painiliiton julkinen EventON-kuukausinavigointi, POST admin-ajax.php.
+Haku käy läpi Suomen ajan nykyisen ja seuraavan vuoden kaikki 24 kuukautta.
+Ensimmäinen tarkistus: 173 tapahtumaa vuosilta 2026–2027.
+Kattavuus kertoo onnistuneesta hausta, ei että liitto olisi jo julkaissut
+kaikki tulevat tapahtumat. Myös ulkomaiset liiton kalenteriin lisätyt kisat näkyvät.
+Monipäiväinen tapahtuma näkyy jokaisessa kuukaudessa, johon se ulottuu.
+Peruttu tai lähteestä poistunut tapahtuma säilyy näkyvällä tilamerkinnällä.
+Epäonnistunut tai epäilyttävästi tyhjentynyt lähdehaku säilyttää aiemman aineiston.
+Aiemmin ladattu kalenteri säilyy tarkistettuna selaimessa yhteyskatkoja varten.
+Tallennuksen voi poistaa tietosuojasivun tyhjennyspainikkeella.
+
+Oma GitHub Actions -työnkulku: Kisakalenterin automaattihaku.
+Ajastus: kuuden tunnin välein, klo 00.47, 06.47, 12.47 ja 18.47 Suomen aikaa.
+GitHub voi aloittaa ajastetun työn viiveellä. Miniä ei tarvitse pitää päällä.
+Käsiajo: GitHub > Actions > Kisakalenterin automaattihaku > Run workflow > main.
+Ylläpidossa on hakuraportti ja linkki ajohistoriaan.
+Virheellisen ajon raportti säilyy kyseisen ajon liitteenä 30 päivää.
+Julkaisu tehdään vain pakollisten testien onnistuttua testatusta versiosta.
+
+Kuvitus
+18 alkuperäistä, tyyliteltyä kolmiulotteista tapahtumakuvaketta:
+SM, PM, EM, MM, cup, tavalliset kilpailut, naisten kilpailut,
+yleiset leirit, poikien leirit, tyttöjen leirit, naispainin leirit,
+nuorten leirit, koulutukset, kokoukset, muut tapahtumat,
+alue-/piirinmestaruudet, KLL ja kansainväliset turnaukset.
+Kuvat eivät sisällä Supercellin tunnuksia tai hahmoja.
+WebP 256 × 256, läpinäkyvät taustat, yhteensä noin 320 kilotavua.
+
+Testaus
+116 JavaScript-testiä, 9 lähdelukijan testiä ja 114 selaintestiä.
+Selaimet: Android/Chromium, iPhone/WebKit, kapea 320 px puhelinnäkymä.
+Mukana kuukauden/vuoden vaihtuminen, kutsujen avaaminen, fuzzy-haku,
+päivämäärähaku, suodattimet, kaikki neljä ulkoasua, hidas alustus,
+yhteyskatko ja epäkelvon aineistopäivityksen torjuminen.
+GitHub-ajojen ja julkaisun toteutuneet tulokset kerrotaan keskustelussa.
+
+TÄHÄN COMMITTIIN KUULUVAT TIEDOSTOT
+index.html
+script.js
+early-navigation.js
+fresh-data.js
+mobile-ui.js
+search-assist.js
+translations.js
+yllapito.html
+storage-settings.js
+tietosuoja.html
+.github/workflows/mobile-tests.yml
+tools/test-mobile-ui.cjs
+tools/browser-tests/mobile.spec.cjs
+calendar-core.js
+calendar.js
+calendar.css
+calendar-admin.js
+calendar-data.json
+calendar-report.json
+calendar-manifest.json
+tools/collect-calendar.py
+tools/test-calendar.py
+tools/test-fixtures/calendar/2026-12.json
+tools/export-calendar.cjs
+tools/test-calendar.cjs
+tools/browser-tests/calendar.spec.cjs
+.github/workflows/calendar-scan.yml
+assets/calendar/boys-camp.webp
+assets/calendar/camp.webp
+assets/calendar/competition.webp
+assets/calendar/course.webp
+assets/calendar/cup.webp
+assets/calendar/em.webp
+assets/calendar/girls-camp.webp
+assets/calendar/international.webp
+assets/calendar/kll.webp
+assets/calendar/meeting.webp
+assets/calendar/mm.webp
+assets/calendar/other.webp
+assets/calendar/pm.webp
+assets/calendar/regional.webp
+assets/calendar/sm.webp
+assets/calendar/women-camp.webp
+assets/calendar/women-competition.webp
+assets/calendar/youth-camp.webp
+tarkistukset/kisakalenteri-2026-11-28.txt

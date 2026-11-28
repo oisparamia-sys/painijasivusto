@@ -1,8 +1,8 @@
 "use strict";
 (() => {
  const media=window.matchMedia('(max-width: 700px)');
- const panels=['site-settings','result-filters','profile-share-details','result-help','profile-information','profile-charts','profile-coverage-details'];
- const labels={fi:['Etusivu','Tulokset','Ottelut','Seurat'],en:['Home','Results','Bouts','Clubs'],sv:['Hem','Resultat','Matcher','Klubbar']};
+ const panels=['calendar-filter-panel','site-settings','result-filters','profile-share-details','result-help','profile-information','profile-charts','profile-coverage-details'];
+ const labels={fi:['Etusivu','Tulokset','Ottelut','Kalenteri','Seurat'],en:['Home','Results','Bouts','Calendar','Clubs'],sv:['Hem','Resultat','Matcher','Kalender','Klubbar']};
  function language(){const values=labels[window.PAINI_I18N?.language||'fi']||labels.fi;document.querySelectorAll('.nav-mobile-label').forEach((el,i)=>el.textContent=values[i]);}
  function layout(){for(const id of panels){const el=document.getElementById(id);if(el)el.open=!media.matches;}}
  function update(){

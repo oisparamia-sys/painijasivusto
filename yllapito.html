@@ -20,6 +20,7 @@
 <p><a href="painijat.html">Avaa painijamerkintöjen ylläpito</a></p>
 <p>Tarkista uudet tulostiedostot ja muodosta sivuston yhteinen data.js.</p>
 <p class="hint">Työkalu aloittaa samassa kansiossa olevasta data.js. Sivuston selaimeen tekemät omat tuonnit eivät tule automaattisesti mukaan. Tiedostoja ei lähetetä verkkoon.</p>
+<section class="card" aria-labelledby="calendar-admin-heading"><h2 id="calendar-admin-heading">Kisakalenterin automaattihaku</h2><p id="calendar-scan-status" role="status">Ladataan kalenterin hakuraporttia…</p><p>Oma haku päivittää Painiliiton tapahtumat kuuden tunnin välein. Haku tarkistaa kuluvan ja seuraavan vuoden kaikki kuukaudet. Epäonnistunut haku säilyttää aiemman kalenterin.</p><p><a href="index.html#nakyma=calendar" target="_blank" rel="noopener">Avaa kisakalenteri</a> · <a href="https://github.com/oisparamia-sys/painijasivusto/actions/workflows/calendar-scan.yml" target="_blank" rel="noopener">Avaa kalenterin automaattihaku GitHubissa</a> · <a href="calendar-report.json" target="_blank" rel="noopener">Avaa hakuraportti</a></p></section>
 <section id="review-queue" aria-labelledby="review-heading">
 <h2 id="review-heading">Automaattihaun muutosehdotukset</h2>
 <p>Uudet tarkistetut kilpailut lisätään automaattisesti. Vanhojen kilpailujen muuttuneet sijoitukset ja ottelut odottavat päätöstäsi. Lähteestä kadonnut tieto ei poista hyväksyttyjä tietoja.</p>
@@ -148,6 +149,6 @@
   };
   document.head.append(loader);
 })();
-</script></body></html>
+</script><script src="calendar-admin.js?v=20261128-calendar1" defer></script></body></html>
 
 <script src="database-window.js?v=20261126-links1" defer></script>

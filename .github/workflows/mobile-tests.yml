@@ -35,6 +35,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium webkit
       - run: pnpm test
+      - run: python3 tools/test-calendar.py
       - run: pnpm test:mobile
       - uses: actions/upload-artifact@v4
         if: failure()

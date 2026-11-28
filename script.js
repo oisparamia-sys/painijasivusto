@@ -49,7 +49,7 @@ let profileState = null;
 let profileOpener = null;
 let resultsScroll = null;
 let profileReturnView = "results";
-const featureViewNames=["home","clubs","club"];
+const featureViewNames=["home","clubs","club","calendar"];
 let restoreGeneration = 0;
 const defaultPageTitle = document.title;
 const resultsPerPage = 50;
@@ -271,7 +271,7 @@ function openProfile(athleteId, opener = null, updateUrl = true, focus = true) {
   $("#wrestler-report-error").hidden = typeof window.PAINI_OPEN_FEEDBACK !== "function";
   if (updateUrl) writeProfileRoute(athleteId);
   featureViewNames.forEach(view=>{const el=document.getElementById(view+"-view");if(el)el.hidden=true;});
-  ["home","clubs","compare"].forEach(view=>document.getElementById("nav-"+view)?.setAttribute("aria-pressed","false"));
+  ["home","clubs","calendar","compare"].forEach(view=>document.getElementById("nav-"+view)?.setAttribute("aria-pressed","false"));
   $("#search-view").hidden = true;
   if ($("#bouts-view")) $("#bouts-view").hidden = true;
   $("#nav-bouts")?.setAttribute("aria-pressed", "false");
@@ -409,12 +409,13 @@ function showView(view, focus = true, updateUrl = true) {
   if ($("#bouts-view")) $("#bouts-view").hidden = view !== "bouts";
   $("#nav-bouts")?.setAttribute("aria-pressed", String(view === "bouts"));
   $("#nav-results").setAttribute("aria-pressed", String(view === "results"));
-  if(document.getElementById("site-title"))$("#site-title").hidden=view==="home";
+  if(document.getElementById("site-title"))$("#site-title").hidden=view==="home"||view==="calendar";
   if(document.getElementById("search-intro"))$("#search-intro").hidden=view!=="results";
   featureViewNames.forEach(name=>{const el=document.getElementById(name+"-view");if(el)el.hidden=view!==name;});
-  ["home","clubs","compare"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club")));
+  ["home","clubs","calendar","compare"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club")));
   window.PAINI_FEATURES?.onView(view);
   if (view === "bouts") loadBouts();
+  if(view==="calendar")window.PAINI_CALENDAR?.open();else window.PAINI_CALENDAR?.close();
   if (focus) {window.scrollTo({top:0,left:0,behavior:"instant"});$(featureViewNames.includes(view)?(view==="club"?"#club-title":"#"+view+"-heading"):view === "bouts" ? "#bouts-heading" : view === "results" ? "#results-heading" : "#competition-heading").focus({preventScroll:true});}
 }
 function openCompetition(item) {
@@ -521,7 +522,7 @@ let searchTimer;
 $("#search").addEventListener("input",()=>{clearTimeout(searchTimer);$("#results").setAttribute("aria-busy","true");$("#results").querySelectorAll("button").forEach(button=>button.disabled=true);searchTimer=setTimeout(render,120);});
 $("#club").addEventListener("change", render);
 $("#category").addEventListener("change", render);
-["home","clubs","compare"].forEach(view=>document.getElementById("nav-"+view)?.addEventListener("click",()=>showView(view)));
+["home","clubs","calendar","compare"].forEach(view=>document.getElementById("nav-"+view)?.addEventListener("click",()=>showView(view)));
 $("#nav-results").addEventListener("click", () => showView("results"));
 $('#nav-bouts')?.addEventListener('click',()=>showView('bouts'));
 $('#bouts-view')?.addEventListener('click',event=>{if(event.target.closest('#bouts-retry'))loadBouts();});
@@ -575,7 +576,7 @@ function profileAddress(athleteId) {
   return address.href;
 }
 function writeSectionRoute(view,replace=false){
-  const address=new URL(location.href),custom=window.PAINI_FEATURES?.hashFor(view);
+  const address=new URL(location.href),custom=view==='calendar'?window.PAINI_CALENDAR?.hashFor():window.PAINI_FEATURES?.hashFor(view);
   address.hash=custom||(view==='home'?'':new URLSearchParams({nakyma:view}).toString());
   if(address.href!==location.href)try{history[replace?'replaceState':'pushState'](null,'',address.href);}catch{}
 }
@@ -764,7 +765,7 @@ window.PAINI_PAGE_STATE = Object.freeze({
   },
   capture() {
     const view = featureViewNames.find(name=>document.getElementById(name+"-view")&&!document.getElementById(name+"-view").hidden)||(!$("#bouts-view").hidden ? "bouts" : "results");
-    return {focusId:document.activeElement?.id||null,focusResultId:document.activeElement?.closest('[data-result-id]')?.dataset.resultId||null,view:profileState?"profile":view,profile:profileState?{...profileState}:null,returnView:profileReturnView,returnScroll:resultsScroll,details:[...document.querySelectorAll("details")].map(el=>el.open),features:window.PAINI_FEATURES?.capture(),bouts:pendingBoutsState || window.PAINI_BOUTS?.getState(), results:Object.fromEntries(refreshResultFields.map(id=>[id,document.getElementById(id).value])), page:resultsPage,
+    return {focusId:document.activeElement?.id||null,focusResultId:document.activeElement?.closest('[data-result-id]')?.dataset.resultId||null,view:profileState?"profile":view,profile:profileState?{...profileState}:null,returnView:profileReturnView,returnScroll:resultsScroll,details:[...document.querySelectorAll("details")].map(el=>el.open),calendar:window.PAINI_CALENDAR?.capture(),features:window.PAINI_FEATURES?.capture(),bouts:pendingBoutsState || window.PAINI_BOUTS?.getState(), results:Object.fromEntries(refreshResultFields.map(id=>[id,document.getElementById(id).value])), page:resultsPage,
       competitionSource:competitions.find(item=>identity(item)===$("#competition").value)?.source};
   },
   async restore(state) {
@@ -780,7 +781,7 @@ window.PAINI_PAGE_STATE = Object.freeze({
     ["result-sort", "search", "club", "category", "competition-search"].forEach(set);
     resultsPage=Number.isSafeInteger(state.page)&&state.page>=0?state.page:0;render(true);
     pendingBoutsState=state.bouts || null;
-    window.PAINI_FEATURES?.restore(state.features);
+    window.PAINI_FEATURES?.restore(state.features);window.PAINI_CALENDAR?.restore(state.calendar);
     if(state.view === "profile" && state.profile){
       const id=window.PainiRegistry.resolve(sharedData,state.profile.athleteId);
       if(!id||!athleteRecords.has(id))return false;
