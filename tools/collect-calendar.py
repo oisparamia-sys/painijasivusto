@@ -17,6 +17,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
 
 SOURCE = 'https://www.painiliitto.fi/tapahtumia/'
@@ -200,10 +201,20 @@ def fetch_month(year, month, timeout):
                       'evodata[cyear]':year, 'evodata[cmonth]':month,
                       'shortcode[hide_past]':'no', 'shortcode[show_limit]':'no'}).encode()
     request = Request(ENDPOINT, data=data, headers={'User-Agent':'PainijaCalendar/1.0 (+https://www.painiliitto.fi/tapahtumia/)', 'Accept':'application/json'})
-    with urlopen(request, timeout=timeout) as response:
-        if urlsplit(response.url).hostname not in {'www.painiliitto.fi', 'painiliitto.fi'}:
-            raise ValueError('Unexpected source redirect')
-        return json.loads(response.read(8_000_000).decode('utf-8'))
+    try:
+        with urlopen(request, timeout=timeout) as response:
+            if urlsplit(response.url).hostname not in {'www.painiliitto.fi', 'painiliitto.fi'}:
+                raise ValueError('Unexpected source redirect')
+            return json.loads(response.read(8_000_000).decode('utf-8'))
+    except HTTPError as exc:
+        if exc.code == 403:
+            message = exc.read(2000).decode('utf-8', 'replace')
+            if 'Imunify360' in message and 'whitelisted' in message:
+                raise RuntimeError('Painiliiton Imunify360-bottisuoja esti automaattihaun. '
+                                   'Painiliiton palveluntarjoajan on sallittava automaattihaun yhteys '
+                                   'tai tarjottava virallinen koneluettava kalenterisyöte. '
+                                   'Aiempi kalenteri säilytettiin; suojausta ei kierretä.') from exc
+        raise
 
 
 def write_json(path, data):

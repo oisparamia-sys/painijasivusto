@@ -26,6 +26,23 @@ Tallennuksen voi poistaa tietosuojasivun tyhjennyspainikkeella.
 Oma GitHub Actions -työnkulku: Kisakalenterin automaattihaku.
 Ajastus: kuuden tunnin välein, klo 00.47, 06.47, 12.47 ja 18.47 Suomen aikaa.
 GitHub voi aloittaa ajastetun työn viiveellä. Miniä ei tarvitse pitää päällä.
+GitHub-koe 28.11.2026: yhteys estyi HTTP 403 -virheeseen.
+Palvelimen täsmällinen ilmoitus:
+Access denied by Imunify360 bot-protection.
+IPs used for automation should be whitelisted
+
+Tavallinen kalenterisivu ja virallinen ICS-linkki palauttivat GitHubista
+bottisuojan HTML-sivun tapahtumien sijaan. Julkaistut tapahtumat säilyivät.
+Automaattihaku on toteutettu ja ajastettu, mutta se ei vielä pysty
+päivittämään tietoja GitHubista. Tämä tarvitsee Painiliiton/palveluntarjoajan
+salliman yhteyden tai virallisen koneluettavan syötteen. Suojausta ei kierretä.
+Painiliittoon ei ole lähetetty viestiä käyttäjän puolesta.
+
+Ensimmäinen sivustoversio julkaistiin onnistuneesti:
+https://github.com/oisparamia-sys/painijasivusto/actions/runs/46190450512
+Automaatin koetta käsittelevä epäonnistunut ajo ja raportti:
+https://github.com/oisparamia-sys/painijasivusto/actions/runs/46191274751
+
 Käsiajo: GitHub > Actions > Kisakalenterin automaattihaku > Run workflow > main.
 Ylläpidossa on hakuraportti ja linkki ajohistoriaan.
 Virheellisen ajon raportti säilyy kyseisen ajon liitteenä 30 päivää.
@@ -41,7 +58,7 @@ Kuvat eivät sisällä Supercellin tunnuksia tai hahmoja.
 WebP 256 × 256, läpinäkyvät taustat, yhteensä noin 320 kilotavua.
 
 Testaus
-116 JavaScript-testiä, 9 lähdelukijan testiä ja 114 selaintestiä.
+116 JavaScript-testiä, 10 lähdelukijan testiä ja 114 selaintestiä.
 Selaimet: Android/Chromium, iPhone/WebKit, kapea 320 px puhelinnäkymä.
 Mukana kuukauden/vuoden vaihtuminen, kutsujen avaaminen, fuzzy-haku,
 päivämäärähaku, suodattimet, kaikki neljä ulkoasua, hidas alustus,
@@ -95,3 +112,6 @@ assets/calendar/women-camp.webp
 assets/calendar/women-competition.webp
 assets/calendar/youth-camp.webp
 tarkistukset/kisakalenteri-2026-11-28.txt
+
+Erillinen täsmennyscommit: Selitä Painiliiton automaattihaun palvelinesto
+Tiedostot: tools/collect-calendar.py, tools/test-calendar.py, tarkistukset/kisakalenteri-2026-11-28.txt

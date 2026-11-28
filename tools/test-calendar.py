@@ -4,6 +4,8 @@ import copy
 import datetime as dt
 import importlib.util
 import json
+import io
+from unittest.mock import patch
 from pathlib import Path
 import tempfile
 import unittest
@@ -140,6 +142,18 @@ class CalendarTests(unittest.TestCase):
             self.assertEqual(c.main(argv),1)
             self.assertEqual(output.read_bytes(),accepted)
             self.assertFalse(json.loads(report.read_text())['ok'])
+
+    def test_bot_protection_is_reported_without_retry_or_bypass(self):
+        message = b'{"message":"Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"}'
+        blocked = c.HTTPError(c.ENDPOINT, 403, 'Forbidden', {}, io.BytesIO(message))
+        with patch.object(c, 'urlopen', side_effect=blocked) as fetch:
+            with self.assertRaisesRegex(RuntimeError, 'Painiliiton Imunify360'):
+                c.fetch_month(2026, 12, 2)
+            self.assertEqual(fetch.call_count, 1)
+        ordinary = c.HTTPError(c.ENDPOINT, 403, 'Forbidden', {}, io.BytesIO(b'Other refusal'))
+        with patch.object(c, 'urlopen', side_effect=ordinary):
+            with self.assertRaises(c.HTTPError):
+                c.fetch_month(2026, 12, 2)
 
     def test_safe_links(self):
         for value in ['javascript:alert(1)','data:text/html,test','https://user:password@site.fi/x','https://site.fi/\nunsafe']:
