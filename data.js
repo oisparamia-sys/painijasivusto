@@ -374396,12 +374396,1004 @@ window.PAINI_SHARED_DATA = {
       "source": "https://turniereklassisch.ringerdb.de/VT/2021/FI/211218_Helsinki/indexFIN.htm",
       "textSource": "",
       "fileInfo": "LigaDB · ajastettu haku · 2026-11-26"
+    },
+    {
+      "title": "SM KILPAILUT U17 / Miehet / U20 naiset VP",
+      "details": "Rauma, 28.-29.11.2026",
+      "rows": [
+        {
+          "place": 1,
+          "name": "Aleksius Lampila",
+          "club": "Vantaan Sampo",
+          "weight": "45",
+          "category": "U17 FS",
+          "resultId": "tulos-040439",
+          "athleteId": "painija-001012"
+        },
+        {
+          "place": 2,
+          "name": "Sayfullah Amagov",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "45",
+          "category": "U17 FS",
+          "resultId": "tulos-040440",
+          "athleteId": "painija-000948"
+        },
+        {
+          "place": 3,
+          "name": "Hasan Junusov",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "45",
+          "category": "U17 FS",
+          "resultId": "tulos-040441",
+          "athleteId": "painija-004591"
+        },
+        {
+          "place": 4,
+          "name": "Alex Lindeman",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "45",
+          "category": "U17 FS",
+          "resultId": "tulos-040442",
+          "athleteId": "painija-016049"
+        },
+        {
+          "place": 5,
+          "name": "Kasperi Kulmala",
+          "club": "Tampereen Painiseura",
+          "weight": "45",
+          "category": "U17 FS",
+          "resultId": "tulos-040443",
+          "athleteId": "painija-000054"
+        },
+        {
+          "place": 5,
+          "name": "Risto Seikkula",
+          "club": "Porin Paini-Miehet",
+          "weight": "45",
+          "category": "U17 FS",
+          "resultId": "tulos-040444",
+          "athleteId": "painija-002571"
+        },
+        {
+          "place": 1,
+          "name": "Viljami Kotilainen",
+          "club": "Järvenpään Voimailijat",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040445",
+          "athleteId": "painija-001056"
+        },
+        {
+          "place": 2,
+          "name": "Aatu Soininen",
+          "club": "Helsingin Haka",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040446",
+          "athleteId": "painija-005043"
+        },
+        {
+          "place": 3,
+          "name": "Sisu Rantonen",
+          "club": "Harjun Woima Jyväskylä",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040447",
+          "athleteId": "painija-002322"
+        },
+        {
+          "place": 4,
+          "name": "Bilal Umarov",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040448",
+          "athleteId": "painija-000899"
+        },
+        {
+          "place": 5,
+          "name": "Martin Kukkonen",
+          "club": "Heinolan Isku",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040449",
+          "athleteId": "painija-000078"
+        },
+        {
+          "place": 5,
+          "name": "Bagi Abbassoy",
+          "club": "Vantaan Sampo",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040450",
+          "athleteId": "painija-000645"
+        },
+        {
+          "place": 7,
+          "name": "Akseli Volanto",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "48",
+          "category": "U17 FS",
+          "resultId": "tulos-040451",
+          "athleteId": "painija-000527"
+        },
+        {
+          "place": 1,
+          "name": "Abdul-Malik Demelkhanov",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040452",
+          "athleteId": "painija-000900"
+        },
+        {
+          "place": 2,
+          "name": "Kalle Pudas",
+          "club": "Vieskan Voima",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040453",
+          "athleteId": "painija-001364"
+        },
+        {
+          "place": 3,
+          "name": "Kaapo Takkinen",
+          "club": "Harjun Woima Jyväskylä",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040454",
+          "athleteId": "painija-003851"
+        },
+        {
+          "place": 4,
+          "name": "Eetu Tammelin",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040455",
+          "athleteId": "painija-000564"
+        },
+        {
+          "place": 5,
+          "name": "Amiran-Arjan Tumasevits",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040456",
+          "athleteId": "painija-000953"
+        },
+        {
+          "place": 5,
+          "name": "Viljo Takala",
+          "club": "Järvenpään Voimailijat",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040457",
+          "athleteId": "painija-000646"
+        },
+        {
+          "place": 7,
+          "name": "Gianluca Leino",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040458",
+          "athleteId": "painija-000648"
+        },
+        {
+          "place": 7,
+          "name": "Viljami Kauko",
+          "club": "Nokian Pyry",
+          "weight": "51",
+          "category": "U17 FS",
+          "resultId": "tulos-040459",
+          "athleteId": "painija-001339"
+        },
+        {
+          "place": 1,
+          "name": "Vili Hulttinen",
+          "club": "Helsingin Haka",
+          "weight": "55",
+          "category": "U17 FS",
+          "resultId": "tulos-040460",
+          "athleteId": "painija-000975"
+        },
+        {
+          "place": 2,
+          "name": "Urho Susi",
+          "club": "Järvenpään Voimailijat",
+          "weight": "55",
+          "category": "U17 FS",
+          "resultId": "tulos-040461",
+          "athleteId": "painija-000901"
+        },
+        {
+          "place": 3,
+          "name": "Noah Skrifvars",
+          "club": "Vaasan Voima-Veikot",
+          "weight": "55",
+          "category": "U17 FS",
+          "resultId": "tulos-040462",
+          "athleteId": "painija-010126"
+        },
+        {
+          "place": 4,
+          "name": "Eppu Puolakanaho",
+          "club": "Lakeuden Paini",
+          "weight": "55",
+          "category": "U17 FS",
+          "resultId": "tulos-040463",
+          "athleteId": "painija-002481"
+        },
+        {
+          "place": 5,
+          "name": "Viljami Räisänen",
+          "club": "Kurun Ryhti",
+          "weight": "55",
+          "category": "U17 FS",
+          "resultId": "tulos-040464",
+          "athleteId": "painija-000088"
+        },
+        {
+          "place": 1,
+          "name": "Viljami Törmänen",
+          "club": "Kokkolan Kipinä",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040465",
+          "athleteId": "painija-002269"
+        },
+        {
+          "place": 2,
+          "name": "Otto Lipponen",
+          "club": "Järvenpään Voimailijat",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040466",
+          "athleteId": "painija-001759"
+        },
+        {
+          "place": 3,
+          "name": "Reko Ketonen",
+          "club": "Koovee",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040467",
+          "athleteId": "painija-007487"
+        },
+        {
+          "place": 4,
+          "name": "Topi Koskela",
+          "club": "Porin Paini-Miehet",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040468",
+          "athleteId": "painija-003431"
+        },
+        {
+          "place": 5,
+          "name": "Amjad Khaled",
+          "club": "Vantaan Sampo",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040469",
+          "athleteId": "painija-000660"
+        },
+        {
+          "place": 5,
+          "name": "Juho Mattila",
+          "club": "Alavuden Urheilijat",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040470",
+          "athleteId": "painija-001368"
+        },
+        {
+          "place": 7,
+          "name": "Jare Granat",
+          "club": "Koovee",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040471",
+          "athleteId": "painija-000083"
+        },
+        {
+          "place": 8,
+          "name": "Ilkka Kangasniemi",
+          "club": "Järvenpään Voimailijat",
+          "weight": "60",
+          "category": "U17 FS",
+          "resultId": "tulos-040472",
+          "athleteId": "painija-000902"
+        },
+        {
+          "place": 1,
+          "name": "Roni Aho",
+          "club": "Nokian Pyry",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040473",
+          "athleteId": "painija-000980"
+        },
+        {
+          "place": 2,
+          "name": "Onni Suomi",
+          "club": "Auranmaan Painiseura",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040474",
+          "athleteId": "painija-002274"
+        },
+        {
+          "place": 3,
+          "name": "Rene Koskela",
+          "club": "Porin Paini-Miehet",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040475",
+          "athleteId": "painija-003444"
+        },
+        {
+          "place": 4,
+          "name": "Paavo Lasanen",
+          "club": "Lakeuden Paini",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040476",
+          "athleteId": "painija-002736"
+        },
+        {
+          "place": 5,
+          "name": "Onni Paajanen",
+          "club": "Alavuden Urheilijat",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040477",
+          "athleteId": "painija-003015"
+        },
+        {
+          "place": 5,
+          "name": "Adrian Tumasevits",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040478",
+          "athleteId": "painija-002590"
+        },
+        {
+          "place": 7,
+          "name": "Emirhan Albayrak",
+          "club": "Vantaan Sampo",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040479",
+          "athleteId": "painija-000655"
+        },
+        {
+          "place": 8,
+          "name": "Veeti Katajamäki",
+          "club": "Ilmajoen Kisailijat",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040480",
+          "athleteId": "painija-002268"
+        },
+        {
+          "place": 9,
+          "name": "Aivaras Kuraitis",
+          "club": "Heinolan Isku",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040481",
+          "athleteId": "painija-000906"
+        },
+        {
+          "place": 10,
+          "name": "Juho Niemi",
+          "club": "Kurun Ryhti",
+          "weight": "65",
+          "category": "U17 FS",
+          "resultId": "tulos-040482",
+          "athleteId": "painija-001385"
+        },
+        {
+          "place": 1,
+          "name": "Viktor Kara",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "71",
+          "category": "U17 FS",
+          "resultId": "tulos-040483",
+          "athleteId": "painija-001093"
+        },
+        {
+          "place": 2,
+          "name": "Ramin Yousefi",
+          "club": "Harjun Woima Jyväskylä",
+          "weight": "71",
+          "category": "U17 FS",
+          "resultId": "tulos-040484",
+          "athleteId": "painija-005084"
+        },
+        {
+          "place": 3,
+          "name": "Muhamed Nalgiev",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "71",
+          "category": "U17 FS",
+          "resultId": "tulos-040485",
+          "athleteId": "painija-013986"
+        },
+        {
+          "place": 4,
+          "name": "Anton Reinikainen",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "71",
+          "category": "U17 FS",
+          "resultId": "tulos-040486",
+          "athleteId": "painija-000565"
+        },
+        {
+          "place": 5,
+          "name": "Aarni Kivistö",
+          "club": "Alavuden Urheilijat",
+          "weight": "71",
+          "category": "U17 FS",
+          "resultId": "tulos-040487",
+          "athleteId": "painija-001374"
+        },
+        {
+          "place": 1,
+          "name": "Daniel Åkerlund",
+          "club": "Vieskan Voima",
+          "weight": "80",
+          "category": "U17 FS",
+          "resultId": "tulos-040488",
+          "athleteId": "painija-002597"
+        },
+        {
+          "place": 2,
+          "name": "Artturi Kohtala",
+          "club": "Ilmajoen Kisailijat",
+          "weight": "80",
+          "category": "U17 FS",
+          "resultId": "tulos-040489",
+          "athleteId": "painija-002518"
+        },
+        {
+          "place": 3,
+          "name": "Viljo Nykänen",
+          "club": "Heinolan Isku",
+          "weight": "80",
+          "category": "U17 FS",
+          "resultId": "tulos-040490",
+          "athleteId": "painija-000994"
+        },
+        {
+          "place": 4,
+          "name": "Juho Takala",
+          "club": "Ilmajoen Kisailijat",
+          "weight": "80",
+          "category": "U17 FS",
+          "resultId": "tulos-040491",
+          "athleteId": "painija-002484"
+        },
+        {
+          "place": 5,
+          "name": "Antoni Pak",
+          "club": "Lahden Ahkera",
+          "weight": "80",
+          "category": "U17 FS",
+          "resultId": "tulos-040492",
+          "athleteId": "painija-000567"
+        },
+        {
+          "place": 5,
+          "name": "Verneri Kotilainen",
+          "club": "Järvenpään Voimailijat",
+          "weight": "80",
+          "category": "U17 FS",
+          "resultId": "tulos-040493",
+          "athleteId": "painija-002986"
+        },
+        {
+          "place": 1,
+          "name": "Jalo Ketonen",
+          "club": "Koovee",
+          "weight": "92",
+          "category": "U17 FS",
+          "resultId": "tulos-040494",
+          "athleteId": "painija-002291"
+        },
+        {
+          "place": 2,
+          "name": "Aran Khaliqi",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "92",
+          "category": "U17 FS",
+          "resultId": "tulos-040495",
+          "athleteId": "painija-000908"
+        },
+        {
+          "place": 3,
+          "name": "Matias Rinne",
+          "club": "Lahden Ahkera",
+          "weight": "92",
+          "category": "U17 FS",
+          "resultId": "tulos-040496",
+          "athleteId": "painija-001247"
+        },
+        {
+          "place": 4,
+          "name": "Antti Tenhunen",
+          "club": "Kauhavan Painimiehet",
+          "weight": "92",
+          "category": "U17 FS",
+          "resultId": "tulos-040497",
+          "athleteId": "painija-004306"
+        },
+        {
+          "place": 5,
+          "name": "Davyd Veremeienko",
+          "club": "Lahden Ahkera",
+          "weight": "92",
+          "category": "U17 FS",
+          "resultId": "tulos-040498",
+          "athleteId": "painija-001380"
+        },
+        {
+          "place": 5,
+          "name": "Eemeli Puurunen",
+          "club": "Harjun Woima Jyväskylä",
+          "weight": "92",
+          "category": "U17 FS",
+          "resultId": "tulos-040499",
+          "athleteId": "painija-001002"
+        },
+        {
+          "place": 1,
+          "name": "Nelli Maajaakkola",
+          "club": "Helsingin Haka",
+          "weight": "40",
+          "category": "U17 WW",
+          "resultId": "tulos-040500",
+          "athleteId": "painija-016041"
+        },
+        {
+          "place": 2,
+          "name": "Hilppa Hulttinen",
+          "club": "Helsingin Haka",
+          "weight": "40",
+          "category": "U17 WW",
+          "resultId": "tulos-040501",
+          "athleteId": "painija-000570"
+        },
+        {
+          "place": 3,
+          "name": "Mona Norouzi",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "40",
+          "category": "U17 WW",
+          "resultId": "tulos-040502",
+          "athleteId": "painija-004685"
+        },
+        {
+          "place": 1,
+          "name": "Viena Vitikainen",
+          "club": "Helsingin Haka",
+          "weight": "43",
+          "category": "U17 WW",
+          "resultId": "tulos-040503",
+          "athleteId": "painija-002413"
+        },
+        {
+          "place": 2,
+          "name": "Ellen Trompari",
+          "club": "Laihian Luja",
+          "weight": "43",
+          "category": "U17 WW",
+          "resultId": "tulos-040504",
+          "athleteId": "painija-004073"
+        },
+        {
+          "place": 1,
+          "name": "Heli Luiro",
+          "club": "Lapin Veikot",
+          "weight": "46",
+          "category": "U17 WW",
+          "resultId": "tulos-040505",
+          "athleteId": "painija-002547"
+        },
+        {
+          "place": 2,
+          "name": "Iida Keränen",
+          "club": "Harjun Woima Jyväskylä",
+          "weight": "46",
+          "category": "U17 WW",
+          "resultId": "tulos-040506",
+          "athleteId": "painija-000958"
+        },
+        {
+          "place": 3,
+          "name": "Meri-Li Vallin",
+          "club": "Vaasan Toverit",
+          "weight": "46",
+          "category": "U17 WW",
+          "resultId": "tulos-040507",
+          "athleteId": "painija-003033"
+        },
+        {
+          "place": 4,
+          "name": "Neela Juvonen",
+          "club": "Nokian Pyry",
+          "weight": "46",
+          "category": "U17 WW",
+          "resultId": "tulos-040508",
+          "athleteId": "painija-002549"
+        },
+        {
+          "place": 5,
+          "name": "Vilma Jäntti",
+          "club": "Vaasan Toverit",
+          "weight": "46",
+          "category": "U17 WW",
+          "resultId": "tulos-040509",
+          "athleteId": "painija-001548"
+        },
+        {
+          "place": 1,
+          "name": "Kerttu Uschanoff",
+          "club": "Tampereen Painiseura",
+          "weight": "49",
+          "category": "U17 WW",
+          "resultId": "tulos-040510",
+          "athleteId": "painija-000034"
+        },
+        {
+          "place": 2,
+          "name": "Helle Vallin",
+          "club": "Vaasan Toverit",
+          "weight": "49",
+          "category": "U17 WW",
+          "resultId": "tulos-040511",
+          "athleteId": "painija-002424"
+        },
+        {
+          "place": 3,
+          "name": "Ella Törmänen",
+          "club": "Kokkolan Kipinä",
+          "weight": "49",
+          "category": "U17 WW",
+          "resultId": "tulos-040512",
+          "athleteId": "painija-003038"
+        },
+        {
+          "place": 1,
+          "name": "Aada Törmänen",
+          "club": "Lapin Lukko",
+          "weight": "53",
+          "category": "U17 WW",
+          "resultId": "tulos-040513",
+          "athleteId": "painija-014789"
+        },
+        {
+          "place": 2,
+          "name": "Siiri Talja",
+          "club": "Ilmajoen Kisailijat",
+          "weight": "53",
+          "category": "U17 WW",
+          "resultId": "tulos-040514",
+          "athleteId": "painija-003470"
+        },
+        {
+          "place": 3,
+          "name": "Menni Haapalainen",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "53",
+          "category": "U17 WW",
+          "resultId": "tulos-040515",
+          "athleteId": "painija-000670"
+        },
+        {
+          "place": 4,
+          "name": "Emilia Maajaakkola",
+          "club": "Helsingin Haka",
+          "weight": "53",
+          "category": "U17 WW",
+          "resultId": "tulos-040516",
+          "athleteId": "painija-016019"
+        },
+        {
+          "place": 5,
+          "name": "Iina Vuorinen",
+          "club": "Lappeenrannan Työväen Urheilijat",
+          "weight": "53",
+          "category": "U17 WW",
+          "resultId": "tulos-040517",
+          "athleteId": "painija-000572"
+        },
+        {
+          "place": 1,
+          "name": "Venla Vienola",
+          "club": "Jyvässeudun Paini-Ässät",
+          "weight": "57",
+          "category": "U17 WW",
+          "resultId": "tulos-040518",
+          "athleteId": "painija-000035"
+        },
+        {
+          "place": 2,
+          "name": "Juulia Holappa",
+          "club": "Vaasan Toverit",
+          "weight": "57",
+          "category": "U17 WW",
+          "resultId": "tulos-040519",
+          "athleteId": "painija-002432"
+        },
+        {
+          "place": 3,
+          "name": "Vilja Vallin",
+          "club": "Vaasan Toverit",
+          "weight": "57",
+          "category": "U17 WW",
+          "resultId": "tulos-040520",
+          "athleteId": "painija-001515"
+        },
+        {
+          "place": 4,
+          "name": "Mirjami Mäki",
+          "club": "Peräseinäjoen Toive",
+          "weight": "57",
+          "category": "U17 WW",
+          "resultId": "tulos-040521",
+          "athleteId": "painija-004376"
+        },
+        {
+          "place": 1,
+          "name": "Lykke Lahtinen",
+          "club": "Vaasan Toverit",
+          "weight": "65",
+          "category": "U17 WW",
+          "resultId": "tulos-040522",
+          "athleteId": "painija-001475"
+        },
+        {
+          "place": 2,
+          "name": "Eerika Liukko",
+          "club": "Rauman Voimailijat",
+          "weight": "65",
+          "category": "U17 WW",
+          "resultId": "tulos-040523",
+          "athleteId": "painija-003481"
+        },
+        {
+          "place": 3,
+          "name": "Siiri Lindström",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "65",
+          "category": "U17 WW",
+          "resultId": "tulos-040524",
+          "athleteId": "painija-000581"
+        },
+        {
+          "place": 1,
+          "name": "Eevi Salonen",
+          "club": "Turun Voimamiehet",
+          "weight": "69",
+          "category": "U17 WW",
+          "resultId": "tulos-040525",
+          "athleteId": "painija-000965"
+        },
+        {
+          "place": 2,
+          "name": "Lotta Raninen",
+          "club": "Lapin Lukko",
+          "weight": "69",
+          "category": "U17 WW",
+          "resultId": "tulos-040526",
+          "athleteId": "painija-004322"
+        },
+        {
+          "place": 3,
+          "name": "Erika Purmonen",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "69",
+          "category": "U17 WW",
+          "resultId": "tulos-040527",
+          "athleteId": "painija-003900"
+        },
+        {
+          "place": 1,
+          "name": "Inka Mälkönen",
+          "club": "Lahden Ahkera",
+          "weight": "73",
+          "category": "U17 WW",
+          "resultId": "tulos-040528",
+          "athleteId": "painija-002686"
+        },
+        {
+          "place": 2,
+          "name": "Mikaela Vesterholm",
+          "club": "Vaasan Voima-Veikot",
+          "weight": "73",
+          "category": "U17 WW",
+          "resultId": "tulos-040529",
+          "athleteId": "painija-001517"
+        },
+        {
+          "place": 3,
+          "name": "Kaste Kanerva",
+          "club": "Vaajakosken Kuohu",
+          "weight": "73",
+          "category": "U17 WW",
+          "resultId": "tulos-040530",
+          "athleteId": "painija-003067"
+        }
+      ],
+      "skipped": 0,
+      "importNotes": [
+        {
+          "category": "Miehet FS",
+          "weight": "61",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "65",
+          "included": 0,
+          "excluded": 2,
+          "unranked": 2,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "70",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "74",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "79",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "86",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "97",
+          "included": 0,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "125",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U17 FS",
+          "weight": "110",
+          "included": 0,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169626tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U17 WW",
+          "weight": "61",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169625tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "50",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "53",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "57",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "62",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "68",
+          "included": 0,
+          "excluded": 7,
+          "unranked": 7,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "76",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "categoryStyles": {
+        "U17 FS": "freestyle",
+        "U17 WW": "freestyle"
+      },
+      "styleSources": {
+        "U17 FS": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169626tlges.htm",
+        "U17 WW": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169625tlges.htm"
+      },
+      "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+      "textSource": "",
+      "fileInfo": "LigaDB · ajastettu haku · 2026-11-28"
     }
   ],
   "athleteRegistry": {
     "version": 1,
-    "nextAthlete": 40049,
-    "nextResult": 40439,
+    "nextAthlete": 40141,
+    "nextResult": 40531,
     "athletes": [
       {
         "id": "painija-000001",
@@ -607560,6 +608552,558 @@ window.PAINI_SHARED_DATA = {
         "name": "Lassi Viljanmaa",
         "status": "unreviewed",
         "mergedInto": "painija-011177"
+      },
+      {
+        "id": "painija-040049",
+        "name": "Aleksius Lampila",
+        "status": "unreviewed",
+        "mergedInto": "painija-001012"
+      },
+      {
+        "id": "painija-040050",
+        "name": "Sayfullah Amagov",
+        "status": "unreviewed",
+        "mergedInto": "painija-000948"
+      },
+      {
+        "id": "painija-040051",
+        "name": "Hasan Junusov",
+        "status": "unreviewed",
+        "mergedInto": "painija-004591"
+      },
+      {
+        "id": "painija-040052",
+        "name": "Alex Lindeman",
+        "status": "unreviewed",
+        "mergedInto": "painija-016049"
+      },
+      {
+        "id": "painija-040053",
+        "name": "Kasperi Kulmala",
+        "status": "unreviewed",
+        "mergedInto": "painija-000054"
+      },
+      {
+        "id": "painija-040054",
+        "name": "Risto Seikkula",
+        "status": "unreviewed",
+        "mergedInto": "painija-002571"
+      },
+      {
+        "id": "painija-040055",
+        "name": "Viljami Kotilainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001056"
+      },
+      {
+        "id": "painija-040056",
+        "name": "Aatu Soininen",
+        "status": "unreviewed",
+        "mergedInto": "painija-005043"
+      },
+      {
+        "id": "painija-040057",
+        "name": "Sisu Rantonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002322"
+      },
+      {
+        "id": "painija-040058",
+        "name": "Bilal Umarov",
+        "status": "unreviewed",
+        "mergedInto": "painija-000899"
+      },
+      {
+        "id": "painija-040059",
+        "name": "Martin Kukkonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000078"
+      },
+      {
+        "id": "painija-040060",
+        "name": "Bagi Abbassoy",
+        "status": "unreviewed",
+        "mergedInto": "painija-000645"
+      },
+      {
+        "id": "painija-040061",
+        "name": "Akseli Volanto",
+        "status": "unreviewed",
+        "mergedInto": "painija-000527"
+      },
+      {
+        "id": "painija-040062",
+        "name": "Abdul-Malik Demelkhanov",
+        "status": "unreviewed",
+        "mergedInto": "painija-000900"
+      },
+      {
+        "id": "painija-040063",
+        "name": "Kalle Pudas",
+        "status": "unreviewed",
+        "mergedInto": "painija-001364"
+      },
+      {
+        "id": "painija-040064",
+        "name": "Kaapo Takkinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-003851"
+      },
+      {
+        "id": "painija-040065",
+        "name": "Eetu Tammelin",
+        "status": "unreviewed",
+        "mergedInto": "painija-000564"
+      },
+      {
+        "id": "painija-040066",
+        "name": "Amiran-Arjan Tumasevits",
+        "status": "unreviewed",
+        "mergedInto": "painija-000953"
+      },
+      {
+        "id": "painija-040067",
+        "name": "Viljo Takala",
+        "status": "unreviewed",
+        "mergedInto": "painija-000646"
+      },
+      {
+        "id": "painija-040068",
+        "name": "Gianluca Leino",
+        "status": "unreviewed",
+        "mergedInto": "painija-000648"
+      },
+      {
+        "id": "painija-040069",
+        "name": "Viljami Kauko",
+        "status": "unreviewed",
+        "mergedInto": "painija-001339"
+      },
+      {
+        "id": "painija-040070",
+        "name": "Vili Hulttinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000975"
+      },
+      {
+        "id": "painija-040071",
+        "name": "Urho Susi",
+        "status": "unreviewed",
+        "mergedInto": "painija-000901"
+      },
+      {
+        "id": "painija-040072",
+        "name": "Noah Skrifvars",
+        "status": "unreviewed",
+        "mergedInto": "painija-010126"
+      },
+      {
+        "id": "painija-040073",
+        "name": "Eppu Puolakanaho",
+        "status": "unreviewed",
+        "mergedInto": "painija-002481"
+      },
+      {
+        "id": "painija-040074",
+        "name": "Viljami Räisänen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000088"
+      },
+      {
+        "id": "painija-040075",
+        "name": "Viljami Törmänen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002269"
+      },
+      {
+        "id": "painija-040076",
+        "name": "Otto Lipponen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001759"
+      },
+      {
+        "id": "painija-040077",
+        "name": "Reko Ketonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-007487"
+      },
+      {
+        "id": "painija-040078",
+        "name": "Topi Koskela",
+        "status": "unreviewed",
+        "mergedInto": "painija-003431"
+      },
+      {
+        "id": "painija-040079",
+        "name": "Amjad Khaled",
+        "status": "unreviewed",
+        "mergedInto": "painija-000660"
+      },
+      {
+        "id": "painija-040080",
+        "name": "Juho Mattila",
+        "status": "unreviewed",
+        "mergedInto": "painija-001368"
+      },
+      {
+        "id": "painija-040081",
+        "name": "Jare Granat",
+        "status": "unreviewed",
+        "mergedInto": "painija-000083"
+      },
+      {
+        "id": "painija-040082",
+        "name": "Ilkka Kangasniemi",
+        "status": "unreviewed",
+        "mergedInto": "painija-000902"
+      },
+      {
+        "id": "painija-040083",
+        "name": "Roni Aho",
+        "status": "unreviewed",
+        "mergedInto": "painija-000980"
+      },
+      {
+        "id": "painija-040084",
+        "name": "Onni Suomi",
+        "status": "unreviewed",
+        "mergedInto": "painija-002274"
+      },
+      {
+        "id": "painija-040085",
+        "name": "Rene Koskela",
+        "status": "unreviewed",
+        "mergedInto": "painija-003444"
+      },
+      {
+        "id": "painija-040086",
+        "name": "Paavo Lasanen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002736"
+      },
+      {
+        "id": "painija-040087",
+        "name": "Onni Paajanen",
+        "status": "unreviewed",
+        "mergedInto": "painija-003015"
+      },
+      {
+        "id": "painija-040088",
+        "name": "Adrian Tumasevits",
+        "status": "unreviewed",
+        "mergedInto": "painija-002590"
+      },
+      {
+        "id": "painija-040089",
+        "name": "Emirhan Albayrak",
+        "status": "unreviewed",
+        "mergedInto": "painija-000655"
+      },
+      {
+        "id": "painija-040090",
+        "name": "Veeti Katajamäki",
+        "status": "unreviewed",
+        "mergedInto": "painija-002268"
+      },
+      {
+        "id": "painija-040091",
+        "name": "Aivaras Kuraitis",
+        "status": "unreviewed",
+        "mergedInto": "painija-000906"
+      },
+      {
+        "id": "painija-040092",
+        "name": "Juho Niemi",
+        "status": "unreviewed",
+        "mergedInto": "painija-001385"
+      },
+      {
+        "id": "painija-040093",
+        "name": "Viktor Kara",
+        "status": "unreviewed",
+        "mergedInto": "painija-001093"
+      },
+      {
+        "id": "painija-040094",
+        "name": "Ramin Yousefi",
+        "status": "unreviewed",
+        "mergedInto": "painija-005084"
+      },
+      {
+        "id": "painija-040095",
+        "name": "Muhamed Nalgiev",
+        "status": "unreviewed",
+        "mergedInto": "painija-013986"
+      },
+      {
+        "id": "painija-040096",
+        "name": "Anton Reinikainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000565"
+      },
+      {
+        "id": "painija-040097",
+        "name": "Aarni Kivistö",
+        "status": "unreviewed",
+        "mergedInto": "painija-001374"
+      },
+      {
+        "id": "painija-040098",
+        "name": "Daniel Åkerlund",
+        "status": "unreviewed",
+        "mergedInto": "painija-002597"
+      },
+      {
+        "id": "painija-040099",
+        "name": "Artturi Kohtala",
+        "status": "unreviewed",
+        "mergedInto": "painija-002518"
+      },
+      {
+        "id": "painija-040100",
+        "name": "Viljo Nykänen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000994"
+      },
+      {
+        "id": "painija-040101",
+        "name": "Juho Takala",
+        "status": "unreviewed",
+        "mergedInto": "painija-002484"
+      },
+      {
+        "id": "painija-040102",
+        "name": "Antoni Pak",
+        "status": "unreviewed",
+        "mergedInto": "painija-000567"
+      },
+      {
+        "id": "painija-040103",
+        "name": "Verneri Kotilainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002986"
+      },
+      {
+        "id": "painija-040104",
+        "name": "Jalo Ketonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002291"
+      },
+      {
+        "id": "painija-040105",
+        "name": "Aran Khaliqi",
+        "status": "unreviewed",
+        "mergedInto": "painija-000908"
+      },
+      {
+        "id": "painija-040106",
+        "name": "Matias Rinne",
+        "status": "unreviewed",
+        "mergedInto": "painija-001247"
+      },
+      {
+        "id": "painija-040107",
+        "name": "Antti Tenhunen",
+        "status": "unreviewed",
+        "mergedInto": "painija-004306"
+      },
+      {
+        "id": "painija-040108",
+        "name": "Davyd Veremeienko",
+        "status": "unreviewed",
+        "mergedInto": "painija-001380"
+      },
+      {
+        "id": "painija-040109",
+        "name": "Eemeli Puurunen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001002"
+      },
+      {
+        "id": "painija-040110",
+        "name": "Nelli Maajaakkola",
+        "status": "unreviewed",
+        "mergedInto": "painija-016041"
+      },
+      {
+        "id": "painija-040111",
+        "name": "Hilppa Hulttinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000570"
+      },
+      {
+        "id": "painija-040112",
+        "name": "Mona Norouzi",
+        "status": "unreviewed",
+        "mergedInto": "painija-004685"
+      },
+      {
+        "id": "painija-040113",
+        "name": "Viena Vitikainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002413"
+      },
+      {
+        "id": "painija-040114",
+        "name": "Ellen Trompari",
+        "status": "unreviewed",
+        "mergedInto": "painija-004073"
+      },
+      {
+        "id": "painija-040115",
+        "name": "Heli Luiro",
+        "status": "unreviewed",
+        "mergedInto": "painija-002547"
+      },
+      {
+        "id": "painija-040116",
+        "name": "Iida Keränen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000958"
+      },
+      {
+        "id": "painija-040117",
+        "name": "Meri-Li Vallin",
+        "status": "unreviewed",
+        "mergedInto": "painija-003033"
+      },
+      {
+        "id": "painija-040118",
+        "name": "Neela Juvonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002549"
+      },
+      {
+        "id": "painija-040119",
+        "name": "Vilma Jäntti",
+        "status": "unreviewed",
+        "mergedInto": "painija-001548"
+      },
+      {
+        "id": "painija-040120",
+        "name": "Kerttu Uschanoff",
+        "status": "unreviewed",
+        "mergedInto": "painija-000034"
+      },
+      {
+        "id": "painija-040121",
+        "name": "Helle Vallin",
+        "status": "unreviewed",
+        "mergedInto": "painija-002424"
+      },
+      {
+        "id": "painija-040122",
+        "name": "Ella Törmänen",
+        "status": "unreviewed",
+        "mergedInto": "painija-003038"
+      },
+      {
+        "id": "painija-040123",
+        "name": "Aada Törmänen",
+        "status": "unreviewed",
+        "mergedInto": "painija-014789"
+      },
+      {
+        "id": "painija-040124",
+        "name": "Siiri Talja",
+        "status": "unreviewed",
+        "mergedInto": "painija-003470"
+      },
+      {
+        "id": "painija-040125",
+        "name": "Menni Haapalainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000670"
+      },
+      {
+        "id": "painija-040126",
+        "name": "Emilia Maajaakkola",
+        "status": "unreviewed",
+        "mergedInto": "painija-016019"
+      },
+      {
+        "id": "painija-040127",
+        "name": "Iina Vuorinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000572"
+      },
+      {
+        "id": "painija-040128",
+        "name": "Venla Vienola",
+        "status": "unreviewed",
+        "mergedInto": "painija-000035"
+      },
+      {
+        "id": "painija-040129",
+        "name": "Juulia Holappa",
+        "status": "unreviewed",
+        "mergedInto": "painija-002432"
+      },
+      {
+        "id": "painija-040130",
+        "name": "Vilja Vallin",
+        "status": "unreviewed",
+        "mergedInto": "painija-001515"
+      },
+      {
+        "id": "painija-040131",
+        "name": "Mirjami Mäki",
+        "status": "unreviewed",
+        "mergedInto": "painija-004376"
+      },
+      {
+        "id": "painija-040132",
+        "name": "Lykke Lahtinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001475"
+      },
+      {
+        "id": "painija-040133",
+        "name": "Eerika Liukko",
+        "status": "unreviewed",
+        "mergedInto": "painija-003481"
+      },
+      {
+        "id": "painija-040134",
+        "name": "Siiri Lindström",
+        "status": "unreviewed",
+        "mergedInto": "painija-000581"
+      },
+      {
+        "id": "painija-040135",
+        "name": "Eevi Salonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000965"
+      },
+      {
+        "id": "painija-040136",
+        "name": "Lotta Raninen",
+        "status": "unreviewed",
+        "mergedInto": "painija-004322"
+      },
+      {
+        "id": "painija-040137",
+        "name": "Erika Purmonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-003900"
+      },
+      {
+        "id": "painija-040138",
+        "name": "Inka Mälkönen",
+        "status": "unreviewed",
+        "mergedInto": "painija-002686"
+      },
+      {
+        "id": "painija-040139",
+        "name": "Mikaela Vesterholm",
+        "status": "unreviewed",
+        "mergedInto": "painija-001517"
+      },
+      {
+        "id": "painija-040140",
+        "name": "Kaste Kanerva",
+        "status": "unreviewed",
+        "mergedInto": "painija-003067"
       }
     ],
     "history": [
@@ -1661269,9 +1662813,1935 @@ window.PAINI_SHARED_DATA = {
             }
           }
         ]
+      },
+      {
+        "label": "Hyväksy kilpailutuonti (1)",
+        "kind": "import",
+        "at": "2026-11-28T18:20:44.549Z",
+        "people": [
+          {
+            "id": "painija-040049",
+            "before": null,
+            "after": {
+              "id": "painija-040049",
+              "name": "Aleksius Lampila",
+              "status": "unreviewed",
+              "mergedInto": "painija-001012"
+            }
+          },
+          {
+            "id": "painija-040050",
+            "before": null,
+            "after": {
+              "id": "painija-040050",
+              "name": "Sayfullah Amagov",
+              "status": "unreviewed",
+              "mergedInto": "painija-000948"
+            }
+          },
+          {
+            "id": "painija-040051",
+            "before": null,
+            "after": {
+              "id": "painija-040051",
+              "name": "Hasan Junusov",
+              "status": "unreviewed",
+              "mergedInto": "painija-004591"
+            }
+          },
+          {
+            "id": "painija-040052",
+            "before": null,
+            "after": {
+              "id": "painija-040052",
+              "name": "Alex Lindeman",
+              "status": "unreviewed",
+              "mergedInto": "painija-016049"
+            }
+          },
+          {
+            "id": "painija-040053",
+            "before": null,
+            "after": {
+              "id": "painija-040053",
+              "name": "Kasperi Kulmala",
+              "status": "unreviewed",
+              "mergedInto": "painija-000054"
+            }
+          },
+          {
+            "id": "painija-040054",
+            "before": null,
+            "after": {
+              "id": "painija-040054",
+              "name": "Risto Seikkula",
+              "status": "unreviewed",
+              "mergedInto": "painija-002571"
+            }
+          },
+          {
+            "id": "painija-040055",
+            "before": null,
+            "after": {
+              "id": "painija-040055",
+              "name": "Viljami Kotilainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001056"
+            }
+          },
+          {
+            "id": "painija-040056",
+            "before": null,
+            "after": {
+              "id": "painija-040056",
+              "name": "Aatu Soininen",
+              "status": "unreviewed",
+              "mergedInto": "painija-005043"
+            }
+          },
+          {
+            "id": "painija-040057",
+            "before": null,
+            "after": {
+              "id": "painija-040057",
+              "name": "Sisu Rantonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002322"
+            }
+          },
+          {
+            "id": "painija-040058",
+            "before": null,
+            "after": {
+              "id": "painija-040058",
+              "name": "Bilal Umarov",
+              "status": "unreviewed",
+              "mergedInto": "painija-000899"
+            }
+          },
+          {
+            "id": "painija-040059",
+            "before": null,
+            "after": {
+              "id": "painija-040059",
+              "name": "Martin Kukkonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000078"
+            }
+          },
+          {
+            "id": "painija-040060",
+            "before": null,
+            "after": {
+              "id": "painija-040060",
+              "name": "Bagi Abbassoy",
+              "status": "unreviewed",
+              "mergedInto": "painija-000645"
+            }
+          },
+          {
+            "id": "painija-040061",
+            "before": null,
+            "after": {
+              "id": "painija-040061",
+              "name": "Akseli Volanto",
+              "status": "unreviewed",
+              "mergedInto": "painija-000527"
+            }
+          },
+          {
+            "id": "painija-040062",
+            "before": null,
+            "after": {
+              "id": "painija-040062",
+              "name": "Abdul-Malik Demelkhanov",
+              "status": "unreviewed",
+              "mergedInto": "painija-000900"
+            }
+          },
+          {
+            "id": "painija-040063",
+            "before": null,
+            "after": {
+              "id": "painija-040063",
+              "name": "Kalle Pudas",
+              "status": "unreviewed",
+              "mergedInto": "painija-001364"
+            }
+          },
+          {
+            "id": "painija-040064",
+            "before": null,
+            "after": {
+              "id": "painija-040064",
+              "name": "Kaapo Takkinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-003851"
+            }
+          },
+          {
+            "id": "painija-040065",
+            "before": null,
+            "after": {
+              "id": "painija-040065",
+              "name": "Eetu Tammelin",
+              "status": "unreviewed",
+              "mergedInto": "painija-000564"
+            }
+          },
+          {
+            "id": "painija-040066",
+            "before": null,
+            "after": {
+              "id": "painija-040066",
+              "name": "Amiran-Arjan Tumasevits",
+              "status": "unreviewed",
+              "mergedInto": "painija-000953"
+            }
+          },
+          {
+            "id": "painija-040067",
+            "before": null,
+            "after": {
+              "id": "painija-040067",
+              "name": "Viljo Takala",
+              "status": "unreviewed",
+              "mergedInto": "painija-000646"
+            }
+          },
+          {
+            "id": "painija-040068",
+            "before": null,
+            "after": {
+              "id": "painija-040068",
+              "name": "Gianluca Leino",
+              "status": "unreviewed",
+              "mergedInto": "painija-000648"
+            }
+          },
+          {
+            "id": "painija-040069",
+            "before": null,
+            "after": {
+              "id": "painija-040069",
+              "name": "Viljami Kauko",
+              "status": "unreviewed",
+              "mergedInto": "painija-001339"
+            }
+          },
+          {
+            "id": "painija-040070",
+            "before": null,
+            "after": {
+              "id": "painija-040070",
+              "name": "Vili Hulttinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000975"
+            }
+          },
+          {
+            "id": "painija-040071",
+            "before": null,
+            "after": {
+              "id": "painija-040071",
+              "name": "Urho Susi",
+              "status": "unreviewed",
+              "mergedInto": "painija-000901"
+            }
+          },
+          {
+            "id": "painija-040072",
+            "before": null,
+            "after": {
+              "id": "painija-040072",
+              "name": "Noah Skrifvars",
+              "status": "unreviewed",
+              "mergedInto": "painija-010126"
+            }
+          },
+          {
+            "id": "painija-040073",
+            "before": null,
+            "after": {
+              "id": "painija-040073",
+              "name": "Eppu Puolakanaho",
+              "status": "unreviewed",
+              "mergedInto": "painija-002481"
+            }
+          },
+          {
+            "id": "painija-040074",
+            "before": null,
+            "after": {
+              "id": "painija-040074",
+              "name": "Viljami Räisänen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000088"
+            }
+          },
+          {
+            "id": "painija-040075",
+            "before": null,
+            "after": {
+              "id": "painija-040075",
+              "name": "Viljami Törmänen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002269"
+            }
+          },
+          {
+            "id": "painija-040076",
+            "before": null,
+            "after": {
+              "id": "painija-040076",
+              "name": "Otto Lipponen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001759"
+            }
+          },
+          {
+            "id": "painija-040077",
+            "before": null,
+            "after": {
+              "id": "painija-040077",
+              "name": "Reko Ketonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-007487"
+            }
+          },
+          {
+            "id": "painija-040078",
+            "before": null,
+            "after": {
+              "id": "painija-040078",
+              "name": "Topi Koskela",
+              "status": "unreviewed",
+              "mergedInto": "painija-003431"
+            }
+          },
+          {
+            "id": "painija-040079",
+            "before": null,
+            "after": {
+              "id": "painija-040079",
+              "name": "Amjad Khaled",
+              "status": "unreviewed",
+              "mergedInto": "painija-000660"
+            }
+          },
+          {
+            "id": "painija-040080",
+            "before": null,
+            "after": {
+              "id": "painija-040080",
+              "name": "Juho Mattila",
+              "status": "unreviewed",
+              "mergedInto": "painija-001368"
+            }
+          },
+          {
+            "id": "painija-040081",
+            "before": null,
+            "after": {
+              "id": "painija-040081",
+              "name": "Jare Granat",
+              "status": "unreviewed",
+              "mergedInto": "painija-000083"
+            }
+          },
+          {
+            "id": "painija-040082",
+            "before": null,
+            "after": {
+              "id": "painija-040082",
+              "name": "Ilkka Kangasniemi",
+              "status": "unreviewed",
+              "mergedInto": "painija-000902"
+            }
+          },
+          {
+            "id": "painija-040083",
+            "before": null,
+            "after": {
+              "id": "painija-040083",
+              "name": "Roni Aho",
+              "status": "unreviewed",
+              "mergedInto": "painija-000980"
+            }
+          },
+          {
+            "id": "painija-040084",
+            "before": null,
+            "after": {
+              "id": "painija-040084",
+              "name": "Onni Suomi",
+              "status": "unreviewed",
+              "mergedInto": "painija-002274"
+            }
+          },
+          {
+            "id": "painija-040085",
+            "before": null,
+            "after": {
+              "id": "painija-040085",
+              "name": "Rene Koskela",
+              "status": "unreviewed",
+              "mergedInto": "painija-003444"
+            }
+          },
+          {
+            "id": "painija-040086",
+            "before": null,
+            "after": {
+              "id": "painija-040086",
+              "name": "Paavo Lasanen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002736"
+            }
+          },
+          {
+            "id": "painija-040087",
+            "before": null,
+            "after": {
+              "id": "painija-040087",
+              "name": "Onni Paajanen",
+              "status": "unreviewed",
+              "mergedInto": "painija-003015"
+            }
+          },
+          {
+            "id": "painija-040088",
+            "before": null,
+            "after": {
+              "id": "painija-040088",
+              "name": "Adrian Tumasevits",
+              "status": "unreviewed",
+              "mergedInto": "painija-002590"
+            }
+          },
+          {
+            "id": "painija-040089",
+            "before": null,
+            "after": {
+              "id": "painija-040089",
+              "name": "Emirhan Albayrak",
+              "status": "unreviewed",
+              "mergedInto": "painija-000655"
+            }
+          },
+          {
+            "id": "painija-040090",
+            "before": null,
+            "after": {
+              "id": "painija-040090",
+              "name": "Veeti Katajamäki",
+              "status": "unreviewed",
+              "mergedInto": "painija-002268"
+            }
+          },
+          {
+            "id": "painija-040091",
+            "before": null,
+            "after": {
+              "id": "painija-040091",
+              "name": "Aivaras Kuraitis",
+              "status": "unreviewed",
+              "mergedInto": "painija-000906"
+            }
+          },
+          {
+            "id": "painija-040092",
+            "before": null,
+            "after": {
+              "id": "painija-040092",
+              "name": "Juho Niemi",
+              "status": "unreviewed",
+              "mergedInto": "painija-001385"
+            }
+          },
+          {
+            "id": "painija-040093",
+            "before": null,
+            "after": {
+              "id": "painija-040093",
+              "name": "Viktor Kara",
+              "status": "unreviewed",
+              "mergedInto": "painija-001093"
+            }
+          },
+          {
+            "id": "painija-040094",
+            "before": null,
+            "after": {
+              "id": "painija-040094",
+              "name": "Ramin Yousefi",
+              "status": "unreviewed",
+              "mergedInto": "painija-005084"
+            }
+          },
+          {
+            "id": "painija-040095",
+            "before": null,
+            "after": {
+              "id": "painija-040095",
+              "name": "Muhamed Nalgiev",
+              "status": "unreviewed",
+              "mergedInto": "painija-013986"
+            }
+          },
+          {
+            "id": "painija-040096",
+            "before": null,
+            "after": {
+              "id": "painija-040096",
+              "name": "Anton Reinikainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000565"
+            }
+          },
+          {
+            "id": "painija-040097",
+            "before": null,
+            "after": {
+              "id": "painija-040097",
+              "name": "Aarni Kivistö",
+              "status": "unreviewed",
+              "mergedInto": "painija-001374"
+            }
+          },
+          {
+            "id": "painija-040098",
+            "before": null,
+            "after": {
+              "id": "painija-040098",
+              "name": "Daniel Åkerlund",
+              "status": "unreviewed",
+              "mergedInto": "painija-002597"
+            }
+          },
+          {
+            "id": "painija-040099",
+            "before": null,
+            "after": {
+              "id": "painija-040099",
+              "name": "Artturi Kohtala",
+              "status": "unreviewed",
+              "mergedInto": "painija-002518"
+            }
+          },
+          {
+            "id": "painija-040100",
+            "before": null,
+            "after": {
+              "id": "painija-040100",
+              "name": "Viljo Nykänen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000994"
+            }
+          },
+          {
+            "id": "painija-040101",
+            "before": null,
+            "after": {
+              "id": "painija-040101",
+              "name": "Juho Takala",
+              "status": "unreviewed",
+              "mergedInto": "painija-002484"
+            }
+          },
+          {
+            "id": "painija-040102",
+            "before": null,
+            "after": {
+              "id": "painija-040102",
+              "name": "Antoni Pak",
+              "status": "unreviewed",
+              "mergedInto": "painija-000567"
+            }
+          },
+          {
+            "id": "painija-040103",
+            "before": null,
+            "after": {
+              "id": "painija-040103",
+              "name": "Verneri Kotilainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002986"
+            }
+          },
+          {
+            "id": "painija-040104",
+            "before": null,
+            "after": {
+              "id": "painija-040104",
+              "name": "Jalo Ketonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002291"
+            }
+          },
+          {
+            "id": "painija-040105",
+            "before": null,
+            "after": {
+              "id": "painija-040105",
+              "name": "Aran Khaliqi",
+              "status": "unreviewed",
+              "mergedInto": "painija-000908"
+            }
+          },
+          {
+            "id": "painija-040106",
+            "before": null,
+            "after": {
+              "id": "painija-040106",
+              "name": "Matias Rinne",
+              "status": "unreviewed",
+              "mergedInto": "painija-001247"
+            }
+          },
+          {
+            "id": "painija-040107",
+            "before": null,
+            "after": {
+              "id": "painija-040107",
+              "name": "Antti Tenhunen",
+              "status": "unreviewed",
+              "mergedInto": "painija-004306"
+            }
+          },
+          {
+            "id": "painija-040108",
+            "before": null,
+            "after": {
+              "id": "painija-040108",
+              "name": "Davyd Veremeienko",
+              "status": "unreviewed",
+              "mergedInto": "painija-001380"
+            }
+          },
+          {
+            "id": "painija-040109",
+            "before": null,
+            "after": {
+              "id": "painija-040109",
+              "name": "Eemeli Puurunen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001002"
+            }
+          },
+          {
+            "id": "painija-040110",
+            "before": null,
+            "after": {
+              "id": "painija-040110",
+              "name": "Nelli Maajaakkola",
+              "status": "unreviewed",
+              "mergedInto": "painija-016041"
+            }
+          },
+          {
+            "id": "painija-040111",
+            "before": null,
+            "after": {
+              "id": "painija-040111",
+              "name": "Hilppa Hulttinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000570"
+            }
+          },
+          {
+            "id": "painija-040112",
+            "before": null,
+            "after": {
+              "id": "painija-040112",
+              "name": "Mona Norouzi",
+              "status": "unreviewed",
+              "mergedInto": "painija-004685"
+            }
+          },
+          {
+            "id": "painija-040113",
+            "before": null,
+            "after": {
+              "id": "painija-040113",
+              "name": "Viena Vitikainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002413"
+            }
+          },
+          {
+            "id": "painija-040114",
+            "before": null,
+            "after": {
+              "id": "painija-040114",
+              "name": "Ellen Trompari",
+              "status": "unreviewed",
+              "mergedInto": "painija-004073"
+            }
+          },
+          {
+            "id": "painija-040115",
+            "before": null,
+            "after": {
+              "id": "painija-040115",
+              "name": "Heli Luiro",
+              "status": "unreviewed",
+              "mergedInto": "painija-002547"
+            }
+          },
+          {
+            "id": "painija-040116",
+            "before": null,
+            "after": {
+              "id": "painija-040116",
+              "name": "Iida Keränen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000958"
+            }
+          },
+          {
+            "id": "painija-040117",
+            "before": null,
+            "after": {
+              "id": "painija-040117",
+              "name": "Meri-Li Vallin",
+              "status": "unreviewed",
+              "mergedInto": "painija-003033"
+            }
+          },
+          {
+            "id": "painija-040118",
+            "before": null,
+            "after": {
+              "id": "painija-040118",
+              "name": "Neela Juvonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002549"
+            }
+          },
+          {
+            "id": "painija-040119",
+            "before": null,
+            "after": {
+              "id": "painija-040119",
+              "name": "Vilma Jäntti",
+              "status": "unreviewed",
+              "mergedInto": "painija-001548"
+            }
+          },
+          {
+            "id": "painija-040120",
+            "before": null,
+            "after": {
+              "id": "painija-040120",
+              "name": "Kerttu Uschanoff",
+              "status": "unreviewed",
+              "mergedInto": "painija-000034"
+            }
+          },
+          {
+            "id": "painija-040121",
+            "before": null,
+            "after": {
+              "id": "painija-040121",
+              "name": "Helle Vallin",
+              "status": "unreviewed",
+              "mergedInto": "painija-002424"
+            }
+          },
+          {
+            "id": "painija-040122",
+            "before": null,
+            "after": {
+              "id": "painija-040122",
+              "name": "Ella Törmänen",
+              "status": "unreviewed",
+              "mergedInto": "painija-003038"
+            }
+          },
+          {
+            "id": "painija-040123",
+            "before": null,
+            "after": {
+              "id": "painija-040123",
+              "name": "Aada Törmänen",
+              "status": "unreviewed",
+              "mergedInto": "painija-014789"
+            }
+          },
+          {
+            "id": "painija-040124",
+            "before": null,
+            "after": {
+              "id": "painija-040124",
+              "name": "Siiri Talja",
+              "status": "unreviewed",
+              "mergedInto": "painija-003470"
+            }
+          },
+          {
+            "id": "painija-040125",
+            "before": null,
+            "after": {
+              "id": "painija-040125",
+              "name": "Menni Haapalainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000670"
+            }
+          },
+          {
+            "id": "painija-040126",
+            "before": null,
+            "after": {
+              "id": "painija-040126",
+              "name": "Emilia Maajaakkola",
+              "status": "unreviewed",
+              "mergedInto": "painija-016019"
+            }
+          },
+          {
+            "id": "painija-040127",
+            "before": null,
+            "after": {
+              "id": "painija-040127",
+              "name": "Iina Vuorinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000572"
+            }
+          },
+          {
+            "id": "painija-040128",
+            "before": null,
+            "after": {
+              "id": "painija-040128",
+              "name": "Venla Vienola",
+              "status": "unreviewed",
+              "mergedInto": "painija-000035"
+            }
+          },
+          {
+            "id": "painija-040129",
+            "before": null,
+            "after": {
+              "id": "painija-040129",
+              "name": "Juulia Holappa",
+              "status": "unreviewed",
+              "mergedInto": "painija-002432"
+            }
+          },
+          {
+            "id": "painija-040130",
+            "before": null,
+            "after": {
+              "id": "painija-040130",
+              "name": "Vilja Vallin",
+              "status": "unreviewed",
+              "mergedInto": "painija-001515"
+            }
+          },
+          {
+            "id": "painija-040131",
+            "before": null,
+            "after": {
+              "id": "painija-040131",
+              "name": "Mirjami Mäki",
+              "status": "unreviewed",
+              "mergedInto": "painija-004376"
+            }
+          },
+          {
+            "id": "painija-040132",
+            "before": null,
+            "after": {
+              "id": "painija-040132",
+              "name": "Lykke Lahtinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001475"
+            }
+          },
+          {
+            "id": "painija-040133",
+            "before": null,
+            "after": {
+              "id": "painija-040133",
+              "name": "Eerika Liukko",
+              "status": "unreviewed",
+              "mergedInto": "painija-003481"
+            }
+          },
+          {
+            "id": "painija-040134",
+            "before": null,
+            "after": {
+              "id": "painija-040134",
+              "name": "Siiri Lindström",
+              "status": "unreviewed",
+              "mergedInto": "painija-000581"
+            }
+          },
+          {
+            "id": "painija-040135",
+            "before": null,
+            "after": {
+              "id": "painija-040135",
+              "name": "Eevi Salonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000965"
+            }
+          },
+          {
+            "id": "painija-040136",
+            "before": null,
+            "after": {
+              "id": "painija-040136",
+              "name": "Lotta Raninen",
+              "status": "unreviewed",
+              "mergedInto": "painija-004322"
+            }
+          },
+          {
+            "id": "painija-040137",
+            "before": null,
+            "after": {
+              "id": "painija-040137",
+              "name": "Erika Purmonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-003900"
+            }
+          },
+          {
+            "id": "painija-040138",
+            "before": null,
+            "after": {
+              "id": "painija-040138",
+              "name": "Inka Mälkönen",
+              "status": "unreviewed",
+              "mergedInto": "painija-002686"
+            }
+          },
+          {
+            "id": "painija-040139",
+            "before": null,
+            "after": {
+              "id": "painija-040139",
+              "name": "Mikaela Vesterholm",
+              "status": "unreviewed",
+              "mergedInto": "painija-001517"
+            }
+          },
+          {
+            "id": "painija-040140",
+            "before": null,
+            "after": {
+              "id": "painija-040140",
+              "name": "Kaste Kanerva",
+              "status": "unreviewed",
+              "mergedInto": "painija-003067"
+            }
+          }
+        ],
+        "assignments": [],
+        "competitions": [
+          {
+            "key": "[\"sm kilpailut u17 / miehet / u20 naiset vp\",\"rauma, 28.-29.11.2026\"]",
+            "before": null,
+            "after": {
+              "title": "SM KILPAILUT U17 / Miehet / U20 naiset VP",
+              "details": "Rauma, 28.-29.11.2026",
+              "rows": [
+                {
+                  "place": 1,
+                  "name": "Aleksius Lampila",
+                  "club": "Vantaan Sampo",
+                  "weight": "45",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040439",
+                  "athleteId": "painija-001012"
+                },
+                {
+                  "place": 2,
+                  "name": "Sayfullah Amagov",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "45",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040440",
+                  "athleteId": "painija-000948"
+                },
+                {
+                  "place": 3,
+                  "name": "Hasan Junusov",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "45",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040441",
+                  "athleteId": "painija-004591"
+                },
+                {
+                  "place": 4,
+                  "name": "Alex Lindeman",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "45",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040442",
+                  "athleteId": "painija-016049"
+                },
+                {
+                  "place": 5,
+                  "name": "Kasperi Kulmala",
+                  "club": "Tampereen Painiseura",
+                  "weight": "45",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040443",
+                  "athleteId": "painija-000054"
+                },
+                {
+                  "place": 5,
+                  "name": "Risto Seikkula",
+                  "club": "Porin Paini-Miehet",
+                  "weight": "45",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040444",
+                  "athleteId": "painija-002571"
+                },
+                {
+                  "place": 1,
+                  "name": "Viljami Kotilainen",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040445",
+                  "athleteId": "painija-001056"
+                },
+                {
+                  "place": 2,
+                  "name": "Aatu Soininen",
+                  "club": "Helsingin Haka",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040446",
+                  "athleteId": "painija-005043"
+                },
+                {
+                  "place": 3,
+                  "name": "Sisu Rantonen",
+                  "club": "Harjun Woima Jyväskylä",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040447",
+                  "athleteId": "painija-002322"
+                },
+                {
+                  "place": 4,
+                  "name": "Bilal Umarov",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040448",
+                  "athleteId": "painija-000899"
+                },
+                {
+                  "place": 5,
+                  "name": "Martin Kukkonen",
+                  "club": "Heinolan Isku",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040449",
+                  "athleteId": "painija-000078"
+                },
+                {
+                  "place": 5,
+                  "name": "Bagi Abbassoy",
+                  "club": "Vantaan Sampo",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040450",
+                  "athleteId": "painija-000645"
+                },
+                {
+                  "place": 7,
+                  "name": "Akseli Volanto",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "48",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040451",
+                  "athleteId": "painija-000527"
+                },
+                {
+                  "place": 1,
+                  "name": "Abdul-Malik Demelkhanov",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040452",
+                  "athleteId": "painija-000900"
+                },
+                {
+                  "place": 2,
+                  "name": "Kalle Pudas",
+                  "club": "Vieskan Voima",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040453",
+                  "athleteId": "painija-001364"
+                },
+                {
+                  "place": 3,
+                  "name": "Kaapo Takkinen",
+                  "club": "Harjun Woima Jyväskylä",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040454",
+                  "athleteId": "painija-003851"
+                },
+                {
+                  "place": 4,
+                  "name": "Eetu Tammelin",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040455",
+                  "athleteId": "painija-000564"
+                },
+                {
+                  "place": 5,
+                  "name": "Amiran-Arjan Tumasevits",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040456",
+                  "athleteId": "painija-000953"
+                },
+                {
+                  "place": 5,
+                  "name": "Viljo Takala",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040457",
+                  "athleteId": "painija-000646"
+                },
+                {
+                  "place": 7,
+                  "name": "Gianluca Leino",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040458",
+                  "athleteId": "painija-000648"
+                },
+                {
+                  "place": 7,
+                  "name": "Viljami Kauko",
+                  "club": "Nokian Pyry",
+                  "weight": "51",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040459",
+                  "athleteId": "painija-001339"
+                },
+                {
+                  "place": 1,
+                  "name": "Vili Hulttinen",
+                  "club": "Helsingin Haka",
+                  "weight": "55",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040460",
+                  "athleteId": "painija-000975"
+                },
+                {
+                  "place": 2,
+                  "name": "Urho Susi",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "55",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040461",
+                  "athleteId": "painija-000901"
+                },
+                {
+                  "place": 3,
+                  "name": "Noah Skrifvars",
+                  "club": "Vaasan Voima-Veikot",
+                  "weight": "55",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040462",
+                  "athleteId": "painija-010126"
+                },
+                {
+                  "place": 4,
+                  "name": "Eppu Puolakanaho",
+                  "club": "Lakeuden Paini",
+                  "weight": "55",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040463",
+                  "athleteId": "painija-002481"
+                },
+                {
+                  "place": 5,
+                  "name": "Viljami Räisänen",
+                  "club": "Kurun Ryhti",
+                  "weight": "55",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040464",
+                  "athleteId": "painija-000088"
+                },
+                {
+                  "place": 1,
+                  "name": "Viljami Törmänen",
+                  "club": "Kokkolan Kipinä",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040465",
+                  "athleteId": "painija-002269"
+                },
+                {
+                  "place": 2,
+                  "name": "Otto Lipponen",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040466",
+                  "athleteId": "painija-001759"
+                },
+                {
+                  "place": 3,
+                  "name": "Reko Ketonen",
+                  "club": "Koovee",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040467",
+                  "athleteId": "painija-007487"
+                },
+                {
+                  "place": 4,
+                  "name": "Topi Koskela",
+                  "club": "Porin Paini-Miehet",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040468",
+                  "athleteId": "painija-003431"
+                },
+                {
+                  "place": 5,
+                  "name": "Amjad Khaled",
+                  "club": "Vantaan Sampo",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040469",
+                  "athleteId": "painija-000660"
+                },
+                {
+                  "place": 5,
+                  "name": "Juho Mattila",
+                  "club": "Alavuden Urheilijat",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040470",
+                  "athleteId": "painija-001368"
+                },
+                {
+                  "place": 7,
+                  "name": "Jare Granat",
+                  "club": "Koovee",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040471",
+                  "athleteId": "painija-000083"
+                },
+                {
+                  "place": 8,
+                  "name": "Ilkka Kangasniemi",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "60",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040472",
+                  "athleteId": "painija-000902"
+                },
+                {
+                  "place": 1,
+                  "name": "Roni Aho",
+                  "club": "Nokian Pyry",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040473",
+                  "athleteId": "painija-000980"
+                },
+                {
+                  "place": 2,
+                  "name": "Onni Suomi",
+                  "club": "Auranmaan Painiseura",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040474",
+                  "athleteId": "painija-002274"
+                },
+                {
+                  "place": 3,
+                  "name": "Rene Koskela",
+                  "club": "Porin Paini-Miehet",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040475",
+                  "athleteId": "painija-003444"
+                },
+                {
+                  "place": 4,
+                  "name": "Paavo Lasanen",
+                  "club": "Lakeuden Paini",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040476",
+                  "athleteId": "painija-002736"
+                },
+                {
+                  "place": 5,
+                  "name": "Onni Paajanen",
+                  "club": "Alavuden Urheilijat",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040477",
+                  "athleteId": "painija-003015"
+                },
+                {
+                  "place": 5,
+                  "name": "Adrian Tumasevits",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040478",
+                  "athleteId": "painija-002590"
+                },
+                {
+                  "place": 7,
+                  "name": "Emirhan Albayrak",
+                  "club": "Vantaan Sampo",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040479",
+                  "athleteId": "painija-000655"
+                },
+                {
+                  "place": 8,
+                  "name": "Veeti Katajamäki",
+                  "club": "Ilmajoen Kisailijat",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040480",
+                  "athleteId": "painija-002268"
+                },
+                {
+                  "place": 9,
+                  "name": "Aivaras Kuraitis",
+                  "club": "Heinolan Isku",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040481",
+                  "athleteId": "painija-000906"
+                },
+                {
+                  "place": 10,
+                  "name": "Juho Niemi",
+                  "club": "Kurun Ryhti",
+                  "weight": "65",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040482",
+                  "athleteId": "painija-001385"
+                },
+                {
+                  "place": 1,
+                  "name": "Viktor Kara",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "71",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040483",
+                  "athleteId": "painija-001093"
+                },
+                {
+                  "place": 2,
+                  "name": "Ramin Yousefi",
+                  "club": "Harjun Woima Jyväskylä",
+                  "weight": "71",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040484",
+                  "athleteId": "painija-005084"
+                },
+                {
+                  "place": 3,
+                  "name": "Muhamed Nalgiev",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "71",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040485",
+                  "athleteId": "painija-013986"
+                },
+                {
+                  "place": 4,
+                  "name": "Anton Reinikainen",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "71",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040486",
+                  "athleteId": "painija-000565"
+                },
+                {
+                  "place": 5,
+                  "name": "Aarni Kivistö",
+                  "club": "Alavuden Urheilijat",
+                  "weight": "71",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040487",
+                  "athleteId": "painija-001374"
+                },
+                {
+                  "place": 1,
+                  "name": "Daniel Åkerlund",
+                  "club": "Vieskan Voima",
+                  "weight": "80",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040488",
+                  "athleteId": "painija-002597"
+                },
+                {
+                  "place": 2,
+                  "name": "Artturi Kohtala",
+                  "club": "Ilmajoen Kisailijat",
+                  "weight": "80",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040489",
+                  "athleteId": "painija-002518"
+                },
+                {
+                  "place": 3,
+                  "name": "Viljo Nykänen",
+                  "club": "Heinolan Isku",
+                  "weight": "80",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040490",
+                  "athleteId": "painija-000994"
+                },
+                {
+                  "place": 4,
+                  "name": "Juho Takala",
+                  "club": "Ilmajoen Kisailijat",
+                  "weight": "80",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040491",
+                  "athleteId": "painija-002484"
+                },
+                {
+                  "place": 5,
+                  "name": "Antoni Pak",
+                  "club": "Lahden Ahkera",
+                  "weight": "80",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040492",
+                  "athleteId": "painija-000567"
+                },
+                {
+                  "place": 5,
+                  "name": "Verneri Kotilainen",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "80",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040493",
+                  "athleteId": "painija-002986"
+                },
+                {
+                  "place": 1,
+                  "name": "Jalo Ketonen",
+                  "club": "Koovee",
+                  "weight": "92",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040494",
+                  "athleteId": "painija-002291"
+                },
+                {
+                  "place": 2,
+                  "name": "Aran Khaliqi",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "92",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040495",
+                  "athleteId": "painija-000908"
+                },
+                {
+                  "place": 3,
+                  "name": "Matias Rinne",
+                  "club": "Lahden Ahkera",
+                  "weight": "92",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040496",
+                  "athleteId": "painija-001247"
+                },
+                {
+                  "place": 4,
+                  "name": "Antti Tenhunen",
+                  "club": "Kauhavan Painimiehet",
+                  "weight": "92",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040497",
+                  "athleteId": "painija-004306"
+                },
+                {
+                  "place": 5,
+                  "name": "Davyd Veremeienko",
+                  "club": "Lahden Ahkera",
+                  "weight": "92",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040498",
+                  "athleteId": "painija-001380"
+                },
+                {
+                  "place": 5,
+                  "name": "Eemeli Puurunen",
+                  "club": "Harjun Woima Jyväskylä",
+                  "weight": "92",
+                  "category": "U17 FS",
+                  "resultId": "tulos-040499",
+                  "athleteId": "painija-001002"
+                },
+                {
+                  "place": 1,
+                  "name": "Nelli Maajaakkola",
+                  "club": "Helsingin Haka",
+                  "weight": "40",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040500",
+                  "athleteId": "painija-016041"
+                },
+                {
+                  "place": 2,
+                  "name": "Hilppa Hulttinen",
+                  "club": "Helsingin Haka",
+                  "weight": "40",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040501",
+                  "athleteId": "painija-000570"
+                },
+                {
+                  "place": 3,
+                  "name": "Mona Norouzi",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "40",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040502",
+                  "athleteId": "painija-004685"
+                },
+                {
+                  "place": 1,
+                  "name": "Viena Vitikainen",
+                  "club": "Helsingin Haka",
+                  "weight": "43",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040503",
+                  "athleteId": "painija-002413"
+                },
+                {
+                  "place": 2,
+                  "name": "Ellen Trompari",
+                  "club": "Laihian Luja",
+                  "weight": "43",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040504",
+                  "athleteId": "painija-004073"
+                },
+                {
+                  "place": 1,
+                  "name": "Heli Luiro",
+                  "club": "Lapin Veikot",
+                  "weight": "46",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040505",
+                  "athleteId": "painija-002547"
+                },
+                {
+                  "place": 2,
+                  "name": "Iida Keränen",
+                  "club": "Harjun Woima Jyväskylä",
+                  "weight": "46",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040506",
+                  "athleteId": "painija-000958"
+                },
+                {
+                  "place": 3,
+                  "name": "Meri-Li Vallin",
+                  "club": "Vaasan Toverit",
+                  "weight": "46",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040507",
+                  "athleteId": "painija-003033"
+                },
+                {
+                  "place": 4,
+                  "name": "Neela Juvonen",
+                  "club": "Nokian Pyry",
+                  "weight": "46",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040508",
+                  "athleteId": "painija-002549"
+                },
+                {
+                  "place": 5,
+                  "name": "Vilma Jäntti",
+                  "club": "Vaasan Toverit",
+                  "weight": "46",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040509",
+                  "athleteId": "painija-001548"
+                },
+                {
+                  "place": 1,
+                  "name": "Kerttu Uschanoff",
+                  "club": "Tampereen Painiseura",
+                  "weight": "49",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040510",
+                  "athleteId": "painija-000034"
+                },
+                {
+                  "place": 2,
+                  "name": "Helle Vallin",
+                  "club": "Vaasan Toverit",
+                  "weight": "49",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040511",
+                  "athleteId": "painija-002424"
+                },
+                {
+                  "place": 3,
+                  "name": "Ella Törmänen",
+                  "club": "Kokkolan Kipinä",
+                  "weight": "49",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040512",
+                  "athleteId": "painija-003038"
+                },
+                {
+                  "place": 1,
+                  "name": "Aada Törmänen",
+                  "club": "Lapin Lukko",
+                  "weight": "53",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040513",
+                  "athleteId": "painija-014789"
+                },
+                {
+                  "place": 2,
+                  "name": "Siiri Talja",
+                  "club": "Ilmajoen Kisailijat",
+                  "weight": "53",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040514",
+                  "athleteId": "painija-003470"
+                },
+                {
+                  "place": 3,
+                  "name": "Menni Haapalainen",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "53",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040515",
+                  "athleteId": "painija-000670"
+                },
+                {
+                  "place": 4,
+                  "name": "Emilia Maajaakkola",
+                  "club": "Helsingin Haka",
+                  "weight": "53",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040516",
+                  "athleteId": "painija-016019"
+                },
+                {
+                  "place": 5,
+                  "name": "Iina Vuorinen",
+                  "club": "Lappeenrannan Työväen Urheilijat",
+                  "weight": "53",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040517",
+                  "athleteId": "painija-000572"
+                },
+                {
+                  "place": 1,
+                  "name": "Venla Vienola",
+                  "club": "Jyvässeudun Paini-Ässät",
+                  "weight": "57",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040518",
+                  "athleteId": "painija-000035"
+                },
+                {
+                  "place": 2,
+                  "name": "Juulia Holappa",
+                  "club": "Vaasan Toverit",
+                  "weight": "57",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040519",
+                  "athleteId": "painija-002432"
+                },
+                {
+                  "place": 3,
+                  "name": "Vilja Vallin",
+                  "club": "Vaasan Toverit",
+                  "weight": "57",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040520",
+                  "athleteId": "painija-001515"
+                },
+                {
+                  "place": 4,
+                  "name": "Mirjami Mäki",
+                  "club": "Peräseinäjoen Toive",
+                  "weight": "57",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040521",
+                  "athleteId": "painija-004376"
+                },
+                {
+                  "place": 1,
+                  "name": "Lykke Lahtinen",
+                  "club": "Vaasan Toverit",
+                  "weight": "65",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040522",
+                  "athleteId": "painija-001475"
+                },
+                {
+                  "place": 2,
+                  "name": "Eerika Liukko",
+                  "club": "Rauman Voimailijat",
+                  "weight": "65",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040523",
+                  "athleteId": "painija-003481"
+                },
+                {
+                  "place": 3,
+                  "name": "Siiri Lindström",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "65",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040524",
+                  "athleteId": "painija-000581"
+                },
+                {
+                  "place": 1,
+                  "name": "Eevi Salonen",
+                  "club": "Turun Voimamiehet",
+                  "weight": "69",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040525",
+                  "athleteId": "painija-000965"
+                },
+                {
+                  "place": 2,
+                  "name": "Lotta Raninen",
+                  "club": "Lapin Lukko",
+                  "weight": "69",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040526",
+                  "athleteId": "painija-004322"
+                },
+                {
+                  "place": 3,
+                  "name": "Erika Purmonen",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "69",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040527",
+                  "athleteId": "painija-003900"
+                },
+                {
+                  "place": 1,
+                  "name": "Inka Mälkönen",
+                  "club": "Lahden Ahkera",
+                  "weight": "73",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040528",
+                  "athleteId": "painija-002686"
+                },
+                {
+                  "place": 2,
+                  "name": "Mikaela Vesterholm",
+                  "club": "Vaasan Voima-Veikot",
+                  "weight": "73",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040529",
+                  "athleteId": "painija-001517"
+                },
+                {
+                  "place": 3,
+                  "name": "Kaste Kanerva",
+                  "club": "Vaajakosken Kuohu",
+                  "weight": "73",
+                  "category": "U17 WW",
+                  "resultId": "tulos-040530",
+                  "athleteId": "painija-003067"
+                }
+              ],
+              "skipped": 0,
+              "importNotes": [
+                {
+                  "category": "Miehet FS",
+                  "weight": "61",
+                  "included": 0,
+                  "excluded": 3,
+                  "unranked": 3,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "65",
+                  "included": 0,
+                  "excluded": 2,
+                  "unranked": 2,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "70",
+                  "included": 0,
+                  "excluded": 6,
+                  "unranked": 6,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "74",
+                  "included": 0,
+                  "excluded": 3,
+                  "unranked": 3,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "79",
+                  "included": 0,
+                  "excluded": 5,
+                  "unranked": 5,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "86",
+                  "included": 0,
+                  "excluded": 10,
+                  "unranked": 10,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "97",
+                  "included": 0,
+                  "excluded": 1,
+                  "unranked": 1,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "Miehet FS",
+                  "weight": "125",
+                  "included": 0,
+                  "excluded": 5,
+                  "unranked": 5,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U17 FS",
+                  "weight": "110",
+                  "included": 0,
+                  "excluded": 1,
+                  "unranked": 1,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169626tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U17 WW",
+                  "weight": "61",
+                  "included": 0,
+                  "excluded": 8,
+                  "unranked": 8,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169625tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U20 WW",
+                  "weight": "50",
+                  "included": 0,
+                  "excluded": 3,
+                  "unranked": 3,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U20 WW",
+                  "weight": "53",
+                  "included": 0,
+                  "excluded": 3,
+                  "unranked": 3,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U20 WW",
+                  "weight": "57",
+                  "included": 0,
+                  "excluded": 3,
+                  "unranked": 3,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U20 WW",
+                  "weight": "62",
+                  "included": 0,
+                  "excluded": 3,
+                  "unranked": 3,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U20 WW",
+                  "weight": "68",
+                  "included": 0,
+                  "excluded": 7,
+                  "unranked": 7,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                },
+                {
+                  "category": "U20 WW",
+                  "weight": "76",
+                  "included": 0,
+                  "excluded": 5,
+                  "unranked": 5,
+                  "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                }
+              ],
+              "categoryStyles": {
+                "U17 FS": "freestyle",
+                "U17 WW": "freestyle"
+              },
+              "styleSources": {
+                "U17 FS": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169626tlges.htm",
+                "U17 WW": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169625tlges.htm"
+              },
+              "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+              "textSource": "",
+              "fileInfo": "LigaDB · ajastettu haku · 2026-11-28"
+            }
+          }
+        ]
       }
     ]
   },
-  "exportedAt": "2026-11-28T14:55:20.126Z",
-  "updatedAt": "2026-11-28T14:55:19.959Z"
+  "exportedAt": "2026-11-28T18:20:44.863Z",
+  "updatedAt": "2026-11-28T18:20:44.625Z"
 };

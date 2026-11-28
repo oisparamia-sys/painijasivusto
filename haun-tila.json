@@ -1,15 +1,177 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T09:00:36.194Z",
-  "updatedAt": "2026-11-28T14:55:19.959Z",
-  "competitions": 347,
-  "results": 40437,
-  "added": 0,
+  "checkedAt": "2026-11-28T18:20:44.625Z",
+  "updatedAt": "2026-11-28T18:20:44.625Z",
+  "competitions": 348,
+  "results": 40529,
+  "added": 1,
   "changed": 0,
   "unchanged": 65,
   "pending": 0,
-  "changes": [],
+  "changes": [
+    {
+      "partial": true,
+      "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+      "kind": "added",
+      "title": "SM KILPAILUT U17 / Miehet / U20 naiset VP",
+      "details": "Rauma, 28.-29.11.2026",
+      "rows": 92
+    }
+  ],
   "partial": [
+    {
+      "title": "SM KILPAILUT U17 / Miehet / U20 naiset VP",
+      "details": "Rauma, 28.-29.11.2026",
+      "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+      "rows": 92,
+      "notes": [
+        {
+          "category": "Miehet FS",
+          "weight": "61",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "65",
+          "included": 0,
+          "excluded": 2,
+          "unranked": 2,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "70",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "74",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "79",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "86",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "97",
+          "included": 0,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Miehet FS",
+          "weight": "125",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U17 FS",
+          "weight": "110",
+          "included": 0,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169626tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U17 WW",
+          "weight": "61",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169625tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "50",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "53",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "57",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "62",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "68",
+          "included": 0,
+          "excluded": 7,
+          "unranked": 7,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "U20 WW",
+          "weight": "76",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169628tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "added"
+    },
     {
       "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2026",
       "details": "Nokia, 17.1.2026",
@@ -795,10 +957,6 @@
     }
   ],
   "errors": [
-    {
-      "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
-      "error": "Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia"
-    },
     {
       "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm",
       "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
