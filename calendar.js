@@ -51,6 +51,7 @@
   requestAnimationFrame(()=>{const target=[...$('calendar-events').querySelectorAll('button')].find(button=>button.dataset.eventId===next.id);target?.scrollIntoView({block:'center',behavior:'instant'});target?.focus({preventScroll:true});});
  }
  function render(){
+  const focusedEvent=document.activeElement?.closest('#calendar-events [data-event-id]')?.dataset.eventId;
   $('calendar-month-title').textContent=monthLabel(selected);$('calendar-today').textContent=text('Tämä kuukausi','This month','Denna månad');$('calendar-upcoming').textContent=text('Tänään ja seuraavaksi','Today and next','Idag och framåt');
   filterState();if(!data)return;freshness();homeNext();
   $('calendar-type').translate='no';for(const option of $('calendar-type').options)option.textContent=option.value?kindLabel(option.value):text('Kaikki tapahtumat','All events','Alla evenemang');
@@ -70,6 +71,7 @@
    if(e.status!=='scheduled')content.append(node('span',statusLabel(e.status),'calendar-event-state'));
    button.append(number,icon,content,node('span','›','calendar-chevron'));button.addEventListener('click',()=>showEvent(e.id,button));li.append(button);fragment.append(li);
   }list.append(fragment);view.dataset.loaded='true';
+  if(focusedEvent&&!view.hidden&&!dialog.open)[...list.querySelectorAll('[data-event-id]')].find(button=>button.dataset.eventId===focusedEvent)?.focus({preventScroll:true});
  }
  const statusLabel=state=>({cancelled:text('Peruttu','Cancelled','Inställt'),postponed:text('Siirretty – tarkista lähde','Postponed – check source','Flyttat – kontrollera källan'),removed:text('Poistunut lähdekalenterista – tarkista järjestäjältä','Removed from source – check with organiser','Borttaget från källan – kontrollera med arrangören')}[state]||'');
  function showEvent(id,button){

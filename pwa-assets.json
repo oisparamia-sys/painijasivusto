@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "d6c4fb36a4570e93d5d5f18462e9f1fb3f9f43b24e2cac6f24eb57eb60743ec0",
+  "release": "cb23a6ed5dc1daa5982191dfad793252bda9df3960e9981a0571c73fd3063c83",
   "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
@@ -121,7 +121,7 @@
     },
     {
       "file": "calendar.js",
-      "sha256": "52b74df93e9105881232d343229cae82e92ca1088345b5e48f0124d9b8f5f3e6"
+      "sha256": "5a3385e2402b5ffcc0a7a805ebfe77d2ab15ffb451fa4046c2ec9526cc21cf65"
     },
     {
       "file": "data-access.js",

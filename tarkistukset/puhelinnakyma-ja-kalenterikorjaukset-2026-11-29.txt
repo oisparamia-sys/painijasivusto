@@ -104,3 +104,18 @@ julkaistulla versiolla ennen työn päättämistä.
 Aineistoehdotuksen testiajo ei yritä julkaista ehdotusversiota: Pages-paketin
 muodostus ja julkaisu käynnistyvät vasta hyväksytylle pääversion commitille.
 Yhdistäminen käynnistää pääversion oman lopputestauksen ja julkaisun.
+
+KALENTERIN KÄYNNISTYKSEN KILPAILUTILAN KORJAUS
+Pääversion uusinta-ajo löysi yhden satunnaisen WebKit-kohdistusvirheen ja
+esti julkaisun. Varhain käytettävän kalenterin valittu tapahtuma menetti
+kohdistuksen pääsovelluksen valmistuessa ja listan piirtyessä uudelleen.
+Renderöinti säilyttää nyt näkyvän tapahtuman kohdistuksen pysyvän
+tapahtumatunnisteen perusteella. Piilotettuun näkymään tai avoimen
+tapahtumaikkunan taakse ei siirretä kohdistusta.
+Hallittu testi pidättää tulosaineistoa, valitsee seuraavan tapahtuman,
+vapauttaa käynnistyksen ja tarkistaa kohdistuksen myös uuden renderöinnin
+jälkeen. Vanha koodi epäonnistui kokeessa; korjattu meni läpi kaikissa
+kolmessa selainkokoonpanossa. Testin vaatimusta ei lievennetty.
+Commit-viesti: Säilytä kalenteritapahtuman kohdistus käynnistyksen valmistuessa
+Tämän jatkokorjauksen tiedostot: calendar.js, tools/browser-tests/calendar.spec.cjs,
+pwa-assets.json, sw.js ja tämä tarkistusraportti.
