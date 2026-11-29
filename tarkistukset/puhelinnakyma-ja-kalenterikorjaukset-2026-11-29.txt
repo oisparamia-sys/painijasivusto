@@ -100,3 +100,7 @@ tarvitse hyväksyä tätä ylimääräistä esikatselua. Hyväksyntää ei tehd�
 GitHubin lupapyyntöjä ohiteta. Ihmisen tekemät muutospyynnöt käyttävät edelleen
 normaalia automaattista mobile-testiä. Oikea aineistopolku kokeillaan uudelleen
 julkaistulla versiolla ennen työn päättämistä.
+
+Aineistoehdotuksen testiajo ei yritä julkaista ehdotusversiota: Pages-paketin
+muodostus ja julkaisu käynnistyvät vasta hyväksytylle pääversion commitille.
+Yhdistäminen käynnistää pääversion oman lopputestauksen ja julkaisun.
