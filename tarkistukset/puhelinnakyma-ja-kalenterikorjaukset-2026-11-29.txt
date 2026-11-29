@@ -119,3 +119,26 @@ kolmessa selainkokoonpanossa. Testin vaatimusta ei lievennetty.
 Commit-viesti: Säilytä kalenteritapahtuman kohdistus käynnistyksen valmistuessa
 Tämän jatkokorjauksen tiedostot: calendar.js, tools/browser-tests/calendar.spec.cjs,
 pwa-assets.json, sw.js ja tämä tarkistusraportti.
+
+AUTOMAATTIJULKAISUN TODETUN TESTITULOKSEN KIRJAAMINEN
+Julkaistu puhelinkorjaus b373bc53 läpäisi pääversion kaikki testit ja Pagesin
+julkaisun. Julkisesta sivusta kokeiltiin 320 px Chromium, iPhone/WebKit,
+seuraprofiilin taulukot, välilehdet ja painijalistan sivutus sekä kalenteri,
+tietosuojasivun kieli ja verkkoyhteydetön uudelleenavaus. Selainvirheitä ei ollut.
+Automaattikokeen kaikki testit onnistuivat, mutta GitHub ei hyväksy
+workflow_dispatch-ajon check run -tulosta sellaisenaan pakolliseksi PR-testiksi.
+Virallinen ohje suosittelee tällöin commit status -kirjausta:
+https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks
+Yhdistämistyö tarkistaa GitHubin omasta rajapinnasta ajon tunnisteen, tekijän,
+työnkulun, ehdotushaaran ja tarkan commitin sekä mobile-työn valmistuneen
+onnistuneesti. Vasta sitten sama todellinen tulos kirjataan commitin mobile-
+tilaksi. Epäonnistunut, keskeneräinen tai toisen version testi ei saa hyväksyttyä
+tilaa. Pääversion pakollista tarkistusta, sen lähdesovellusta tai testipakettia
+ei heikennetä. PR-esikatselun GitHub-hyväksyntää ei tehdä. Yhdistämistyön
+lyhytikäinen tunnus saa vain tähän tarvittavan statuses: write -oikeuden;
+varsinainen testityö pysyy lukutilassa. Kaikki muut GitHubin yhdistämisehdot
+pysyvät voimassa. Turvallisuuskokeet tarkistavat myös väärän tai epäonnistuneen
+ajon torjumisen ennen tuloksen kirjaamista ja yhdistämispyyntöä.
+Commit-viesti: Kirjaa automaattihaun todennettu testitulos GitHubin vaatimalla tavalla
+Tiedostot: .github/workflows/mobile-tests.yml, tools/merge-data-pr.cjs,
+tools/test-data-candidate.cjs ja tämä tarkistusraportti.
