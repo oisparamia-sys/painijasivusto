@@ -371,3 +371,12 @@ Tiedostot: .github/workflows/mobile-tests.yml, tools/merge-data-pr.cjs,
 tools/test-data-candidate.cjs, fresh-data.js, playwright.config.cjs,
 tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
 tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+JSON-AINEISTON LUKUREITIN JATKOKORJAUS
+JavaScript/CSS-tiedoston tunnistus vaatii nyt täsmällisen tiedostopäätteen.
+Aiempi sääntö tunnisti myös .json-päätteen .js-alkuosan perusteella ja käsitteli
+aineistopyyntöjä tarpeettomasti service workerissa. Virhe toistettu testillä.
+Aineistoversiot, kattavuus ja kalenteri kulkevat nyt oman varmennetun lataajansa
+kautta. Commit-viesti: Rajaa käyttöliittymävälimuisti täsmällisiin tiedostopäätteisiin
+Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs, pwa-assets.json,
+sw.js, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

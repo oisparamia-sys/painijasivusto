@@ -21,7 +21,7 @@ test('a partial or modified shell cannot replace the previous complete release',
 });
 test('private data, feedback and administration are never added to the shell cache',async()=>{
  const w=worker();await w.run('install');const before=[...w.stores.get(w.cacheName).keys()];
- for(const url of ['https://example.test/painijasivusto/data.js','https://example.test/painijasivusto/tulokset/index.json','https://example.test/painijasivusto/tietovarasto/lahteet/a.gz','https://feedback.supabase.co/rest/v1/feedback'])assert.equal(await w.run('fetch',{request:{url,method:'GET',mode:'cors'}}),undefined);
+ for(const url of ['https://example.test/painijasivusto/data.js','https://example.test/painijasivusto/aineisto-manifest.json','https://example.test/painijasivusto/kattavuus.json','https://example.test/painijasivusto/calendar-manifest.json','https://example.test/painijasivusto/calendar-data.json','https://example.test/painijasivusto/tulokset/index.json','https://example.test/painijasivusto/tietovarasto/lahteet/a.gz','https://feedback.supabase.co/rest/v1/feedback'])assert.equal(await w.run('fetch',{request:{url,method:'GET',mode:'cors'}}),undefined);
  await w.run('fetch',{request:{url:'https://example.test/painijasivusto/yllapito.html',method:'GET',mode:'navigate'}});assert.deepEqual([...w.stores.get(w.cacheName).keys()],before);
 });
 test('an update never takes over a second open tab without its approval',async()=>{

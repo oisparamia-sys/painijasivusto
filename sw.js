@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='57d6351e9b0dec15e6aa8fa17063ebb9f338a2b6917493e56041d88cf99c2d15',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION;
+const VERSION='8aa2346f0eb880ed5f5d616658ef4a74331349e757c750d01c7ba43f2f397327',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION;
 let assets;
 const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
 async function manifest(){
@@ -38,7 +38,7 @@ self.addEventListener('fetch',event=>{
  }
  // Data, archives, administration and remote feedback requests are excluded.
  // The app's data loader caches data only after its own SHA-256 validation.
- const staticFile=(relative==='manifest.webmanifest'||/^(?:[a-z0-9-]+\.(?:js|css)|assets\/)/.test(relative))&&!['data.js','ottelut-data.js'].includes(relative);
+ const staticFile=(relative==='manifest.webmanifest'||/^(?:[a-z0-9-]+\.(?:js|css)$|assets\/)/.test(relative))&&!['data.js','ottelut-data.js'].includes(relative);
  if(!staticFile)return;
  event.respondWith((async()=>{
   const cache=await caches.open(CACHE),saved=await cache.match(new URL(relative,BASE));if(saved)return saved;
