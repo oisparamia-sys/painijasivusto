@@ -68,6 +68,7 @@ jobs:
       actions: write
       pages: write
       id-token: write
+      statuses: write
     uses: ./.github/workflows/mobile-tests.yml
     with:
       revision: ${{ needs.persist.outputs.revision }}
