@@ -38,7 +38,7 @@ self.addEventListener('fetch',event=>{
  }
  // Data, archives, administration and remote feedback requests are excluded.
  // The app's data loader caches data only after its own SHA-256 validation.
- const staticFile=(relative==='manifest.webmanifest'||/^(?:[a-z0-9-]+\.(?:js|css)|assets\/)/.test(relative))&&!['data.js','ottelut-data.js'].includes(relative);
+ const staticFile=(relative==='manifest.webmanifest'||/^(?:[a-z0-9-]+\.(?:js|css)$|assets\/)/.test(relative))&&!['data.js','ottelut-data.js'].includes(relative);
  if(!staticFile)return;
  event.respondWith((async()=>{
   const cache=await caches.open(CACHE),saved=await cache.match(new URL(relative,BASE));if(saved)return saved;

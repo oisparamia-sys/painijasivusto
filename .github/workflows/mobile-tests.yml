@@ -68,6 +68,7 @@ jobs:
         with:
           path: _site
   merge-data:
+    timeout-minutes: 25
     needs: mobile
     if: github.event_name == 'workflow_dispatch' && inputs.auto_pr != '' && github.actor == 'github-actions[bot]'
     runs-on: ubuntu-latest

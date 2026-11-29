@@ -83,7 +83,7 @@ lopussa, jotta poistettujen suunnitelmien päätökset eivät katoa.
   Suunnitelmat-kansio säilyy.
 
 TESTIT
-131 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
+136 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
 Android-kokoinen Chromium, iPhone-kokoinen WebKit ja 320 px Chromium.
 WebKitin offline-emulaation tunnettu virhe vältetään sulkemalla oikea erillinen
 paikallinen testipalvelin. Offline-käynnistys onnistuu kaikissa kolmessa selaimessa.
@@ -354,3 +354,52 @@ Commit-viesti: Korjaa kielivalintojen offline-käyttö ja selaintestin virherapo
 Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs,
 tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
 tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+GITHUB-KOKEEN JATKOKORJAUKSET
+Aineistokoe loi automaattisesti muutospyynnön #2. Tulosaineisto ei muuttunut;
+muuttui vain tietovarasto/index.json. GitHub esti yhdistämisen oikein, koska
+samalle muutokselle toinen pakollinen testi oli yhä käynnissä. Yhdistäjä odottaa
+nyt enintään 20 minuuttia vain tätä nimenomaista tilannetta. Jokaisella yrityksellä
+GitHub tarkistaa suojauksen uudelleen ja työkalu tarkistaa, ettei ehdotus muuttunut.
+Epäonnistunutta testiä tai muuta suojausvirhettä ei ohiteta.
+Offline-käynnistyksessä havaittiin GitHubissa myös ajoittainen virhe kielikorjauksen
+jälkeen. Alustuksen virheen syy kirjataan nyt selaimen konsoliin ja selaintesti
+pysähtyy heti näkyvään käynnistysvirheeseen. GitHubin testit eivät hyväksy enää
+vasta uusinnalla onnistuvaa testiä. Syyn selvitys jatkuu tämän tarkennuksen avulla.
+Commit-viesti: Odota kaikkia pakollisia testejä ja tarkenna offline-virheen selvitystä
+Tiedostot: .github/workflows/mobile-tests.yml, tools/merge-data-pr.cjs,
+tools/test-data-candidate.cjs, fresh-data.js, playwright.config.cjs,
+tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
+tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+JSON-AINEISTON LUKUREITIN JATKOKORJAUS
+JavaScript/CSS-tiedoston tunnistus vaatii nyt täsmällisen tiedostopäätteen.
+Aiempi sääntö tunnisti myös .json-päätteen .js-alkuosan perusteella ja käsitteli
+aineistopyyntöjä tarpeettomasti service workerissa. Virhe toistettu testillä.
+Aineistoversiot, kattavuus ja kalenteri kulkevat nyt oman varmennetun lataajansa
+kautta. Commit-viesti: Rajaa käyttöliittymävälimuisti täsmällisiin tiedostopäätteisiin
+Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs, pwa-assets.json,
+sw.js, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+OFFLINE-VIITTEEN SÄILYMISEN JATKOKORJAUS
+GitHubin kokeessa aiemmin tarkistettua aineiston versioviitettä ei ajoittain saatu
+CacheStoragesta sivun latauduttua uudelleen. Pieni viite tallennetaan nyt myös
+selaimen paikallisiin asetuksiin vasta kaikkien tarvittavien aineisto-osien
+varmistamisen jälkeen. Aineiston suuret osat säilyvät edelleen CacheStoragessa.
+Viitteen palautus ei ohita tiedostojen tarkistussummia. Tyhjennystoiminto poistaa
+myös tämän viitteen. Selaintesti poistaa tarkoituksella CacheStoragen viitteen ja
+varmistaa koko offline-käynnistyksen. Yksikkötesti toisti viitteen katoamisen.
+Commit-viesti: Säilytä varmennetun offline-aineiston versioviite erikseen
+Tiedostot: fresh-data.js, storage-settings.js, tools/test-refresh.cjs,
+tools/test-appearance.cjs, tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
+tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+OFFLINE-VALMIUDEN VARMISTUS
+Pelkkä versioviitteen löytyminen ei takaa, että koko tallennuksen kuittaus ja
+siivous ovat päättyneet. Sovellus julkaisee nyt offline-valmiuden vasta koko
+remember-tallennuksen valmistuttua. Selaintesti odottaa tätä oikeaa valmistumista
+ennen yhteyden katkaisemista; odotukseen ei lisätä mielivaltaista aikaviivettä.
+Erottelu näkyvien tietojen ja valmiin tallennuksen välillä varmistetaan testillä.
+Commit-viesti: Odota offline-tallennuksen valmistumista ennen käyttökoetta
+Tiedostot: fresh-data.js, tools/test-refresh.cjs, tools/browser-tests/pwa.spec.cjs,
+pwa-assets.json, sw.js, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

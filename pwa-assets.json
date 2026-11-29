@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "release": "d764071cf7d415a4b45877998271095764aa5c6cc0e124a457f00c29cebc9a6e",
-  "workerSha256": "8d9d21f74888548b0f36e98863a7cf222d4fa789748841e4b19aa898fa1dce43",
+  "release": "56c112154d4d8a6125ecbb2d5e7aa471a4acce26c4afb13d61d83584a4246497",
+  "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
       "file": "alternatives.css",
@@ -145,7 +145,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "a4063456aded4f07b43fba34004e0a835e76aac950a9cf9184be440b5c4099bf"
+      "sha256": "787bad8037e0db02da069916ef9ace4a4353e380f7c609e9ae7c1ca7a8be8f58"
     },
     {
       "file": "home-preview.js",
@@ -229,7 +229,7 @@
     },
     {
       "file": "storage-settings.js",
-      "sha256": "1e776e8c1ecec72c712676e6fccaa44c523e69942cfec3202ded4f25513107da"
+      "sha256": "7a809485648f53ae7892c8280a4c890a798c28f4799571b19deb7c5d51eab670"
     },
     {
       "file": "style.css",

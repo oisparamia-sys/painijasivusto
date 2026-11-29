@@ -20,9 +20,9 @@ test('invalid selections and unavailable storage do not break the default or com
  const p=page('invalid','https://test/index.html',true);assert.equal(p.root.dataset.appearance,'current');p.choose('unknown');assert.equal(p.root.dataset.appearance,'current');p.choose('arena');assert.equal(p.root.dataset.appearance,'arena');
 });
 test('the privacy clear action removes the design preference while keeping unrelated storage',async()=>{
- const storage=new Map([['paini-appearance-v1','arena'],['unrelated','keep']]),status={};let clear;
- vm.runInNewContext(fs.readFileSync('storage-settings.js','utf8'),{document:{getElementById:id=>id==='clear-local'?{addEventListener:(_,fn)=>clear=fn}:status},localStorage:{removeItem:k=>storage.delete(k)},caches:{delete:async()=>true}});
- await clear();assert.equal(storage.has('paini-appearance-v1'),false);assert.equal(storage.get('unrelated'),'keep');
+ const storage=new Map([['paini-appearance-v1','arena'],['paini-offline-manifest:/paini/','verified'],['unrelated','keep']]),status={};let clear;
+ vm.runInNewContext(fs.readFileSync('storage-settings.js','utf8'),{URL,location:{href:'https://test/paini/tietosuoja.html'},navigator:{serviceWorker:{getRegistrations:async()=>[]}},document:{getElementById:id=>id==='clear-local'?{addEventListener:(_,fn)=>clear=fn}:status},localStorage:{removeItem:k=>storage.delete(k)},caches:{keys:async()=>[],delete:async()=>true}});
+ await clear();assert.equal(storage.has('paini-appearance-v1'),false);assert.equal(storage.has('paini-offline-manifest:/paini/'),false);assert.equal(storage.get('unrelated'),'keep');
 });
 
 test('both additional styles honor direct links and saved choices without replacing the original theme',()=>{
