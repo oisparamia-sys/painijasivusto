@@ -83,7 +83,7 @@ lopussa, jotta poistettujen suunnitelmien päätökset eivät katoa.
   Suunnitelmat-kansio säilyy.
 
 TESTIT
-134 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
+135 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
 Android-kokoinen Chromium, iPhone-kokoinen WebKit ja 320 px Chromium.
 WebKitin offline-emulaation tunnettu virhe vältetään sulkemalla oikea erillinen
 paikallinen testipalvelin. Offline-käynnistys onnistuu kaikissa kolmessa selaimessa.
@@ -380,3 +380,16 @@ Aineistoversiot, kattavuus ja kalenteri kulkevat nyt oman varmennetun lataajansa
 kautta. Commit-viesti: Rajaa käyttöliittymävälimuisti täsmällisiin tiedostopäätteisiin
 Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs, pwa-assets.json,
 sw.js, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+OFFLINE-VIITTEEN SÄILYMISEN JATKOKORJAUS
+GitHubin kokeessa aiemmin tarkistettua aineiston versioviitettä ei ajoittain saatu
+CacheStoragesta sivun latauduttua uudelleen. Pieni viite tallennetaan nyt myös
+selaimen paikallisiin asetuksiin vasta kaikkien tarvittavien aineisto-osien
+varmistamisen jälkeen. Aineiston suuret osat säilyvät edelleen CacheStoragessa.
+Viitteen palautus ei ohita tiedostojen tarkistussummia. Tyhjennystoiminto poistaa
+myös tämän viitteen. Selaintesti poistaa tarkoituksella CacheStoragen viitteen ja
+varmistaa koko offline-käynnistyksen. Yksikkötesti toisti viitteen katoamisen.
+Commit-viesti: Säilytä varmennetun offline-aineiston versioviite erikseen
+Tiedostot: fresh-data.js, storage-settings.js, tools/test-refresh.cjs,
+tools/test-appearance.cjs, tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
+tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

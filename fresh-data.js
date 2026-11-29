@@ -10,7 +10,22 @@
    return {ok:response.ok,text:read('text'),json:read('json')};
   }catch(error){clearTimeout(timer);throw error;}
  }
- const cache={async get(key){const store=await window.caches?.open('paini-data-v1');return (await store?.match(key))?.text();},async put(key,text){const store=await window.caches?.open('paini-data-v1');await store?.put(key,new Response(text));},async prune(keys){const store=await window.caches?.open('paini-data-v1');if(store)for(const request of await store.keys())if(!keys.includes(request.url))await store.delete(request);}};
+ const pointer=new URL('paini-last-manifest',base).href,offlineKey='paini-offline-manifest:'+base.pathname;
+ const reference=()=>{try{return window.localStorage?.getItem(offlineKey)||undefined;}catch{return undefined;}};
+ const cache={
+  async get(key){
+   try{const store=await window.caches?.open('paini-data-v1'),response=await store?.match(key);if(response)return await response.text();}
+   catch(error){if(key!==pointer)throw error;}
+   return key===pointer?reference():undefined;
+  },
+  async put(key,text){
+   const store=await window.caches?.open('paini-data-v1');await store?.put(key,new Response(text));
+   // IO writes this pointer only after verifying every required cached body.
+   // Keep the small reference separately; large data remains in CacheStorage.
+   if(key===pointer)try{window.localStorage?.setItem(offlineKey,text);}catch{}
+  },
+  async prune(keys){const store=await window.caches?.open('paini-data-v1');if(store)for(const request of await store.keys())if(!keys.includes(request.url))await store.delete(request);}
+ };
  const hash=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))).map(n=>n.toString(16).padStart(2,'0')).join('');
  const scripts=new Map();
  function load(file){if(file==='site-utils.js'&&window.PAINI_UTILS||file==='search-assist.js'&&window.PAINI_SEARCH_ASSIST)return Promise.resolve();if(scripts.has(file))return scripts.get(file);const promise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=new URL(file+'?v=20261129-security1',base).href;script.onload=resolve;script.onerror=()=>{scripts.delete(file);script.remove();reject(Error(file));};document.head.append(script);});scripts.set(file,promise);return promise;}
