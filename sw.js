@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='4a72938c28b332b63a68ac6cbff89392df8965cb41195ce170b4184c3255c3fe',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION;
+const VERSION='56c112154d4d8a6125ecbb2d5e7aa471a4acce26c4afb13d61d83584a4246497',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION;
 let assets;
 const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
 async function manifest(){

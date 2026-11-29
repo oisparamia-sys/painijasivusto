@@ -30,6 +30,13 @@
  const scripts=new Map();
  function load(file){if(file==='site-utils.js'&&window.PAINI_UTILS||file==='search-assist.js'&&window.PAINI_SEARCH_ASSIST)return Promise.resolve();if(scripts.has(file))return scripts.get(file);const promise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=new URL(file+'?v=20261129-security1',base).href;script.onload=resolve;script.onerror=()=>{scripts.delete(file);script.remove();reject(Error(file));};document.head.append(script);});scripts.set(file,promise);return promise;}
  let io;
+ async function remember(manifest){
+  window.PAINI_OFFLINE_CACHE={state:'saving',revision:manifest.revision};
+  const saved=await io.remember(manifest);
+  window.PAINI_OFFLINE_CACHE={state:saved?'ready':'unavailable',revision:manifest.revision};
+  window.dispatchEvent(new CustomEvent('paini-offline-cache',{detail:{saved}}));
+ }
+
  function canApply(){return !document.hidden&&!document.querySelector('dialog[open]')&&!document.activeElement?.matches('input,textarea,select,[contenteditable=true]')&&!window.PAINI_PAGE_STATE?.busy();}
  async function applyPending(){
   if(!pending||!canApply())return;
@@ -43,7 +50,7 @@
   }catch(error){
    window.PAINI_DATA_ACCESS.current=previousManifest;window.PAINI_PAGE_STATE.update(previous);if(state)await window.PAINI_PAGE_STATE.restore(state);pending=null;throw error;
   }
-  active=manifest;pending=null;io.clearMemory();window.dispatchEvent(new CustomEvent("paini-offline-cache",{detail:{saved:await io.remember(active)}}));
+  active=manifest;pending=null;io.clearMemory();await remember(active);
   requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({...scroll,behavior:'instant'})));
   window.dispatchEvent(new Event('paini-data-ready'));setNotice('Tiedot päivittyvät automaattisesti.');
  }
@@ -73,7 +80,7 @@
     for(const file of ['site-utils.js','search-assist.js','site-metrics.js','notifications.js','home-settings.js','site-features.js','script.js'])await load(file);
     if(!window.PAINI_PAGE_STATE?.capture||!window.PAINI_PAGE_STATE?.restore||!window.PAINI_PAGE_STATE?.validate)throw Error('Sovelluksen alustus ei valmistunut');
     if(status){status.hidden=true;status.textContent='';delete status.dataset.kind;}
-    active=manifest;io.clearMemory();window.dispatchEvent(new CustomEvent("paini-offline-cache",{detail:{saved:await io.remember(active)}}));window.dispatchEvent(new Event('paini-data-ready'));
+    active=manifest;io.clearMemory();await remember(active);window.dispatchEvent(new Event('paini-data-ready'));
     setNotice(usingPrevious?'Aiemmin ladatut tiedot ovat käytössä.':'Tiedot päivittyvät automaattisesti.');
    }catch(error){console.error('Painija: sivun alustus epäonnistui: '+error?.name+': '+error?.message);if(status){status.hidden=false;status.dataset.kind='error';status.textContent=navigator.onLine===false?'Verkkoyhteyttä ei ole, eikä tätä aineistoa ole vielä tallennettu. Yhdistä internetiin ja avaa sivu uudelleen.':'Sivua ei voitu käynnistää. Päivitä sivu ja tarkista verkkoyhteys. Latausta yritetään uudelleen yhteyden palattua.';}}
   })().finally(()=>{starting=null;});return starting;

@@ -83,7 +83,7 @@ lopussa, jotta poistettujen suunnitelmien päätökset eivät katoa.
   Suunnitelmat-kansio säilyy.
 
 TESTIT
-135 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
+136 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
 Android-kokoinen Chromium, iPhone-kokoinen WebKit ja 320 px Chromium.
 WebKitin offline-emulaation tunnettu virhe vältetään sulkemalla oikea erillinen
 paikallinen testipalvelin. Offline-käynnistys onnistuu kaikissa kolmessa selaimessa.
@@ -393,3 +393,13 @@ Commit-viesti: Säilytä varmennetun offline-aineiston versioviite erikseen
 Tiedostot: fresh-data.js, storage-settings.js, tools/test-refresh.cjs,
 tools/test-appearance.cjs, tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
 tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+OFFLINE-VALMIUDEN VARMISTUS
+Pelkkä versioviitteen löytyminen ei takaa, että koko tallennuksen kuittaus ja
+siivous ovat päättyneet. Sovellus julkaisee nyt offline-valmiuden vasta koko
+remember-tallennuksen valmistuttua. Selaintesti odottaa tätä oikeaa valmistumista
+ennen yhteyden katkaisemista; odotukseen ei lisätä mielivaltaista aikaviivettä.
+Erottelu näkyvien tietojen ja valmiin tallennuksen välillä varmistetaan testillä.
+Commit-viesti: Odota offline-tallennuksen valmistumista ennen käyttökoetta
+Tiedostot: fresh-data.js, tools/test-refresh.cjs, tools/browser-tests/pwa.spec.cjs,
+pwa-assets.json, sw.js, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

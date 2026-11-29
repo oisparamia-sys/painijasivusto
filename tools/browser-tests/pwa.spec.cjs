@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test'),{spawn}=require('node:child_process'),path=require('node:path');
 test.use({serviceWorkers:'allow'});
-async function installed(page,address='/'){await page.goto(address);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.waitForFunction(async()=>{await navigator.serviceWorker.ready;return !!navigator.serviceWorker.controller;});await page.waitForFunction(async()=>!!await (await caches.open('paini-data-v1')).match(new URL('paini-last-manifest',location.href)));}
+async function installed(page,address='/'){await page.goto(address);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.waitForFunction(async()=>{await navigator.serviceWorker.ready;return !!navigator.serviceWorker.controller;});await page.waitForFunction(()=>window.PAINI_OFFLINE_CACHE?.state==='ready');}
 // WebKit also reports expected offline worker fetch failures as pageerror;
 // assert online errors before disconnecting and offline functionality afterward.
 // WebKit's setOffline(true) rejects even literal service-worker responses

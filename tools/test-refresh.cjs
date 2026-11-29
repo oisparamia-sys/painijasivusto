@@ -10,7 +10,7 @@ function page({storage,browserCache}={}){
  const window={localStorage:storage,caches:browserCache,scrollX:0,scrollY:720,PAINI_DATA_IO:{create:options=>{cacheAdapter=options.cache;return io}},PAINI_BOUTS:{isReady:()=>true},PainiRegistry:{validate(){}},addEventListener:(name,fn)=>events[name]=fn,dispatchEvent(){},scrollTo:value=>scrolls.push(value)};
  const document={currentScript:{src:'https://example.test/paini/fresh-data.js'},hidden:false,get activeElement(){return {matches:()=>focused};},querySelector:s=>s==='#data-refresh-status'?notice:s==='#status'?status:null,addEventListener:(name,fn)=>docEvents[name]=fn,createElement:()=>({remove(){}}),head:{append(script){if(script.src.includes('/script.js'))window.PAINI_PAGE_STATE=api;queueMicrotask(()=>script.onload());}}};
  vm.runInNewContext(source,{window,document,URL,navigator:{onLine:true},CustomEvent:class{constructor(type,options){this.type=type;this.detail=options.detail;}},Event:class{},setTimeout,clearTimeout,setInterval:(fn,ms)=>intervals.push({fn,ms}),requestAnimationFrame:fn=>queueMicrotask(fn),Date,Promise,crypto:{},TextEncoder,Response});
- return {cache:()=>cacheAdapter,api,events,document,docEvents,state,updates,restores,scrolls,intervals,notice,setRev:value=>rev=value,setOffline:()=>offline=true,setInvalid:()=>invalid=true,setFocus:value=>focused=value,delay:promise=>resolveBundle=promise};
+ return {io,window,cache:()=>cacheAdapter,api,events,document,docEvents,state,updates,restores,scrolls,intervals,notice,setRev:value=>rev=value,setOffline:()=>offline=true,setInvalid:()=>invalid=true,setFocus:value=>focused=value,delay:promise=>resolveBundle=promise};
 }
 test('checks every 15 minutes, on return and online without reloading unchanged data',async()=>{
  const p=page();await settle();assert.equal(p.intervals[0].ms,900000);await p.events.online();await p.events.online();assert.equal(p.updates.length,0);assert.equal(typeof p.docEvents.visibilitychange,'function');
@@ -44,4 +44,8 @@ test('offline metadata remains readable if CacheStorage loses only its manifest 
  const p=page({storage,browserCache});await settle();const marker='https://example.test/paini/paini-last-manifest',text='{"version":2,"revision":"verified"}';
  await p.cache().put(marker,text);data.delete(marker);assert.equal(await p.cache().get(marker),text);assert.equal(local.get('paini-offline-manifest:/paini/'),text);
  assert.equal(await p.cache().get('https://example.test/paini/tulokset/missing.json'),undefined,'large data is not copied to localStorage');
+});
+
+test('offline readiness waits for the whole cache commit rather than visible data or a marker',async()=>{
+ const p=page();let finish;p.io.remember=()=>new Promise(resolve=>finish=resolve);await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'saving');assert.equal(typeof p.window.PAINI_PAGE_STATE.capture,'function');finish(true);await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'ready');
 });
