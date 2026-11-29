@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "56c112154d4d8a6125ecbb2d5e7aa471a4acce26c4afb13d61d83584a4246497",
+  "release": "d6c4fb36a4570e93d5d5f18462e9f1fb3f9f43b24e2cac6f24eb57eb60743ec0",
   "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
@@ -113,15 +113,15 @@
     },
     {
       "file": "calendar-core.js",
-      "sha256": "4b12029e434b9d65931bf7091fc02df305623d249e56504b6e1aaca43d79923b"
+      "sha256": "05e2dc28b114e7eae49b3337a175557a2a80ee6821f7176218d5f5005bec12f0"
     },
     {
       "file": "calendar.css",
-      "sha256": "549aa7b9ee90e08983da38850cbd62fc1fa15a4852aadb8f236eec94e3047ba2"
+      "sha256": "89ddd4500f4a2f227166c20cc3760e6e816aeb65ac9638c7aed4e2e8caefc36b"
     },
     {
       "file": "calendar.js",
-      "sha256": "70fa237926453278eb65169857ab5a7f578cda68d6764e89400c85bbd13e83c6"
+      "sha256": "52b74df93e9105881232d343229cae82e92ca1088345b5e48f0124d9b8f5f3e6"
     },
     {
       "file": "data-access.js",
@@ -145,7 +145,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "787bad8037e0db02da069916ef9ace4a4353e380f7c609e9ae7c1ca7a8be8f58"
+      "sha256": "3b3569f1d0d223859496873fbb663197b63bc9fc7b82cb847585d797a8892bfb"
     },
     {
       "file": "home-preview.js",
@@ -153,15 +153,15 @@
     },
     {
       "file": "home-settings.js",
-      "sha256": "6769e2ba6aa421325201c56f106161ee60ab5afb226edc2b7be8efebe4a7c48f"
+      "sha256": "228434af94fbaed03e1564c919ae8abe70079c30fa62e7e05b78236220d89bbd"
     },
     {
       "file": "i18n.js",
-      "sha256": "d610bfb4eab2cb560502cf8be78f1528174a87842879b9033595cde3a5a155da"
+      "sha256": "0841573f95d2cecac7ee765fdcd6218655fe98e9202ca9a1839ae8bebdb3e78a"
     },
     {
       "file": "index.html",
-      "sha256": "9f603050ebeead8933473b38ddeee1e89f2fe835fe55c48e016e6554293c1e06"
+      "sha256": "2f7dbc880e04b23588f065952b82dff0f4bd5decfd54e1db5344f2fdd76fafad"
     },
     {
       "file": "manifest.webmanifest",
@@ -169,7 +169,7 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "afeea956240ea06ebdf7fa4e61620571af4a5f9f3a76edcd9186a410d72c7847"
+      "sha256": "e8ca9e687de1926ee717f03a42392513b8f674aa520d73be1a8dbc1179995240"
     },
     {
       "file": "mobile.css",
@@ -204,6 +204,14 @@
       "sha256": "1d07ccbd3cad506a760f4851837c441dd6e5b215adeafe8c357ad098bba24cca"
     },
     {
+      "file": "responsive-tables.js",
+      "sha256": "e518f437a3e0fb9f879a949ff2ebc7da449a425aa31ee2abcf369cce2fde0e2f"
+    },
+    {
+      "file": "responsive.css",
+      "sha256": "95acac3ebd2c658547e8bd7ef8f4f3c5409e85cbdf53538b0650344bbf35c357"
+    },
+    {
       "file": "script.js",
       "sha256": "721c19cd16a9eed361046fc0bbae91c2ec5d26da40d8c1376f8ed6396e0377bf"
     },
@@ -217,7 +225,7 @@
     },
     {
       "file": "site-features.js",
-      "sha256": "a05a317d7cd859ae6d3712f7ec2e7dc4c13ff57ccf8fe10a820ec3e80af8aee7"
+      "sha256": "99a41b726ed5b553e710ada829b38eaac7387556ffd337599d25a3aac5aa9cb0"
     },
     {
       "file": "site-metrics.js",
@@ -233,7 +241,7 @@
     },
     {
       "file": "style.css",
-      "sha256": "2aed6287fa8ae91d8d4af218d4246ceaee95e61675fcac464fd537cff6e8c103"
+      "sha256": "94ad3e54a4e6af7f7a944bdb6c1c2146f9acd711def9a57be7685b8f55cf39bc"
     },
     {
       "file": "theme.js",
@@ -241,11 +249,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "583eb67b72a4c4400265e97cb93ec4325848e12b572425dbe1186591431a1619"
+      "sha256": "72c94a3dac9a7765d3fefc6845b646d2c88abe4c8a1245f5837420c8d5403c37"
     },
     {
       "file": "translations.js",
-      "sha256": "eeaf1dc60cf5730753682d422788d59987f381014121630918236437c44e2785"
+      "sha256": "2abda2961eab4d865e8b05d3405490a77f55c7b9393886ec1bec0444ef76d992"
     }
   ]
 }

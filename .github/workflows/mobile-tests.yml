@@ -29,6 +29,9 @@ jobs:
   mobile:
     permissions:
       contents: read
+    # The separately dispatched full test is authoritative for data-only bot PRs.
+    # A PR preview awaiting GitHub approval must not replace its check context.
+    name: ${{ github.event_name == 'pull_request' && github.actor == 'github-actions[bot]' && 'bot-pr-preview' || 'mobile' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -59,12 +62,12 @@ jobs:
           path: test-results/
           retention-days: 14
       - name: Valmistele testattu sivusto
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.auto_pr == ''
         run: |
           mkdir _site
           git archive HEAD | tar -x -C _site
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.auto_pr == ''
         with:
           path: _site
   merge-data:
@@ -97,7 +100,7 @@ jobs:
       pages: write
       id-token: write
     needs: mobile
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.auto_pr == ''
     runs-on: ubuntu-latest
     environment:
       name: github-pages

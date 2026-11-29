@@ -64,6 +64,8 @@ ROOT_RESOURCES={
  'painijat.js',
  'palaute.css',
  'palaute.js',
+ 'responsive.css',
+ 'responsive-tables.js',
  'pwa-assets.json',
  'pwa.css',
  'pwa.js',

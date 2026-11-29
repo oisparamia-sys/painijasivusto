@@ -41,3 +41,7 @@ test('language and full data refresh preserve the calendar view and selected mon
  await ready(page,'2026-12');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.locator('#site-settings summary').click();await page.selectOption('#language','en');await page.locator('#site-settings summary').click();await expect(page.locator('#nav-calendar .nav-mobile-label')).toHaveText('Calendar');await expect(page.locator('#calendar-month-title')).toContainText('December');await filters(page);await page.selectOption('#calendar-type','boys-camp');
  expect(await page.evaluate(async()=>{const api=window.PAINI_PAGE_STATE,state=api.capture();api.update(api.snapshot());await api.restore(state);return !document.querySelector('#calendar-view').hidden&&document.querySelector('#calendar-month').value==='2026-12'&&document.querySelector('#calendar-type').value==='boys-camp';})).toBe(true);await fits(page);
 });
+
+test('the next-event shortcut respects a date query across a camp month boundary',async({page})=>{
+ await page.clock.setFixedTime(new Date('2026-11-29T12:00:00Z'));await ready(page);await filters(page);await page.locator('#calendar-search').fill('3.12');await page.locator('#calendar-search').blur();await expect(page.locator('#calendar-empty')).toBeVisible();await page.locator('#calendar-upcoming').click();await expect(page.locator('#calendar-month')).toHaveValue('2026-12');await expect(page.locator('#calendar-events button[data-event-id=camp]')).toBeFocused();await expect(page.locator('#calendar-events > li')).toHaveCount(1);
+});

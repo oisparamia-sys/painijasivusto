@@ -10,16 +10,49 @@
  const language=()=>window.PAINI_I18N?.language||$('language')?.value||'fi';
  const locale=()=>({fi:'fi-FI',en:'en-GB',sv:'sv-SE'}[language()]||'fi-FI');
  const text=(fi,en,sv)=>({fi,en,sv}[language()]||fi);
- const translatedKinds={en:{regional:'Regional championships',kll:'School championships',international:'International tournaments',sm:'Finnish championships',pm:'Nordic championships',em:'European championships',mm:'World championships',cup:'Cup events',competition:'Competitions','women-competition':"Women's competitions",camp:'Camps','boys-camp':"Boys’ camps",'girls-camp':"Girls’ camps",'women-camp':"Women's wrestling camps",'youth-camp':'Youth camps',course:'Courses',meeting:'Meetings',other:'Other events'},sv:{regional:'Region- och distriktsmästerskap',kll:'Skolmästerskap',international:'Internationella turneringar',sm:'FM-tävlingar',pm:'Nordiska mästerskap',em:'EM-tävlingar',mm:'VM-tävlingar',cup:'Cuptävlingar',competition:'Tävlingar','women-competition':'Damtävlingar',camp:'Läger','boys-camp':'Pojkläger','girls-camp':'Flickläger','women-camp':'Läger för dambrottning','youth-camp':'Barn- och ungdomsläger',course:'Utbildningar',meeting:'Möten',other:'Övriga evenemang'}};
- const kindLabel=key=>translatedKinds[language()]?.[key]||C.categories[key];
+ const kindLabel=key=>C.label(key,language());
  const day=value=>new Date(value+'T12:00:00Z');
  const monthLabel=value=>new Intl.DateTimeFormat(locale(),{month:'long',year:'numeric',timeZone:'UTC'}).format(day(value+'-15'));
  const node=(tag,value,cls)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=value;if(cls)n.className=cls;return n;};
  const formatRange=e=>e.start===e.end?new Intl.DateTimeFormat(locale(),{day:'numeric',month:'numeric',year:'numeric',timeZone:'UTC'}).format(day(e.start)):new Intl.DateTimeFormat(locale(),{day:'numeric',month:'numeric',year:'numeric',timeZone:'UTC'}).formatRange(day(e.start),day(e.end));
  function setStatus(value,error=false){status.hidden=!value;status.textContent=value;status.dataset.kind=error?'error':'';$('calendar-retry').hidden=!error;}
+ function filterState(){
+  const query=$('calendar-search').value.trim(),category=$('calendar-type').value,count=Number(!!query)+Number(!!category);
+  $('calendar-filter-caption').textContent=text('Rajaa tapahtumia','Filter events','Filtrera evenemang');
+  const badge=$('calendar-filter-count');badge.hidden=!count;badge.textContent=count?' · '+count+' '+text(count===1?'rajaus':'rajausta',count===1?'filter':'filters','filter'):'';
+  $('calendar-active-filters').hidden=!count;const tags=$('calendar-filter-tags');tags.replaceChildren();
+  for(const value of [query?(text('Haku: ','Search: ','Sökning: ')+query):'',category?kindLabel(category):''])if(value){const tag=node('span',value,'calendar-filter-tag');tag.translate='no';tags.append(tag);}
+  $('calendar-clear-filters').textContent=text('Tyhjennä rajaukset','Clear filters','Rensa filter');
+ }
+ function freshness(){
+  const target=$('calendar-freshness'),stamp=data?.updatedAt,time=Date.parse(stamp),complete=data?.coverage?.complete===true;
+  if(!Number.isFinite(time)){target.dataset.stale='true';target.textContent=text('Tarkistusajankohtaa ei ole vahvistettu.','The source check time is not confirmed.','Tidpunkten för källkontrollen är inte bekräftad.');return;}
+  const value=new Intl.DateTimeFormat(locale(),{day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Helsinki'}).format(new Date(time));
+  const stale=Date.now()-time>48*60*60*1000;target.dataset.stale=String(stale||!complete);
+  const message=(complete?text('Tiedot tarkistettu ','Data checked ','Uppgifterna kontrollerades '):text('Osittainen aineisto tallennettu ','Partial data saved ','Ofullständiga uppgifter sparades '))+value+'.'+(stale?' '+text('Lähdetarkistuksesta on yli kaksi vuorokautta. Tarkista muutokset alkuperäisestä kalenterista.','The last source check was over two days ago. Check the original calendar for changes.','Den senaste källkontrollen gjordes för mer än två dygn sedan. Kontrollera ändringar i originalkalendern.'):'');
+  if(target.textContent!==message)target.textContent=message;
+ }
+ function homeNext(){
+  const title=$('calendar-home-next-title'),details=$('calendar-home-next-details');if(!title||!details)return;
+  const next=data&&C.upcoming(data)[0];title.translate=next?'no':'yes';details.translate=next?'no':'yes';
+  title.textContent=next?next.title:text('Ei vahvistettuja tulevia tapahtumia','No confirmed upcoming events','Inga bekräftade kommande evenemang');
+  details.textContent=next?formatRange(next)+(next.location?' · '+next.location:''):text('Avaa kalenteri ja tarkista tapahtumat alkuperäisestä lähteestä.','Open the calendar and check events with the original source.','Öppna kalendern och kontrollera evenemangen i originalkällan.');
+ }
+ function jumpUpcoming(){
+  if(!data)return;const query=$('calendar-search').value,category=$('calendar-type').value;
+  let next,month;const current=C.today().slice(0,7);
+  for(const event of C.upcoming(data)){
+   const first=event.start.slice(0,7)<current?current:event.start.slice(0,7),last=event.end.slice(0,7);
+   for(let candidate=first;candidate<=last&&C.month(candidate);candidate=C.shift(candidate,1))if(C.events({...data,events:[event]},candidate,{query,category,matches:window.PAINI_UTILS?.matchesCompetitionQuery}).length){next=event;month=candidate;break;}
+   if(next)break;
+  }
+  if(!next){setStatus(text('Rajauksilla ei löydy tulevia tapahtumia.','No upcoming events match these filters.','Inga kommande evenemang matchar filtren.'));return;}
+  setMonth(month);
+  requestAnimationFrame(()=>{const target=[...$('calendar-events').querySelectorAll('button')].find(button=>button.dataset.eventId===next.id);target?.scrollIntoView({block:'center',behavior:'instant'});target?.focus({preventScroll:true});});
+ }
  function render(){
-  $('calendar-month-title').textContent=monthLabel(selected);$('calendar-today').textContent=text('Tämä kuukausi','This month','Denna månad');
-  if(!data)return;
+  $('calendar-month-title').textContent=monthLabel(selected);$('calendar-today').textContent=text('Tämä kuukausi','This month','Denna månad');$('calendar-upcoming').textContent=text('Tänään ja seuraavaksi','Today and next','Idag och framåt');
+  filterState();if(!data)return;freshness();homeNext();
   $('calendar-type').translate='no';for(const option of $('calendar-type').options)option.textContent=option.value?kindLabel(option.value):text('Kaikki tapahtumat','All events','Alla evenemang');
   const list=$('calendar-events'),query=$('calendar-search').value,category=$('calendar-type').value;
   const rows=C.events(data,selected,{query,category,matches:window.PAINI_UTILS?.matchesCompetitionQuery});list.replaceChildren();
@@ -64,7 +97,7 @@
  function accept(bundle){
   if(loaded&&(dialog.open||document.activeElement?.matches('#calendar-view input,#calendar-view select'))){pendingData=bundle;return;}
   data=bundle.data;activeRevision=bundle.revision;loaded=true;pendingData=null;
-  const previous=$('calendar-type').value;const types=new Set(data.events.map(e=>e.category));$('calendar-type').replaceChildren(new Option(text('Kaikki tapahtumat','All events','Alla evenemang'),''),...Object.entries(C.categories).filter(([key])=>types.has(key)).map(([key,label])=>new Option(kindLabel(key),key)));$('calendar-type').value=previous;
+  const previous=$('calendar-type').value;const types=new Set(data.events.map(e=>e.category));$('calendar-type').replaceChildren(new Option(text('Kaikki tapahtumat','All events','Alla evenemang'),''),...Object.keys(C.groups).filter(key=>data.events.some(e=>C.belongs(e,key))).map(key=>new Option(kindLabel(key),key)),...Object.keys(C.categories).filter(key=>types.has(key)).map(key=>new Option(kindLabel(key),key)));$('calendar-type').value=previous;
   render();
  }
  async function readNetwork(file,cache,timeout){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeout);try{const response=await fetch(new URL(file,base),{cache,signal:controller.signal});if(!response.ok)throw Error('network');return await response.text();}finally{clearTimeout(timer);}}
@@ -72,7 +105,7 @@
   if(loading)return loading;if(loaded&&!force)return;if(force&&Date.now()-lastCheck<15000)return;
   lastCheck=Date.now();if(!loaded)setStatus(text('Ladataan kisakalenteria…','Loading calendar…','Laddar kalendern…'));
   loading=(async()=>{try{
-   const manifest=JSON.parse(await readNetwork('calendar-manifest.json','no-store',20000));if(manifest.version!==1||manifest.file!=='calendar-data.json'||!/^[a-f0-9]{64}$/.test(manifest.sha256||''))throw Error('manifest');if(manifest.sha256===activeRevision){setStatus('');return;}
+   const manifest=JSON.parse(await readNetwork('calendar-manifest.json','no-store',20000));if(manifest.version!==1||manifest.file!=='calendar-data.json'||!/^[a-f0-9]{64}$/.test(manifest.sha256||''))throw Error('manifest');if(manifest.sha256===activeRevision){freshness();homeNext();setStatus('');return;}
    const raw=await readNetwork(manifest.file+'?v='+manifest.sha256,'no-cache',30000);if(await digest(raw)!==manifest.sha256)throw Error('hash');const parsed=C.validate(JSON.parse(raw));accept({data:parsed,revision:manifest.sha256});await remember(manifest,raw);setStatus('');
   }catch{
    if(!loaded){
@@ -80,21 +113,24 @@
     try{snapshots.push(JSON.parse(localStorage.getItem('paini-calendar-v1')));}catch{}
     for(const snapshot of snapshots){try{const {manifest,raw}=snapshot;if(!/^[a-f0-9]{64}$/.test(manifest?.sha256||'')||!raw||await digest(raw)!==manifest.sha256)continue;accept({data:C.validate(JSON.parse(raw)),revision:manifest.sha256});break;}catch{}}
    }
+   if(!loaded){$('calendar-home-next-title').textContent=text('Kisakalenteri','Event calendar','Tävlingskalender');$('calendar-home-next-details').textContent=text('Seuraavan tapahtuman tietoja ei voitu ladata. Avaa kalenteri ja yritä uudelleen.','The next event could not be loaded. Open the calendar and try again.','Nästa evenemang kunde inte laddas. Öppna kalendern och försök igen.');}
    setStatus(loaded?text('Uusia tietoja ei voitu hakea. Aiemmin ladattu kalenteri on käytössä.','Could not check for updates. Previously loaded events are available.','Uppdateringen misslyckades. Den tidigare kalendern är tillgänglig.'):text('Kisakalenteria ei voitu ladata. Tarkista yhteys ja yritä uudelleen.','Calendar could not be loaded. Check your connection and try again.','Kalendern kunde inte laddas. Kontrollera anslutningen och försök igen.'),true);
   }})().finally(()=>{loading=null;});return loading;
  }
- function setMonth(value,push=true){if(!C.month(value))return;suggestions?.close();selected=value;render();if(push){const address=new URL(location.href);address.hash=hashFor();history.pushState(null,'',address.href);}window.scrollTo({top:view.offsetTop-16,behavior:'instant'});}
+ function setMonth(value,push=true){if(!C.month(value))return;if(dialog.open)dialog.close();suggestions?.close();selected=value;render();if(push){const address=new URL(location.href);address.hash=hashFor();history.pushState(null,'',address.href);}window.scrollTo({top:view.offsetTop-16,behavior:'instant'});}
  function refreshCalendar(){lastCheck=0;return load(true);}
  function open(){const desired=route().get('kuukausi');if(C.month(desired))selected=desired;render();return load();}
  function pending(){if(pendingData&&!dialog.open&&!document.activeElement?.matches('#calendar-view input,#calendar-view select'))accept(pendingData);}
  $('calendar-prev').addEventListener('click',()=>setMonth(C.shift(selected,-1)));$('calendar-next').addEventListener('click',()=>setMonth(C.shift(selected,1)));$('calendar-today').addEventListener('click',()=>setMonth(C.today().slice(0,7)));$('calendar-month').addEventListener('change',e=>setMonth(e.target.value));
+ $('calendar-upcoming').addEventListener('click',jumpUpcoming);$('calendar-clear-filters').addEventListener('click',()=>{$('calendar-search').value='';$('calendar-type').value='';suggestions?.close();render();const toggle=$('calendar-filter-panel').querySelector('summary');(getComputedStyle(toggle).display==='none'?$('calendar-search'):toggle).focus({preventScroll:true});});
  $('calendar-search').addEventListener('input',render);$('calendar-type').addEventListener('change',render);$('calendar-retry').addEventListener('click',refreshCalendar);
  $('calendar-event-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});dialog.addEventListener('close',()=>{pending();const target=opener?.isConnected?opener:[...$('calendar-events').querySelectorAll('button')].find(button=>button.dataset.eventId===dialog.dataset.eventId)||$('calendar-heading');if(!view.hidden)target.focus({preventScroll:true});opener=null;});
  document.addEventListener('focusout',()=>setTimeout(pending,0));
+ const historyChanged=()=>{if(dialog.open)dialog.close();suggestions?.close();const desired=route().get('kuukausi');if(C.month(desired))selected=desired;render();};window.addEventListener('popstate',historyChanged);window.addEventListener('hashchange',historyChanged);
  window.addEventListener('paini-language-change',render);window.addEventListener('online',()=>{if(!view.hidden)load(true);});window.addEventListener('focus',()=>{if(!view.hidden)load(true);});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!view.hidden)load(true);});
  setInterval(()=>{if(!document.hidden&&!view.hidden)load(true);},15*60*1000);
  window.PAINI_CALENDAR={open,refresh:refreshCalendar,close:()=>{if(dialog.open)dialog.close();suggestions?.close();},hashFor,capture:()=>({month:selected,query:$('calendar-search').value,category:$('calendar-type').value}),restore:state=>{if(!state)return;if(C.month(state.month))selected=state.month;if(typeof state.query==='string')$('calendar-search').value=state.query;if(typeof state.category==='string')$('calendar-type').value=state.category;render();}};
  suggestions=window.PAINI_SEARCH_ASSIST?.attach('calendar-search',null,()=>data?C.events(data,selected,{category:$('calendar-type').value}).map(e=>({label:e.title+(e.location?' · '+e.location:''),value:e.title,searchValue:C.searchable(e,selected),words:window.PAINI_UTILS.searchWords(C.searchable(e,selected))})):[]);
  $('nav-calendar').addEventListener('click',open);
- if(route().get('nakyma')==='calendar')$('nav-calendar').click();
+ if(route().get('nakyma')==='calendar')$('nav-calendar').click();else load();
 })();

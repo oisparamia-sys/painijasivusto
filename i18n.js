@@ -5,6 +5,7 @@
   // Sentence fragments cover dynamic counters without translating source names.
   const fragments=rows.filter(row=>row[0].length>=12 || row[0].endsWith(':') || row[0]==='Tarkistettu').sort((a,b)=>b[0].length-a[0].length);
   const templates=[
+    [/^(\d+) \/ (\d+) painijaa$/,['{1} / {2} wrestlers','{1} / {2} brottare']],
     [/^(\d[\d\s.,]*) yhteistä kilpailua, (\d[\d\s.,]*) tulosriviä\.$/, ['{1} shared competitions, {2} result rows.','{1} gemensamma tävlingar, {2} resultatrader.']],
     [/^(\d[\d\s.,]*) kilpailusijoitusta?$/, ['{1} competition placements','{1} tävlingsplaceringar']],
     [/^Näytetään tulokset (.+) \/ (.+)\. Haku ja rajaukset koskevat koko aineistoa\.$/,['Showing results {1} / {2}. Search and filters apply to the entire collection.','Visar resultat {1} / {2}. Sökning och filter gäller hela materialet.']],

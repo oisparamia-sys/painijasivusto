@@ -1,5 +1,5 @@
 const {test,expect}=require('@playwright/test');
-for(const mode of ['local','public'])test(`database ${mode} supports Unicode search, global sorting, paging and top horizontal scrolling`,async({page})=>{
+for(const mode of ['local','public'])test(`database ${mode} supports Unicode search, global sorting, paging and responsive records`,async({page})=>{
  if(mode==='public')await page.route('**/api/database*',route=>route.fulfill({status:404,body:'not local'}));
  await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');
  await page.selectOption('#database-table','athlete_stats');await page.selectOption('#database-sort','competitions-desc');
@@ -12,10 +12,10 @@ for(const mode of ['local','public'])test(`database ${mode} supports Unicode sea
  await page.locator('#database-query').fill('ömer');await expect(page.locator('#database-page')).toContainText('Sivu 1');await expect(page.locator('#database-rows')).toContainText(/Ömer/i);
  await page.locator('#database-query').fill('ÖMER');await expect(page.locator('#database-table-scroll')).toHaveAttribute('aria-busy','false');await expect(page.locator('#database-rows')).toContainText(/Ömer/i);
  await page.selectOption('#database-table','placements');await page.locator('#database-query').fill('');await expect(page.locator('#database-rows tr')).toHaveCount(50);
- await expect(page.locator('#database-right')).toBeEnabled();await page.locator('#database-right').click();await expect.poll(()=>page.locator('#database-table-scroll').evaluate(el=>el.scrollLeft)).toBeGreaterThan(0);
- const synced=await page.evaluate(()=>Math.abs(document.querySelector('#database-scroll-top').scrollLeft-document.querySelector('#database-table-scroll').scrollLeft)<2);expect(synced).toBe(true);
+ if(page.viewportSize().width<=700){
+  await expect(page.locator('#database-right')).toBeHidden();await expect.poll(()=>page.locator('#database-table-scroll').evaluate(el=>el.scrollWidth<=el.clientWidth+1)).toBe(true);expect(await page.locator('#database-rows td').evaluateAll(cells=>cells.every(c=>!!c.dataset.label))).toBe(true);
+ }else{await expect(page.locator('#database-right')).toBeEnabled();await page.locator('#database-right').click();await expect.poll(()=>page.locator('#database-table-scroll').evaluate(el=>el.scrollLeft)).toBeGreaterThan(0);}
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- const aligned=await page.evaluate(()=>{const body=document.querySelector('#database-rows'),header=[...document.querySelectorAll('#database-columns th')],cells=[...body.querySelector('tr').cells];return getComputedStyle(body).display==='table-row-group'&&header.every((th,n)=>Math.abs(th.getBoundingClientRect().left-cells[n].getBoundingClientRect().left)<2);});expect(aligned).toBe(true);
  await page.locator('#database-query').fill('no-such-row-981723987123');await expect(page.locator('#database-rows tr')).toHaveCount(0);await expect(page.locator('#database-prev')).toBeDisabled();await expect(page.locator('#database-next')).toBeDisabled();
 });
 test('random example changes the pair on every click and always shows a mutual bout',async({page})=>{
@@ -31,4 +31,9 @@ test('archived PDF downloads as the verified original instead of unreadable text
  await page.route('**/tietovarasto/lahteet/'+sha+'.gz',route=>route.fulfill({status:200,contentType:'application/gzip',body:zlib.gzipSync(raw)}));
  await page.goto('/lahde.html?sha256='+sha);await expect(page.locator('#source-status')).toContainText('PDF-pöytäkirja');await expect(page.locator('#source-content')).toBeHidden();
  const pending=page.waitForEvent('download');await page.locator('#source-download').click();const download=await pending;expect(download.suggestedFilename()).toBe(sha+'.pdf');expect(require('node:fs').readFileSync(await download.path()).equals(raw)).toBe(true);
+});
+
+test('desktop database retains aligned columns and horizontal controls',async({page})=>{
+ await page.setViewportSize({width:1280,height:900});await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await page.selectOption('#database-table','placements');await expect(page.locator('#database-rows tr')).toHaveCount(50);await expect(page.locator('#database-right')).toBeVisible();await expect(page.locator('#database-right')).toBeEnabled();await page.locator('#database-right').click();await expect.poll(()=>page.locator('#database-table-scroll').evaluate(el=>el.scrollLeft)).toBeGreaterThan(0);
+ const aligned=await page.evaluate(()=>{const body=document.querySelector('#database-rows'),header=[...document.querySelectorAll('#database-columns th')],cells=[...body.querySelector('tr').cells];return getComputedStyle(body).display==='table-row-group'&&header.every((th,n)=>Math.abs(th.getBoundingClientRect().left-cells[n].getBoundingClientRect().left)<2)});expect(aligned).toBe(true);
 });

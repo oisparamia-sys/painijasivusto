@@ -1,0 +1,106 @@
+PUHELINNÄKYMÄ JA KALENTERIN VIRHELISTA – 29.11.2026
+
+Käyttäjän pyyntö: poista sivuttaisvierityksen tarve kaikista puhelinkoon
+taulukoista ja korjaa liitetyn tekstin 14 käytettävyys- ja toimintavirhettä.
+
+COMMIT-VIESTI
+Sovita taulukot puhelimeen ja korjaa kalenterin sekä seuraprofiilin käyttö
+
+MUUTOKSET
+1. Taulukoiden kaikki arvot ja sarakeotsikot säilyvät puhelimessa luettavina
+   korteissa. Vuositaulukoiden pakotettu leveys poistettiin puhelinkoosta.
+   Myös tietokanta, ylläpidon kattavuus- ja aineistotaulukot sekä painijan
+   erottamisen taulukko toimivat ilman vaakavieritystä. Työpöydän tietokanta
+   säilyttää sarakkeet ja vieritysohjaimet. Tietoja ei peitetä leikkaamalla.
+2. Kalenterin tapahtumaikkuna sulkeutuu selaimen historiassa siirryttäessä.
+3. Kuukausivalitsin käyttää puhelimessa koko rivin; toimintopainikkeet ovat
+   seuraavalla rivillä. Valittu kuukausi ja vuosi mahtuvat myös 320 pikseliin.
+4. Kalenterin rajausmäärä, aktiiviset hakuehdot ja Tyhjennä rajaukset näkyvät
+   myös suljetun rajauspaneelin ulkopuolella. Kuukauden vaihto säilyttää haun.
+5. Kalenterihaku tuntee tapahtumatyyppien suomen-, englannin- ja ruotsinkieliset
+   nimet. Päivämäärähakujen päivä–kuukausijärjestys ja fuzzy-haku säilyvät.
+6. Kaikki leirit ja Kaikki kilpailut kokoavat myös alaluokat. Alkuperäiset
+   tapahtumatyypit säilyvät; yleiset luokat on nimetty Muut leirit / kilpailut.
+7. Kalenteri näyttää hyväksytyn aineiston oikean tarkistusajan Suomen ajassa,
+   ilmoittaa osittaisuudesta ja varoittaa yli kaksi vuorokautta vanhasta
+   tarkistuksesta. Epäonnistunutta hakuyritystä ei esitetä onnistumisena.
+8. Tänään ja seuraavaksi siirtyy lähimpään sopivaan tulevaan tai käynnissä
+   olevaan tapahtumaan. Etusivun banneri näyttää aidon seuraavan tapahtuman
+   nimen, päivän ja paikan. Peruuntuneita tapahtumia ei esitetä seuraavina.
+9. Sulkemisrasti on keskitetty vähintään 44 × 44 pikselin painikkeeseen.
+   Tapahtumatyyppien ja viikonpäivien tekstit ovat puhelimessa vähintään 12 px.
+10. Alateksti erottaa tulosaineiston ja kalenterin lähteet toisistaan.
+11. Profiilien tilastotekstit rivittyvät turvallisesti, myös englanniksi.
+12. Seuraprofiilin Yhteenveto-, Painijat- ja Kilpailut-välilehdet estävät pitkää
+    painijalistaa työntämästä kilpailuja alas. Painijalista näyttää ensin 20
+    nimeä, lisää 20 kerrallaan ja tarjoaa fuzzy-haun sekä hakuehdotukset.
+    Vuosi- ja painimuotorajaukset sekä selaimen paluunäkymä säilyvät.
+13. Otteluhaun pääkentät tulevat ennen pitkiä ohjeita ja lisärajauksia. Ohjeet
+    ovat puhelimessa avattavassa osiossa. Etusivun järjestämisnuolet ovat
+    kompakteja 44 px painikkeita; ruudunlukijanimet kertovat toiminnon ja osion.
+14. Tietosuojasivu käyttää samoja tallennettuja kieli- ja ulkoasuvalintoja ja
+    tarjoaa yhteisen paluunavigaation. Sisältö on suomeksi, englanniksi ja
+    ruotsiksi. Rekisterinpitäjän ja yhteystietojen myöhemmäksi sovittua
+    vahvistamista ei korvata keksityillä tiedoilla.
+
+TESTAUS
+138 JavaScript-testiä. Kohdennettu 57 selaintestin ajo meni läpi Android-kokoisella
+Chromiumilla, iPhone-kokoisella WebKitillä ja 320 px Chromiumilla. Koko ajossa 153 selaintestiä meni läpi. Kolmen uuden nuolikokeen
+valitsin tarkennettiin ulompaan valikkoon, minkä jälkeen myös kaikki kolme
+koetta menivät läpi. Yhteensä 156 selainkoetta. Lisäksi kuukauden rajan ylittävän leirin
+päivämäärähaku seuraavaan tapahtumaan varmistetaan kolmessa selaimessa; koko
+GitHub-paketissa on 162 selaintestiä; myös erillisten ylläpito-, lähde- ja
+ulkoasuvertailusivujen pitkät tekstit tarkistetaan puhelimessa. Kuvista tarkistettiin seuraprofiili ja
+kalenteri 320 × 740 -koossa. Lopullinen GitHub- ja Pages-tilanne kerrotaan
+keskustelun lopuksi; paikallinen testi ei yksin tarkoita julkaisua.
+
+Aineistoa, painijatunnuksia tai lähteiden alkuperäisiä nimiä ei muuteta.
+Tämä työ ei poista GitHub Pagesin HTTP-kehystysotsakkeen aiemmin todettua
+rajoitusta eikä kierrä Painiliiton lähdepalvelimen pääsynrajoituksia.
+
+TIEDOSTOT
+.github/workflows/mobile-tests.yml
+automaattihaku.html
+calendar-core.js
+calendar.css
+calendar.js
+fresh-data.js
+home-settings.js
+i18n.js
+index.html
+kilpailut.html
+lahde.html
+mobile-ui.js
+painijat.html
+pwa-assets.json
+responsive-tables.js
+responsive.css
+site-features.js
+style.css
+sw.js
+tietokanta.html
+tietosuoja.html
+translations.js
+ulkoasuvertailu.html
+tools/browser-tests/calendar.spec.cjs
+tools/browser-tests/database.spec.cjs
+tools/browser-tests/mobile-layout.spec.cjs
+tools/export-pwa.cjs
+tools/local-http.py
+tools/test-calendar.cjs
+yllapito.html
+tarkistukset/puhelinnakyma-ja-kalenterikorjaukset-2026-11-29.txt
+
+AUTOMAATTISEN JULKAISUN TÄSMENNYS
+Aineistobotin PR-esikatselun työnimi on bot-pr-preview. Varsinainen erikseen
+käynnistetty, koko testipaketin ajava työ on edelleen mobile ja pääversion
+pakollinen vaatimus. Esikatselun mahdollinen GitHub-hyväksyntäodotus ei korvaa
+valmiin pakollisen testin tilaa toisella samannimisellä ajolla. Käyttäjän ei
+tarvitse hyväksyä tätä ylimääräistä esikatselua. Hyväksyntää ei tehdä eikä
+GitHubin lupapyyntöjä ohiteta. Ihmisen tekemät muutospyynnöt käyttävät edelleen
+normaalia automaattista mobile-testiä. Oikea aineistopolku kokeillaan uudelleen
+julkaistulla versiolla ennen työn päättämistä.
+
+Aineistoehdotuksen testiajo ei yritä julkaista ehdotusversiota: Pages-paketin
+muodostus ja julkaisu käynnistyvät vasta hyväksytylle pääversion commitille.
+Yhdistäminen käynnistää pääversion oman lopputestauksen ja julkaisun.
