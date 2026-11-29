@@ -2,10 +2,10 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto'),E=require('./export-pwa.cjs');
 const digest=v=>crypto.createHash('sha256').update(v).digest('hex');
 function worker({broken=false}={}){
- const base='https://example.test/painijasivusto/',files=[{file:'index.html',sha256:digest('shell')},{file:'offline.html',sha256:digest('offline')},{file:'script.js',sha256:digest('script')}],workerSha256=digest('test-worker'),version=digest(JSON.stringify(files)+'\n'+workerSha256),prefix='paini-shell-'+encodeURIComponent('/painijasivusto/')+'-',cacheName=prefix+version,stores=new Map([[prefix+'previous',new Map()]]),events={},calls=[],messages=[];
+ const base='https://example.test/painijasivusto/',files=[{file:'index.html',sha256:digest('shell')},{file:'offline.html',sha256:digest('offline')},{file:'script.js',sha256:digest('script')},{file:'i18n.js',sha256:digest('translation')}],workerSha256=digest('test-worker'),version=digest(JSON.stringify(files)+'\n'+workerSha256),prefix='paini-shell-'+encodeURIComponent('/painijasivusto/')+'-',cacheName=prefix+version,stores=new Map([[prefix+'previous',new Map()]]),events={},calls=[],messages=[];
  let windows=[{url:base}],activated=false;
  const caches={async open(name){if(!stores.has(name))stores.set(name,new Map());const m=stores.get(name);return{put:async(url,response)=>m.set(String(url),response.clone()),match:async url=>m.get(String(url))?.clone()};},async keys(){return [...stores.keys()]},async delete(name){return stores.delete(name)}};
- const fetch=async request=>{const url=String(request.url||request);calls.push(url);const file=new URL(url).pathname.split('/').pop();if(file==='pwa-assets.json')return Response.json({files,workerSha256});return new Response(file==='index.html'?'shell':file==='offline.html'?'offline':file==='script.js'?(broken?'tampered':'script'):'private');};
+ const fetch=async request=>{const url=String(request.url||request);calls.push(url);const file=new URL(url).pathname.split('/').pop();if(file==='pwa-assets.json')return Response.json({files,workerSha256});return new Response(file==='index.html'?'shell':file==='offline.html'?'offline':file==='script.js'?(broken?'tampered':'script'):file==='i18n.js'?'translation':'private');};
  const self={location:{href:base+'sw.js'},addEventListener:(key,fn)=>events[key]=fn,clients:{claim:async()=>{},matchAll:async()=>windows},skipWaiting:async()=>{activated=true;}};
  vm.runInNewContext(fs.readFileSync('tools/service-worker-template.js','utf8').replace('__PAINI_SHELL_VERSION__',version),{self,caches,crypto:crypto.webcrypto,URL,TextEncoder,Response,fetch});
  const run=async(type,extra={})=>{let work;events[type]({...extra,waitUntil:p=>work=p,respondWith:p=>work=p});return await work;};
@@ -28,4 +28,10 @@ test('an update never takes over a second open tab without its approval',async()
  const w=worker();w.setWindows([{url:'https://example.test/painijasivusto/'},{url:'https://example.test/painijasivusto/index.html'}]);const source={postMessage:m=>w.messages.push(m)};
  await w.run('message',{data:{type:'PAINI_ACTIVATE_UPDATE'},source});assert.equal(w.activated,false);assert.equal(w.messages[0].type,'PAINI_UPDATE_OTHER_TABS');
  w.setWindows([{url:'https://example.test/painijasivusto/'}]);await w.run('message',{data:{type:'PAINI_ACTIVATE_UPDATE'},source});assert.equal(w.activated,true);
+});
+
+test('numbered public scripts are served from the verified offline shell',async()=>{
+ const w=worker();await w.run('install');const before=w.calls.length;
+ const response=await w.run('fetch',{request:{url:'https://example.test/painijasivusto/i18n.js?v=release',method:'GET',mode:'cors'}});
+ assert.ok(response,'translation script must be handled offline');assert.equal(await response.text(),'translation');assert.equal(w.calls.length,before,'no network request is needed');
 });

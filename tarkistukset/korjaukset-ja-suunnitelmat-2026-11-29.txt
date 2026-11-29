@@ -83,7 +83,7 @@ lopussa, jotta poistettujen suunnitelmien päätökset eivät katoa.
   Suunnitelmat-kansio säilyy.
 
 TESTIT
-130 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
+131 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
 Android-kokoinen Chromium, iPhone-kokoinen WebKit ja 320 px Chromium.
 WebKitin offline-emulaation tunnettu virhe vältetään sulkemalla oikea erillinen
 paikallinen testipalvelin. Offline-käynnistys onnistuu kaikissa kolmessa selaimessa.
@@ -342,3 +342,15 @@ SUOJAUKSEN KÄYTTÖÖNOTON COMMIT
 Viesti: Ota testit vaativa pääversion suojaus käyttöön
 Tiedosto: tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
 GitHubin suojausasetukset tallennetaan palveluun, eivät erillisinä kooditiedostoina.
+
+PWA:N KIELIVALINTOJEN JATKOKORJAUS
+Numeroita sisältävä i18n.js luetaan nyt varmennetusta käyttöliittymävälimuistista
+myös ilman yhteyttä. Virhe toistettiin uudella yksikkötestillä ennen korjausta.
+Offline-selaintesti tarkistaa kielitoiminnon ja kirjaa selaimen virheet sekä
+epäonnistuneet verkkopyynnöt GitHubin virheen selvittämistä varten. WebKit voi
+raportoida odotetun yhteyskatkon myös workerin virhetapahtumana; offline-käyttö
+varmistetaan aina oikeista näkyvistä toiminnoista.
+Commit-viesti: Korjaa kielivalintojen offline-käyttö ja selaintestin virheraportti
+Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs,
+tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
+tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
