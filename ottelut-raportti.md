@@ -1,16 +1,16 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-11-28T18:20:48.858107+00:00
+Tarkistettu: 2026-11-29T00:50:12.563839+00:00
 
 ```json
 {
-  "updated": 66,
+  "updated": 346,
   "preserved": 0,
-  "failed": 0,
-  "attempted": 66,
+  "failed": 2,
+  "attempted": 348,
   "competitions": 346,
-  "matches": 56992,
-  "excluded": 2645,
+  "matches": 57144,
+  "excluded": 2493,
   "sourceIssues": 366,
   "coverageMissing": 2
 }
@@ -22,15 +22,16 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 
 - 2020: 25 kilpailua, 4136 ottelua
 - 2021: 18 kilpailua, 2840 ottelua
-- 2022: 46 kilpailua, 7529 ottelua
-- 2023: 62 kilpailua, 10426 ottelua
-- 2024: 60 kilpailua, 10215 ottelua
-- 2025: 69 kilpailua, 11645 ottelua
+- 2022: 46 kilpailua, 7571 ottelua
+- 2023: 62 kilpailua, 10489 ottelua
+- 2024: 60 kilpailua, 10218 ottelua
+- 2025: 69 kilpailua, 11689 ottelua
 - 2026: 66 kilpailua, 10201 ottelua
 
 ## Tarkistettavat kilpailut
 
-Ei epäonnistuneita kilpailuja.
+- https://turniereklassisch.ringerdb.de/VT/2020/FI/200229_Seinaejoki/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
+- https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
 
@@ -105,11 +106,8 @@ Ei epäonnistuneita kilpailuja.
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220424_Vantaa/FIN12728323832351beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432267beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432277beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432277beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432277beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432277beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432277beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432277beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432287beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN19567005432287beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2022/FI/221029_Helsinki/FIN11529300472261beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
@@ -239,4 +237,7 @@ Ei epäonnistuneita kilpailuja.
 - https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562582beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
 - https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562582beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
 - https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562587beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
+- https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/ENG20259065602567beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
+- https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/ENG20259065602577beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
+- https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/ENG20259065602587beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
 Näytetään ensimmäiset 200 huomiota. Kaikki huomiot löytyvät JSON-raportista.
