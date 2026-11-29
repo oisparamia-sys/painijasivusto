@@ -3,17 +3,18 @@ KORJAUKSET JA SUUNNITELMIEN TARKISTUS – 29.11.2026
 Commit-viesti: Korjaa tietoturva- ja tuontivirheet sekä toteuta asennettava sovellus
 
 VIRHELISTA
-1. Main-haaran suojaus: ehdotus valmisteltu tiedostoon
-   tarkistukset/main-suojaus-ehdotus-2026-11-29.json.
-   Pelkkä tämä commit ei aktivoi suojausta. Se otetaan käyttöön käyttäjän
-   valinnan ja tämän version testatun julkaisun jälkeen. Ainoana ylläpitäjänä
-   on oisparamia-sys. Toteutunut asetustila kerrotaan keskustelun lopuksi.
-   Pakollinen toinen katselmoija vaatii toisen kirjoitusoikeudellisen käyttäjän.
-   Vaihtoehtona pakolliset testit ja muutospyyntö ilman toista hyväksyjää.
-   Aineistopäivitysten rajattu PR-polku on toteutettu, mutta aktivointi
-   (PAINI_PROTECTED_MAIN=true ja GitHubin PR-oikeus) tehdään samalla päätöksellä.
-   Nykyinen päivityspolku toimii siihen asti ilman uutta asetusmuutosta.
-   GitHub Pagesin julkaisuoikeus on jo rajattu main-haaraan; rajaus säilytettiin.
+1. Main-haaran suojaus otettu käyttöön käyttäjän hyväksynnällä 29.11.2026.
+   GitHubista luettu asetustila vahvistaa: muutospyyntö ja onnistunut mobile-testi
+   vaaditaan ennen main-haaraan yhdistämistä, myös ylläpitäjältä. Testatun haaran
+   täytyy olla ajan tasalla. Pakotettu push ja haaran poistaminen on estetty.
+   Ihmishyväksyntöjä vaaditaan nolla: avustaja hoitaa muutospyynnön, testien
+   tarkastamisen, yhdistämisen ja julkaisun. Käyttäjälle ei tule lisävaiheita.
+   PAINI_PROTECTED_MAIN=true. GitHub Actions saa luoda aineistomuutospyynnön,
+   mutta keräys ja testit pysyvät vain luku -töinä. Aineiston automaattinen
+   yhdistäminen sallitaan vain rajatuille tiedostoille onnistuneiden testien
+   jälkeen. Ennen asetusta aloitetut vanhan polun haut eivät ohita suojausta.
+   Julkaisu kulkee edelleen GitHub Pagesiin vain testatulta main-haaralta.
+   Tiedosto main-suojaus-ehdotus-2026-11-29.json säilyy asetuspohjana.
 2. Tallennusten kilpajuoksu: atomisesti hankittava yhteinen tallennuslukko
    ennen lähtötietojen lukemista. Hyväksynnät, palautukset, rekisterin
    synkronointi ja tulosten paikallinen tallennus käyttävät lukkoa.
@@ -82,7 +83,7 @@ lopussa, jotta poistettujen suunnitelmien päätökset eivät katoa.
   Suunnitelmat-kansio säilyy.
 
 TESTIT
-130 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
+131 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
 Android-kokoinen Chromium, iPhone-kokoinen WebKit ja 320 px Chromium.
 WebKitin offline-emulaation tunnettu virhe vältetään sulkemalla oikea erillinen
 paikallinen testipalvelin. Offline-käynnistys onnistuu kaikissa kolmessa selaimessa.
@@ -102,8 +103,8 @@ valinnat ja aineistovälimuisti. Kuvakkeen poistaminen kotinäytöstä tehdään
 puhelimen omalla Poista sovellus / Poista aloitusnäytöstä -toiminnolla.
 
 RAJAT JA AVOIMET PÄÄTÖKSET
-Main-haaran suojauksen varsinainen käyttöönottopäätös käsitellään erikseen
-käyttäjän kanssa; tämä tiedosto kuvaa valmistellun toteutuksen.
+Main-haaran suojaus on käytössä. Avustaja hoitaa uudet muutokset oman haaran
+ja muutospyynnön kautta; pakollisten testien tai GitHubin hyväksyntärajoja ei ohiteta.
 GitHub Pagesin HTTP-kehystysotsakkeen rajoitus odottaa julkaisupalvelupäätöstä.
 Kisakalenterin aiemmin todettu Painiliiton 403-bottisuoja on edelleen ulkoinen este;
 sitä ei kierretä. Uusi ajoputki ei muuta lähteen pääsyoikeuksia.
@@ -336,3 +337,20 @@ toistettiin ensin vaarattomilla mallitiedostoilla ja estettiin.
 Jatkocommitin viesti: Estä piilotiedostojen avaaminen sallittujen linkkien kautta
 Tiedostot: tools/local-http.py, tools/shared-database.py,
 tools/test-local-security.py, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+SUOJAUKSEN KÄYTTÖÖNOTON COMMIT
+Viesti: Ota testit vaativa pääversion suojaus käyttöön
+Tiedosto: tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+GitHubin suojausasetukset tallennetaan palveluun, eivät erillisinä kooditiedostoina.
+
+PWA:N KIELIVALINTOJEN JATKOKORJAUS
+Numeroita sisältävä i18n.js luetaan nyt varmennetusta käyttöliittymävälimuistista
+myös ilman yhteyttä. Virhe toistettiin uudella yksikkötestillä ennen korjausta.
+Offline-selaintesti tarkistaa kielitoiminnon ja kirjaa selaimen virheet sekä
+epäonnistuneet verkkopyynnöt GitHubin virheen selvittämistä varten. WebKit voi
+raportoida odotetun yhteyskatkon myös workerin virhetapahtumana; offline-käyttö
+varmistetaan aina oikeista näkyvistä toiminnoista.
+Commit-viesti: Korjaa kielivalintojen offline-käyttö ja selaintestin virheraportti
+Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs,
+tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
+tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

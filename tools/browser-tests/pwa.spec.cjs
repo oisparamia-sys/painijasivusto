@@ -1,6 +1,8 @@
 const {test,expect}=require('@playwright/test'),{spawn}=require('node:child_process'),path=require('node:path');
 test.use({serviceWorkers:'allow'});
 async function installed(page,address='/'){await page.goto(address);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.waitForFunction(async()=>{await navigator.serviceWorker.ready;return !!navigator.serviceWorker.controller;});await page.waitForFunction(async()=>!!await (await caches.open('paini-data-v1')).match(new URL('paini-last-manifest',location.href)));}
+// WebKit also reports expected offline worker fetch failures as pageerror;
+// assert online errors before disconnecting and offline functionality afterward.
 // WebKit's setOffline(true) rejects even literal service-worker responses
 // (microsoft/playwright#42775). Stop a real dedicated origin on every engine.
 async function origin(){
@@ -9,9 +11,9 @@ async function origin(){
  return{address,stop:async()=>{child.kill('SIGTERM');await done;}};
 }
 test('installed shell reloads offline with verified results and calendar without administration data',async({page})=>{
- test.setTimeout(120000);const server=await origin();try{
+ test.setTimeout(120000);const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('PWA page error:',e.message)});page.on('requestfailed',r=>console.log('PWA request failed:',r.url(),r.failure()?.errorText));const server=await origin();try{
  await installed(page,server.address);await page.locator('#nav-calendar').click();await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();
- await server.stop();await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(page.locator('#search-view')).toBeVisible();await page.locator('#search').fill('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();await page.locator('#nav-calendar').click();await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');
+ expect(errors).toEqual([]);await server.stop();await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);expect(await page.evaluate(()=>window.PAINI_I18N?.language)).toBe('fi');await expect(page.locator('#search-view')).toBeVisible();await page.locator('#search').fill('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();await page.locator('#nav-calendar').click();await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');
  const keys=await page.evaluate(async()=>{const all=[];for(const name of await caches.keys())if(name.startsWith('paini-shell-'))for(const k of await (await caches.open(name)).keys())all.push(new URL(k.url).pathname);return all;});expect(keys.some(k=>/yllapito|painijat\.html|muutosjono|tietovarasto|ottelut-data\.js|\/data\.js$/.test(k))).toBe(false);
  await page.goto(server.address+'yllapito.html');await expect(page.locator('h1')).toHaveText('Verkkoyhteyttä ei ole');
  }finally{await server.stop();}
