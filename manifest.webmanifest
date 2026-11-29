@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Painija.fi – tulokset ja kisakalenteri",
+  "short_name": "Painija.fi",
+  "lang": "fi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e13",
+  "theme_color": "#bf1520",
+  "description": "Suomalaisten painijoiden tulokset, ottelut, seurat ja kisakalenteri.",
+  "icons": [
+    {"src":"assets/app/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"assets/app/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"assets/app/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

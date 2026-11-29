@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "release": "0a37f77d24d58f73042cd253e1f19acc9f574014d420032f90157b0c0d086784",
+  "workerSha256": "36c8ae720dacd551b51fc1fe4b42c5a37e05103df737639b790a81faa2767249",
+  "files": [
+    {
+      "file": "alternatives.css",
+      "sha256": "2b99c89f8c43a740bc7cce4fa15da6663f2b40da06016504f38181661d7628ae"
+    },
+    {
+      "file": "appearance.js",
+      "sha256": "0d278f7e2c3dbe826c815008ed28bf98fc84f275e43c610c4de80667d44744f7"
+    },
+    {
+      "file": "arena.css",
+      "sha256": "25cce280a869314c5c710ec16b8e8da051e13fb6b5a9ca9c78b2c447920cda7b"
+    },
+    {
+      "file": "assets/app/icon-192.png",
+      "sha256": "355df458d7296f5fdadea1ca6c7eab0dd201e9c53d9d106aa77ee93d6efac5d9"
+    },
+    {
+      "file": "assets/app/icon-512.png",
+      "sha256": "1db688b184a44f0a3457469d4198203535539ef35cea061b4188c2ab57e07057"
+    },
+    {
+      "file": "assets/app/maskable-512.png",
+      "sha256": "42dfe2cabe2e3edee931943d3342f7887bfb2eb8d6603a0b06ed967b3abaa018"
+    },
+    {
+      "file": "assets/calendar/boys-camp.webp",
+      "sha256": "cdeef959ca6a0c161660b763c4aacd22a3aeab239d2fd67c5c5982c5c104d770"
+    },
+    {
+      "file": "assets/calendar/camp.webp",
+      "sha256": "7709d381f48f380ebad0d87d87da1465d474347fbb27243d61b1976294fbe02d"
+    },
+    {
+      "file": "assets/calendar/competition.webp",
+      "sha256": "c7e46a2c54c1b92a36fbd6b6ad12498bd707b60714852edbee7b802645475d57"
+    },
+    {
+      "file": "assets/calendar/course.webp",
+      "sha256": "835bc00ed5a7d7a3070e1b10a54115c0adc78bbfe81ca17740f85412877b6b61"
+    },
+    {
+      "file": "assets/calendar/cup.webp",
+      "sha256": "8b854695f4c03554f25600480cb7c357194f8dd6112abf63c3a3a4c298ee3234"
+    },
+    {
+      "file": "assets/calendar/em.webp",
+      "sha256": "5f0704a4b8f63ed3af8d94d81fdd5ffcccc500552056a3eeaad65448927d55fe"
+    },
+    {
+      "file": "assets/calendar/girls-camp.webp",
+      "sha256": "161adabbfc2335f7e27d4aa3aa5434acdc22ab5ed378fd9e8e28997ea8440f20"
+    },
+    {
+      "file": "assets/calendar/international.webp",
+      "sha256": "98ce83acc4f198f331464fae381d97755ee518e4506ee239517a2fbf29ea1524"
+    },
+    {
+      "file": "assets/calendar/kll.webp",
+      "sha256": "4c80517102bd137977e1ce11cc0faa372d4f03b4dc5d617330c0e2430548c0f6"
+    },
+    {
+      "file": "assets/calendar/meeting.webp",
+      "sha256": "38b0ccdcf1cc6b63248d624c9a5c67d19b413c8f89f2a71ce54c1b735a85a0d6"
+    },
+    {
+      "file": "assets/calendar/mm.webp",
+      "sha256": "7710bd4f7378fe43ebbc87995ca1c3a9063145104f4d2ea6bb84931b5aa8be2e"
+    },
+    {
+      "file": "assets/calendar/other.webp",
+      "sha256": "a1fa65072335cdaef7ba5a8c90cb8b383fff95e1de49ccf62fdcebbbc089a156"
+    },
+    {
+      "file": "assets/calendar/pm.webp",
+      "sha256": "d555dd26421327320e3ca3d92474562472932b561b3ee1bd3169ab2c66b2b1f5"
+    },
+    {
+      "file": "assets/calendar/regional.webp",
+      "sha256": "ccfd90d795eb0d2471c592b1d5942ef1bbdcd8412918797de9cdc61eee4b2b07"
+    },
+    {
+      "file": "assets/calendar/sm.webp",
+      "sha256": "ca35c69bef082e78cd7dccd39462c1b9410662159fb29ba8a2893344555715e8"
+    },
+    {
+      "file": "assets/calendar/women-camp.webp",
+      "sha256": "1252a89a5126474072aa5d15e5717785a7f30145ceda160e66919a76c615f592"
+    },
+    {
+      "file": "assets/calendar/women-competition.webp",
+      "sha256": "37744fbdb76b2d7be52b5f80548ed81e76831a6455f2f5be77d0dae3fa0802e7"
+    },
+    {
+      "file": "assets/calendar/youth-camp.webp",
+      "sha256": "c450c05bffed618b2f18e174d06e4d7ca307175a1842dd7a0c75e971a608fb20"
+    },
+    {
+      "file": "assets/wrestling-1600.jpg",
+      "sha256": "e2461ea3f0f65a4bce16254524c7f6a9d0489a427b9f3feb0172001b3a1b1984"
+    },
+    {
+      "file": "assets/wrestling-800.jpg",
+      "sha256": "d6ee2f49cf8e818166c97e0b7a5ff5e7aefda7f0ef807637ae35ea81dfc5042b"
+    },
+    {
+      "file": "athlete-registry.js",
+      "sha256": "7413c37e12ccf82de14454256bc173c839a79e22191ae03ee6fd048624c40b08"
+    },
+    {
+      "file": "calendar-core.js",
+      "sha256": "4b12029e434b9d65931bf7091fc02df305623d249e56504b6e1aaca43d79923b"
+    },
+    {
+      "file": "calendar.css",
+      "sha256": "549aa7b9ee90e08983da38850cbd62fc1fa15a4852aadb8f236eec94e3047ba2"
+    },
+    {
+      "file": "calendar.js",
+      "sha256": "70fa237926453278eb65169857ab5a7f578cda68d6764e89400c85bbd13e83c6"
+    },
+    {
+      "file": "data-access.js",
+      "sha256": "80f8fe3599a11ab2cb16f4d222d13e4c6875e67f4df968cf3856ed1d42a9bb19"
+    },
+    {
+      "file": "design.css",
+      "sha256": "0635ba5e53eed8192de74325a57bc5dc83a07cb8d5a3a7c7d349b33a85a47191"
+    },
+    {
+      "file": "design.js",
+      "sha256": "99f33dcce3b43bfa68bd45573a8b8bcf09dc355cf539f39a84eef2f5d16c449f"
+    },
+    {
+      "file": "early-navigation.js",
+      "sha256": "f287b63ca22640f0a6f93c5d8e77c9823119ccfc519451ada7aef8598deb2b04"
+    },
+    {
+      "file": "features.css",
+      "sha256": "c03ac379640365fed0860c692cfd845c53166c64e0460c944da8e78068ebb97f"
+    },
+    {
+      "file": "fresh-data.js",
+      "sha256": "a4063456aded4f07b43fba34004e0a835e76aac950a9cf9184be440b5c4099bf"
+    },
+    {
+      "file": "home-preview.js",
+      "sha256": "913df97e23446f5a67ab8bc4e4a33ee8126e91d36e87e995c8985c71dc929580"
+    },
+    {
+      "file": "home-settings.js",
+      "sha256": "6769e2ba6aa421325201c56f106161ee60ab5afb226edc2b7be8efebe4a7c48f"
+    },
+    {
+      "file": "i18n.js",
+      "sha256": "d610bfb4eab2cb560502cf8be78f1528174a87842879b9033595cde3a5a155da"
+    },
+    {
+      "file": "index.html",
+      "sha256": "9f603050ebeead8933473b38ddeee1e89f2fe835fe55c48e016e6554293c1e06"
+    },
+    {
+      "file": "manifest.webmanifest",
+      "sha256": "284277b80791e110cda6ec1650cd7c7e47f927acb90949d92fd3f9b9867d3661"
+    },
+    {
+      "file": "mobile-ui.js",
+      "sha256": "afeea956240ea06ebdf7fa4e61620571af4a5f9f3a76edcd9186a410d72c7847"
+    },
+    {
+      "file": "mobile.css",
+      "sha256": "e695e5148b44309d8ddf9e543f7ef51b41772ef2f21b9147f839471ebdc196a2"
+    },
+    {
+      "file": "notifications.js",
+      "sha256": "6c46d02ed84637c6fd0ef1f502470143434725775042970676a26c67a9203cae"
+    },
+    {
+      "file": "offline.html",
+      "sha256": "329c56d135bf766df2e9ffa8348e11106f6a94001d2a64c602eaa28a49f6d893"
+    },
+    {
+      "file": "ottelut.js",
+      "sha256": "2ea97a325c6ea14492f448ca3b4621afe8bea4674aa9981ef12d56ad0f702699"
+    },
+    {
+      "file": "palaute.css",
+      "sha256": "2a76f0acded8594ba066a9be69cf3e8061c273fa45caec7c18fc9df3765da71d"
+    },
+    {
+      "file": "palaute.js",
+      "sha256": "fff9b213c30888d41533c3f0fc74f277cf7ecfef9cd1815d68087b62f12741df"
+    },
+    {
+      "file": "pwa.css",
+      "sha256": "b9b2163eefcb185d676c5848e963ae01f439f1ccc4c743016bf1156cfe2a9cf9"
+    },
+    {
+      "file": "pwa.js",
+      "sha256": "1d07ccbd3cad506a760f4851837c441dd6e5b215adeafe8c357ad098bba24cca"
+    },
+    {
+      "file": "script.js",
+      "sha256": "721c19cd16a9eed361046fc0bbae91c2ec5d26da40d8c1376f8ed6396e0377bf"
+    },
+    {
+      "file": "search-assist.js",
+      "sha256": "1111f49dee3b9147c599dcda72267ecab02eb0892e6c21a3a109c83a0fd3f220"
+    },
+    {
+      "file": "security.js",
+      "sha256": "46dd702854a1a2e45676b9de224044f474f65634160385198b04989600fb8393"
+    },
+    {
+      "file": "site-features.js",
+      "sha256": "a05a317d7cd859ae6d3712f7ec2e7dc4c13ff57ccf8fe10a820ec3e80af8aee7"
+    },
+    {
+      "file": "site-metrics.js",
+      "sha256": "9a20f860b393ee90b70fc56d93ca6a23731116f0820ae0cea9e9331b0a68cf4d"
+    },
+    {
+      "file": "site-utils.js",
+      "sha256": "5d0ab59122beb8853f5f58c07056e3221803292aebecdaf7d4b74198bbc63320"
+    },
+    {
+      "file": "storage-settings.js",
+      "sha256": "1e776e8c1ecec72c712676e6fccaa44c523e69942cfec3202ded4f25513107da"
+    },
+    {
+      "file": "style.css",
+      "sha256": "2aed6287fa8ae91d8d4af218d4246ceaee95e61675fcac464fd537cff6e8c103"
+    },
+    {
+      "file": "theme.js",
+      "sha256": "e3d798a7881cfc8ebb9269b8b96071ba86996093542cec11c697cb3a7b23f921"
+    },
+    {
+      "file": "tietosuoja.html",
+      "sha256": "583eb67b72a4c4400265e97cb93ec4325848e12b572425dbe1186591431a1619"
+    },
+    {
+      "file": "translations.js",
+      "sha256": "eeaf1dc60cf5730753682d422788d59987f381014121630918236437c44e2785"
+    }
+  ]
+}

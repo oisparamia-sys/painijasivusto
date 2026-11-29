@@ -4,31 +4,42 @@ on:
     branches: [main, development]
   pull_request:
   workflow_dispatch:
+    inputs:
+      revision:
+        type: string
+        required: false
+      auto_pr:
+        type: string
+        required: false
   workflow_call:
     inputs:
       revision:
         type: string
         required: true
+      auto_pr:
+        type: string
+        required: false
+        default: ''
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: mobile-tests-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   mobile:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
       revision: ${{ steps.version.outputs.revision }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ inputs.revision || github.sha }}
       - id: version
         run: echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22'
       - run: npm install -g pnpm@12.23.0
@@ -36,8 +47,12 @@ jobs:
       - run: pnpm exec playwright install --with-deps chromium webkit
       - run: pnpm test
       - run: python3 tools/test-calendar.py
+      - run: python3 tools/test-local-security.py
+      - run: python3 tools/test-partial-results.py
+      - run: python3 tools/test-shared-database.py
+      - run: python3 tools/test-fetch-cache.py
       - run: pnpm test:mobile
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: failure()
         with:
           name: mobiilitestien-virheraportti
@@ -48,11 +63,38 @@ jobs:
         run: |
           mkdir _site
           git archive HEAD | tar -x -C _site
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
           path: _site
+  merge-data:
+    needs: mobile
+    if: github.event_name == 'workflow_dispatch' && inputs.auto_pr != '' && github.actor == 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    outputs:
+      revision: ${{ steps.merge.outputs.revision }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        id: merge
+        env:
+          DATA_PR: ${{ inputs.auto_pr }}
+          TESTED_REVISION: ${{ needs.mobile.outputs.revision }}
+        with:
+          script: |
+            const {merge} = require('./tools/merge-data-pr.cjs');
+            await merge({github,context,core,number:Number(process.env.DATA_PR),revision:process.env.TESTED_REVISION});
   publish:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     needs: mobile
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
@@ -64,6 +106,6 @@ jobs:
         env:
           TESTED_REVISION: ${{ needs.mobile.outputs.revision }}
         run: test "$(git ls-remote https://github.com/${{ github.repository }}.git refs/heads/main | cut -f1)" = "$TESTED_REVISION"
-      - uses: actions/configure-pages@v5
-      - uses: actions/deploy-pages@v4
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
         id: deployment

@@ -61,7 +61,7 @@ function prepare(root,number){
   changedFiles:[...files].filter(([file,bytes])=>!fs.existsSync(path.join(root,file))||!fs.readFileSync(path.join(root,file)).equals(bytes)).map(([file])=>file)}};
 }
 function preview(root,number){return prepare(root,number).summary;}
-function restore(root,number){
+function restoreUnlocked(root,number){
  // Verify the complete pair and build its public view before touching live files.
  const prepared=prepare(root,number);
  if(!prepared.summary.changedFiles.length)return {...prepared.summary,applied:false};
@@ -88,3 +88,5 @@ if(require.main===module){
  console.log(JSON.stringify(result,null,2));
 }
 module.exports={list,preview,restore};
+
+function restore(root,number){return Q.withLock(root,()=>restoreUnlocked(root,number));}

@@ -397,6 +397,7 @@ function renderProfile() {
 }
 
 function showView(view, focus = true, updateUrl = true) {
+  clearProfileLinkError();
   if(view === "compare") view = "home";
   if(view === "competitions") view = "results";
   if(featureViewNames.includes(view)&&!document.getElementById(view+"-view"))view="results";

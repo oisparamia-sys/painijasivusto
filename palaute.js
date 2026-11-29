@@ -23,7 +23,7 @@
       if (token) headers.Authorization = "Bearer " + token;
       const response = await fetch(base + path, {
         method:"POST", headers, body:JSON.stringify(body), cache:"no-store",
-        credentials:"omit", redirect:"error", signal:controller.signal
+        credentials:"omit", redirect:"error", signal:controller.signal, keepalive:path.startsWith("/auth/v1/logout")
       });
       const payload = await response.json().catch(() => null);
       if (!response.ok) {
@@ -112,7 +112,7 @@
   setStatus(status, "Kirjaudu lukemaan sivustolle lähetettyjä palautteita.");
 
   function signOut(message, kind = "") {
-    loginGeneration++;
+    const token = session, generation = ++loginGeneration;
     session = null;
     offset = 0;
     busy = false;
@@ -121,6 +121,10 @@
     inbox.hidden = pages.hidden = true;
     login.hidden = false;
     setStatus(status, message, kind);
+    if (token) request("/auth/v1/logout?scope=local", {}, token).catch(error => {
+      if (generation === loginGeneration && !session && error.status !== 401 && error.status !== 403)
+        setStatus(status, message + " Selaimen kirjautumistila poistettiin, mutta palvelimen uloskirjautumista ei voitu vahvistaa.", "error");
+    });
   }
 
   function inboxError(error, fallback) {
@@ -239,7 +243,10 @@
       const credentials = {email:email.value.trim(), password:password.value};
       password.value = "";
       const auth = await request("/auth/v1/token?grant_type=password", credentials);
-      if (generation !== loginGeneration) return;
+      if (generation !== loginGeneration) {
+        if (auth?.access_token) request("/auth/v1/logout?scope=local", {}, auth.access_token).catch(()=>{});
+        return;
+      }
       if (!auth?.access_token) throw new Error("Kirjautuminen epäonnistui");
       session = auth.access_token;
       const lifetime = Number(auth.expires_in);

@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const Q=require('./review-core.cjs');
-function load(root='.') {Q.recover(root);const ctx={window:{}};for(const file of ['athlete-registry.js','data.js','ottelut-data.js']){const p=path.join(root,file);if(fs.existsSync(p))vm.runInNewContext(fs.readFileSync(p,'utf8'),ctx,{timeout:15000});}return{R:ctx.window.PainiRegistry,data:ctx.window.PAINI_SHARED_DATA,bouts:ctx.window.PAINI_BOUTS_DATA};}
+function loadUnlocked(root='.') {Q.recover(root);const ctx={window:{}};for(const file of ['athlete-registry.js','data.js','ottelut-data.js']){const p=path.join(root,file);if(fs.existsSync(p))vm.runInNewContext(fs.readFileSync(p,'utf8'),ctx,{timeout:15000});}return{R:ctx.window.PainiRegistry,data:ctx.window.PAINI_SHARED_DATA,bouts:ctx.window.PAINI_BOUTS_DATA};}
 function event(bouts,target){const meta=bouts?.competitions.find(c=>c.key===target);return meta?{meta,participants:bouts.participants.filter(p=>p.competition===target),matches:bouts.matches.filter(m=>m.competition===target),excluded:bouts.excluded.filter(e=>e.competition===target),issues:bouts.issues.filter(i=>(i.source||'').startsWith(target.slice(0,target.lastIndexOf('/')+1)))}:null;}
 function validateBouts(data,bouts,R){
  if(!bouts)return;
@@ -60,7 +60,7 @@ function apply(state,queue,document){
  }
  return{data,bouts,queue:q};
 }
-function ingest(root='.'){
+function ingestUnlocked(root='.'){
  const file=path.join(root,'muutosjono.json'),q=Q.readQueue(file),reportPath=path.join(root,'ottelut-raportti.json');
  if(fs.existsSync(reportPath)){const report=JSON.parse(fs.readFileSync(reportPath));
  for(const target of report.unchangedTargets||[])Q.withdraw(q,'bout-event',target);
@@ -71,7 +71,7 @@ function ingest(root='.'){
  if(fs.existsSync(statePath)){const state=JSON.parse(fs.readFileSync(statePath));state.pending=q.proposals.filter(p=>p.status==='pending').length;Q.atomic(statePath,JSON.stringify(state,null,2)+'\n');const {renderMarkdown}=require('../haun-tila.js');Q.atomic(path.join(root,'hakuraportti.md'),renderMarkdown(state));}
  console.log('Odottaa hyväksyntää:',q.proposals.filter(p=>p.status==='pending').length);
 }
-function applyFiles(root='.'){
+function applyFilesUnlocked(root='.'){
  Q.recover(root);const file=path.join(root,'hyvaksyntapaatokset.json');if(!fs.existsSync(file))return;
  const document=JSON.parse(fs.readFileSync(file));if(!document.decisions?.length)return;
  const state=load(root),queue=Q.readQueue(path.join(root,'muutosjono.json')),result=apply(state,queue,document);
@@ -89,3 +89,9 @@ function applyFiles(root='.'){
 }
 if(require.main===module){const mode=process.argv[2],root=process.argv[3]||'.';if(mode==='snapshot')Q.snapshot(root,process.argv[4]||'snapshot');else if(mode==='ingest')ingest(root);else if(mode==='apply')applyFiles(root);else throw Error('Tuntematon toiminto');}
 module.exports={load,event,validateBouts,rebindBouts,apply,ingest,applyFiles};
+
+function load(root='.') {return Q.withLock(root,()=>loadUnlocked(root));}
+
+function ingest(root='.') {return Q.withLock(root,()=>ingestUnlocked(root));}
+
+function applyFiles(root='.') {return Q.withLock(root,()=>applyFilesUnlocked(root));}

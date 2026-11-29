@@ -54,7 +54,16 @@
    if(history){const value=JSON.parse(history);if(value?.version!==1||!Array.isArray(value.samples))throw Error('Kattavuushistoria ei kelpaa');metrics.history=value;}
    return {data,coverage:metrics,bouts:bouts?JSON.parse(bouts):null};
   }
-  return {manifest,file,bundle,remember:async manifest=>{await save('paini-last-manifest',JSON.stringify(manifest));try{await cache?.prune?.([new URL('paini-last-manifest',base).href,...[...Object.values(manifest.files),...(partsByRevision.get(manifest.revision)||[])].map(entry=>{const url=new URL(entry.file,base);url.searchParams.set('v',entry.sha256);return url.href;})]);}catch{}},previous:async()=>{const text=await saved('paini-last-manifest');return text?validateManifest(JSON.parse(text)):null;},clearMemory:()=>memory.clear()};
+  async function remember(manifest){
+   validateManifest(manifest);
+   const required=[manifest.files.results,manifest.files.coverage,...(manifest.files.coverageHistory?[manifest.files.coverageHistory]:[]),...(partsByRevision.get(manifest.revision)||[])];
+   // Do not evict the previous complete snapshot when storage is full or private.
+   for(const entry of required){const url=new URL(entry.file,base);url.searchParams.set('v',entry.sha256);const text=await saved(url.href);if(!text||await hash(text)!==entry.sha256)return false;}
+   const text=JSON.stringify(manifest);await save('paini-last-manifest',text);if(await saved('paini-last-manifest')!==text)return false;
+   try{await cache?.prune?.([new URL('paini-last-manifest',base).href,...[...Object.values(manifest.files),...(partsByRevision.get(manifest.revision)||[])].map(entry=>{const url=new URL(entry.file,base);url.searchParams.set('v',entry.sha256);return url.href;})]);}catch{}
+   return true;
+  }
+  return {manifest,file,bundle,remember,previous:async()=>{const text=await saved('paini-last-manifest');return text?validateManifest(JSON.parse(text)):null;},clearMemory:()=>memory.clear()};
  }
  const api={validateManifest,parseResults,create};if(typeof module==='object'&&module.exports)module.exports=api;else root.PAINI_DATA_IO=api;
 })(typeof window==='undefined'?globalThis:window);

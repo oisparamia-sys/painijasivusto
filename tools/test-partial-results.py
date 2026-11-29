@@ -17,6 +17,16 @@ def run(html=None,txt=None,link='FIN1_tab.txt'):
  pages[URL]=index
  with patch.object(L,'get',side_effect=lambda url:pages[url]):return L.competition(URL)
 class PartialStandings(unittest.TestCase):
+ def test_regular_txt_must_match_html_identity_and_placements(self):
+  html=category([('1.','A Testi'),('2.','B Testi')])
+  txt=text([('1.','A Testi','Seura'),('2.','B Testi','Seura')],category='Pojat').replace('90 kg','30 kg')
+  self.assertEqual(run(html=html,txt=txt)['text'],txt)
+  swapped=txt.replace('1.\tA Testi','2.\tA Testi').replace('2.\tB Testi','1.\tB Testi')
+  with self.assertRaisesRegex(ValueError,'ristiriidassa'):run(html=html,txt=swapped)
+  with self.assertRaisesRegex(ValueError,'nimi tai päivämäärä'):run(html=html,txt=txt.replace('Testi\nHelsinki, 1.1.2026','Toinen kilpailu\nTurku, 1.1.2020'))
+ def test_html_place_cannot_exceed_official_weight_entrant_count(self):
+  with self.assertRaisesRegex(ValueError,'sijoitus ylittää'):run(html=category([('1.','A Testi'),('999.','B Testi')]))
+
  def test_placed_row_is_kept_without_guessing_an_unplaced_row(self):
   result=run(html=category([('1.','A Testi'),('','B Testi')]))
   self.assertIn('1.\tA Testi\tSeura',result['text']);self.assertNotIn('B Testi',result['text'])

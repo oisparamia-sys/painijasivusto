@@ -19,6 +19,9 @@ from urllib.parse import urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
+from source_http import open_source as checked_open
+
+def urlopen(request,timeout=35):return checked_open(request,{'painiliitto.fi','www.painiliitto.fi'},timeout)
 
 SOURCE = 'https://www.painiliitto.fi/tapahtumia/'
 ENDPOINT = 'https://www.painiliitto.fi/wp-admin/admin-ajax.php'

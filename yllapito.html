@@ -2,6 +2,8 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wufqfkrcbduahtibktdi.supabase.co; worker-src 'self'; manifest-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<script src="security.js?v=20261129-security1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Painijatulokset – aineiston ylläpito</title>
 <style>
@@ -88,7 +90,7 @@
 <button id="admin-bout-report-retry" type="button" hidden>Yritä yhteenvedon lataamista uudelleen</button>
 </section>
 <section id="coverage-admin" aria-labelledby="coverage-admin-title"><h2 id="coverage-admin-title">Julkaistun aineiston kattavuus</h2><p>Kattavuus koskee tallennettuja tietoja. Taulukko ei arvioi löytämättä jääneitä kilpailuja eikä keskeneräistä tuontia.</p>
-<label for="coverage-query">Etsi kilpailua kattavuustaulukosta</label><input id="coverage-query" type="search"><label for="coverage-year">Vuosi</label><select id="coverage-year"><option value="">Kaikki vuodet</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select><label><input id="coverage-missing-only" type="checkbox" checked> Näytä vain puutteita sisältävät kilpailut</label><p id="coverage-admin-status" role="status">Kattavuustietoja ladataan…</p><div class="scroll"><table><thead><tr><th scope="col">Kilpailu</th><th scope="col">Vahvistetut ottelut</th><th scope="col">Pisteet puuttuvat</th><th scope="col">Voittotapa puuttuu</th><th scope="col">Pois jätetyt ottelut</th><th scope="col">Tuonnin varoitukset</th><th scope="col">Viimeisin tarkistus</th><th scope="col">Lähde ja huomiot</th></tr></thead><tbody id="coverage-admin-rows"></tbody></table></div></section>
+<label for="coverage-query">Etsi kilpailua kattavuustaulukosta</label><input id="coverage-query" type="search"><label for="coverage-year">Vuosi</label><select id="coverage-year"><option value="">Kaikki vuodet</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select><label><input id="coverage-missing-only" type="checkbox" checked> Näytä vain puutteita sisältävät kilpailut</label><p id="coverage-admin-status" role="status">Kattavuustietoja ladataan…</p><div class="scroll"><table><thead><tr><th scope="col">Kilpailu</th><th scope="col">Vahvistetut ottelut</th><th scope="col">Pisteet puuttuvat</th><th scope="col">Voittotapa puuttuu</th><th scope="col">Pois jätetyt ottelut</th><th scope="col">Tunnistusristiriidat</th><th scope="col">Tuonnin varoitukset</th><th scope="col">Viimeisin tarkistus</th><th scope="col">Lähde ja huomiot</th></tr></thead><tbody id="coverage-admin-rows"></tbody></table></div></section>
 <section aria-labelledby="current-title">
 <h2 id="current-title">1. Nykyinen aineisto</h2>
 <p id="dataset-summary"></p>
@@ -134,21 +136,9 @@
 </section>
 <noscript>Tämä työkalu tarvitsee JavaScriptin.</noscript>
 </main>
-<script src="coverage-admin.js?v=20261124" defer></script>
+<script src="coverage-admin.js?v=20261129-security1" defer></script>
 <script src="data-access.js?v=20261126-update2" defer></script>
 <script src="bout-report-admin.js?v=20261126-report1" defer></script>
-<script>
-(() => {
-  const loader=document.createElement('script');
-  loader.src='yllapito-loader.js?fresh='+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
-  loader.onerror=()=>{
-    const message='Ylläpidon ohjelma ei latautunut. Tarkista verkkoyhteys ja avaa sivu uudelleen.';
-    for(const id of ['status','scan-report-status','feedback-admin-status']){
-      const element=document.getElementById(id);if(element)element.textContent=message;
-    }
-  };
-  document.head.append(loader);
-})();
-</script><script src="calendar-admin.js?v=20261128-calendar1" defer></script></body></html>
+<script src="admin-data-bootstrap.js?v=20261129-security1"></script><script src="calendar-admin.js?v=20261128-calendar1" defer></script></body></html>
 
 <script src="database-window.js?v=20261126-links1" defer></script>

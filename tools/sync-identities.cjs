@@ -2,7 +2,7 @@
 // Runs for ordinary searches and review-only runs, before collecting any bouts.
 const fs=require('node:fs'),path=require('node:path');
 const D=require('./review-data.cjs'),Q=require('./review-core.cjs');
-function sync(root='.'){
+function syncUnlocked(root='.'){
   const state=D.load(root),plan=state.R.namePlan(state.data);
   const data=plan.groups.length?state.R.autoMergeNames(state.data):state.data;
   const bouts=D.rebindBouts(data,state.bouts);
@@ -19,3 +19,5 @@ function sync(root='.'){
 }
 if(require.main===module)sync(process.argv[2]||'.');
 module.exports={sync};
+
+function sync(root='.'){return Q.withLock(root,()=>syncUnlocked(root));}

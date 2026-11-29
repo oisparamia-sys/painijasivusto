@@ -1,24 +1,26 @@
 #!/usr/bin/env python3
-import os,hashlib,tempfile
+import os,hashlib,tempfile,importlib.util
 import http.server, urllib.request, urllib.parse, json, re, html, pathlib, webbrowser, threading
 from html.parser import HTMLParser
 from source_archive import archive_response
 from years import available
+from source_http import open_source as checked_open,validate_url
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 HOST='turniereklassisch.ringerdb.de'
 # Verified English result pages for invalid Finnish links in the catalogue.
 SOURCE_ALIASES={'https://turniereklassisch.ringerdb.de/FT/2022/FI/220115_Kouvola/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/FT/2022/FI/220115_Kouvola/indexENG.htm', 'https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/indexENG.htm', 'https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/indexENG.htm', 'https://turniereklassisch.ringerdb.de/FT/2025/FI/251129_Ilmajoki/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/FT/2025/FI/251129_Ilmajoki/indexENG.htm', 'https://turniereklassisch.ringerdb.de/VT/2022/FI/221210_Helsinki/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/VT/2022/FI/221210_Helsinki/indexENG.htm', 'https://turniereklassisch.ringerdb.de/VT/2024/FI/241214_Helsinki/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/VT/2024/FI/241214_Helsinki/indexENG.htm', 'https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm', 'https://turniereklassisch.ringerdb.de/VT/2025/FI/251212_Helsinki/indexFIN.htm': 'https://turniereklassisch.ringerdb.de/VT/2025/FI/251212_Helsinki/indexENG.htm'}
+def open_source(request,timeout=30):return checked_open(request,{HOST,'www.ringerdb.de'},timeout)
 def get(url, fields=None):
  u=urllib.parse.urlparse(url)
- if u.scheme!='https' or u.hostname not in [HOST,'www.ringerdb.de']:raise ValueError('Lähdeosoite ei kelpaa')
+ validate_url(url,{HOST,'www.ringerdb.de'})
  if fields is not None and (u.hostname!='www.ringerdb.de' or u.path.lower()!='/de/turniere/turnieruebersicht.aspx'):raise ValueError('Luettelon sivutusosoite ei kelpaa')
  request=url if fields is None else urllib.request.Request(url,data=urllib.parse.urlencode(fields).encode())
  cache_root=os.environ.get('PAINI_RUN_CACHE')
  cache=pathlib.Path(cache_root)/(hashlib.sha256((url+'\n'+json.dumps(fields,sort_keys=True)).encode()).hexdigest()+'.bin') if cache_root else None
  if cache and cache.exists():b=cache.read_bytes()
  else:
-  with urllib.request.urlopen(request,timeout=30) as r:
-   if urllib.parse.urlparse(r.url).hostname not in [HOST,'www.ringerdb.de']:raise ValueError('Tuntematon uudelleenohjaus')
+  with open_source(request,timeout=30) as r:
+   validate_url(r.url,{HOST,'www.ringerdb.de'})
    b=r.read(6*1024*1024+1)
   if cache and len(b)<=6*1024*1024:
    cache.parent.mkdir(parents=True,exist_ok=True)
@@ -117,7 +119,9 @@ def html_results(page):
    if (rank and int(rank[1])>0) or (nonnumeric and cells[1] and cells[2]):current['people'].append((cells[1].casefold(),cells[2].casefold()))
  for group in groups:
   if group['count'] is not None and len(group['rows'])+group['unranked']+group['placeholders']!=group['count']:raise ValueError('HTML-tulosmäärä ei täsmää painoluokassa '+group['weight'])
-  if group['count'] is not None:group['count']-=group['placeholders']
+  if group['count'] is not None:
+   if any(int(row[0][:-1])>group['count'] for row in group['rows']):raise ValueError('HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän')
+   group['count']-=group['placeholders']
  return groups
 
 def confirmed_weight(group, pageurl, category_link, available_links):
@@ -324,7 +328,14 @@ def competition(url):
   if warnings:raise ValueError('Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia')
   if any(re.search(r'mld\d+\.htm$', u, re.I) for u in alllinks):raise ValueError('Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia')
   raise ValueError('Sarjakohtaisia tulosluetteloita ei löytynyt')
- if rawtext is not None and not warnings and not recovered and not placeholder_rows and not text_evidence and usable_tab(rawtext):text=rawtext
+ if rawtext is not None and not warnings and not recovered and not placeholder_rows and not text_evidence and usable_tab(rawtext):
+  parsed=tab_results(rawtext)
+  header=re.search(r'<a\b[^>]*href\s*=\s*["\']index(?:FIN|ENG)\.htm["\'][^>]*>(.*?)</a>',s,re.I|re.S)
+  parts=re.split(r'<br\s*/?>',header[1],flags=re.I) if header else []
+  if len(parts)!=2 or [clean(parsed['title']),clean(parsed['details'])]!=list(map(clean,parts)):raise ValueError('Tekstitiedoston kilpailun nimi tai päivämäärä ei vastaa HTML-lähdettä')
+  signature=lambda groups:sorted((g['category'].casefold(),g['weight'],sorted(tuple(clean(cell).casefold() for cell in row) for row in g['rows'])) for g in groups)
+  if signature(parsed['groups'])!=signature(generated):raise ValueError('Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde')
+  text=rawtext
  else:
   header=re.search(r'<a\b[^>]*href\s*=\s*["\']index(?:FIN|ENG)\.htm["\'][^>]*>(.*?)</a>',s,re.I|re.S)
   if not header:raise ValueError('Kilpailun nimeä ja päivämäärää ei tunnistettu')
@@ -338,7 +349,8 @@ def competition(url):
    lines += ['\t'+'\t'.join(row) for row in group['rows']]
   text='\n'.join(lines);rawurl=rawurl if text_evidence else ''
  return dict(text=text,source=url,textSource=rawurl,pages=pages,warnings=warnings)
-class Handler(http.server.SimpleHTTPRequestHandler):
+boundary_spec=importlib.util.spec_from_file_location('paini_local_http',pathlib.Path(__file__).with_name('local-http.py'));boundary=importlib.util.module_from_spec(boundary_spec);boundary_spec.loader.exec_module(boundary)
+class Handler(boundary.LocalBoundary,http.server.SimpleHTTPRequestHandler):
  def __init__(self,*a,**kw):super().__init__(*a,directory=str(ROOT),**kw)
  def log_message(self,*args):pass
  def do_GET(self):

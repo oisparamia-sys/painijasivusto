@@ -4,3 +4,9 @@ playwright-report/
 test-results/
 __pycache__/
 collected.json
+
+.paini-write.lock*
+.paini-transaction.json*
+*.paini-*.tmp
+
+candidate/

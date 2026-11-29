@@ -1,0 +1,22 @@
+const {test,expect}=require('@playwright/test'),{spawn}=require('node:child_process'),path=require('node:path');
+test.use({serviceWorkers:'allow'});
+async function installed(page,address='/'){await page.goto(address);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.waitForFunction(async()=>{await navigator.serviceWorker.ready;return !!navigator.serviceWorker.controller;});await page.waitForFunction(async()=>!!await (await caches.open('paini-data-v1')).match(new URL('paini-last-manifest',location.href)));}
+// WebKit's setOffline(true) rejects even literal service-worker responses
+// (microsoft/playwright#42775). Stop a real dedicated origin on every engine.
+async function origin(){
+ const child=spawn(process.env.PAINI_PYTHON||'python3',['tools/dev-server.py','--no-open','--port','0'],{cwd:path.resolve(__dirname,'../..'),env:{...process.env,PYTHONDONTWRITEBYTECODE:'1'}}),done=new Promise(resolve=>child.once('exit',resolve));let errors='';child.stderr.on('data',d=>errors+=d);
+ const address=await new Promise((resolve,reject)=>{const timer=setTimeout(()=>{child.kill();reject(Error('Server startup: '+errors));},15000);child.stdout.on('data',chunk=>{const m=String(chunk).match(/http:\/\/127\.0\.0\.1:\d+\//);if(m){clearTimeout(timer);resolve(m[0]);}});child.once('error',reject);});
+ return{address,stop:async()=>{child.kill('SIGTERM');await done;}};
+}
+test('installed shell reloads offline with verified results and calendar without administration data',async({page})=>{
+ test.setTimeout(120000);const server=await origin();try{
+ await installed(page,server.address);await page.locator('#nav-calendar').click();await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();
+ await server.stop();await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(page.locator('#search-view')).toBeVisible();await page.locator('#search').fill('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();await page.locator('#nav-calendar').click();await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');
+ const keys=await page.evaluate(async()=>{const all=[];for(const name of await caches.keys())if(name.startsWith('paini-shell-'))for(const k of await (await caches.open(name)).keys())all.push(new URL(k.url).pathname);return all;});expect(keys.some(k=>/yllapito|painijat\.html|muutosjono|tietovarasto|ottelut-data\.js|\/data\.js$/.test(k))).toBe(false);
+ await page.goto(server.address+'yllapito.html');await expect(page.locator('h1')).toHaveText('Verkkoyhteyttä ei ole');
+ }finally{await server.stop();}
+});
+test('installation instructions fit the phone and clearing local data removes the offline app',async({page})=>{
+ await installed(page);await page.locator('#pwa-install-options summary').click();await expect(page.locator('#pwa-install-options')).toContainText('Lisää Koti-valikkoon');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.goto('/tietosuoja.html');await page.locator('#clear-local').click();await expect(page.locator('#clear-status')).toContainText('poistettu');expect(await page.evaluate(async()=>await navigator.serviceWorker.getRegistrations().then(r=>r.length))).toBe(0);expect(await page.evaluate(async()=> (await caches.keys()).filter(n=>n.startsWith('paini-shell-')).length)).toBe(0);
+});

@@ -34,3 +34,11 @@ test('coverage history is hash-verified, cached offline and rejects unsafe histo
  assert.deepEqual((await io.bundle(manifest)).coverage.history,history);io.clearMemory();offline=true;assert.deepEqual((await io.bundle(manifest)).coverage.history,history);
  const bad=structuredClone(manifest);bad.files.coverageHistory.file='../history.json';assert.throws(()=>validateManifest(bad));
 });
+
+test('quota exhaustion cannot replace the previous complete offline snapshot',async()=>{
+ const first=await fixture();await first.io.bundle(first.manifest);assert.equal(await first.io.remember(first.manifest),true);
+ const next=structuredClone(first.manifest);next.revision='b'.repeat(64);const content='window.PAINI_SHARED_DATA='+JSON.stringify({...first.data,updatedAt:'v2'}),coverage=JSON.stringify({resultsVersion:'v2',total:{competitions:0}});next.files.results.sha256=await hash(content);next.files.coverage.sha256=await hash(coverage);let pruned=false;
+ const io=create({base:'https://example.test/paini/',hash,cache:{get:async k=>first.store.get(k),put:async(k,v)=>{if(k.includes('kattavuus.json'))throw Error('QuotaExceededError');first.store.set(k,v);},prune:async()=>{pruned=true;}},fetch:async url=>({ok:true,text:async()=>new URL(url).pathname.endsWith('data.js')?content:coverage})});
+ assert.equal((await io.bundle(next)).data.updatedAt,'v2');assert.equal(await io.remember(next),false);assert.equal((await io.previous()).revision,first.manifest.revision);assert.equal(pruned,false);
+ first.io.clearMemory();first.setOffline();assert.deepEqual((await first.io.bundle(await first.io.previous())).data,first.data);
+});

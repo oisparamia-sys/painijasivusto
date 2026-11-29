@@ -2,6 +2,8 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wufqfkrcbduahtibktdi.supabase.co; worker-src 'self'; manifest-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<script src="security.js?v=20261129-security1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Painija – tulokset ja tilastot</title>
 <meta name="description" content="Suomalaisten painijoiden kilpailutulokset, ottelut ja seurat yhdessä paikassa.">
@@ -45,8 +47,10 @@
 <link rel="stylesheet" href="arena.css?v=20261127-arena1">
 <link rel="stylesheet" href="alternatives.css?v=20261127-styles2">
 <link rel="stylesheet" href="calendar.css?v=20261128-calendar1">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#bf1520"><link rel="apple-touch-icon" href="assets/app/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Painija.fi"><link rel="stylesheet" href="pwa.css?v=20261129-pwa1"><script src="pwa.js?v=20261129-pwa1" defer></script>
 </head>
 <body class="public-site">
+<aside id="pwa-update" class="pwa-update" role="status" hidden><p>Uusi sivustoversio on valmis. Päivitä, kun olet valmis jatkamaan.</p><button id="pwa-update-now" type="button">Päivitä sovellus</button><button id="pwa-update-later" type="button">Myöhemmin</button><span id="pwa-update-status" class="pwa-update-status"></span></aside>
 <header><div class="header-content"><button type="button" class="brand" id="brand-home" aria-label="Painija – etusivu" translate="no"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="8" r="3"/><circle cx="29" cy="10" r="3"/><path d="m11 15 7 5 6-4 7 4-5 7 7 8M11 15l-7 9 8 4-5 8m11-16-3 10 8 6m3-19-7 11"/></svg><span class="brand-word">painija<span class="brand-dot">.fi</span></span></button><details id="site-settings" class="site-settings" open><summary><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="settings-label">Asetukset</span></summary><div class="header-preferences"><label class="language-picker appearance-picker" for="appearance"><span>Ulkoasuversio</span><select id="appearance"><option value="current">Nykyinen · punainen</option><option value="arena">Vertailu · sinikulta</option><option value="clarity">Kuulas · vaalea</option><option value="copper">Kupari · tumma</option></select><span id="appearance-note" class="appearance-note" hidden>Sinikulta on tumma ulkoasu.</span></label><label class="language-picker" for="theme"><span>Ulkoasu</span><select id="theme"><option value="system">Järjestelmän mukaan</option><option value="light">Vaalea</option><option value="dark">Tumma</option></select></label><label class="language-picker" for="language"><span translate="no">Kieli / Language / Språk</span><select id="language"><option value="fi">Suomi</option><option value="en">English</option><option value="sv">Svenska</option></select></label><button id="feedback-open" type="button" aria-haspopup="dialog" hidden>Anna palautetta</button></div></details></div></header>
 <main>
 <div id="favorite-notice" class="favorite-notice" role="status" aria-live="polite" hidden></div>
@@ -313,17 +317,17 @@
 </section>
 <footer><section id="data-refresh-box" class="data-refresh-box" aria-label="Aineiston päivittäminen" data-update-available="false">
   <p id="data-refresh-status" role="status" aria-live="polite">Tiedot päivittyvät automaattisesti.</p>
-</section><a href="tietosuoja.html">Tietosuoja ja selaimen tallennukset</a><br>Lähde: RingerDB / LigaDB. Tulokset ovat tallennettuja kilpailutuloksia. Aineistoa tarkistetaan ajastetusti.<details class="photo-credit"><summary>Kuvan tiedot</summary><p><span>Kuva: © Marie-Lan Nguyen / Wikimedia Commons.</span> <a href="https://commons.wikimedia.org/wiki/File:Dukic_v_Tsirekidze_Tournoi_GPSO_2014_t143233.jpg" target="_blank" rel="noopener">Alkuperäinen kuva</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" translate="no">CC BY 3.0</a>. <span>Kuvaa on pienennetty ja sen päällä on tumma sävytys. Kuvituskuva kansainvälisestä painista.</span></p></details></footer>
+</section><a href="tietosuoja.html">Tietosuoja ja selaimen tallennukset</a><br>Lähde: RingerDB / LigaDB. Tulokset ovat tallennettuja kilpailutuloksia. Aineistoa tarkistetaan ajastetusti.<details class="photo-credit"><summary>Kuvan tiedot</summary><p><span>Kuva: © Marie-Lan Nguyen / Wikimedia Commons.</span> <a href="https://commons.wikimedia.org/wiki/File:Dukic_v_Tsirekidze_Tournoi_GPSO_2014_t143233.jpg" target="_blank" rel="noopener">Alkuperäinen kuva</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" translate="no">CC BY 3.0</a>. <span>Kuvaa on pienennetty ja sen päällä on tumma sävytys. Kuvituskuva kansainvälisestä painista.</span></p></details><details id="pwa-install-options" class="pwa-install-options"><summary>Asenna sovellus</summary><p>Voit lisätä Painija.fi:n puhelimen kotinäyttöön. Asennustapa riippuu selaimesta.</p><button id="pwa-install" type="button" hidden>Asenna Painija.fi</button><p>iPhone: avaa sivusto Safarissa, paina Jaa ja valitse Lisää Koti-valikkoon.</p><p>Android: avaa sivusto Chromessa ja valitse valikosta Asenna sovellus tai Lisää aloitusnäyttöön.</p><p>Aiemmin ladatut tulokset toimivat myös ilman verkkoyhteyttä. Ylläpito ja lähdearkisto tarvitsevat verkkoyhteyden.</p><p>Avaa asennettu sovellus ensimmäisen kerran verkkoyhteydellä, jotta aineisto tallentuu myös sovellukseen.</p><p id="pwa-install-status" role="status"></p><p id="pwa-offline-status" role="status"></p></details></footer>
 <noscript>Tämä sivu tarvitsee JavaScriptin.</noscript>
 </main>
 <script src="translations.js?v=20261128-calendar1" defer></script>
 <script src="i18n.js?v=20261127-navigation2" defer></script>
-<script src="palaute.js?v=3" defer></script>
+<script src="palaute.js?v=20261129-security1" defer></script>
 <script src="site-utils.js?v=20261128-calendar1" defer></script>
 <script src="search-assist.js?v=20261128-calendar1" defer></script>
 <script src="calendar-core.js?v=20261128-calendar1" defer></script>
 <script src="calendar.js?v=20261128-calendar1" defer></script>
-<script src="fresh-data.js?v=20261128-calendar1" defer></script>
+<script src="fresh-data.js?v=20261129-security1" defer></script>
 </body>
 </html>
 

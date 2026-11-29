@@ -1,27 +1,51 @@
 """One atomic SQLite store for verified standings, bouts and archived source evidence."""
-import argparse,contextlib,gzip,hashlib,json,pathlib,sqlite3,tempfile,os,unicodedata
+import argparse,contextlib,gzip,hashlib,json,pathlib,sqlite3,tempfile,os,unicodedata,fcntl,re,stat,time
 NAME='tietokanta.sqlite.gz'
 TABLES={'athlete_stats':('id','name','competitions','matches','wins','losses'),'competitions':('id','title','details'),'athletes':('id','name'),'placements':('id','athlete_id','competition_id','name','club','category','weight','place'),'matches':('id','competition_id','red','blue','winner','code','points','round'),'participants':('id','athlete_id','competition_id'),'issues':('id','source','reason'),'excluded':('id','competition_id','reason'),'source_versions':('id','source','sha256','fetched_at')}
 def js(path,marker):return json.JSONDecoder().raw_decode(path.read_text().split(marker,1)[1])[0]
 def encode(value):return json.dumps(value,ensure_ascii=False,separators=(',',':'))
-def cached_database(root):
+def cached_database(root,open_connection=False):
  source=(pathlib.Path(root)/NAME).resolve();st=source.stat()
  directory=pathlib.Path(tempfile.gettempdir())/('paini-db-cache-'+str(os.getuid()))
  directory.mkdir(mode=0o700,exist_ok=True)
  if directory.is_symlink() or directory.stat().st_uid!=os.getuid() or directory.stat().st_mode & 0o077:raise ValueError('Tietokannan välimuistihakemisto ei ole yksityinen')
- key=hashlib.sha256((str(source)+'|'+str((st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns,st.st_ctime_ns))).encode()).hexdigest()
- file=directory/(key+'.sqlite')
- if not file.exists():
-  with tempfile.NamedTemporaryFile(dir=directory,delete=False) as stream:
-   temporary=pathlib.Path(stream.name)
-   try:stream.write(gzip.decompress(source.read_bytes()))
-   except BaseException:temporary.unlink();raise
-  temporary.replace(file)
- return file
+ fd=os.open(str(directory/'.lock'),os.O_CREAT|os.O_RDWR|os.O_NOFOLLOW,0o600)
+ try:
+  fcntl.flock(fd,fcntl.LOCK_EX)
+  key=hashlib.sha256((str(source)+'|'+str((st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns,st.st_ctime_ns))).encode()).hexdigest()
+  file=directory/(key+'.sqlite')
+  if file.is_symlink() or file.exists() and (not file.is_file() or file.stat().st_uid!=os.getuid()):raise ValueError('Tietokannan välimuistiviite ei kelpaa')
+  # A crashed builder cannot leave temporary decompressed copies indefinitely.
+  for temporary in directory.glob('paini-*.tmp'):
+   entry=temporary.lstat()
+   if stat.S_ISREG(entry.st_mode) and entry.st_uid==os.getuid():temporary.unlink()
+  if not file.exists():
+   with tempfile.NamedTemporaryFile(dir=directory,prefix='paini-',suffix='.tmp',delete=False) as stream:
+    temporary=pathlib.Path(stream.name)
+    try:
+     with gzip.open(source,'rb') as incoming:
+      import shutil
+      shutil.copyfileobj(incoming,stream)
+     stream.flush();os.fsync(stream.fileno())
+    except BaseException:temporary.unlink();raise
+   temporary.replace(file)
+  os.utime(file,ns=(time.time_ns(),file.stat().st_mtime_ns))
+  versions=[]
+  for candidate in directory.glob('*.sqlite'):
+   entry=candidate.lstat()
+   if re.fullmatch(r'[a-f0-9]{64}\.sqlite',candidate.name) and stat.S_ISREG(entry.st_mode) and entry.st_uid==os.getuid():versions.append((candidate,entry.st_atime_ns))
+  ordered=sorted(versions,key=lambda item:(item[0]!=file,-item[1]))
+  for candidate,_ in ordered[2:]:
+   try:candidate.unlink()
+   except FileNotFoundError:pass
+  # Open before releasing the cleanup lock. Existing SQLite connections remain
+  # valid on POSIX even when a subsequent scan removes their old cache entry.
+  return sqlite3.connect(file.as_uri()+'?mode=ro',uri=True) if open_connection else file
+ finally:
+  fcntl.flock(fd,fcntl.LOCK_UN);os.close(fd)
 @contextlib.contextmanager
 def connection(root):
- file=cached_database(root)
- db=sqlite3.connect(file.as_uri()+'?mode=ro',uri=True)
+ db=cached_database(root,open_connection=True)
  db.create_function('paini_fold',1,lambda value:unicodedata.normalize('NFKC',str(value)).casefold(),deterministic=True)
  try:yield db
  finally:db.close()

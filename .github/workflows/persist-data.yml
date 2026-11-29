@@ -1,0 +1,70 @@
+name: Tarkistetun aineistoehdotuksen tallennus
+on:
+  workflow_call:
+    inputs:
+      kind:
+        type: string
+        required: true
+      artifact:
+        type: string
+        required: true
+    outputs:
+      revision:
+        value: ${{ jobs.persist.outputs.revision || jobs.propose.outputs.revision }}
+      pull_request:
+        value: ${{ jobs.persist.outputs.pull_request || jobs.propose.outputs.pull_request }}
+permissions:
+  contents: read
+jobs:
+  persist:
+    if: vars.PAINI_PROTECTED_MAIN != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.save.outputs.revision }}
+      pull_request: ${{ steps.save.outputs.pull_request }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ${{ inputs.artifact }}
+          path: candidate
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        id: save
+        env:
+          CANDIDATE_KIND: ${{ inputs.kind }}
+        with:
+          script: |
+            const {publish} = require('./tools/data-candidate.cjs');
+            await publish({github,context,core,kind:process.env.CANDIDATE_KIND,protectedMain:false});
+  propose:
+    if: vars.PAINI_PROTECTED_MAIN == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    outputs:
+      revision: ${{ steps.save.outputs.revision }}
+      pull_request: ${{ steps.save.outputs.pull_request }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ${{ inputs.artifact }}
+          path: candidate
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        id: save
+        env:
+          CANDIDATE_KIND: ${{ inputs.kind }}
+        with:
+          script: |
+            const {publish} = require('./tools/data-candidate.cjs');
+            await publish({github,context,core,kind:process.env.CANDIDATE_KIND,protectedMain:true});
