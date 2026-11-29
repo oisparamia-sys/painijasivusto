@@ -83,7 +83,7 @@ lopussa, jotta poistettujen suunnitelmien päätökset eivät katoa.
   Suunnitelmat-kansio säilyy.
 
 TESTIT
-131 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
+134 JavaScript-testiä, 70 Python-testiä ja 132 selaintestiä.
 Android-kokoinen Chromium, iPhone-kokoinen WebKit ja 320 px Chromium.
 WebKitin offline-emulaation tunnettu virhe vältetään sulkemalla oikea erillinen
 paikallinen testipalvelin. Offline-käynnistys onnistuu kaikissa kolmessa selaimessa.
@@ -352,5 +352,22 @@ raportoida odotetun yhteyskatkon myös workerin virhetapahtumana; offline-käytt
 varmistetaan aina oikeista näkyvistä toiminnoista.
 Commit-viesti: Korjaa kielivalintojen offline-käyttö ja selaintestin virheraportti
 Tiedostot: tools/service-worker-template.js, tools/test-pwa.cjs,
+tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
+tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt
+
+GITHUB-KOKEEN JATKOKORJAUKSET
+Aineistokoe loi automaattisesti muutospyynnön #2. Tulosaineisto ei muuttunut;
+muuttui vain tietovarasto/index.json. GitHub esti yhdistämisen oikein, koska
+samalle muutokselle toinen pakollinen testi oli yhä käynnissä. Yhdistäjä odottaa
+nyt enintään 20 minuuttia vain tätä nimenomaista tilannetta. Jokaisella yrityksellä
+GitHub tarkistaa suojauksen uudelleen ja työkalu tarkistaa, ettei ehdotus muuttunut.
+Epäonnistunutta testiä tai muuta suojausvirhettä ei ohiteta.
+Offline-käynnistyksessä havaittiin GitHubissa myös ajoittainen virhe kielikorjauksen
+jälkeen. Alustuksen virheen syy kirjataan nyt selaimen konsoliin ja selaintesti
+pysähtyy heti näkyvään käynnistysvirheeseen. GitHubin testit eivät hyväksy enää
+vasta uusinnalla onnistuvaa testiä. Syyn selvitys jatkuu tämän tarkennuksen avulla.
+Commit-viesti: Odota kaikkia pakollisia testejä ja tarkenna offline-virheen selvitystä
+Tiedostot: .github/workflows/mobile-tests.yml, tools/merge-data-pr.cjs,
+tools/test-data-candidate.cjs, fresh-data.js, playwright.config.cjs,
 tools/browser-tests/pwa.spec.cjs, pwa-assets.json, sw.js,
 tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

@@ -40,3 +40,22 @@ test('protected mode creates a data PR and dispatches its tests without pushing 
   assert.equal(git(['rev-parse','origin/main']),baseline);assert.equal(outputs.pull_request,'7');assert.equal(calls[0].head,'auto-calendar-500');assert.equal(calls[1].workflow_id,'mobile-tests.yml');assert.equal(calls[1].inputs.revision,outputs.revision);assert.equal(calls[1].inputs.auto_pr,'7');
  }finally{fs.rmSync(remote,{recursive:true,force:true});}
 }));
+
+function mergeFixture(){
+ const revision='a'.repeat(40),merged='b'.repeat(40),calls={merge:0,wait:0,dispatch:0,get:0};
+ const pr={state:'open',user:{login:'github-actions[bot]'},base:{ref:'main',repo:{full_name:'owner/repo'}},head:{ref:'auto-results-123',sha:revision,repo:{full_name:'owner/repo'}}};
+ const github={rest:{pulls:{get:async()=>{calls.get++;return{data:structuredClone(pr)}},merge:async()=>{calls.merge++;return{data:{merged:true,sha:merged}}}},git:{getCommit:async()=>({data:{tree:{sha:'same-tested-tree'}}})},actions:{createWorkflowDispatch:async()=>{calls.dispatch++}}},paginate:async()=>[{filename:'tietovarasto/index.json',status:'modified'}]};
+ return{pr,github,calls,args:{github,context:{eventName:'workflow_dispatch',actor:'github-actions[bot]',repo:{owner:'owner',repo:'repo'}},core:{setOutput(){}},number:1,revision,pause:async()=>{calls.wait++},maxAttempts:3}};
+}
+test('automatic merging waits for a second pending required check without bypassing GitHub',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async args=>{assert.equal(args.sha,f.args.revision);f.calls.merge++;if(f.calls.merge<3)throw Object.assign(Error('Required status check "mobile" is in progress.'),{status:405});return{data:{merged:true,sha:'b'.repeat(40)}}};
+ await M.merge(f.args);assert.equal(f.calls.wait,2);assert.equal(f.calls.merge,3);assert.equal(f.calls.dispatch,1);
+});
+test('a changed PR head stops a waiting automatic merge',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('Required status check "mobile" is in progress.'),{status:405})};f.args.pause=async()=>{f.calls.wait++;f.pr.head.sha='c'.repeat(40)};
+ await assert.rejects(M.merge(f.args),/muuttui testien/);assert.equal(f.calls.merge,1);assert.equal(f.calls.dispatch,0);
+});
+test('failed checks and unrelated protection errors are never retried or bypassed',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('Required status check "mobile" is failing.'),{status:405})};
+ await assert.rejects(M.merge(f.args),/is failing/);assert.equal(f.calls.merge,1);assert.equal(f.calls.wait,0);assert.equal(f.calls.dispatch,0);
+});

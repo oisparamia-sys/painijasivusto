@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "d764071cf7d415a4b45877998271095764aa5c6cc0e124a457f00c29cebc9a6e",
+  "release": "57d6351e9b0dec15e6aa8fa17063ebb9f338a2b6917493e56041d88cf99c2d15",
   "workerSha256": "8d9d21f74888548b0f36e98863a7cf222d4fa789748841e4b19aa898fa1dce43",
   "files": [
     {
@@ -145,7 +145,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "a4063456aded4f07b43fba34004e0a835e76aac950a9cf9184be440b5c4099bf"
+      "sha256": "2065a6f6bf2bb6f72eea471a961d6bf65570de8be1d9a2248ba1046992ca0201"
     },
     {
       "file": "home-preview.js",

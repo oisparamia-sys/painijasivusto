@@ -60,7 +60,7 @@
     if(status){status.hidden=true;status.textContent='';delete status.dataset.kind;}
     active=manifest;io.clearMemory();window.dispatchEvent(new CustomEvent("paini-offline-cache",{detail:{saved:await io.remember(active)}}));window.dispatchEvent(new Event('paini-data-ready'));
     setNotice(usingPrevious?'Aiemmin ladatut tiedot ovat käytössä.':'Tiedot päivittyvät automaattisesti.');
-   }catch{if(status){status.hidden=false;status.dataset.kind='error';status.textContent=navigator.onLine===false?'Verkkoyhteyttä ei ole, eikä tätä aineistoa ole vielä tallennettu. Yhdistä internetiin ja avaa sivu uudelleen.':'Sivua ei voitu käynnistää. Päivitä sivu ja tarkista verkkoyhteys. Latausta yritetään uudelleen yhteyden palattua.';}}
+   }catch(error){console.error('Painija: sivun alustus epäonnistui: '+error?.name+': '+error?.message);if(status){status.hidden=false;status.dataset.kind='error';status.textContent=navigator.onLine===false?'Verkkoyhteyttä ei ole, eikä tätä aineistoa ole vielä tallennettu. Yhdistä internetiin ja avaa sivu uudelleen.':'Sivua ei voitu käynnistää. Päivitä sivu ja tarkista verkkoyhteys. Latausta yritetään uudelleen yhteyden palattua.';}}
   })().finally(()=>{starting=null;});return starting;
  }
  // Legacy cached HTML must not retain a manual refresh button or public comparison navigation.
