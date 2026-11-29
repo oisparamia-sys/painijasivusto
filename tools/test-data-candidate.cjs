@@ -69,3 +69,15 @@ test('failed, unfinished, foreign or mismatched test runs can never attest a pas
  const mutations=[f=>f.job.conclusion='failure',f=>f.job.status='in_progress',f=>f.job.head_sha='c'.repeat(40),f=>f.job.run_id=99,f=>f.run.head_sha='c'.repeat(40),f=>f.run.head_branch='main',f=>f.run.event='push',f=>f.run.actor.login='other',f=>f.run.path='.github/workflows/other.yml',f=>delete f.args.context.runId];
  for(const change of mutations){const f=mergeFixture();change(f);await assert.rejects(M.merge(f.args),/Testiajo|testiajo|Testiajon/);assert.equal(f.calls.status.length,0);assert.equal(f.calls.merge,0);}
 });
+
+
+test('every reusable workflow caller supplies all permissions requested by its called jobs',()=>{
+ const folder='.github/workflows',docs=new Map(fs.readdirSync(folder).filter(n=>n.endsWith('.yml')).map(n=>['./'+folder+'/'+n,fs.readFileSync(folder+'/'+n,'utf8')])),rank={none:0,read:1,write:2};
+ function permissions(text,indent){const lines=text.match(new RegExp('^'+' '.repeat(indent)+'permissions:\n((?:^'+' '.repeat(indent+2)+'[a-z-]+: (?:read|write|none)\n)+)','m'))?.[1]||'';return Object.fromEntries([...lines.matchAll(/([a-z-]+): (read|write|none)/g)].map(m=>[m[1],m[2]]));}
+ function jobs(text){assert.ok(text.includes('\njobs:\n'));return text.split('\njobs:\n')[1].split(/(?=^  [A-Za-z_][\w-]*:[ \t]*$)/m).filter(s=>s.trim());}
+ function validate(docs){for(const [file,text] of docs)for(const job of jobs(text)){
+  const target=job.match(/^    uses: (\.\/\.github\/workflows\/[\w.-]+)[ \t]*$/m)?.[1];if(!target)continue;assert.ok(docs.has(target),target);const grant=job.includes('    permissions:')?permissions(job,4):permissions(text,0),child=docs.get(target);
+  for(const step of jobs(child)){const request=step.includes('    permissions:')?permissions(step,4):permissions(child,0);for(const [key,value] of Object.entries(request))assert.ok((rank[grant[key]]||0)>=rank[value],`${file}: ${target} requests ${key}: ${value}, caller grants ${grant[key]||'none'}`);}
+ }}
+ validate(docs);for(const name of ['kilpailuhaku.yml','calendar-scan.yml']){const broken=new Map(docs),key='./'+folder+'/'+name;broken.set(key,broken.get(key).replace(/^      statuses: write\n/m,''));assert.throws(()=>validate(broken),/requests statuses: write/);}
+});

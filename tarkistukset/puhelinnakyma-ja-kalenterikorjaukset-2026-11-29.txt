@@ -142,3 +142,13 @@ ajon torjumisen ennen tuloksen kirjaamista ja yhdistämispyyntöä.
 Commit-viesti: Kirjaa automaattihaun todennettu testitulos GitHubin vaatimalla tavalla
 Tiedostot: .github/workflows/mobile-tests.yml, tools/merge-data-pr.cjs,
 tools/test-data-candidate.cjs ja tämä tarkistusraportti.
+
+KUTSUVIEN TYÖNKULKUJEN LUPASOPIMUS
+Yhteistä julkaisutestiä kutsuvien kilpailu- ja kalenteriajojen pitää välittää
+sama testituloksen kirjaamislupa. Välitys täydennettiin molempiin kutsuihin.
+Automaattitesti käy nyt läpi kaikki paikallisten työnkulkujen kutsut ja
+varmistaa, että kutsuja sallii kutsutun työn pyytämät oikeudet. Näin puute
+havaitaan ennen ajon käynnistymistä.
+Commit-viesti: Välitä testituloksen kirjaamislupa yhteisen julkaisutyön kutsuihin
+Tiedostot: .github/workflows/kilpailuhaku.yml, .github/workflows/calendar-scan.yml,
+tools/test-data-candidate.cjs ja tämä tarkistusraportti.
