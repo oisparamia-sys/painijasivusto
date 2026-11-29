@@ -1,7 +1,7 @@
 "use strict";
 (() => {
  const M=window.PAINI_METRICS,$=s=>document.querySelector(s);
- let H,data,clubList,coverage=null,currentClub='',profileId=null;
+ let H,data,clubList,coverage=null,currentClub='',profileId=null,clubTab='overview',rosterPeople=[],rosterLimit=20;
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
  const source=(tag,text)=>{const e=node(tag,text);e.translate='no';return e;};
  function action(text,fn,cls=''){const button=node('button',text,cls);button.type='button';button.addEventListener('click',fn);return button;}
@@ -43,18 +43,29 @@
   // entire bout history to this club without source-level affiliation proof.
   const box=$('#club-coverage');box.replaceChildren(node('p','Seuran tilastot lasketaan vain tämän seuramerkinnän tulosriveistä. Painijan muiden seurojen tuloksia ei lasketa seuran saavutuksiksi.','hint'));
  }
+ function selectClubTab(tab,focus=false){
+  if(!['overview','athletes','competitions'].includes(tab))return;clubTab=tab;
+  for(const name of ['overview','athletes','competitions']){const button=$('#club-tab-'+name);button.setAttribute('aria-selected',String(name===tab));button.tabIndex=name===tab?0:-1;$('#club-panel-'+name).hidden=name!==tab;}
+  if(focus)$('#club-tab-'+tab).focus({preventScroll:true});
+ }
+ function renderRoster(){
+  const query=$('#club-athlete-search').value,found=rosterPeople.filter(person=>window.PAINI_UTILS.matchesCompetitionQuery(person.name,query));
+  const roster=$('#club-athletes');roster.replaceChildren();
+  for(const person of found.slice(0,rosterLimit)){const li=node('li'),button=action(person.name,()=>H.openProfile(person.id,button));button.translate='no';li.append(button,node('span',' · '+person.entries.length+' tulosriviä'));roster.append(li);}
+  $('#club-athlete-count').textContent=Math.min(found.length,rosterLimit)+' / '+found.length+' painijaa';$('#club-athletes-more').hidden=found.length<=rosterLimit;
+ }
  function openClub(id,updateUrl=true,focus=true,style=clubStyle){
-  if(!H)return false;const club=clubList.find(c=>c.id===id);if(!club)return false;currentClub=id;clubStyle=style;
+  if(!H)return false;const club=clubList.find(c=>c.id===id);if(!club)return false;if(currentClub!==id){clubTab='overview';rosterLimit=20;$('#club-athlete-search').value='';}currentClub=id;clubStyle=style;
   if(updateUrl){const url=new URL(location.href);url.hash=new URLSearchParams({seura:id});history.pushState(null,'',url.href);}
   H.showView('club',false,false);$('#club-title').textContent=club.name;window.PAINI_HOME?.selectClub(id);
   const year=$('#club-year').value;const entries=club.entries.filter(e=>(!year||H.year(e.item)===year)&&(!clubStyle||H.style(e.item,e.result)===clubStyle));
   const stats=$('#club-stats');stats.replaceChildren(stat('Painijatunnuksia',new Set(entries.map(e=>e.result.athleteId)).size),stat('Kilpailuja',new Set(entries.map(e=>M.key(e.item))).size),stat('Mitalisijoituksia',entries.filter(e=>e.result.place<=3).length));
   const people=new Map();for(const entry of entries){const id=entry.result.athleteId;if(!people.has(id))people.set(id,{name:entry.result.name,entries:[]});people.get(id).entries.push(entry);}
-  const roster=$('#club-athletes');roster.replaceChildren();for(const [id,person] of [...people].sort((a,b)=>a[1].name.localeCompare(b[1].name,'fi'))){const li=node('li');const b=action(person.name,event=>H.openProfile(id,b));b.translate='no';li.append(b,node('span',' · '+person.entries.length+' tulosriviä'));roster.append(li);}
+  rosterPeople=[...people].map(([id,person])=>({id,...person})).sort((a,b)=>a.name.localeCompare(b.name,'fi'));renderRoster();selectClubTab(clubTab);
   const years=new Map();for(const e of club.entries.filter(e=>!clubStyle||H.style(e.item,e.result)===clubStyle)){const y=H.year(e.item);if(!years.has(y))years.set(y,[0,0,0,0]);const values=years.get(y);values[Math.min(e.result.place,4)-1]++;}
   const body=$('#club-year-rows');body.replaceChildren();for(const [year,values] of [...years].sort((a,b)=>a[0].localeCompare(b[0],'fi'))){const tr=document.createElement('tr');[year,...values,values.reduce((a,b)=>a+b,0)].forEach((value,i)=>{const cell=node(i?'td':'th',String(value));if(!i)cell.scope='row';tr.append(cell);});body.append(tr);}
   const competitions=$('#club-competitions');competitions.replaceChildren();const seen=new Set();for(const e of [...entries].sort((a,b)=>H.date(b.item)-H.date(a.item))){if(seen.has(M.key(e.item)))continue;seen.add(M.key(e.item));const li=node('li');li.append(source('strong',e.item.title),source('p',e.item.details),node('p',String(entries.filter(entry=>M.key(entry.item)===M.key(e.item)).length)+' kilpailusijoitusta'),action('Näytä tulokset',()=>H.openCompetition(e.item)));competitions.append(li);}
-  renderClubCoverage();if(focus)$('#club-title').focus();return true;
+  renderClubCoverage();if(focus){window.scrollTo({top:0,left:0,behavior:'instant'});$('#club-title').focus({preventScroll:true});}return true;
  }
  function profile(entries,id){
   if(!H)return;profileId=id;window.PAINI_HOME?.selectAthlete(id);const values=M.highlights(entries,H.date),parent=$('#career-highlights');parent.replaceChildren(node('h3','Uran kohokohdat tässä aineistossa'));
@@ -70,6 +81,11 @@
   $('#home-search-form').addEventListener('submit',event=>{event.preventDefault();$('#search').value=$('#home-search').value;$('#competition').value='';H.search();$('#result-year').value=$('#home-year')?.value||'';$('#result-style').value=$('#home-style')?.value||'';$('#club').value='';$('#category').value='';H.search();H.showView('results');});
   document.querySelectorAll('[data-open-view]').forEach(button=>button.addEventListener('click',()=>H.showView(button.dataset.openView)));
   $('#club-search').addEventListener('input',renderClubs);for(const id of ['club-list-year','club-list-kind','club-list-style'])$('#'+id)?.addEventListener('change',renderClubs);$('#club-year').addEventListener('change',()=>{if(currentClub)openClub(currentClub,false);});
+  for(const tab of ['overview','athletes','competitions'])$('#club-tab-'+tab).addEventListener('click',()=>selectClubTab(tab));
+  document.querySelector('.club-profile-tabs').addEventListener('keydown',event=>{const tabs=['overview','athletes','competitions'],index=tabs.indexOf(clubTab);let next;if(event.key==='ArrowRight')next=tabs[(index+1)%3];if(event.key==='ArrowLeft')next=tabs[(index+2)%3];if(event.key==='Home')next=tabs[0];if(event.key==='End')next=tabs[2];if(next){event.preventDefault();selectClubTab(next,true);}});
+  $('#club-athlete-search').addEventListener('input',()=>{rosterLimit=20;renderRoster();});
+  $('#club-athletes-more').addEventListener('click',()=>{const previous=rosterLimit;rosterLimit+=20;renderRoster();$('#club-athletes').children[previous]?.querySelector('button')?.focus({preventScroll:true});});
+  window.PAINI_SEARCH_ASSIST?.attach('club-athlete-search',null,()=>rosterPeople.map(person=>({label:person.name,value:person.name,words:window.PAINI_UTILS.searchWords(person.name)})));
   refreshFeatureYears();
   renderHome();renderClubs();window.addEventListener('paini-language-change',()=>{renderHome();renderCoverages();});
   coverage=window.PAINI_COVERAGE||null;
@@ -78,7 +94,7 @@
   window.PAINI_HOME?.mount({data,registry:window.PainiRegistry,clubs:clubList,date:H.date,year:H.year,style:H.style,utils:window.PAINI_UTILS,openProfile:id=>H.openProfile(id),openClub,openCompetition:H.openCompetition});
  }
  let clubStyle='';
- const capture=()=>!H?null:({club:currentClub,clubStyle,fields:Object.fromEntries(['home-search','club-search','club-year','home-year','home-style','club-list-year','club-list-style','club-list-kind','bouts-year','favorite-year','favorite-style'].map(id=>[id,$('#'+id).value]))});
- const restore=state=>{if(!state||!H)return;for(const [id,value]of Object.entries(state.fields||{})){const el=document.getElementById(id);if(el&&typeof value==='string')el.value=value;}if(state.club){currentClub=state.club;openClub(currentClub,false,false,state.clubStyle||'');}};
+ const capture=()=>!H?null:({club:currentClub,clubStyle,clubTab,rosterLimit,fields:Object.fromEntries(['home-search','club-search','club-year','home-year','home-style','club-list-year','club-list-style','club-list-kind','club-athlete-search','bouts-year','favorite-year','favorite-style'].map(id=>[id,$('#'+id).value]))});
+ const restore=state=>{if(!state||!H)return;for(const [id,value]of Object.entries(state.fields||{})){const el=document.getElementById(id);if(el&&typeof value==='string')el.value=value;}if(state.club){currentClub=state.club;clubTab=state.clubTab||'overview';rosterLimit=Number.isSafeInteger(state.rosterLimit)&&state.rosterLimit>=20?state.rosterLimit:20;openClub(currentClub,false,false,state.clubStyle||'');}};
  window.PAINI_FEATURES={update:bundle=>{data=bundle.data;refreshFeatureYears();window.PAINI_SEARCH_ASSIST?.update(data);clubList=M.clubs(data);coverage=bundle.coverage;renderHome();renderClubs();renderCoverages();window.PAINI_HOME?.update({data,clubs:clubList});},init,profile,openClub,capture,restore,hashFor:view=>view==='club'?new URLSearchParams({seura:currentClub}).toString():null,onView:view=>{if(view==='clubs')renderClubs();},competitionCoverage:()=>{} /* Compatibility with an older cached script.js. */};
 })();

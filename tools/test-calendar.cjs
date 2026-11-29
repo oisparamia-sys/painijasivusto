@@ -27,3 +27,11 @@ test('removed, cancelled and postponed source entries remain inspectable',()=>{
 test('the calendar manifest verifies the exact accepted data and is not replaced by invalid data',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'paini-calendar-export-'));try{const raw=JSON.stringify(data([event('one','2026-11-01')]))+'\n';fs.writeFileSync(path.join(root,'calendar-data.json'),raw);const manifest=E.build(root);assert.equal(manifest.sha256,crypto.createHash('sha256').update(raw).digest('hex'));assert.equal(manifest.events,1);const before=fs.readFileSync(path.join(root,'calendar-manifest.json'));fs.writeFileSync(path.join(root,'calendar-data.json'),'{}');assert.throws(()=>E.build(root));assert.deepEqual(fs.readFileSync(path.join(root,'calendar-manifest.json')),before);}finally{fs.rmSync(root,{recursive:true,force:true});}
 });
+
+test('translated category searches and aggregate camp/competition filters preserve every source category',()=>{
+ const d=data(['camp','boys-camp','girls-camp','women-camp','youth-camp','sm','competition'].map((category,n)=>({...event(String(n),'2026-11-30'),category})));
+ const U=require('../site-utils.js');assert.equal(C.events(d,'2026-11',{query:'Camps',matches:U.matchesCompetitionQuery}).length,5);assert.equal(C.events(d,'2026-11',{query:'Läger',matches:U.matchesCompetitionQuery}).length,5);assert.equal(C.events(d,'2026-11',{category:'all-camps'}).length,5);assert.equal(C.events(d,'2026-11',{category:'camp'}).length,1);assert.equal(C.events(d,'2026-11',{category:'all-competitions'}).length,2);for(const category of ['__proto__','constructor'])assert.equal(C.events(d,'2026-11',{category}).length,0);
+});
+test('upcoming events include ongoing events and exclude cancelled or ended ones',()=>{
+ const d=data([event('past','2026-11-01'),event('ongoing','2026-11-28','2026-11-30'),event('next','2026-12-01'),{...event('cancelled','2026-11-29'),status:'cancelled'}]);assert.deepEqual(C.upcoming(d,'2026-11-29').map(e=>e.id),['ongoing','next']);
+});
