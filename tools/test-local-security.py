@@ -10,7 +10,7 @@ D=module('security_database','shared-database.py');V=module('security_preview','
 class LocalSecurity(unittest.TestCase):
  def test_both_servers_reject_hidden_external_links_host_and_foreign_origin(self):
   with tempfile.TemporaryDirectory() as temp:
-   root=pathlib.Path(temp)/'site';root.mkdir();(root/'index.html').write_text('public');(root/'yllapito.html').write_text('admin');(root/'.git').mkdir();(root/'.git/config').write_text('private');(root/'secret.json').write_text('private');outside=pathlib.Path(temp)/'outside.txt';outside.write_text('external');(root/'data.js').symlink_to(outside);(root/'assets').mkdir();(root/'assets/escape.svg').symlink_to(outside)
+   root=pathlib.Path(temp)/'site';root.mkdir();(root/'index.html').write_text('public');(root/'yllapito.html').write_text('admin');(root/'.git').mkdir();(root/'.git/config').write_text('private');(root/'secret.json').write_text('private');outside=pathlib.Path(temp)/'outside.txt';outside.write_text('external');(root/'data.js').symlink_to(outside);(root/'script.js').symlink_to(root/'.git/config');(root/'theme.js').symlink_to(root/'secret.json');(root/'assets').mkdir();(root/'assets/escape.svg').symlink_to(outside)
    for handler in [ligadb.Handler,V.Handler]:
     def factory(*args,**kwargs):
      if handler is ligadb.Handler:return handler(*args,**kwargs)
@@ -24,7 +24,7 @@ class LocalSecurity(unittest.TestCase):
       self.assertEqual(request('/yllapito.html')[1]['X-Frame-Options'],'DENY')
       self.assertEqual(request('/%79llapito.html')[1]['X-Frame-Options'],'DENY')
       self.assertEqual(request('/index.html')[1]['X-Frame-Options'],'SAMEORIGIN')
-      for path in ['/.git/config','/%2e%67it/config','/assets/../.git/config','/data.js','/assets/escape.svg','/secret.json','/tools/ligadb.py','/assets/','/tietovarasto/versiot/old.gz']:
+      for path in ['/.git/config','/%2e%67it/config','/assets/../.git/config','/data.js','/script.js','/theme.js','/assets/escape.svg','/secret.json','/tools/ligadb.py','/assets/','/tietovarasto/versiot/old.gz']:
        for method in ['GET','HEAD']:self.assertEqual(request(path,method)[0],403,(handler.__name__,path,method))
       self.assertEqual(request('/',headers={'Host':'attacker.example'})[0],403)
       self.assertEqual(request('/api/database',headers={'Host':'attacker.example'})[0],403)
@@ -61,4 +61,8 @@ class LocalSecurity(unittest.TestCase):
      with D.connection(root) as current:self.assertEqual(current.execute('select value from test').fetchone()[0],3)
     finally:
      if old:old.close()
+    outside=pathlib.Path(temporary)/'outside.gz';outside.write_bytes(gzip.compress(b'private'))
+    source.unlink();source.symlink_to(outside)
+    with patch.object(D.gzip,'open',side_effect=AssertionError('Outside database must not be opened')):
+     with self.assertRaises(ValueError):D.cached_database(root)
 if __name__=='__main__':unittest.main()

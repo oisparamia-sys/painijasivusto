@@ -89,20 +89,24 @@ class LocalBoundary:
   hosts=self.headers.get_all('Host',[])
   if len(hosts)!=1:return False
   return bool(re.fullmatch(r'(?:127\.0\.0\.1|localhost)(?::'+str(self.server.server_port)+r')?',hosts[0],re.I))
+ def public_file(self,relative):
+  parts=relative.parts
+  if not parts or any(p.startswith('.') for p in parts):return False
+  if len(parts)==1:return str(relative) in ROOT_FILES or str(relative) in ROOT_RESOURCES
+  return parts[0] in DIRECTORIES and relative.suffix.lower() in DIRECTORIES[parts[0]] or bool(re.fullmatch(r'tietovarasto/(?:lahteet|versiot)/[a-f0-9]{64}\.gz|tietovarasto/(?:lahdehistoria\.jsonl|index\.json)',str(relative)))
  def allowed_path(self):
   root=pathlib.Path(self.directory).resolve()
   try:
    path=urllib.parse.unquote(urllib.parse.urlsplit(self.path).path,errors='strict')
    if '\\' in path or '\x00' in path:return False
    parts=pathlib.PurePosixPath(path).parts[1:]
-   if any(p.startswith('.') for p in parts):return False
    relative=pathlib.PurePosixPath(*parts) if parts else pathlib.PurePosixPath('index.html')
-   if len(relative.parts)==1:
-    permitted=str(relative) in ROOT_FILES or str(relative) in ROOT_RESOURCES
-   else:permitted=relative.parts[0] in DIRECTORIES and relative.suffix.lower() in DIRECTORIES[relative.parts[0]] or bool(re.fullmatch(r'tietovarasto/(?:lahteet|versiot)/[a-f0-9]{64}\.gz|tietovarasto/(?:lahdehistoria\.jsonl|index\.json)',str(relative)))
+   if not self.public_file(relative):return False
    target=(root/str(relative)).resolve()
-   return permitted and target.is_file() and root in target.parents
-  except (ValueError,OSError,UnicodeError):return False
+   if not target.is_file() or root not in target.parents:return False
+   # An allowed alias must not expose an unlisted or hidden file inside root.
+   return self.public_file(pathlib.PurePosixPath(target.relative_to(root).as_posix()))
+  except (ValueError,OSError,UnicodeError,RuntimeError):return False
  def parse_request(self):
   if not super().parse_request():return False
   if not self.local_host():self.send_error(403,'Only a local Host is allowed');return False

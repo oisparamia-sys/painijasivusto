@@ -326,3 +326,13 @@ tools/update-data.cjs
 translations.js
 ulkoasuvertailu.html
 yllapito.html
+
+JATKOTARKISTUKSEN TÄSMENNYS
+Sallitun tiedostonimen symbolinen linkki ei saa paljastaa projektin sisäistä
+piilotiedostoa tai muuta sallittujen tiedostojen listaan kuulumatonta tiedostoa.
+Myös linkin lopullisen kohteen nimi tarkistetaan. Paikallinen tietokantarajapinta
+ei seuraa tietokantatiedoston linkkiä toiseen tiedostoon. Molemmat kiertotavat
+toistettiin ensin vaarattomilla mallitiedostoilla ja estettiin.
+Jatkocommitin viesti: Estä piilotiedostojen avaaminen sallittujen linkkien kautta
+Tiedostot: tools/local-http.py, tools/shared-database.py,
+tools/test-local-security.py, tarkistukset/korjaukset-ja-suunnitelmat-2026-11-29.txt

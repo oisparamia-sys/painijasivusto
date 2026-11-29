@@ -5,7 +5,10 @@ TABLES={'athlete_stats':('id','name','competitions','matches','wins','losses'),'
 def js(path,marker):return json.JSONDecoder().raw_decode(path.read_text().split(marker,1)[1])[0]
 def encode(value):return json.dumps(value,ensure_ascii=False,separators=(',',':'))
 def cached_database(root,open_connection=False):
- source=(pathlib.Path(root)/NAME).resolve();st=source.stat()
+ project=pathlib.Path(root).resolve();original=project/NAME
+ if original.is_symlink():raise ValueError('Tietokantaviite ei saa osoittaa projektin ulkopuolelle tai toiseen tiedostoon')
+ source=original.resolve();st=source.stat()
+ if source.parent!=project:raise ValueError('Tietokanta ei kuulu projektikansioon')
  directory=pathlib.Path(tempfile.gettempdir())/('paini-db-cache-'+str(os.getuid()))
  directory.mkdir(mode=0o700,exist_ok=True)
  if directory.is_symlink() or directory.stat().st_uid!=os.getuid() or directory.stat().st_mode & 0o077:raise ValueError('Tietokannan välimuistihakemisto ei ole yksityinen')
