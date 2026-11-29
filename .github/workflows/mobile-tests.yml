@@ -79,6 +79,7 @@ jobs:
       contents: write
       pull-requests: write
       actions: write
+      statuses: write
     outputs:
       revision: ${{ steps.merge.outputs.revision }}
     steps:

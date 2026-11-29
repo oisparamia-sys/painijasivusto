@@ -17,7 +17,7 @@ test('data PR merging refuses code changes before any merge request is sent',asy
  await assert.rejects(M.merge({github,context:{eventName:'workflow_dispatch',actor:'github-actions[bot]',repo:{owner:'owner',repo:'repo'}},core:{setOutput(){}},number:1,revision}),/kiellettyjä/);assert.equal(merged,false);
 });
 test('each external Actions dependency is pinned to its verified immutable commit',()=>{
- const lock=JSON.parse(fs.readFileSync('tools/actions-lock.json'));for(const name of fs.readdirSync('.github/workflows').filter(n=>n.endsWith('.yml'))){const text=fs.readFileSync('.github/workflows/'+name,'utf8');for(const m of text.matchAll(/uses:\s+(actions\/[\w-]+)@([^\s]+)\s+# (v\d+)/g))assert.equal(m[2],lock.actions[m[1]+'@'+m[3]]);for(const m of text.matchAll(/uses:\s+([^\s]+)/g))if(!m[1].startsWith('./'))assert.match(m[1],/^actions\/[\w-]+@[a-f0-9]{40}$/);assert.match(text,/\npermissions:\n  contents: read\n/);}
+ const lock=JSON.parse(fs.readFileSync('tools/actions-lock.json'));for(const name of fs.readdirSync('.github/workflows').filter(n=>n.endsWith('.yml'))){const text=fs.readFileSync('.github/workflows/'+name,'utf8');for(const m of text.matchAll(/^\s*(?:-\s*)?uses:\s+(actions\/[\w-]+)@([^\s]+)\s+# (v\d+)/gm))assert.equal(m[2],lock.actions[m[1]+'@'+m[3]]);for(const m of text.matchAll(/^\s*(?:-\s*)?uses:\s+([^\s]+)/gm))if(!m[1].startsWith('./'))assert.match(m[1],/^actions\/[\w-]+@[a-f0-9]{40}$/);assert.match(text,/\npermissions:\n  contents: read\n/);}
  const mobile=fs.readFileSync('.github/workflows/mobile-tests.yml','utf8');assert.match(mobile,/mobile:\n    permissions:\n      contents: read\n/);assert.match(mobile,/publish:\n    permissions:\n      contents: read\n      pages: write\n      id-token: write/);
 });
 
@@ -42,10 +42,11 @@ test('protected mode creates a data PR and dispatches its tests without pushing 
 }));
 
 function mergeFixture(){
- const revision='a'.repeat(40),merged='b'.repeat(40),calls={merge:0,wait:0,dispatch:0,get:0};
+ const revision='a'.repeat(40),merged='b'.repeat(40),calls={merge:0,wait:0,dispatch:0,get:0,status:[]};
  const pr={state:'open',user:{login:'github-actions[bot]'},base:{ref:'main',repo:{full_name:'owner/repo'}},head:{ref:'auto-results-123',sha:revision,repo:{full_name:'owner/repo'}}};
- const github={rest:{pulls:{get:async()=>{calls.get++;return{data:structuredClone(pr)}},merge:async()=>{calls.merge++;return{data:{merged:true,sha:merged}}}},git:{getCommit:async()=>({data:{tree:{sha:'same-tested-tree'}}})},actions:{createWorkflowDispatch:async()=>{calls.dispatch++}}},paginate:async()=>[{filename:'tietovarasto/index.json',status:'modified'}]};
- return{pr,github,calls,args:{github,context:{eventName:'workflow_dispatch',actor:'github-actions[bot]',repo:{owner:'owner',repo:'repo'}},core:{setOutput(){}},number:1,revision,pause:async()=>{calls.wait++},maxAttempts:3}};
+ const github={rest:{pulls:{get:async()=>{calls.get++;return{data:structuredClone(pr)}},merge:async()=>{calls.merge++;return{data:{merged:true,sha:merged}}}},git:{getCommit:async()=>({data:{tree:{sha:'same-tested-tree'}}})},repos:{createCommitStatus:async args=>calls.status.push(args)},actions:{createWorkflowDispatch:async()=>{calls.dispatch++},getWorkflowRun:async()=>({data:run}),listJobsForWorkflowRun:()=>{}}},paginate:async method=>method===github.rest.actions.listJobsForWorkflowRun?[job]:[{filename:'tietovarasto/index.json',status:'modified'}]};
+ const run={event:'workflow_dispatch',path:'.github/workflows/mobile-tests.yml',head_sha:revision,head_branch:pr.head.ref,actor:{login:'github-actions[bot]'}},job={run_id:42,head_sha:revision,name:'mobile',status:'completed',conclusion:'success'};
+ return{pr,run,job,github,calls,args:{github,context:{eventName:'workflow_dispatch',actor:'github-actions[bot]',runId:42,repo:{owner:'owner',repo:'repo'}},core:{setOutput(){}},number:1,revision,pause:async()=>{calls.wait++},maxAttempts:3}};
 }
 test('automatic merging waits for a second pending required check without bypassing GitHub',async()=>{
  const f=mergeFixture();f.github.rest.pulls.merge=async args=>{assert.equal(args.sha,f.args.revision);f.calls.merge++;if(f.calls.merge<3)throw Object.assign(Error('Required status check "mobile" is in progress.'),{status:405});return{data:{merged:true,sha:'b'.repeat(40)}}};
@@ -58,4 +59,13 @@ test('a changed PR head stops a waiting automatic merge',async()=>{
 test('failed checks and unrelated protection errors are never retried or bypassed',async()=>{
  const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('Required status check "mobile" is failing.'),{status:405})};
  await assert.rejects(M.merge(f.args),/is failing/);assert.equal(f.calls.merge,1);assert.equal(f.calls.wait,0);assert.equal(f.calls.dispatch,0);
+});
+
+
+test('automatic data merging reports only the independently verified full test result on the exact revision',async()=>{
+ const f=mergeFixture();await M.merge(f.args);assert.equal(f.calls.status.length,1);assert.deepEqual(f.calls.status[0],{owner:'owner',repo:'repo',sha:f.args.revision,state:'success',context:'mobile',description:'Aineiston ja puhelinselainten pakolliset testit onnistuivat',target_url:'https://github.com/owner/repo/actions/runs/42'});assert.equal(f.calls.merge,1);
+});
+test('failed, unfinished, foreign or mismatched test runs can never attest a passing data revision',async()=>{
+ const mutations=[f=>f.job.conclusion='failure',f=>f.job.status='in_progress',f=>f.job.head_sha='c'.repeat(40),f=>f.job.run_id=99,f=>f.run.head_sha='c'.repeat(40),f=>f.run.head_branch='main',f=>f.run.event='push',f=>f.run.actor.login='other',f=>f.run.path='.github/workflows/other.yml',f=>delete f.args.context.runId];
+ for(const change of mutations){const f=mergeFixture();change(f);await assert.rejects(M.merge(f.args),/Testiajo|testiajo|Testiajon/);assert.equal(f.calls.status.length,0);assert.equal(f.calls.merge,0);}
 });

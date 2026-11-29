@@ -7,6 +7,16 @@ async function merge({github,context,core,number,revision,pause=ms=>new Promise(
  if(pr.state!=='open'||pr.user.login!=='github-actions[bot]'||pr.base.ref!=='main'||pr.head.repo.full_name!==pr.base.repo.full_name||pr.head.sha!==revision||!match)throw Error('Aineistomuutospyyntö muuttui tai sen alkuperä ei kelpaa');
  const files=await github.paginate(github.rest.pulls.listFiles,{...context.repo,pull_number:number,per_page:100});
  if(!files.length||files.some(f=>!allowed(f.filename,match[1])||f.status==='removed'||f.previous_filename))throw Error('Aineistomuutospyyntö sisältää kiellettyjä tiedostoja');
+ // workflow_dispatch job checks are not eligible as required PR checks.
+ // Verify the real completed test job before reporting its result as the
+ // commit status recommended by GitHub; never manufacture an untested pass.
+ if(!Number.isSafeInteger(context.runId)||context.runId<1)throw Error('Testiajon tunniste puuttuu');
+ const {data:run}=await github.rest.actions.getWorkflowRun({...context.repo,run_id:context.runId});
+ if(run.event!=='workflow_dispatch'||run.path!=='.github/workflows/mobile-tests.yml'||run.head_sha!==revision||run.head_branch!==pr.head.ref||run.actor?.login!=='github-actions[bot]')throw Error('Testiajo ei vastaa aineistoehdotusta');
+ const jobs=await github.paginate(github.rest.actions.listJobsForWorkflowRun,{...context.repo,run_id:context.runId,filter:'latest',per_page:100});
+ const tests=jobs.filter(job=>job.name==='mobile');
+ if(tests.length!==1||tests[0].run_id!==context.runId||tests[0].head_sha!==revision||tests[0].status!=='completed'||tests[0].conclusion!=='success')throw Error('Pakollinen testiajo ei ole onnistunut tälle versiolle');
+ await github.rest.repos.createCommitStatus({...context.repo,sha:revision,state:'success',context:'mobile',description:'Aineiston ja puhelinselainten pakolliset testit onnistuivat',target_url:`https://github.com/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`});
  // GitHub enforces the branch's required checks/reviews; no bypass is used.
  let result;
  for(let attempt=0;attempt<maxAttempts;attempt++){
