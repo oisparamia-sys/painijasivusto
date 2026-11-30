@@ -1,5 +1,13 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+  ["Seuroja ei löytynyt. Tyhjennä haku tai muuta rajauksia.","No clubs found. Clear the search or change the filters.","Inga föreningar hittades. Rensa sökningen eller ändra filtren."],
+  ["Tyhjennä seurahaku","Clear club search","Rensa föreningssökning"],
+  ["Painijoita ei löytynyt. Tyhjennä nimi tai muuta seuran rajauksia.","No wrestlers found. Clear the name or change the club filters.","Inga brottare hittades. Rensa namnet eller ändra föreningens filter."],
+  ["Päivitys ei valmistunut. Voit yrittää uudelleen.","The update did not finish. You can try again.","Uppdateringen slutfördes inte. Du kan försöka igen."],
+  ["Kilpailutulokset – Painija.fi","Competition results – Painija.fi","Tävlingsresultat – Painija.fi"],
+  ["Seurat – Painija.fi","Clubs – Painija.fi","Föreningar – Painija.fi"],
+  ["Ottelut – Painija.fi","Bouts – Painija.fi","Matcher – Painija.fi"],
+  ["Kisakalenteri – Painija.fi","Event calendar – Painija.fi","Tävlingskalender – Painija.fi"],
   ["Näytä lisää seuroja","Show more clubs","Visa fler föreningar"],
   ["Tyhjennä seurahaun rajaukset","Clear club search filters","Rensa föreningssökningens filter"],
   ["Avattua seuramerkintää ei enää löydy päivitetyistä tiedoista. Voit etsiä seuraa uudelleen.","The opened club entry is no longer in the updated data. You can search for the club again.","Den öppnade föreningsposten finns inte längre i de uppdaterade uppgifterna. Du kan söka efter föreningen igen."],

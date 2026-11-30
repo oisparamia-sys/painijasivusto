@@ -65,8 +65,7 @@ jobs:
       - name: Valmistele testattu sivusto
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.auto_pr == ''
         run: |
-          mkdir _site
-          git archive HEAD | tar -x -C _site
+          python3 tools/build-pages.py --root . --output _site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.auto_pr == ''
         with:

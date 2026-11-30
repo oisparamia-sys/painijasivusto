@@ -74,7 +74,8 @@ def build(root='.'):
  revision=hashlib.sha256(b'v3\n'+a.read_bytes()+b.read_bytes()+history_text.encode()).hexdigest()
  if (root/NAME).exists():
   with connection(root) as old:previous_revision=old.execute("select value from metadata where key='revision'").fetchone()[0]
-  if previous_revision==revision:return stats(root)
+  if previous_revision==revision:
+   result=stats(root);(root/'tietokanta-tila.json').write_text(encode(result)+'\n');return result
  data=js(a,'window.PAINI_SHARED_DATA = ');bouts=js(b,'window.PAINI_BOUTS_DATA = ')
  with tempfile.TemporaryDirectory(prefix='paini-db-build-') as temporary:
   file=pathlib.Path(temporary)/'database.sqlite';db=sqlite3.connect(file);db.execute('pragma foreign_keys=on')
@@ -113,7 +114,9 @@ def build(root='.'):
   for line in history_text.splitlines():
    e=json.loads(line);digest=e['sha256']
    if digest not in seen:
-    raw=(archive/e['blob']).read_bytes()
+    relative=pathlib.PurePosixPath(e['blob']);blob=archive/e['blob']
+    if relative.is_absolute() or '..' in relative.parts or '\\' in e['blob'] or blob.is_symlink() or archive.resolve() not in blob.resolve().parents:raise ValueError('Lähdearkiston tiedostoviite ei kelpaa')
+    raw=blob.read_bytes()
     if hashlib.sha256(gzip.decompress(raw)).hexdigest()!=digest:raise ValueError('Lähteen tarkistussumma ei täsmää')
     db.execute('insert into source_blobs values (?,?)',(digest,raw));seen.add(digest)
    db.execute('insert into source_versions values (?,?,?,?)',(e['id'],e['source'],digest,e.get('fetchedAt')))

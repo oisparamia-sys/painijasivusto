@@ -1,0 +1,248 @@
+JULKAISUVALMIUS, 20 KÄYTTÖLIITTYMÄVIRHETTÄ JA 10 MUUTA VIRHETTÄ
+Päivä: 30.11.2026
+Pohjaversio: dcc33bdd (uusin automaattinen aineisto säilytetty).
+
+RAJAUS JA LASKENTATAPA
+Tämä on uusi tarkastus edellisen vakautuskorjauksen jälkeen. U01–U20 ja O01–O10
+ovat tämän kierroksen erilliset löydökset. Saman löydöksen eri oireita ei lasketa
+uusiksi virheiksi. Saavutettavuus- ja palautumispuutteet on erotettu aineiston
+oikeellisuudesta: kaikki 20 käyttöliittymäkohtaa eivät ole kriittisiä julkaisuesteitä.
+Julkaisuvalmiuden kooste viittaa samoihin tunnuksiin eikä lisää niitä lukumäärään.
+
+JULKAISUVALMIUDEN HAVAINNOT
+1. Korjattu: Pages-paketti muodostettiin koko Git-versiosta. Uusi muodostaja
+   tools/build-pages.py sallii vain seuratut sovellustiedostot ja tarkistaa kaikki
+   PWA:n vaatimat tiedostot ennen paketin luontia. Kehitystyökalut, suunnitelmat,
+   erillinen varmuuskopiot-kansio, data-3.js ja muut irralliset kopiot jäävät pois.
+   Nykyisen ylläpidon käyttämät aineisto- ja arkistolataukset säilyvät. Versio-
+   tiedostoista sallitaan vain nykyisen tietovarasto/index.json-hakemiston tarkat
+   SHA-256-viitteet; irrallisia versiohakemiston tiedostoja ei julkaista.
+   Tämä ei tee julkisesta GitHub-repositoriosta yksityistä.
+2. Korjatut aineiston oikeellisuus- ja turvallisuuspuutteet: O02, O03, O05, O06,
+   O08, O09 ja O10. Niiden virheelliset syötteet toistetaan erillisillä testikopioilla.
+3. Avoin: tietosuojasivun vastuutahon tiedot, yhteydenottotapa ja käsittelyn
+   kuvaus odottavat käyttäjän vahvistusta. Tietoja on kysytty; niitä ei arvata.
+   Sivustoa ei tämän vuoksi merkitä valmiiksi laajempaan julkaisuun.
+4. Tarkistettu ennallaan: kuvan tekijä, alkuperäinen lähde, lisenssi ja muutokset
+   on ilmoitettu sivun alalaidassa. Aineiston puutteista kerrotaan käyttöliittymässä.
+
+20 KÄYTTÖLIITTYMÄLÖYDÖSTÄ
+
+U01 – Tuloshaun tyhjennys jättää kohdistuksen piilotettuun painikkeeseen
+Kohta: script.js
+Korjaus: Tyhjennys siirtää kohdistuksen näkyvään hakukenttään.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U02 – Yhdistetyn painijan vanha ja uusi tunnus näkyvät suosikkiasetuksissa erillisinä suosikkeina
+Kohta: home-settings.js
+Korjaus: Sama nykyinen painija näytetään vain kerran. Poisto poistaa kaikki saman nykyisen painijan suosikkiviittaukset. Tallennettuja alkuperäistunnuksia ei kirjoiteta uudelleen, joten yhdistämisen peruuttaminen säilyy mahdollisena.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U03 – Täyden suosikkilistan virhe näkyy vain suljetuissa asetuksissa
+Kohta: home-settings.js
+Korjaus: Täyden listan ilmoitus näytetään myös sivun näkyvässä ilmoitusalueessa.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U04 – Suosikkien poistopainikkeista puuttuu kohteen saavutettava nimi
+Kohta: home-settings.js
+Korjaus: Poistopainikkeen saavutettava nimi sisältää suosikin nimen.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U05 – Seurahaun ja seuran painijahaun tyhjästä tuloksesta puuttuu palautumisohje
+Kohta: site-features.js
+Korjaus: Tyhjään seuralistaan tulee ohje ja tyhjennyspainike; myös tyhjä painijalista selitetään.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U06 – Avoimet hakuehdotukset jäävät vanhaan aineistoon päivityksessä
+Kohta: search-assist.js
+Korjaus: Aineiston vaihto sulkee vanhat ehdotukset ja poistaa vanhan aktiivisen viittauksen. Escape säilyttää hakutekstin myös, jos lista sulkeutui juuri käynnistyksen aikana.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U07 – Hakuehdotuksen Enter käsittelee keskeneräistä IME-kirjoitusta valintana
+Kohta: search-assist.js
+Korjaus: Keskeneräisen syöttömenetelmän näppäintapahtumat jätetään syöttömenetelmän käsiteltäviksi.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U08 – Kalenterin hakurajaukset puuttuvat osoitteesta ja katoavat linkin avaamisessa
+Kohta: calendar.js
+Korjaus: Haku ja tapahtumalaji tallentuvat osoitteeseen ja palautuvat myös hitaan käynnistyksen aikana.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U09 – PDF-lähteen latauslinkki rikkoutuu selaimen välimuistipalussa
+Kohta: source-viewer.js
+Korjaus: PDF:n väliaikaista latausosoitetta ei vapauteta selaimen säilyttämässä historia-entryssä.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U10 – Tietokantahaun virhe jättää vanhat tulosrivit uuden haun alle
+Kohta: database-viewer.js
+Korjaus: Epäonnistunut haku tyhjentää vanhat rivit ja sivutiedon sekä tarjoaa uudelleenyrityksen.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U11 – Tietokannan tyhjä haku poistaa julkisessa näkymässä myös sarakeotsikot
+Kohta: database-viewer.js
+Korjaus: Sarakerakenne saadaan koko tietoryhmästä ennen hakurajausta, joten tyhjä haku säilyttää otsikot.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U12 – Julkisen sijoitustaulun Tunnus-lajittelu ei käytä tulostunnusta
+Kohta: database-viewer.js
+Korjaus: Julkisella sijoitusrivillä on nyt lajittelun käyttämä oikea id eli pysyvä tulostunnus.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U13 – Tietokannan sivunumero ei säily osoitteessa tai päivityksessä
+Kohta: database-viewer.js
+Korjaus: Sivunumero tallentuu osoitteeseen ja palautuu latauksessa.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U14 – Painijaprofiilin paluu voi kohdistaa piilotettuun tuloshakuun
+Kohta: script.js
+Korjaus: Paluu valitsee näkyvän lähtönäkymän otsikon, jos alkuperäistä avauspainiketta ei ole.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U15 – Näkymän koon muutos voi piilottaa kohdistetun asetuskentän
+Kohta: mobile-ui.js
+Korjaus: Suljettavan paneelin sisällä oleva kohdistus siirtyy paneelin avauspainikkeeseen.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U16 – Tietokannan vierityspainikkeet eivät noudata vähennetyn liikkeen asetusta
+Kohta: database-viewer.js
+Korjaus: Ohjelmallinen vieritys on välitön vähennetyn liikkeen asetuksella. Muulloin aiempi pehmeä vieritys säilyy. Julkisen käyttöliittymän jo olemassa olevaa liikeasetuksen tukea ei toteuteta uudelleen.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U17 – Seuraprofiilin ja näkymien selaimen otsikko ei kerro avattua näkymää
+Kohta: script.js, site-features.js
+Korjaus: Välilehden otsikko kertoo nykyisen näkymän tai seuran nimen.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U18 – Sovelluspäivityksen odottamaton virhe jättää päivityspainikkeen lukkoon
+Kohta: pwa.js
+Korjaus: Päivityksen lähetysvirhe ja aikakatkaisu palauttavat painikkeen käytettäväksi ja kertovat uudelleenyrityksestä.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U19 – Vaalean tai tumman teeman vaihtaminen ei sulje asetuksia kuten ulkoasuversion vaihto
+Kohta: theme.js
+Korjaus: Teeman vaihto sulkee puhelimen asetuspaneelin ja palauttaa kohdistuksen avauspainikkeeseen.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+U20 – Asetusvalikon Escape ei sulje sisällön päälle avautuvaa valikkoa
+Kohta: mobile-ui.js
+Korjaus: Escape sulkee puhelimen asetuspaneelin; avoimen dialogin oma sulkeminen säilytetään.
+Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
+
+10 MUUTA LÖYDÖSTÄ
+
+O01 – Tallennusten tyhjennys poistaa saman palvelimen muiden projektipolkujen aineistovälimuistit
+Kohta: storage-settings.js
+Korjaus: Poistetaan yhteisistä välimuisteista vain tämän projektipolun URL:t. Muiden projektien osat säilyvät.
+Varmistus: tools/test-release-readiness.cjs, vastaava O-tunnus.
+
+O02 – Palautustyökalu ei kierrätä nykyistä tuloshakemistoa edelliseksi versioksi
+Kohta: tools/restore-data.cjs
+Korjaus: Palautuksen valmistelu ottaa nykyiset tulososat mukaan ennen vientiä, joten nykyinen indeksi kiertyy oikeaksi edelliseksi versioksi.
+Varmistus: tools/test-restore.cjs, vastaava O-tunnus.
+
+O03 – Palautus ei kopioi muodostajan käyttämää kattavuushistorian täsmällistä sisältöä
+Kohta: tools/restore-data.cjs
+Korjaus: Palautetaan myös muodostajan kirjoittamat kattavuushistorian täsmälliset tavut, joiden tarkistussumma on manifestissa.
+Varmistus: tools/test-restore.cjs, vastaava O-tunnus.
+
+O04 – Yhteisen tietokannan muuttumaton uudelleenmuodostus ei korjaa puuttuvaa tilatiedostoa
+Kohta: tools/shared-database.py
+Korjaus: Myös muuttumaton muodostus kirjoittaa tietokannan oikean tilatiedoston uudelleen muuttamatta tietokantaa.
+Varmistus: tools/test-shared-database.py, vastaava O-tunnus.
+
+O05 – Tietokannan lähdearkiston tiedostoviite sallii polun arkiston ulkopuolelle
+Kohta: tools/shared-database.py
+Korjaus: Arkistoviite ei saa olla absoluuttinen, sisältää ylöspäin vievää polkua tai osoittaa arkiston ulkopuolelle. Symbolinen linkki hylätään.
+Varmistus: tools/test-shared-database.py, vastaava O-tunnus.
+
+O06 – Varmuuskopion uudelleenkäytön tarkistus sallii vapaan blob-polun
+Kohta: tools/review-core.cjs
+Korjaus: Aiemman varmuuskopion on oltava täsmällisesti sen SHA-256-tunnisteen mukaisessa versiohakemistossa myös todellisen tiedostopolun perusteella.
+Varmistus: tools/test-restore.cjs, vastaava O-tunnus.
+
+O07 – Ylläpidon kolmivaiheinen yhdistäminen kadottaa __proto__-nimisen JSON-avaimen
+Kohta: admin-export.js
+Korjaus: Yhdistetyn JSON-olion avaimet määritellään omina ominaisuuksina. Erikoisnimi ei muuta prototyyppiä eikä katoa.
+Varmistus: tools/test-release-readiness.cjs, vastaava O-tunnus.
+
+O08 – Tulosaineiston lataaja hyväksyy osan lajin ja tiedostonimen ristiriidan
+Kohta: data-access.js
+Korjaus: Tulososan lajin, polun ja SHA-256-tunnisteen on täsmättävä; myös osamäärän raja vastaa julkaisutyökalun rajaa.
+Varmistus: tools/test-release-readiness.cjs, vastaava O-tunnus.
+
+O09 – Otteluvienti ei hylkää virheellisiä pisteitä tai voittotapaa ennen julkaisua
+Kohta: tools/export-bouts.cjs
+Korjaus: Tuntematon voittotapa ja negatiiviset, murto-osaiset tai väärän pituiset pisteet hylätään ennen julkisten tiedostojen muodostamista.
+Varmistus: tools/test-release-readiness.cjs, vastaava O-tunnus.
+
+O10 – Tallennustransaktio hyväksyy tiedoston jonka palautus sitten kieltää
+Kohta: tools/review-core.cjs
+Korjaus: Transaktio hyväksyy etukäteen vain ne tiedostot, jotka sen palautus osaa käsitellä. Virhe pysäyttää ennen lokia tai kirjoituksia.
+Varmistus: tools/test-release-readiness.cjs, vastaava O-tunnus.
+
+TESTAUS
+157 Node-testiä: onnistui.
+7 yhteisen tietokannan Python-testiä: onnistui.
+3 paikallisen HTTP-rajauksen testiä: onnistui.
+Nykyiset 57 144 vahvistettua ottelua hyväksyttiin uudessa viennin tarkistuksessa.
+216 paikallista selaintestiä: onnistui ilman uusintayrityksiä.
+Viimeinen tietokannan liikeasetuksen täsmennys tarkistetaan erikseen kaikilla
+kolmella selaimella ja lopullisessa koko GitHub-testiajossa.
+GitHub-testien ja julkaisun lopputulos kerrotaan keskustelussa.
+Lisäksi varsinainen rajattu julkaisupaketti muodostetaan ja avataan iPhonessa ja
+320 pikselin puhelinkoossa; kehityspalvelimen API ei ole tässä kokeessa käytössä.
+Oikeita kilpailu-, ottelu- tai rekisteritietoja ei muokattu tämän tarkastuksen vuoksi.
+
+AUTOMAATTINEN HYVÄKSYNTÄTARKISTUS
+Yksi paikallinen muutos-/testikomento hylättiin, koska sen tulkittiin sallivan
+varmuuskopiohistorian liian laajasti Pagesiin. Tarkistus osoitti, että nykyinen
+ylläpito sisältää jo versioiden latauslinkit ja aiempi työnkulku julkaisi koko
+Git-version. Turvallisempi toteutus rajaa lataukset vain nykyiseen hakemistoon
+kirjattuihin viitteisiin; irralliset varmuuskopiot ja kehitystiedostot estetään.
+Nykyistä palautustoimintoa ei poisteta eikä uusia arkistotietoja julkaista.
+
+COMMIT-VIESTI
+Korjaa julkaisuvalmiuden puutteet ja 30 erillistä toiminta- ja käyttöliittymävirhettä
+
+TIEDOSTOT
+.github/workflows/mobile-tests.yml
+admin-export.js
+automaattihaku.html
+calendar.js
+data-access.js
+database-viewer.js
+fresh-data.js
+home-settings.js
+index.html
+kilpailut.html
+lahde.html
+mobile-ui.js
+painijat.html
+pwa-assets.json
+pwa.js
+script.js
+search-assist.js
+site-features.js
+source-viewer.js
+storage-settings.js
+sw.js
+tarkistukset/julkaisuvalmius-30-korjausta-2026-11-30.txt
+theme.js
+tietokanta.html
+tietosuoja.html
+tools/browser-tests/mobile.spec.cjs
+tools/browser-tests/release-readiness.spec.cjs
+tools/build-pages.py
+tools/export-bouts.cjs
+tools/local-http.py
+tools/restore-data.cjs
+tools/review-core.cjs
+tools/shared-database.py
+tools/test-mobile-ui.cjs
+tools/test-release-readiness.cjs
+tools/test-restore.cjs
+tools/test-shared-database.py
+tools/test-theme.cjs
+translations.js
+ulkoasuvertailu.html
+yllapito.html

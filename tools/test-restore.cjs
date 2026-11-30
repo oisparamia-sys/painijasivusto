@@ -125,3 +125,16 @@ test('restore never gives an old athlete or result ID to a new person, even afte
  const next=R.importCompetitions(state.data,[{source:source.replace('Testi','Uusi'),title:'Uusi',fileInfo:'Testi',details:'Testi, 2.1.2026',rows:[{name:'Ville Uusi',club:'Seura',category:'Pojat',weight:'30',place:1}]}],{autoMergeNames:true});
  const row=next.competitions.at(-1).rows[0];assert.ok(Number(row.athleteId.slice(8))>=ceiling);assert.ok(Number(row.resultId.slice(6))>=resultCeiling);
 }));
+
+test('O02 restoration rotates the live result index into the retained previous version',()=>fixture(({root})=>{
+ const before=JSON.parse(fs.readFileSync(path.join(root,'tulokset/index.json')));S.restore(root,1);assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,'tulokset/previous-index.json'))),before);for(const part of before.parts)assert.ok(fs.existsSync(path.join(root,part.file)));
+}));
+test('O03 restoration publishes exactly the history bytes referenced by its manifest',()=>fixture(({root})=>{
+ const coverage=require('../site-metrics.js').coverage(D.load(root).data,D.load(root).bouts),history=require('./coverage-history.cjs').append({version:1,samples:[]},coverage,'2026-11-27T06:00:00Z');fs.writeFileSync(path.join(root,'kattavuushistoria.json'),JSON.stringify(history,null,2));S.restore(root,1);const descriptor=JSON.parse(fs.readFileSync(path.join(root,'aineisto-manifest.json'))).files.coverageHistory,bytes=fs.readFileSync(path.join(root,descriptor.file));assert.equal(descriptor.sha256,require('node:crypto').createHash('sha256').update(bytes).digest('hex'));assert.deepEqual(JSON.parse(bytes),history);
+}));
+test('O06 existing backup reuse refuses a blob reference outside its content-addressed directory',()=>fixture(({root})=>{
+ const file=path.join(root,'tietovarasto/index.json'),index=JSON.parse(fs.readFileSync(file)),latest=index.versions.find(v=>v.sha256===index.runs.at(-1).refs['data.js']);fs.copyFileSync(path.join(root,latest.blob),path.join(root,'unexpected.gz'));latest.blob='unexpected.gz';fs.writeFileSync(file,JSON.stringify(index));assert.throws(()=>Q.snapshot(root,'test'),/tiedostoviite/);
+}));
+test('O02 restoration refuses linked result parts before preparing a replacement',()=>fixture(({root,newer})=>{
+ const index=JSON.parse(fs.readFileSync(path.join(root,'tulokset/index.json'))),part=path.join(root,index.parts[0].file),outside=path.join(root,'outside.json');fs.copyFileSync(part,outside);fs.unlinkSync(part);fs.symlinkSync(outside,part);assert.throws(()=>S.restore(root,1),/tiedostoviite/);assert.deepEqual(contents(root),newer);
+}));

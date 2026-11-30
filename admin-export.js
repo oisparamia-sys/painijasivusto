@@ -20,7 +20,7 @@
    const result={};for(const key of new Set([...Object.keys(theirs),...Object.keys(ours)])){
     if(['exportedAt','updatedAt','snapshotDate'].includes(key)){result[key]=ours[key]??theirs[key];continue;}
     if(['nextAthlete','nextResult'].includes(key)){result[key]=Math.max(ours[key],theirs[key]);continue;}
-    const value=merge(base[key],ours[key],theirs[key],label+'/'+key);if(value!==undefined)result[key]=value;
+    const value=merge(base[key],ours[key],theirs[key],label+'/'+key);if(value!==undefined)Object.defineProperty(result,key,{value,enumerable:true,writable:true,configurable:true});
    }return result;
   }
   throw Error('Lähdeaineisto muuttui myös muokkaamassasi kohdassa ('+label+'). Vienti keskeytettiin. Säilytä tämä välilehti ja ratkaise ristiriita uusimman aineiston kanssa.');

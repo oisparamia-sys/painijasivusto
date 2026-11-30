@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),vm=require(
 const source=fs.readFileSync('mobile-ui.js','utf8');
 function page(phone=true){
  const media={matches:phone,addEventListener:(_name,fn)=>media.change=fn},events={},docEvents={},fields={};
- for(const id of ['site-settings','result-filters','profile-share-details','result-help'])fields[id]={open:true};
+ for(const id of ['site-settings','result-filters','profile-share-details','result-help'])fields[id]={open:true,contains:()=>false};
  for(const id of ['competition','result-style','result-year','club','category','search'])fields[id]={value:''};fields['result-sort']={value:'newest'};fields['reset-filters']={};fields['filter-choice-count']={};
  const labels=Array.from({length:5},()=>({textContent:''})),window={PAINI_I18N:{language:'fi'},matchMedia:()=>media,addEventListener:(name,fn)=>events[name]=fn};
  const document={getElementById:id=>fields[id],querySelectorAll:()=>labels,addEventListener:(name,fn)=>docEvents[name]=fn};

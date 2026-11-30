@@ -7,7 +7,7 @@ test('navigation starts each section at the top and fits a narrow phone',async({
  const errors=[];page.on('pageerror',e=>errors.push(e.message));await ready(page);
  await page.locator('#home-filters summary').click();await page.selectOption('#home-year','2020');await page.locator('#home-search-form button[type=submit]').click();await expect(page.locator('#result-year')).toHaveValue('2020');await page.locator('#reset-filters').click();
  for(const name of ['results','clubs','home']){await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));await tab(page,name);expect(await page.evaluate(()=>scrollY)).toBeLessThan(5);await noOverflow(page);}
- await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await page.locator('#site-settings summary').click();await tab(page,'results');await expect(page.locator('#results tr').first()).toBeVisible();await noOverflow(page);expect(errors).toEqual([]);
+ await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');await tab(page,'results');await expect(page.locator('#results tr').first()).toBeVisible();await noOverflow(page);expect(errors).toEqual([]);
 });
 test('fuzzy suggestions, club filters and favorite star work and persist',async({page})=>{
  await ready(page);await tab(page,'clubs');await page.locator('#club-search').fill('helsngin');await expect(page.locator('#club-search-suggestions')).toBeVisible();await expect(page.locator('#club-list')).toContainText('Helsingin');
@@ -31,7 +31,7 @@ test('profile leads with year and summary and new favorite notifications appear 
  await expect(page.locator('#notifications-list li')).toHaveCount(1);await expect(page.locator('#notifications-count')).toHaveText('1');await page.locator('#notifications-read').click();await expect(page.locator('#notifications-count')).toBeHidden();await page.locator('#notifications-clear').click();await expect(page.locator('#notifications-list li')).toHaveCount(0);await noOverflow(page);
 });
 test('database browser is read-only and can inspect bout points and source records',async({page})=>{
- await page.route('**/api/database',route=>route.fulfill({status:404,body:'Not available'}));await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await expect(page.locator('#database-rows tr')).toHaveCount(50);await page.selectOption('#database-table','matches');const index=await (await page.request.get('/database-public-index.json')).json();expect(index.tables.matches).toBeGreaterThan(0);await expect(page.locator('#database-count')).toHaveText(index.tables.matches.toLocaleString('fi-FI')+' merkintää');await expect(page.locator('#database-columns')).toContainText('Pisteet');await page.locator('#database-query').fill('2020');await expect(page.locator('#database-rows tr').first()).toContainText('2020');expect(await page.locator('button:not(#database-download)').allTextContents()).toEqual(['← Vasemmalle','Oikealle →','← Edellinen','Seuraava →']);await page.locator('#database-query').fill('');await page.selectOption('#database-table','source_versions');await expect(page.locator('#database-columns')).toContainText('Tarkistussumma');await expect(page.locator('#database-rows td').first()).toHaveAttribute('data-label','Tunnus');
+ await page.route('**/api/database',route=>route.fulfill({status:404,body:'Not available'}));await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await expect(page.locator('#database-rows tr')).toHaveCount(50);await page.selectOption('#database-table','matches');const index=await (await page.request.get('/database-public-index.json')).json();expect(index.tables.matches).toBeGreaterThan(0);await expect(page.locator('#database-count')).toHaveText(index.tables.matches.toLocaleString('fi-FI')+' merkintää');await expect(page.locator('#database-columns')).toContainText('Pisteet');await page.locator('#database-query').fill('2020');await expect(page.locator('#database-rows tr').first()).toContainText('2020');expect(await page.locator('button:not(#database-download)').allTextContents()).toEqual(['Yritä hakua uudelleen','← Vasemmalle','Oikealle →','← Edellinen','Seuraava →']);await page.locator('#database-query').fill('');await page.selectOption('#database-table','source_versions');await expect(page.locator('#database-columns')).toContainText('Tarkistussumma');await expect(page.locator('#database-rows td').first()).toHaveAttribute('data-label','Tunnus');
 });
 test('database opens separately and its source and result references are actual links',async({page,context})=>{
  await context.route('https://turniereklassisch.ringerdb.de/**',route=>route.fulfill({status:200,contentType:'text/html',body:'<h1>Official source test</h1>'}));
@@ -74,7 +74,7 @@ test('redesigned hero preserves typed search, contrast, shortcuts and the brand 
  await expect(page.locator('.hero-picture img')).toBeVisible();
  expect(await page.locator('.hero-picture img').evaluate(img=>img.complete&&img.naturalWidth>0)).toBeTruthy();
  for(const theme of ['light','dark']){
-  await page.locator('#site-settings summary').click();await page.selectOption('#theme',theme);await page.locator('#site-settings summary').click();
+  await page.locator('#site-settings summary').click();await page.selectOption('#theme',theme);await expect(page.locator('#site-settings')).not.toHaveAttribute('open');
   await page.locator('#home-search').fill('Tahir');await expect(page.locator('#home-search-suggestions')).toBeVisible();
   const colors=await page.locator('#home-search').evaluate(el=>{const s=getComputedStyle(el);return [s.color,s.backgroundColor,s.webkitTextFillColor];});
   expect(colors).toEqual(['rgb(25, 28, 36)','rgb(255, 255, 255)','rgb(25, 28, 36)']);await page.locator('#home-search').press('Escape');await expect(page.locator('#home-search')).toHaveValue('Tahir');await noOverflow(page);
@@ -86,7 +86,7 @@ test('redesigned hero preserves typed search, contrast, shortcuts and the brand 
 
 test('home coverage is a compact text summary without charts or a measurement table',async({page,context})=>{
  await ready(page);const box=page.locator('#home-coverage');await expect(box).toContainText('Tuonnin kattavuusvaroituksia sisältäviä kilpailuja:');await expect(box.locator('svg,meter,table')).toHaveCount(0);await noOverflow(page);
- await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await page.locator('#site-settings summary').click();await noOverflow(page);
+ await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');await noOverflow(page);
  await context.setOffline(true);await tab(page,'results');await tab(page,'home');await expect(box.locator('svg,meter,table')).toHaveCount(0);await context.setOffline(false);
 });
 
@@ -104,7 +104,7 @@ test('reload always starts at the top and the top Home brand performs a full hom
 });
 
 test('blue and gold comparison preserves fuzzy searches, favorites, theme preference and the selected view',async({page})=>{
- await ready(page);await page.locator('#site-settings summary').click();await page.selectOption('#theme','light');await page.selectOption('#appearance','arena');
+ await ready(page);await page.locator('#site-settings summary').click();await page.selectOption('#theme','light');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');await page.locator('#site-settings summary').click();await page.selectOption('#appearance','arena');
  await expect(page.locator('html')).toHaveAttribute('data-appearance','arena');await expect(page.locator('#theme')).toBeDisabled();await expect(page.locator('#site-settings')).not.toHaveAttribute('open','');await noOverflow(page);
  await tab(page,'results');await page.locator('#search').fill('Tahir');await expect(page.locator('#search-suggestions')).toBeVisible();await page.locator('#search').press('Escape');await page.locator('#results .name-button').first().click();await page.locator('#favorite-athlete').click();await expect(page.locator('#favorite-athlete')).toHaveAttribute('aria-pressed','true');
  await page.locator('#site-settings summary').click();await page.selectOption('#appearance','current');await expect(page.locator('#theme')).toBeEnabled();await expect(page.locator('#theme')).toHaveValue('light');await expect(page.locator('#site-settings')).not.toHaveAttribute('open','');await expect(page.locator('#favorite-athlete')).toHaveAttribute('aria-pressed','true');await expect(page.locator('#wrestler-view')).toBeVisible();await noOverflow(page);
@@ -119,7 +119,7 @@ test('comparison page opens both real designs independently',async({page})=>{
 });
 
 test('Kuulas and Kupari keep queries and original theme while selection closes mobile settings',async({page})=>{
- await ready(page);await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await page.locator('#site-settings summary').click();
+ await ready(page);await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');
  for(const [slug,appearance,note] of [['kuulas','clarity','Kuulas on vaalea ulkoasu.'],['kupari','copper','Kupari on tumma ulkoasu.']]){
   await page.goto('/index.html?ilme='+slug);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(page.locator('html')).toHaveAttribute('data-appearance',appearance);await noOverflow(page);
   await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await expect(page.locator('#search-suggestions')).toBeVisible();await page.locator('#search').press('Escape');

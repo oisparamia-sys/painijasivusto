@@ -299,8 +299,10 @@ function openProfile(athleteId, opener = null, updateUrl = true, focus = true) {
 }
 function closeProfile(updateUrl = true) {
   if (updateUrl) writeSectionRoute(profileReturnView);
-  const target = profileOpener?.isConnected ? profileOpener : $("#search");
+  const opener = profileOpener;
   showView(profileReturnView,false,false);
+  const fallback = profileReturnView === "club" ? $("#club-title") : profileReturnView === "clubs" ? $("#clubs-heading") : profileReturnView === "home" ? $("#home-heading") : profileReturnView === "bouts" ? $("#bouts-heading") : profileReturnView === "calendar" ? $("#calendar-heading") : $("#results-heading");
+  const target = opener?.isConnected && !opener.closest("[hidden]") ? opener : fallback;
   target.focus({preventScroll: true});
   const saved = resultsScroll;
   const generation = ++restoreGeneration;
@@ -418,7 +420,7 @@ function showView(view, focus = true, updateUrl = true) {
   if(view!=="results")clearMissingCompetition();
   if(featureViewNames.includes(view)&&!document.getElementById(view+"-view"))view="results";
   if (updateUrl) {saveResultRoute();writeSectionRoute(view);}
-  document.title = defaultPageTitle;
+  document.title = ({home:defaultPageTitle,results:"Kilpailutulokset – Painija.fi",clubs:"Seurat – Painija.fi",calendar:"Kisakalenteri – Painija.fi",bouts:"Ottelut – Painija.fi"})[view] || defaultPageTitle;
   profileState = null;
   profileOpener = null;
   $("#wrestler-view").hidden = true;
@@ -530,6 +532,7 @@ $("#reset-filters").addEventListener("click", () => {
   $("#competition-search").value = "";
   resultCompetitionPicker.close();
   refreshFilters();
+  $("#search").focus({preventScroll:true});
 });
 $("#competition").addEventListener("change", refreshFilters);
 $("#result-style").addEventListener("change", refreshFilters);

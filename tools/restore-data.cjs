@@ -52,9 +52,16 @@ function prepare(root,number){
   fs.writeFileSync(path.join(temp,'data.js'),files.get('data.js'));
   if(fs.existsSync(path.join(root,'tietokanta.sqlite.gz'))){fs.symlinkSync(path.resolve(root,'tietovarasto'),path.join(temp,'tietovarasto'),'dir');execFileSync(process.env.PAINI_PYTHON||'python3',[path.join(__dirname,'shared-database.py'),'build','--root',temp],{maxBuffer:1024*1024});}
   if(fs.existsSync(path.join(root,'kattavuushistoria.json')))fs.copyFileSync(path.join(root,'kattavuushistoria.json'),path.join(temp,'kattavuushistoria.json'));
+  const parts=path.join(root,'tulokset');if(fs.existsSync(parts)){
+   if(!fs.lstatSync(parts).isDirectory()||fs.lstatSync(parts).isSymbolicLink())throw Error('Tulosaineiston hakemistoviite ei kelpaa');
+   const target=path.join(temp,'tulokset');fs.mkdirSync(target);
+   for(const name of fs.readdirSync(parts))if(/^(?:index|previous-index)\.json$|^(?:athletes|competitions)-[a-f0-9]{64}\.json$/.test(name)){
+    const source=path.join(parts,name);if(!fs.lstatSync(source).isFile()||fs.lstatSync(source).isSymbolicLink())throw Error('Tulosaineiston tiedostoviite ei kelpaa');fs.copyFileSync(source,path.join(target,name));
+   }
+  }
   E.build(temp);
   for(const file of ['ottelut-public.json','ottelut-manifest.json','kattavuus.json','aineisto-manifest.json','etusivu-aineisto.json'])files.set(file,fs.readFileSync(path.join(temp,file)));
-  for(const file of ['tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json'])if(fs.existsSync(path.join(temp,file)))files.set(file,fs.readFileSync(path.join(temp,file)));
+  for(const file of ['tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','kattavuushistoria.json'])if(fs.existsSync(path.join(temp,file)))files.set(file,fs.readFileSync(path.join(temp,file)));
   for(const file of fs.readdirSync(path.join(temp,'tulokset')))files.set('tulokset/'+file,fs.readFileSync(path.join(temp,'tulokset',file)));
  }finally{fs.rmSync(temp,{recursive:true,force:true});}
  return {files,summary:{number,at:run.at,label:run.label,competitions:data.competitions.length,results:R.rows(data).length,matches:bouts.matches.length,

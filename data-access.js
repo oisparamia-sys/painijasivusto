@@ -29,8 +29,8 @@
   const partsByRevision=new Map();
   async function file(manifest,key){validateManifest(manifest);return entryFile(manifest.files[key]);}
   function validateParts(index){
-   if(![1,2].includes(index?.version)||!Array.isArray(index.parts)||index.parts.length>2000||!Number.isInteger(index.competitionCount)||!Number.isInteger(index.athleteCount))throw Error('Tulosaineiston osaluettelo ei kelpaa');
-   const seen=new Set();for(const p of index.parts){if(!['athletes','competitions'].includes(p.kind)||!/^tulokset\/(?:athletes|competitions)-[a-f0-9]{64}\.json$/.test(p.file)||!p.file.endsWith(p.sha256+'.json')||seen.has(p.file))throw Error('Aineiston osaviite ei kelpaa');seen.add(p.file);}
+   if(![1,2].includes(index?.version)||!Array.isArray(index.parts)||index.parts.length>20000||!Number.isSafeInteger(index.competitionCount)||index.competitionCount<0||!Number.isSafeInteger(index.athleteCount)||index.athleteCount<0)throw Error('Tulosaineiston osaluettelo ei kelpaa');
+   const seen=new Set();for(const p of index.parts){if(!['athletes','competitions'].includes(p.kind)||!/^tulokset\/(?:athletes|competitions)-[a-f0-9]{64}\.json$/.test(p.file)||!p.file.startsWith('tulokset/'+p.kind+'-')||!/^[a-f0-9]{64}$/.test(p.sha256||'')||!p.file.endsWith(p.sha256+'.json')||seen.has(p.file))throw Error('Aineiston osaviite ei kelpaa');seen.add(p.file);}
   }
   function unpackRows(value){
    if(Array.isArray(value))return value;

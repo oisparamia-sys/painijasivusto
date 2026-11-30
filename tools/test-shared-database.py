@@ -41,4 +41,18 @@ class SharedDatabase(unittest.TestCase):
    with D.connection(root) as db:self.assertEqual(gzip.decompress(db.execute('select content_gzip from source_blobs').fetchone()[0]),raw)
    (archive/'source.gz').write_bytes(gzip.compress(b'changed'));(root/'data.js').write_text((root/'data.js').read_text()+' ')
    with self.assertRaises(ValueError):D.build(root)
+ def test_o04_unchanged_build_repairs_missing_status(self):
+  with tempfile.TemporaryDirectory() as temporary:
+   root=pathlib.Path(temporary);self.fixture(root);D.build(root);before=(root/D.NAME).read_bytes();(root/'tietokanta-tila.json').unlink();expected=D.build(root);self.assertEqual(json.loads((root/'tietokanta-tila.json').read_text()),expected);self.assertEqual((root/D.NAME).read_bytes(),before)
+ def test_o05_source_archive_refuses_escape_and_symlink(self):
+  for mode in ['parent','symlink','backslash']:
+   with tempfile.TemporaryDirectory() as temporary:
+    root=pathlib.Path(temporary);self.fixture(root);archive=root/'tietovarasto';archive.mkdir();raw=b'private fixture';secret=root/'secret.gz';secret.write_bytes(gzip.compress(raw));blob='../secret.gz'
+    if mode=='symlink':
+     (archive/'alias.gz').symlink_to(secret);blob='alias.gz'
+    if mode=='backslash':
+     blob='source'+chr(92)+'part.gz';(archive/blob).write_bytes(gzip.compress(raw))
+    (archive/'lahdehistoria.jsonl').write_text(json.dumps({'id':'s','source':'https://example.test','sha256':hashlib.sha256(raw).hexdigest(),'blob':blob})+'\n')
+    with self.assertRaisesRegex(ValueError,'tiedostoviite'):D.build(root)
+    self.assertFalse((root/D.NAME).exists())
 if __name__=='__main__':unittest.main()

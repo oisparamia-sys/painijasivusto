@@ -59,6 +59,7 @@ ROOT_RESOURCES={
  'ottelut-manifest.json',
  'ottelut-public.json',
  'ottelut-raportti.json',
+ 'ottelut-raportti.md',
  'ottelut.js',
  'painijat-loader.js',
  'painijat.js',
