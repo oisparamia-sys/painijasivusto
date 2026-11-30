@@ -28,7 +28,7 @@
  };
  const hash=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))).map(n=>n.toString(16).padStart(2,'0')).join('');
  const scripts=new Map();
- function load(file){if(file==='site-utils.js'&&window.PAINI_UTILS||file==='search-assist.js'&&window.PAINI_SEARCH_ASSIST)return Promise.resolve();if(scripts.has(file))return scripts.get(file);const promise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=new URL(file+'?v=20261129-mobile1',base).href;script.onload=resolve;script.onerror=()=>{scripts.delete(file);script.remove();reject(Error(file));};document.head.append(script);});scripts.set(file,promise);return promise;}
+ function load(file){if(file==='site-utils.js'&&window.PAINI_UTILS||file==='search-assist.js'&&window.PAINI_SEARCH_ASSIST)return Promise.resolve();if(scripts.has(file))return scripts.get(file);const promise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=new URL(file+'?v=20261129-stability1',base).href;script.onload=resolve;script.onerror=()=>{scripts.delete(file);script.remove();reject(Error(file));};document.head.append(script);});scripts.set(file,promise);return promise;}
  let io;
  async function remember(manifest){
   window.PAINI_OFFLINE_CACHE={state:'saving',revision:manifest.revision};
@@ -51,7 +51,8 @@
    window.PAINI_DATA_ACCESS.current=previousManifest;window.PAINI_PAGE_STATE.update(previous);if(state)await window.PAINI_PAGE_STATE.restore(state);pending=null;throw error;
   }
   active=manifest;pending=null;io.clearMemory();await remember(active);
-  requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({...scroll,behavior:'instant'})));
+  const restoredScroll=window.PAINI_PAGE_STATE.needsScrollReset?.()?{left:0,top:0}:scroll;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({...restoredScroll,behavior:'instant'})));
   window.dispatchEvent(new Event('paini-data-ready'));setNotice('Tiedot päivittyvät automaattisesti.');
  }
  async function check(force=false){

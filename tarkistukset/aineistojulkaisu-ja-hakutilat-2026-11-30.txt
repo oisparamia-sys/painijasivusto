@@ -1,0 +1,112 @@
+AINEISTOJULKAISUN JA HAKUTILOJEN VAKAUTUS – 30.11.2026
+
+RAJAUS
+Käyttäjän 29.–30.11.2026 toimittamat virhelistat. Painiliiton lähdehaun
+bottisuojan ratkaiseminen jätettiin käyttäjän päätöksellä tämän työn ulkopuolelle.
+Kalenterin käyttöliittymän ja etusivun tapahtumanoston korjaukset kuuluvat mukaan.
+Kalenteriajon Actions-riippuvuudet päivitetään yhteisten työnkulkujen mukana.
+
+AINEISTON TURVALLINEN JULKAISU
+- Sallitaan täsmällisesti tulokset/previous-index.json.
+- Poistettavaksi kelpaavat ainoastaan SHA-256-nimiset competitions- tai
+  athletes-osat, joita uusi nykyinen tai säilytettävä edellinen indeksi ei tarvitse.
+- Edellisen indeksin on vastattava tarkalleen pääversion aiempaa nykyistä
+  indeksiä. Ilman versionvaihtoa edellisen indeksin muuttaminen estetään.
+- Tarkistetaan säilytettävien osien olemassaolo ja tarkistussummat. Artefaktin
+  manifesti kuvaa poistot erikseen; vastaanottaja tarkistaa ne uudelleen.
+- Gitin nimeämispäätelmät eivät muuta sallittujen tiedostojen määrää.
+  GitHubin tulososan uudelleennimeäminen puretaan tarkistettavaksi vanhan osan
+  poistoksi ja uuden osan lisäykseksi. Sallitaan lisäksi tarkasti rajattu indeksin
+  siirto previous-indexiksi, jos nykyinen indeksi on edelleen mukana ja
+  versioiden sisältövertailu onnistuu. Muita uudelleennimeämisiä ei sallita.
+- Yhdistämistyö tarkistaa poistojen turvallisuuden myös GitHubin muuttumattomista
+  Git-objekteista ennen suojattuun pääversioon yhdistämistä.
+- Onnistuneen yhdistämisen jälkeen käynnistetään aina yhdistetyn pääversion
+  lopputestit. Vanhan testipuun vertailu ei enää voi katkaista julkaisuketjua
+  vasta yhdistämisen jälkeen. Julkaisu vaatii edelleen uudet onnistuneet testit.
+
+TYÖNKULUT
+- Nykyisessä pohjaversiossa mobile-tuloksen todennettu kirjaus ja statuses-luvan
+  välitys oli jo korjattu; niitä ja haarasuojausta ei heikennetä.
+- Aineistoehdotus, PR-esikatselu, tavallinen koodipäivitys ja pääversion eri
+  commitit saavat erilliset testiryhmät. Aineistoehdotusten ja pääversion ajot
+  eivät peruuta toisiaan. Vain ihmisen saman PR:n vanha testi voidaan korvata.
+- Kaikki suorat Actions-riippuvuudet siirretään virallisista julkaisuista
+  tarkistettuihin Node 24 -yhteensopiviin versioihin ja lukitaan täydellisiin
+  commit-tunnisteisiin. Julkaisulinkit ja action.yml-tarkistussummat ovat
+  tools/actions-lock.json-tiedostossa. Pages-paketin virallinen yhdistelmätoiminto
+  käyttää myös lukittua Node 24 -pohjaista upload-artifactia.
+- Ohjelman oma Node 22 -testiympäristö säilyy. Automaattinen pakettivälimuisti
+  on pois käytöstä luottamusta vaativissa työvaiheissa.
+
+KÄYTTÖLIITTYMÄ
+- Seuraprofiilin painimuoto ja vuosi ovat näkyvissä, rajaukset voi tyhjentää
+  ja profiilin URL säilyttää molemmat myös jaettaessa ja päivitettäessä.
+- Vuosivalinnan muuttaminen päivittää tiedot säilyttäen näppäimistökohdistuksen.
+- Poistuneen seuran vanha nimi ja tilastot tyhjennetään. Käyttäjä ohjataan
+  ilmoituksen kanssa seurahakuun. Poistuneen kilpailun vanha valintateksti
+  tyhjennetään ja poistunut rajaus selitetään.
+- Poistuneen kohteen palautumisilmoitus saa kohdistuksen ja vieritys alkaa
+  sivun alusta. Muissa aineistopäivityksissä vieritys ja käyttäjän valinnat säilyvät.
+- Tuloshaun teksti, vuosi, painimuoto, seura, ikäluokka, kilpailuvalinta,
+  järjestys ja sivunumero tallentuvat URL:iin. Haku avautuu samana myös
+  uudessa välilehdessä. Haku- ja päivämäärälogiikkaa ei muuteta.
+- Seuralistassa näytetään ensin 40 korttia ja lisää 40 kerrallaan. Haku ja
+  suodattimet kohdistuvat edelleen kaikkiin lähdemerkintöihin.
+- Kalenteria tarkistetaan myös etusivun ollessa näkyvissä, sivulle palattaessa
+  ja yhteyden palautuessa. Seuraava tapahtuma lasketaan uudelleen Suomen
+  päivämäärän vaihtuessa; päivää tarkistetaan minuutin välein. Latausviesti
+  säilyy, kunnes kalenterin sisältö on varmistettu.
+
+TESTAUS JA JULKAISUN RAJAUS
+Kahden peräkkäisen tulos- ja painijatietojen muutoksen integraatiokoe käyttää
+muodostajaa, artefaktin tarkistusta, erillistä Git-julkaisijaa, GitHubin
+poistotarkistuksen Git-objekteja ja HTTP:stä lukevan sivuston oikeaa
+PAINI_DATA_IO-lataajaa. Se tarkistaa nykyisen ja edellisen version kaikkien
+osien säilymisen sekä vain vanhentuneiden osien poistumisen.
+Lisäksi sama kahden version koe ajettiin nykyisen kokoisen oikean aineiston
+ERISTETYLLÄ KOPIOLLA. Kopiossa muutettiin vain järjestystä ja testiversion
+metatietoa. Kaikkien tulosrivien ja julkisten painijatietojen sisällöt sekä
+pysyvät tunnisteet verrattiin alkuperäisiin. Tuotantoon ei lisätty keksittyjä
+tuloksia eikä oikeaa aineistoa järjestetty uudelleen testin vuoksi.
+
+PWA-testi käynnistää asennetun sivuston kahdesti ilman oikeasti toimivaa
+verkkopalvelinta ja varmistaa sekä tuloshaun että kalenterin. Pelkät odotetut
+yhteysvirheilmoitukset erotetaan todellisesta alustuksen epäonnistumisesta.
+Myös aiempi iPhonen kalenterikohdistuksen hallittu käynnistyskoe säilyy mukana.
+Uudet selaintestit kattavat kaikki yllä luetellut käyttöliittymäkorjaukset.
+Uusintayrityksellä pelastunut testi estää edelleen CI-julkaisun.
+
+Lopulliset testimäärät, GitHub-ajot ja julkaisun tulos ilmoitetaan keskustelussa.
+Paikallinen testipalvelin ei yksin ole todiste julkisen Pages-version päivityksestä.
+Yön aikana pääversioon tulleet automaattiset aineistopäivitykset 131b320c ja
+1fc73dc2 otettiin pohjaksi; niitä ei korvata vanhemmalla työkansion aineistolla.
+
+COMMIT-VIESTI
+Vakauta aineiston julkaisu ja korjaa hakunäkymien tilan palautuminen
+
+TIEDOSTOT
+.github/workflows/calendar-scan.yml
+.github/workflows/kilpailuhaku.yml
+.github/workflows/mobile-tests.yml
+.github/workflows/persist-data.yml
+calendar.js
+fresh-data.js
+i18n.js
+index.html
+pwa-assets.json
+script.js
+site-features.js
+sw.js
+translations.js
+tools/actions-lock.json
+tools/data-candidate.cjs
+tools/merge-data-pr.cjs
+tools/result-parts.cjs
+tools/test-data-candidate.cjs
+tools/test-results-publication.cjs
+tools/test-refresh.cjs
+tools/browser-tests/audit-fixes.spec.cjs
+tools/browser-tests/pwa.spec.cjs
+tools/browser-tests/stability.spec.cjs
+tarkistukset/aineistojulkaisu-ja-hakutilat-2026-11-30.txt

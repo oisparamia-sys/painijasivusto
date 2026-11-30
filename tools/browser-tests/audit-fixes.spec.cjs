@@ -17,7 +17,7 @@ test('home year survives a prior single competition selection',async({page})=>{
  await ready(page);await page.locator('#nav-results').click();
  await page.evaluate(()=>{const select=document.querySelector('#competition');const option=[...select.options].find(o=>o.textContent.includes('.2020'));select.value=option.value;select.dispatchEvent(new Event('change'));});
  await page.locator('#nav-home').click();await page.locator('#home-filters summary').click();await page.selectOption('#home-year','2026');await page.locator('#home-search-form button[type=submit]').click();
- await expect(page.locator('#result-year')).toHaveValue('2026');
+ await expect(page.locator('#result-year')).toHaveValue('2026');await expect(page.locator('#competition-search')).toHaveValue('');
 });
 test('browser Back restores result scroll and data refresh keeps focus visible',async({page})=>{
  await ready(page);await page.locator('#nav-results').click();await page.evaluate(()=>scrollTo(0,1000));
@@ -27,7 +27,7 @@ test('browser Back restores result scroll and data refresh keeps focus visible',
  expect(await page.evaluate(async()=>{const api=window.PAINI_PAGE_STATE,state=api.capture();api.update(api.snapshot());await api.restore(state);return document.activeElement.id==='search'&&!document.activeElement.closest('[hidden]');})).toBe(true);
 });
 test('club details keep the selected wrestling style',async({page})=>{
- await ready(page);await page.locator('#nav-clubs').click();await page.locator('#club-filters summary').click();await page.selectOption('#club-list-style','freestyle');
+ await ready(page);await page.locator('#nav-clubs').click();await page.locator('#club-filters summary').click();await page.selectOption('#club-list-style','freestyle');await page.locator('#club-search').fill('Helsingin Paini-Miehet');await page.locator('#club-search').blur();
  const card=page.locator('#club-list article').filter({has:page.getByRole('heading',{name:'Helsingin Paini-Miehet',exact:true})}).first();
  const summary=await card.locator('p').first().textContent(),count=Number(summary.match(/(\d+) kilpailua/)[1]);await card.locator('button').click();
  await expect(page.locator('#club-competitions > li')).toHaveCount(count);

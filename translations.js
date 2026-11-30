@@ -1,5 +1,9 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+  ["Näytä lisää seuroja","Show more clubs","Visa fler föreningar"],
+  ["Tyhjennä seurahaun rajaukset","Clear club search filters","Rensa föreningssökningens filter"],
+  ["Avattua seuramerkintää ei enää löydy päivitetyistä tiedoista. Voit etsiä seuraa uudelleen.","The opened club entry is no longer in the updated data. You can search for the club again.","Den öppnade föreningsposten finns inte längre i de uppdaterade uppgifterna. Du kan söka efter föreningen igen."],
+  ["Aiemmin valittua kilpailua ei enää löydy päivitetyistä tiedoista. Kilpailurajaus poistettiin; voit etsiä kilpailua uudelleen.","The previously selected competition is no longer in the updated data. Its filter was cleared; you can search again.","Den tidigare valda tävlingen finns inte längre i de uppdaterade uppgifterna. Tävlingsfiltret togs bort; du kan söka igen."],
   ["Ladataan seuraavaa tapahtumaa…","Loading the next event…","Laddar nästa evenemang…"],
   ["Painijat","Wrestlers","Brottare"],
   ["Tänään ja seuraavaksi","Today and next","Idag och framåt"],

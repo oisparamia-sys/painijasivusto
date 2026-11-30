@@ -81,3 +81,14 @@ test('every reusable workflow caller supplies all permissions requested by its c
  }}
  validate(docs);for(const name of ['kilpailuhaku.yml','calendar-scan.yml']){const broken=new Map(docs),key='./'+folder+'/'+name;broken.set(key,broken.get(key).replace(/^      statuses: write\n/m,''));assert.throws(()=>validate(broken),/requests statuses: write/);}
 });
+
+
+test('an accepted merge always dispatches final tests even when its tree cannot be compared to the prior test tree',async()=>{
+ const f=mergeFixture();f.github.rest.git.getCommit=async()=>{throw Error('The merged base has a different tree')};await M.merge(f.args);assert.equal(f.calls.merge,1);assert.equal(f.calls.dispatch,1);
+});
+test('code PRs may replace their old tests but data proposal and main revisions have separate non-cancelling groups',()=>{
+ const vm=require('node:vm'),workflow=fs.readFileSync('.github/workflows/mobile-tests.yml','utf8'),template=workflow.match(/^  group: (.+)$/m)[1],cancel=workflow.match(/^  cancel-in-progress: \$\{\{ (.+) \}\}$/m)[1];
+ const context=(event,sha,inputs={},actor='owner')=>({inputs,github:{event_name:event,sha,actor,event:event==='pull_request'?{pull_request:{number:42}}:{pull_request:{}}}}),evaluate=context=>({group:template.replace(/\$\{\{ (.*?) \}\}/g,(_,expression)=>vm.runInNewContext(expression,context,{timeout:100})),cancel:vm.runInNewContext(cancel,context,{timeout:100})});
+ const old=evaluate(context('pull_request','old')),next=evaluate(context('pull_request','new'));assert.equal(old.group,next.group);assert.equal(next.cancel,true);
+ const bot=evaluate(context('pull_request','new',{},'github-actions[bot]')),data=evaluate(context('workflow_dispatch','new',{auto_pr:'42',revision:'new'},'github-actions[bot]')),published=evaluate(context('workflow_dispatch','new',{revision:'new'},'github-actions[bot]'));assert.equal(bot.cancel,false);assert.equal(data.cancel,false);assert.equal(published.cancel,false);assert.notEqual(data.group,bot.group);assert.notEqual(data.group,published.group);assert.notEqual(evaluate(context('push','old')).group,evaluate(context('push','new')).group);
+});

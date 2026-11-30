@@ -49,3 +49,8 @@ test('offline metadata remains readable if CacheStorage loses only its manifest 
 test('offline readiness waits for the whole cache commit rather than visible data or a marker',async()=>{
  const p=page();let finish;p.io.remember=()=>new Promise(resolve=>finish=resolve);await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'saving');assert.equal(typeof p.window.PAINI_PAGE_STATE.capture,'function');finish(true);await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'ready');
 });
+
+
+test('a disappeared selected target opens its recovery message at the top instead of restoring an obsolete scroll position',async()=>{
+ const p=page();await settle();p.api.needsScrollReset=()=>true;p.setRev('new');await p.events.online();await settle();assert.equal(p.updates.length,1);assert.equal(p.scrolls[0].top,0);assert.equal(p.scrolls[0].left,0);
+});
