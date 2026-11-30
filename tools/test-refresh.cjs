@@ -54,3 +54,8 @@ test('offline readiness waits for the whole cache commit rather than visible dat
 test('a disappeared selected target opens its recovery message at the top instead of restoring an obsolete scroll position',async()=>{
  const p=page();await settle();p.api.needsScrollReset=()=>true;p.setRev('new');await p.events.online();await settle();assert.equal(p.updates.length,1);assert.equal(p.scrolls[0].top,0);assert.equal(p.scrolls[0].left,0);
 });
+
+test('returning online retries an incomplete offline snapshot without changing the displayed revision',async()=>{
+ const p=page();let attempts=0;p.io.remember=async()=>++attempts>1;await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'unavailable');
+ await p.events.online();await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'ready');assert.equal(attempts,2);assert.equal(p.updates.length,0);
+});

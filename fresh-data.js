@@ -28,7 +28,7 @@
  };
  const hash=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))).map(n=>n.toString(16).padStart(2,'0')).join('');
  const scripts=new Map();
- function load(file){if(file==='site-utils.js'&&window.PAINI_UTILS||file==='search-assist.js'&&window.PAINI_SEARCH_ASSIST)return Promise.resolve();if(scripts.has(file))return scripts.get(file);const promise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=new URL(file+'?v=20261130-release1',base).href;script.onload=resolve;script.onerror=()=>{scripts.delete(file);script.remove();reject(Error(file));};document.head.append(script);});scripts.set(file,promise);return promise;}
+ function load(file){if(file==='site-utils.js'&&window.PAINI_UTILS||file==='search-assist.js'&&window.PAINI_SEARCH_ASSIST)return Promise.resolve();if(scripts.has(file))return scripts.get(file);const promise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=new URL(file+'?v=20261130-athlete-menu1',base).href;script.onload=resolve;script.onerror=()=>{scripts.delete(file);script.remove();reject(Error(file));};document.head.append(script);});scripts.set(file,promise);return promise;}
  let io;
  async function remember(manifest){
   window.PAINI_OFFLINE_CACHE={state:'saving',revision:manifest.revision};
@@ -56,10 +56,10 @@
   window.dispatchEvent(new Event('paini-data-ready'));setNotice('Tiedot päivittyvät automaattisesti.');
  }
  async function check(force=false){
-  if(!active)return start();if(!window.PAINI_PAGE_STATE)return;if(checking)return checking;
+  if(starting)return starting;if(!active)return start();if(!window.PAINI_PAGE_STATE)return;if(checking)return checking;
   if(document.hidden||!force&&Date.now()-lastCheck<15000)return;
   lastCheck=Date.now();checking=(async()=>{
-   try{if(pending){await applyPending();return;}const manifest=await io.manifest();if(manifest.revision===active.revision){setNotice('Tiedot päivittyvät automaattisesti.');return;}
+   try{if(pending){await applyPending();return;}const manifest=await io.manifest();if(manifest.revision===active.revision){if(window.PAINI_OFFLINE_CACHE?.state!=='ready'||window.PAINI_OFFLINE_CACHE?.revision!==active.revision)await remember(active);setNotice('Tiedot päivittyvät automaattisesti.');return;}
     const bundle=await io.bundle(manifest,!!window.PAINI_BOUTS?.isReady());window.PainiRegistry.validate(bundle.data);
     window.PAINI_PAGE_STATE.validate(bundle);pending={manifest,bundle};await applyPending();
    }catch{setNotice('Uusia tietoja ei voitu ladata. Aiemmat tiedot ovat käytössä.');}
