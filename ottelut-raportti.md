@@ -1,13 +1,13 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-11-29T00:50:12.563839+00:00
+Tarkistettu: 2026-11-30T01:31:25.726785+00:00
 
 ```json
 {
-  "updated": 346,
-  "preserved": 0,
-  "failed": 2,
-  "attempted": 348,
+  "updated": 64,
+  "preserved": 2,
+  "failed": 0,
+  "attempted": 66,
   "competitions": 346,
   "matches": 57144,
   "excluded": 2493,
@@ -30,8 +30,8 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/VT/2020/FI/200229_Seinaejoki/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
-- https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm — preserved: Yhtään ottelua ei voitu vahvistaa
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
 
