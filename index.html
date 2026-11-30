@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wufqfkrcbduahtibktdi.supabase.co; worker-src 'self'; manifest-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
-<script src="security.js?v=20261129-mobile1"></script>
+<script src="security.js?v=20261129-stability1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Painija – tulokset ja tilastot</title>
 <meta name="description" content="Suomalaisten painijoiden kilpailutulokset, ottelut ja seurat yhdessä paikassa.">
-<link rel="stylesheet" href="style.css?v=20261129-mobile1">
-<link rel="stylesheet" href="palaute.css?v=20261129-mobile1">
-<script src="theme.js?v=20261129-mobile1" ></script>
-<script src="appearance.js?v=20261129-mobile1"></script>
-<script src="early-navigation.js?v=20261129-mobile1"></script>
-<script src="mobile-ui.js?v=20261129-mobile1" defer></script>
-<link rel="stylesheet" href="features.css?v=20261129-mobile1">
+<link rel="stylesheet" href="style.css?v=20261129-stability1">
+<link rel="stylesheet" href="palaute.css?v=20261129-stability1">
+<script src="theme.js?v=20261129-stability1" ></script>
+<script src="appearance.js?v=20261129-stability1"></script>
+<script src="early-navigation.js?v=20261129-stability1"></script>
+<script src="mobile-ui.js?v=20261129-stability1" defer></script>
+<link rel="stylesheet" href="features.css?v=20261129-stability1">
 
 <style>
 #bouts-view .bout-badge{display:inline-block;vertical-align:middle;font-size:13px;font-weight:650;padding:5px 10px;border-radius:7px;background:#eaf1ff;color:#174397}
@@ -41,14 +41,14 @@
 #bouts-view details{border-top:1px solid #e0e7ef;margin-top:24px;padding-top:16px}#bouts-view summary{cursor:pointer;font-weight:650}
 @media(max-width:700px){#bouts-view table{min-width:0}#bouts-view .bout-options{max-height:240px}#bouts-view .bout-stat{flex-basis:100px}}
 </style>
-<link rel="stylesheet" href="mobile.css?v=20261129-mobile1">
-<link rel="stylesheet" href="design.css?v=20261129-mobile1">
-<script src="design.js?v=20261129-mobile1" defer></script>
-<link rel="stylesheet" href="arena.css?v=20261129-mobile1">
-<link rel="stylesheet" href="alternatives.css?v=20261129-mobile1">
-<link rel="stylesheet" href="calendar.css?v=20261129-mobile1">
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#bf1520"><link rel="apple-touch-icon" href="assets/app/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Painija.fi"><link rel="stylesheet" href="pwa.css?v=20261129-mobile1"><script src="pwa.js?v=20261129-mobile1" defer></script>
-<link rel="stylesheet" href="responsive.css?v=20261129-mobile1">
+<link rel="stylesheet" href="mobile.css?v=20261129-stability1">
+<link rel="stylesheet" href="design.css?v=20261129-stability1">
+<script src="design.js?v=20261129-stability1" defer></script>
+<link rel="stylesheet" href="arena.css?v=20261129-stability1">
+<link rel="stylesheet" href="alternatives.css?v=20261129-stability1">
+<link rel="stylesheet" href="calendar.css?v=20261129-stability1">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#bf1520"><link rel="apple-touch-icon" href="assets/app/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Painija.fi"><link rel="stylesheet" href="pwa.css?v=20261129-stability1"><script src="pwa.js?v=20261129-stability1" defer></script>
+<link rel="stylesheet" href="responsive.css?v=20261129-stability1">
 </head>
 <body class="public-site">
 <aside id="pwa-update" class="pwa-update" role="status" hidden><p>Uusi sivustoversio on valmis. Päivitä, kun olet valmis jatkamaan.</p><button id="pwa-update-now" type="button">Päivitä sovellus</button><button id="pwa-update-later" type="button">Myöhemmin</button><span id="pwa-update-status" class="pwa-update-status"></span></aside>
@@ -116,9 +116,9 @@
   </div>
 </section>
 <section id="clubs-view" class="card app-feature-view" aria-labelledby="clubs-heading" hidden><h2 id="clubs-heading" tabindex="-1">Seurat</h2>
-<p>Seurat perustuvat tulosten lähdemerkintöihin. KLL-paikkakuntia ei yhdistetä seuroihin eikä kirjoitusasuja arvata samoiksi.</p><label for="club-search">Etsi seuraa tai lähdemerkintää</label><input id="club-search" type="search" placeholder="Kirjoita seuran nimi…"><details id="club-filters" class="extra-filters"><summary>Rajaa hakua</summary><div class="filters"><div class="field"><label for="club-list-year">Vuosi</label><select id="club-list-year"><option value="">Kaikki vuodet</option></select></div><div class="field"><label for="club-list-style">Painimuoto</label><select id="club-list-style"><option value="">Kaikki painimuodot</option><option value="greco">Kreikkalais-roomalainen</option><option value="freestyle">Vapaapaini</option><option value="women">Naispaini</option><option value="unknown">Ei vahvistettu</option></select></div><div class="field"><label for="club-list-kind">Lähdemerkinnän tyyppi</label><select id="club-list-kind"><option value="">Kaikki merkinnät</option><option value="club">Seuramerkinnät</option><option value="kll">Vain KLL-merkinnät</option></select></div></div></details><p id="club-count" role="status"></p><div id="club-list" class="feature-grid"></div></section>
+<p>Seurat perustuvat tulosten lähdemerkintöihin. KLL-paikkakuntia ei yhdistetä seuroihin eikä kirjoitusasuja arvata samoiksi.</p><label for="club-search">Etsi seuraa tai lähdemerkintää</label><input id="club-search" type="search" placeholder="Kirjoita seuran nimi…"><details id="club-filters" class="extra-filters"><summary>Rajaa hakua</summary><div class="filters"><div class="field"><label for="club-list-year">Vuosi</label><select id="club-list-year"><option value="">Kaikki vuodet</option></select></div><div class="field"><label for="club-list-style">Painimuoto</label><select id="club-list-style"><option value="">Kaikki painimuodot</option><option value="greco">Kreikkalais-roomalainen</option><option value="freestyle">Vapaapaini</option><option value="women">Naispaini</option><option value="unknown">Ei vahvistettu</option></select></div><div class="field"><label for="club-list-kind">Lähdemerkinnän tyyppi</label><select id="club-list-kind"><option value="">Kaikki merkinnät</option><option value="club">Seuramerkinnät</option><option value="kll">Vain KLL-merkinnät</option></select></div></div></details><p id="club-unavailable" role="status" tabindex="-1" hidden></p><button id="club-unavailable-clear" type="button" hidden>Tyhjennä seurahaun rajaukset</button><p id="club-count" role="status"></p><div id="club-list" class="feature-grid"></div><button id="club-list-more" class="club-roster-more" type="button" hidden>Näytä lisää seuroja</button></section>
 <section id="club-view" class="card app-feature-view" aria-labelledby="club-title" hidden><button type="button" data-open-view="clubs">Takaisin seuroihin</button><h2 id="club-title" translate="no" tabindex="-1"></h2><button id="favorite-club" type="button" aria-pressed="false" hidden>Lisää seura suosikiksi</button>
-<label for="club-year">Rajaa seuran tuloksia vuodella</label><select id="club-year"><option value="">Kaikki vuodet</option></select>
+<div class="filters"><div class="field"><label for="club-year">Rajaa seuran tuloksia vuodella</label><select id="club-year"><option value="">Kaikki vuodet</option></select></div><div class="field"><label for="club-style">Painimuoto</label><select id="club-style"><option value="">Kaikki painimuodot</option><option value="greco">Kreikkalais-roomalainen</option><option value="freestyle">Vapaapaini</option><option value="women">Naispaini</option><option value="unknown">Ei vahvistettu</option></select></div></div><div id="club-active-filters" class="calendar-active-filters" hidden><div id="club-filter-tags"></div><button id="club-clear-filters" type="button">Tyhjennä rajaukset</button></div>
 <div class="club-profile-tabs" role="tablist" aria-label="Seuran tiedot"><button id="club-tab-overview" type="button" role="tab" aria-controls="club-panel-overview" aria-selected="true">Yhteenveto</button><button id="club-tab-athletes" type="button" role="tab" aria-controls="club-panel-athletes" aria-selected="false" tabindex="-1">Painijat</button><button id="club-tab-competitions" type="button" role="tab" aria-controls="club-panel-competitions" aria-selected="false" tabindex="-1">Kilpailut</button></div>
 <section id="club-panel-overview" class="club-panel" role="tabpanel" aria-labelledby="club-tab-overview" tabindex="0"><div id="club-stats" class="feature-stats"></div><div id="club-coverage"></div>
 <h3>Vuosittaiset sijoitukset</h3><div class="table-wrap"><table class="yearly-table"><caption>Seuran sijoitukset koko aineistossa</caption><thead><tr><th scope="col">Vuosi</th><th scope="col">1. sija</th><th scope="col">2. sija</th><th scope="col">3. sija</th><th scope="col">Muut sijoitukset</th><th scope="col">Yhteensä</th></tr></thead><tbody id="club-year-rows"></tbody></table></div></section>
@@ -328,15 +328,15 @@
 </section><a href="tietosuoja.html">Tietosuoja ja selaimen tallennukset</a><br><span>Kilpailutulokset: RingerDB/LigaDB · Kisakalenteri: Suomen Painiliitto</span><details class="photo-credit"><summary>Kuvan tiedot</summary><p><span>Kuva: © Marie-Lan Nguyen / Wikimedia Commons.</span> <a href="https://commons.wikimedia.org/wiki/File:Dukic_v_Tsirekidze_Tournoi_GPSO_2014_t143233.jpg" target="_blank" rel="noopener">Alkuperäinen kuva</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" translate="no">CC BY 3.0</a>. <span>Kuvaa on pienennetty ja sen päällä on tumma sävytys. Kuvituskuva kansainvälisestä painista.</span></p></details><details id="pwa-install-options" class="pwa-install-options"><summary>Asenna sovellus</summary><p>Voit lisätä Painija.fi:n puhelimen kotinäyttöön. Asennustapa riippuu selaimesta.</p><button id="pwa-install" type="button" hidden>Asenna Painija.fi</button><p>iPhone: avaa sivusto Safarissa, paina Jaa ja valitse Lisää Koti-valikkoon.</p><p>Android: avaa sivusto Chromessa ja valitse valikosta Asenna sovellus tai Lisää aloitusnäyttöön.</p><p>Aiemmin ladatut tulokset toimivat myös ilman verkkoyhteyttä. Ylläpito ja lähdearkisto tarvitsevat verkkoyhteyden.</p><p>Avaa asennettu sovellus ensimmäisen kerran verkkoyhteydellä, jotta aineisto tallentuu myös sovellukseen.</p><p id="pwa-install-status" role="status"></p><p id="pwa-offline-status" role="status"></p></details></footer>
 <noscript>Tämä sivu tarvitsee JavaScriptin.</noscript>
 </main>
-<script src="translations.js?v=20261129-mobile1" defer></script>
-<script src="i18n.js?v=20261129-mobile1" defer></script>
-<script src="palaute.js?v=20261129-mobile1" defer></script>
-<script src="site-utils.js?v=20261129-mobile1" defer></script>
-<script src="search-assist.js?v=20261129-mobile1" defer></script>
-<script src="calendar-core.js?v=20261129-mobile1" defer></script>
-<script src="calendar.js?v=20261129-mobile1" defer></script>
-<script src="responsive-tables.js?v=20261129-mobile1" defer></script>
-<script src="fresh-data.js?v=20261129-mobile1" defer></script>
+<script src="translations.js?v=20261129-stability1" defer></script>
+<script src="i18n.js?v=20261129-stability1" defer></script>
+<script src="palaute.js?v=20261129-stability1" defer></script>
+<script src="site-utils.js?v=20261129-stability1" defer></script>
+<script src="search-assist.js?v=20261129-stability1" defer></script>
+<script src="calendar-core.js?v=20261129-stability1" defer></script>
+<script src="calendar.js?v=20261129-stability1" defer></script>
+<script src="responsive-tables.js?v=20261129-stability1" defer></script>
+<script src="fresh-data.js?v=20261129-stability1" defer></script>
 </body>
 </html>
 

@@ -23,8 +23,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: mobile-tests-${{ github.ref }}
-  cancel-in-progress: true
+  group: mobile-tests-${{ github.event_name }}-${{ inputs.auto_pr || github.event.pull_request.number || inputs.revision || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' && github.actor != 'github-actions[bot]' }}
 jobs:
   mobile:
     permissions:
@@ -37,14 +37,15 @@ jobs:
     outputs:
       revision: ${{ steps.version.outputs.revision }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ inputs.revision || github.sha }}
       - id: version
         run: echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
           node-version: '22'
+          package-manager-cache: false
       - run: npm install -g pnpm@12.23.0
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium webkit
@@ -55,7 +56,7 @@ jobs:
       - run: python3 tools/test-shared-database.py
       - run: python3 tools/test-fetch-cache.py
       - run: pnpm test:mobile
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: failure()
         with:
           name: mobiilitestien-virheraportti
@@ -66,7 +67,7 @@ jobs:
         run: |
           mkdir _site
           git archive HEAD | tar -x -C _site
-      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.auto_pr == ''
         with:
           path: _site
@@ -83,10 +84,10 @@ jobs:
     outputs:
       revision: ${{ steps.merge.outputs.revision }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
-      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
         id: merge
         env:
           DATA_PR: ${{ inputs.auto_pr }}
@@ -111,6 +112,6 @@ jobs:
         env:
           TESTED_REVISION: ${{ needs.mobile.outputs.revision }}
         run: test "$(git ls-remote https://github.com/${{ github.repository }}.git refs/heads/main | cut -f1)" = "$TESTED_REVISION"
-      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
-      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
         id: deployment

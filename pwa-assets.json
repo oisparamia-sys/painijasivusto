@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "cb23a6ed5dc1daa5982191dfad793252bda9df3960e9981a0571c73fd3063c83",
+  "release": "075e2faa8b7b15390e291721f96a94596f668cad7a0931a0e5fcc1d0b1bdf054",
   "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
@@ -121,7 +121,7 @@
     },
     {
       "file": "calendar.js",
-      "sha256": "5a3385e2402b5ffcc0a7a805ebfe77d2ab15ffb451fa4046c2ec9526cc21cf65"
+      "sha256": "8d60d4ce2f0bfefad4b881c2d368df4aef28d72389b904be6b81903d5bc2c7be"
     },
     {
       "file": "data-access.js",
@@ -145,7 +145,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "3b3569f1d0d223859496873fbb663197b63bc9fc7b82cb847585d797a8892bfb"
+      "sha256": "f900270bf6611a0395dcbe3163ad47963efccf4566619b9dd51ab7259f155596"
     },
     {
       "file": "home-preview.js",
@@ -157,11 +157,11 @@
     },
     {
       "file": "i18n.js",
-      "sha256": "0841573f95d2cecac7ee765fdcd6218655fe98e9202ca9a1839ae8bebdb3e78a"
+      "sha256": "27984eade3788e32306a9a2637148228e2d74ab2582bf02106333b142c880646"
     },
     {
       "file": "index.html",
-      "sha256": "2f7dbc880e04b23588f065952b82dff0f4bd5decfd54e1db5344f2fdd76fafad"
+      "sha256": "19f4956eb5d8eb7254b99051f659967c4991c80be86a3b19e6f3e75cac9f181f"
     },
     {
       "file": "manifest.webmanifest",
@@ -213,7 +213,7 @@
     },
     {
       "file": "script.js",
-      "sha256": "721c19cd16a9eed361046fc0bbae91c2ec5d26da40d8c1376f8ed6396e0377bf"
+      "sha256": "92839433b9b1814f330c3878256cfdd6d680140fb64216b307292ea12626864f"
     },
     {
       "file": "search-assist.js",
@@ -225,7 +225,7 @@
     },
     {
       "file": "site-features.js",
-      "sha256": "99a41b726ed5b553e710ada829b38eaac7387556ffd337599d25a3aac5aa9cb0"
+      "sha256": "0cdc9a1e11c778fa9636720f1b4f6b4e2caec2913c7c12e3d79e21bfc67c6b21"
     },
     {
       "file": "site-metrics.js",
@@ -253,7 +253,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "2abda2961eab4d865e8b05d3405490a77f55c7b9393886ec1bec0444ef76d992"
+      "sha256": "b5ee367bb24f88da592a2273895059ffb50f6fe75adfc4077aef2c3d36661e5a"
     }
   ]
 }

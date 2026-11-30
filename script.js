@@ -51,6 +51,18 @@ let resultsScroll = null;
 let profileReturnView = "results";
 const featureViewNames=["home","clubs","club","calendar"];
 let restoreGeneration = 0;
+let restoringResults = false;
+let resetRestoreScroll = false;
+const resultUrlFields={haku:'search',vuosi:'result-year',painimuoto:'result-style',hakuseura:'club',sarja:'category',kilpailuvalinta:'competition',jarjestys:'result-sort'};
+function resultRoute(){const params=new URLSearchParams({nakyma:'results'});for(const [key,id] of Object.entries(resultUrlFields)){const value=document.getElementById(id).value;if(value&&(key!=='jarjestys'||value!=='newest'))params.set(key,value);}if(resultsPage)params.set('sivu',String(resultsPage+1));return params.toString();}
+function saveResultRoute(){if(restoringResults||profileState||$('#search-view').hidden||new URLSearchParams(location.hash.slice(1)).get('nakyma')!=='results')return;const url=new URL(location.href);url.hash=resultRoute();if(url.href!==location.href)try{history.replaceState(history.state,'',url.href);}catch{/* Search remains usable in restricted previews. */}}
+function clearMissingCompetition(){if($("#status").dataset.reason==="missing-competition"){$("#status").hidden=true;delete $("#status").dataset.reason;}}
+function missingCompetition(){status('Aiemmin valittua kilpailua ei enää löydy päivitetyistä tiedoista. Kilpailurajaus poistettiin; voit etsiä kilpailua uudelleen.','info');$('#status').dataset.reason='missing-competition';}
+function restoreResultRoute(params){
+ const previous=restoringResults;restoringResults=true;
+ try{$('#competition-search').value='';for(const id of Object.values(resultUrlFields))document.getElementById(id).value=id==='result-sort'?'newest':'';const selected=params.get('kilpailuvalinta')||'';$('#competition').value=selected;$('#result-style').value=params.get('painimuoto')||'';refreshFilters();$('#result-year').value=params.get('vuosi')||'';refreshFilters();for(const key of ['haku','hakuseura','sarja','jarjestys'])if(params.has(key))document.getElementById(resultUrlFields[key]).value=params.get(key);if(!$('#result-sort').value)$('#result-sort').value='newest';resultsPage=/^[1-9]\d{0,5}$/.test(params.get('sivu')||'')?Number(params.get('sivu'))-1:0;render(true);if(selected&&!$('#competition').value){$('#competition-search').value='';missingCompetition();}}
+ finally{restoringResults=previous;}
+}
 const defaultPageTitle = document.title;
 const resultsPerPage = 50;
 let resultsPage = 0;
@@ -165,6 +177,7 @@ function searchDocument(item,row){
  return map.get(key);
 }
 function render(keepPage = false) {
+  if(!restoringResults)clearMissingCompetition();
   if (keepPage !== true) resultsPage = 0;
   const query = $("#search").value.trim();
   const tokens = searchWords(query.toLocaleLowerCase("fi"));
@@ -234,6 +247,7 @@ function render(keepPage = false) {
   $("#empty").hidden = count > 0;
   window.PAINI_MOBILE?.update();
   if (profileState) renderProfile();
+  saveResultRoute();
   // The directory has its own filters and is rendered when its tab is opened.
 }
 function normalizePerson(value) {
@@ -260,6 +274,7 @@ function setProfileBackLabel(){
 }
 function openProfile(athleteId, opener = null, updateUrl = true, focus = true) {
   if (!registryReady) return;
+  if(updateUrl)saveResultRoute();
   athleteId = window.PainiRegistry.resolve(sharedData, athleteId);
   if (!athleteId || !athleteRecords.has(athleteId)) return;
   restoreGeneration++;
@@ -400,8 +415,9 @@ function showView(view, focus = true, updateUrl = true) {
   clearProfileLinkError();
   if(view === "compare") view = "home";
   if(view === "competitions") view = "results";
+  if(view!=="results")clearMissingCompetition();
   if(featureViewNames.includes(view)&&!document.getElementById(view+"-view"))view="results";
-  if (updateUrl) writeSectionRoute(view);
+  if (updateUrl) {saveResultRoute();writeSectionRoute(view);}
   document.title = defaultPageTitle;
   profileState = null;
   profileOpener = null;
@@ -578,7 +594,7 @@ function profileAddress(athleteId) {
 }
 function writeSectionRoute(view,replace=false){
   const address=new URL(location.href),custom=view==='calendar'?window.PAINI_CALENDAR?.hashFor():window.PAINI_FEATURES?.hashFor(view);
-  address.hash=custom||(view==='home'?'':new URLSearchParams({nakyma:view}).toString());
+  address.hash=custom||(view==='results'?resultRoute():view==='home'?'':new URLSearchParams({nakyma:view}).toString());
   if(address.href!==location.href)try{history[replace?'replaceState':'pushState'](null,'',address.href);}catch{}
 }
 function writeProfileRoute(athleteId, replace = false) {
@@ -611,8 +627,8 @@ function routeProfileFromUrl() {
   }
   if (!params.has("painija")) {
     clearProfileLinkError();
-    if(params.has('seura')){if(!window.PAINI_FEATURES.openClub(params.get('seura'),false))showView('clubs',false,false);return;}
-    const view=params.get('nakyma');showView(['results','competitions','bouts',...featureViewNames].includes(view)?view:document.getElementById('home-view')?'home':'results',false,false);return;
+    if(params.has('seura')){if(!window.PAINI_FEATURES.openClubFromRoute(params))showView('clubs',false,false);return;}
+    const view=params.get('nakyma');if(view==='results')restoreResultRoute(params);showView(['results','competitions','bouts',...featureViewNames].includes(view)?view:document.getElementById('home-view')?'home':'results',false,false);return;
   }
   if (!registryReady) return;
   const requested = params.get("painija");
@@ -749,6 +765,7 @@ function originalResultsLink(item) {
 const refreshResultFields = ["competition", "competition-search", "result-style", "result-year", "result-sort", "search", "club", "category"];
 window.PAINI_PAGE_STATE = Object.freeze({
   busy:()=>boutsBusy,
+  needsScrollReset:()=>resetRestoreScroll,
   snapshot:()=>({data:sharedData,coverage:window.PAINI_COVERAGE,bouts:window.PAINI_BOUTS?.snapshot()||null}),
   validate(bundle){
     window.PainiRegistry.validate(bundle.data);
@@ -762,7 +779,7 @@ window.PAINI_PAGE_STATE = Object.freeze({
     sharedCompetitions=sharedData.competitions;competitions=[...sharedCompetitions];
     athleteRecords.clear();for(const person of sharedData.athleteRegistry.athletes)athleteRecords.set(person.id,person);
     if(window.PAINI_BOUTS){window.PAINI_BOUTS.reset(bundle.bouts);boutsLoading=null;}
-    refresh();window.PAINI_FEATURES.update(bundle);warmSearchIndex();
+    const prior=restoringResults;restoringResults=true;try{refresh();window.PAINI_FEATURES.update(bundle);warmSearchIndex();}finally{restoringResults=prior;}
   },
   capture() {
     const view = featureViewNames.find(name=>document.getElementById(name+"-view")&&!document.getElementById(name+"-view").hidden)||(!$("#bouts-view").hidden ? "bouts" : "results");
@@ -771,27 +788,33 @@ window.PAINI_PAGE_STATE = Object.freeze({
   },
   async restore(state) {
     if (!state || !["results", "competitions", "bouts","profile",...featureViewNames].includes(state.view)) return false;
+    const prior=restoringResults;restoringResults=true;resetRestoreScroll=false;try{
     const saved = state.results || {};
     const set = id => {
       const value=saved[id],element=document.getElementById(id);
       if (typeof value === "string") element.value=value;
     };
     ["competition", "result-style", "result-year"].forEach(set);
-    if(state.competitionSource){const selected=competitions.find(item=>item.source===state.competitionSource);if(selected)$("#competition").value=identity(selected);}
+    let competitionGone=!!saved.competition&&!competitions.some(item=>identity(item)===saved.competition);
+    if(state.competitionSource){const selected=competitions.find(item=>item.source===state.competitionSource);competitionGone=!selected;if(selected)$("#competition").value=identity(selected);}
     refreshFilters();
-    ["result-sort", "search", "club", "category", "competition-search"].forEach(set);
+    ["result-sort", "search", "club", "category"].forEach(set);
+    if(competitionGone)$('#competition-search').value='';else if(!$('#competition').value)set('competition-search');
     resultsPage=Number.isSafeInteger(state.page)&&state.page>=0?state.page:0;render(true);
     pendingBoutsState=state.bouts || null;
-    window.PAINI_FEATURES?.restore(state.features);window.PAINI_CALENDAR?.restore(state.calendar);
+    const clubFound=window.PAINI_FEATURES?.restore(state.features,state.view==='club');window.PAINI_CALENDAR?.restore(state.calendar);
     if(state.view === "profile" && state.profile){
       const id=window.PainiRegistry.resolve(sharedData,state.profile.athleteId);
       if(!id||!athleteRecords.has(id))return false;
       openProfile(id,null,false,false);profileState={...state.profile,athleteId:id};profileReturnView=state.returnView||"results";resultsScroll=state.returnScroll;setProfileBackLabel();renderProfile();
-    }else showView(state.view,false,false);
+    }else showView(state.view==='club'&&clubFound===false?'clubs':state.view,false,false);
+    if(competitionGone&&state.view==='results')missingCompetition();
+    resetRestoreScroll=state.view==='club'&&clubFound===false||competitionGone&&state.view==='results';
     const ready=state.view === "bouts" ? await loadBouts() : true;
-    const focus=(state.focusId&&document.getElementById(state.focusId))||(state.focusResultId&&document.querySelector('[data-result-id="'+CSS.escape(state.focusResultId)+'"] .name-button'));if(focus&&!focus.closest('[hidden]'))focus.focus({preventScroll:true});
+    const focus=(state.focusId&&document.getElementById(state.focusId))||(state.focusResultId&&document.querySelector('[data-result-id="'+CSS.escape(state.focusResultId)+'"] .name-button'));if(resetRestoreScroll){const notice=state.view==='club'?$('#club-unavailable'):$('#status');notice.tabIndex=-1;notice.focus({preventScroll:true});}else if(focus&&!focus.closest('[hidden]'))focus.focus({preventScroll:true});
     if(Array.isArray(state.details))document.querySelectorAll("details").forEach((el,i)=>{if(typeof state.details[i]==='boolean')el.open=state.details[i];});
     return ready;
+    }finally{restoringResults=prior;if(!restoringResults)saveResultRoute();}
   }
 });
 
