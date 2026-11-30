@@ -14,6 +14,7 @@ function pack(data){
   const matches=data.matches.map(m=>{
     const c=ci(m.competition),red=pi(m.red),blue=pi(m.blue),winner=pi(m.winner);
     if(ids.has(m.id)||red===blue||![red,blue].includes(winner)||[red,blue].some(i=>participants[i][2]!==c))throw Error('Ottelun viittaukset eivät kelpaa');
+    if(!['YPV','PV','SV','VFA','VPO','VPO1','VSU','VSU1','VP','VT','GS','FI','LOUK'].includes(m.code)||m.points!==null&&(!Array.isArray(m.points)||m.points.length!==2||!m.points.every(n=>Number.isSafeInteger(n)&&n>=0)))throw Error('Ottelun pisteet tai voittotapa eivät kelpaa');
     ids.add(m.id);
     const base=new URL('.',competitions[c].key),source=new URL(m.source);
     if(source.origin!==base.origin||new URL('.',source).href!==base.href||source.search||source.hash)throw Error('Ottelulähde ei kuulu kilpailuun');

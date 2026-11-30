@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "075e2faa8b7b15390e291721f96a94596f668cad7a0931a0e5fcc1d0b1bdf054",
+  "release": "c827f5e0552812906faa9a38f926a2691ecbcb89662f0da83b5091489c4bbd95",
   "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
@@ -121,11 +121,11 @@
     },
     {
       "file": "calendar.js",
-      "sha256": "8d60d4ce2f0bfefad4b881c2d368df4aef28d72389b904be6b81903d5bc2c7be"
+      "sha256": "8751276ebf5d6a43be71f20b784a82e03216651f49fcf6b2fd09b19473b90a61"
     },
     {
       "file": "data-access.js",
-      "sha256": "80f8fe3599a11ab2cb16f4d222d13e4c6875e67f4df968cf3856ed1d42a9bb19"
+      "sha256": "14ce6c3fa5dbe0769954990da17fea07378e53dfefa6a5db37826187078d8d6c"
     },
     {
       "file": "design.css",
@@ -145,7 +145,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "f900270bf6611a0395dcbe3163ad47963efccf4566619b9dd51ab7259f155596"
+      "sha256": "26ec6b1074d449eeb3561c8b922f1354bbb7e2e611245faee834f85401f64403"
     },
     {
       "file": "home-preview.js",
@@ -153,7 +153,7 @@
     },
     {
       "file": "home-settings.js",
-      "sha256": "228434af94fbaed03e1564c919ae8abe70079c30fa62e7e05b78236220d89bbd"
+      "sha256": "8c73e9600da0b479aa3e23e7cdc89db24f91993af17ee34a0d7de50d11e2f509"
     },
     {
       "file": "i18n.js",
@@ -161,7 +161,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "19f4956eb5d8eb7254b99051f659967c4991c80be86a3b19e6f3e75cac9f181f"
+      "sha256": "fab0c6d4d1e9616c1ddfe1745526cd71171fc58c9c60f0b7d7b3fdbab1579b36"
     },
     {
       "file": "manifest.webmanifest",
@@ -169,7 +169,7 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "e8ca9e687de1926ee717f03a42392513b8f674aa520d73be1a8dbc1179995240"
+      "sha256": "67833768898ef5a055a600f2e03e6d7dabaae9e0d675599ddfc098df07dfe601"
     },
     {
       "file": "mobile.css",
@@ -201,7 +201,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "1d07ccbd3cad506a760f4851837c441dd6e5b215adeafe8c357ad098bba24cca"
+      "sha256": "2a78b1a75b5f9673c5e56c4e47f8344fa3455472e40c785a3e2de7e7afbee6b4"
     },
     {
       "file": "responsive-tables.js",
@@ -209,15 +209,15 @@
     },
     {
       "file": "responsive.css",
-      "sha256": "95acac3ebd2c658547e8bd7ef8f4f3c5409e85cbdf53538b0650344bbf35c357"
+      "sha256": "8796ef1cd77246cee4ea7efe92431987a29be136aff31967c4175c5cfa956fb0"
     },
     {
       "file": "script.js",
-      "sha256": "92839433b9b1814f330c3878256cfdd6d680140fb64216b307292ea12626864f"
+      "sha256": "a117f52ec7a1992ffbc83fd71cc77c3e95370614ab5b10ede97467dc881932ea"
     },
     {
       "file": "search-assist.js",
-      "sha256": "1111f49dee3b9147c599dcda72267ecab02eb0892e6c21a3a109c83a0fd3f220"
+      "sha256": "8821cc643f7b22f1e6dd0b39d09df516582d07549b09cf740bf4be335f78a10c"
     },
     {
       "file": "security.js",
@@ -225,7 +225,7 @@
     },
     {
       "file": "site-features.js",
-      "sha256": "0cdc9a1e11c778fa9636720f1b4f6b4e2caec2913c7c12e3d79e21bfc67c6b21"
+      "sha256": "8e1fc55e473b57002dfce5a5123ad43753d0571d06b79c919bd2d616390e9f42"
     },
     {
       "file": "site-metrics.js",
@@ -237,7 +237,7 @@
     },
     {
       "file": "storage-settings.js",
-      "sha256": "7a809485648f53ae7892c8280a4c890a798c28f4799571b19deb7c5d51eab670"
+      "sha256": "c9965307efe22bc1789728cdeb1154c21a86f8ad316d18ab7ef92c115946b193"
     },
     {
       "file": "style.css",
@@ -245,15 +245,15 @@
     },
     {
       "file": "theme.js",
-      "sha256": "e3d798a7881cfc8ebb9269b8b96071ba86996093542cec11c697cb3a7b23f921"
+      "sha256": "37f9416b53c2dd603e7c2f79264efaf74661aacd3effc3c5f274e68488032f23"
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "72c94a3dac9a7765d3fefc6845b646d2c88abe4c8a1245f5837420c8d5403c37"
+      "sha256": "7da9e3c4e44fe8e2194f65383c30f99cb2fa9db8db24f37e375964bfc607924f"
     },
     {
       "file": "translations.js",
-      "sha256": "b5ee367bb24f88da592a2273895059ffb50f6fe75adfc4077aef2c3d36661e5a"
+      "sha256": "b6ed4114f879cab8d07498f60036b99a84deea5da483b9bf7105b574a49e6a29"
     }
   ]
 }

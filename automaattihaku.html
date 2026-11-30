@@ -1,7 +1,7 @@
 <!doctype html><html lang="fi"><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wufqfkrcbduahtibktdi.supabase.co; worker-src 'self'; manifest-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
 <script src="security.js?v=20261129-security1"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kilpailujen automaattihaku</title>
-<style>body{font:16px system-ui;background:#f4f7fb;color:#17253c;max-width:1000px;margin:auto;padding:24px}button,select{font:inherit;padding:12px;margin:8px 8px 8px 0}label{display:block;padding:8px}article{background:white;padding:16px;margin:12px 0;border:1px solid #dae1eb;border-radius:10px;overflow-wrap:anywhere}input{min-width:20px;min-height:20px}#status{white-space:pre-line}button:disabled{opacity:.5}a{color:#2456aa}</style><link rel="stylesheet" href="responsive.css?v=20261129-mobile1">
+<style>body{font:16px system-ui;background:#f4f7fb;color:#17253c;max-width:1000px;margin:auto;padding:24px}button,select{font:inherit;padding:12px;margin:8px 8px 8px 0}label{display:block;padding:8px}article{background:white;padding:16px;margin:12px 0;border:1px solid #dae1eb;border-radius:10px;overflow-wrap:anywhere}input{min-width:20px;min-height:20px}#status{white-space:pre-line}button:disabled{opacity:.5}a{color:#2456aa}</style><link rel="stylesheet" href="responsive.css?v=20261130-release1">
 <h1>Kilpailujen automaattihaku</h1><p>Valitse vuodet. Haku lukee LigaDB:n kilpailuluettelot ja tarkistaa tulokset alkuperäisistä sarjaluetteloista. Tarkistamatta jääneet kilpailut näkyvät virhelistassa.</p>
 <label>Vuodet <select id="year"><option value="all">Kaikki vuodet vuodesta 2020</option></select></label>
 <button id="scan" disabled>Etsi ja tarkista kilpailut</button><button id="stop" disabled>Keskeytä haku</button>
@@ -11,5 +11,5 @@
 <label><input id="auto" type="checkbox" checked>Yhdistä hyväksyttäessä sama etu- ja sukunimi. Erottamispäätökset säilyvät.</label>
 <button id="preview" disabled>Esikatsele valittujen tuonti</button><section id="confirmation" hidden><h2>Vahvista aineiston päivitys</h2><p id="changes"></p><button id="accept">Hyväksy työaineistoon</button><button id="cancel">Peru esikatselu</button></section>
 <button id="download" disabled>Lataa päivitetty data.js</button><p>Viennissä tarkistetaan ja yhdistetään uusin aineisto. Ennen julkaisua muodostetaan yhteinen tietokanta ja julkiset hakutiedostot vientityökaluilla. Pelkkä data.js-tiedoston lähettäminen ei päivitä julkista sivustoa. Haku ei kirjoita projektin tiedostoihin. Sivun sulkeminen hävittää lataamattomat muutokset.</p>
-<script src="data.js"></script><script src="athlete-registry.js"></script><script src="admin-export.js?v=20261128-fixes1"></script>
+<script src="data.js"></script><script src="athlete-registry.js"></script><script src="admin-export.js?v=20261130-release1"></script>
 <script src="automaattihaku.js?v=20261128-fixes1"></script></html>

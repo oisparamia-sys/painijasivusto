@@ -17,7 +17,9 @@ function propose(q,kind,target,before,after,reason){
 }
 function verifyBackup(root,version){
  try{
-  const bytes=zlib.gunzipSync(fs.readFileSync(path.join(root,version.blob)));
+  if(!/^[a-f0-9]{64}$/.test(version.sha256||'')||version.blob!=='tietovarasto/versiot/'+version.sha256+'.gz')throw Error('Varmuuskopion tiedostoviite ei kelpaa');
+  const file=path.join(root,version.blob);if(path.relative(fs.realpathSync(root),fs.realpathSync(file))!==version.blob)throw Error('Varmuuskopion tiedostoviite ei kelpaa');
+  const bytes=zlib.gunzipSync(fs.readFileSync(file));
   if(crypto.createHash('sha256').update(bytes).digest('hex')!==version.sha256)throw Error('Tarkistussumma ei täsmää');
  }catch(error){throw Error('Varmuuskopion tarkistus epäonnistui ('+version.file+'): '+error.message);}
 }
@@ -52,7 +54,7 @@ function recoverUnlocked(root='.',force=false){
  fs.unlinkSync(file);
 }
 function transactionUnlocked(root,files){
- recover(root);const journal=path.join(root,JOURNAL);
+ recover(root);for(const name of files.keys())if(!['data.js','ottelut-data.js','muutosjono.json','hyvaksyntapaatokset.json'].includes(name))throw Error('Tallennuksen tiedostoviite ei kelpaa');const journal=path.join(root,JOURNAL);
  const before=[...files.keys()].map(name=>[name,fs.existsSync(path.join(root,name))?fs.readFileSync(path.join(root,name)).toString('base64'):null]);
  atomic(journal,JSON.stringify({pid:process.pid,entries:before}));
  try{for(const [name,bytes]of files)atomic(path.join(root,name),bytes);fs.unlinkSync(journal);}

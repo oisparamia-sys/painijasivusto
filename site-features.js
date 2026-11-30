@@ -34,7 +34,7 @@
  function renderClubs(){
   const query=$('#club-search').value,list=$('#club-list');list.replaceChildren();
   const year=$('#club-list-year')?.value,style=$('#club-list-style')?.value,kind=$('#club-list-kind')?.value;
-  const found=clubList.filter(club=>window.PAINI_UTILS.matchesCompetitionQuery(club.name,query)&&(!kind||(kind==='kll'?club.onlyKll:!club.onlyKll))&&club.entries.some(e=>(!year||H.year(e.item)===year)&&(!style||H.style(e.item,e.result)===style)));$('#club-count').textContent=Math.min(clubsLimit,found.length)+' / '+found.length+' seuramerkintää';$('#club-list-more').hidden=found.length<=clubsLimit;
+  const found=clubList.filter(club=>window.PAINI_UTILS.matchesCompetitionQuery(club.name,query)&&(!kind||(kind==='kll'?club.onlyKll:!club.onlyKll))&&club.entries.some(e=>(!year||H.year(e.item)===year)&&(!style||H.style(e.item,e.result)===style)));$('#club-count').textContent=Math.min(clubsLimit,found.length)+' / '+found.length+' seuramerkintää';$('#club-list-more').hidden=found.length<=clubsLimit;if(!found.length){const empty=node('p','Seuroja ei löytynyt. Tyhjennä haku tai muuta rajauksia.');list.append(empty,action('Tyhjennä seurahaku',()=>{$('#club-search').value='';for(const id of ['club-list-year','club-list-kind','club-list-style'])$('#'+id).value='';clubsLimit=40;renderClubs();$('#club-search').focus({preventScroll:true});}));}
   for(const club of found.slice(0,clubsLimit)){const entries=club.entries.filter(e=>(!year||H.year(e.item)===year)&&(!style||H.style(e.item,e.result)===style));const card=node('article',undefined,'feature-card');card.append(source('h3',club.name),node('p',new Set(entries.map(e=>e.result.athleteId)).size+' painijatunnusta · '+new Set(entries.map(e=>M.key(e.item))).size+' kilpailua'),action('Avaa seuran profiili',()=>{if($('#club-year'))$('#club-year').value=year||'';openClub(club.id,true,true,style||'');}));if(club.onlyKll)card.append(node('p','Vain KLL-lähteissä esiintyvä merkintä.','hint'));list.append(card);}
  }
  function renderClubCoverage(){
@@ -52,6 +52,7 @@
   const query=$('#club-athlete-search').value,found=rosterPeople.filter(person=>window.PAINI_UTILS.matchesCompetitionQuery(person.name,query));
   const roster=$('#club-athletes');roster.replaceChildren();
   for(const person of found.slice(0,rosterLimit)){const li=node('li'),button=action(person.name,()=>H.openProfile(person.id,button));button.translate='no';li.append(button,node('span',' · '+person.entries.length+' tulosriviä'));roster.append(li);}
+  if(!found.length)roster.append(node('li','Painijoita ei löytynyt. Tyhjennä nimi tai muuta seuran rajauksia.'));
   $('#club-athlete-count').textContent=Math.min(found.length,rosterLimit)+' / '+found.length+' painijaa';$('#club-athletes-more').hidden=found.length<=rosterLimit;
  }
  function renderClubFilters(){const year=$('#club-year').value;const filters=$('#club-filter-tags');filters.replaceChildren();for(const value of [year,clubStyle?$('#club-style').selectedOptions[0].textContent:''])if(value){const tag=source('span',value);tag.className='calendar-filter-tag';filters.append(tag);}$('#club-active-filters').hidden=!year&&!clubStyle;}
@@ -64,7 +65,7 @@
  function openClub(id,updateUrl=true,focus=true,style=clubStyle){
   if(!H)return false;const club=clubList.find(c=>c.id===id);if(!club)return false;if(currentClub!==id){clubTab='overview';rosterLimit=20;$('#club-athlete-search').value='';}currentClub=id;$('#club-style').value=style;clubStyle=$('#club-style').value;$('#club-unavailable').hidden=true;$('#club-unavailable-clear').hidden=true;
   if(updateUrl){const url=new URL(location.href);url.hash=clubHash();history.pushState(null,'',url.href);}
-  H.showView('club',false,false);$('#club-title').textContent=club.name;window.PAINI_HOME?.selectClub(id);
+  H.showView('club',false,false);document.title=club.name+' – Painija.fi';$('#club-title').textContent=club.name;window.PAINI_HOME?.selectClub(id);
   const year=$('#club-year').value;renderClubFilters();const entries=club.entries.filter(e=>(!year||H.year(e.item)===year)&&(!clubStyle||H.style(e.item,e.result)===clubStyle));
   const stats=$('#club-stats');stats.replaceChildren(stat('Painijatunnuksia',new Set(entries.map(e=>e.result.athleteId)).size),stat('Kilpailuja',new Set(entries.map(e=>M.key(e.item))).size),stat('Mitalisijoituksia',entries.filter(e=>e.result.place<=3).length));
   const people=new Map();for(const entry of entries){const id=entry.result.athleteId;if(!people.has(id))people.set(id,{name:entry.result.name,entries:[]});people.get(id).entries.push(entry);}
