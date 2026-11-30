@@ -1,5 +1,9 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+  ["Kilpailutulokset ja ottelut on tallennettu tähän selaimeen offline-käyttöä varten.","Competition results and bouts are saved in this browser for offline use.","Tävlingsresultat och matcher har sparats i denna webbläsare för användning offline."],
+  ["Tallennetut tulokset, ottelut ja kalenteri toimivat myös ilman verkkoyhteyttä. Ylläpito ja lähdearkisto tarvitsevat verkkoyhteyden.","Saved results, bouts and calendar events also work offline. Administration and the source archive need a connection.","Sparade resultat, matcher och kalenderhändelser fungerar även offline. Administrationen och källarkivet behöver nätanslutning."],
+  ["Sulje Painija-valikko","Close wrestler menu","Stäng brottarmenyn"],
+  ["Valitse tulokset tai ottelut.","Choose results or bouts.","Välj resultat eller matcher."],
   ["Seuroja ei löytynyt. Tyhjennä haku tai muuta rajauksia.","No clubs found. Clear the search or change the filters.","Inga föreningar hittades. Rensa sökningen eller ändra filtren."],
   ["Tyhjennä seurahaku","Clear club search","Rensa föreningssökning"],
   ["Painijoita ei löytynyt. Tyhjennä nimi tai muuta seuran rajauksia.","No wrestlers found. Clear the name or change the club filters.","Inga brottare hittades. Rensa namnet eller ändra föreningens filter."],

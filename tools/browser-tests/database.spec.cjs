@@ -1,3 +1,4 @@
+const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test');
 for(const mode of ['local','public'])test(`database ${mode} supports Unicode search, global sorting, paging and responsive records`,async({page})=>{
  if(mode==='public')await page.route('**/api/database*',route=>route.fulfill({status:404,body:'not local'}));
@@ -19,7 +20,7 @@ for(const mode of ['local','public'])test(`database ${mode} supports Unicode sea
  await page.locator('#database-query').fill('no-such-row-981723987123');await expect(page.locator('#database-rows tr')).toHaveCount(0);await expect(page.locator('#database-prev')).toBeDisabled();await expect(page.locator('#database-next')).toBeDisabled();
 });
 test('random example changes the pair on every click and always shows a mutual bout',async({page})=>{
- await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.locator('#nav-bouts').click();await expect(page.locator('#bouts-app')).toBeVisible();
+ await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await athleteView(page,'bouts');await expect(page.locator('#bouts-app')).toBeVisible();
  let previous;for(let n=0;n<5;n++){
   await page.locator('#bouts-example').click();await expect(page.locator('#bouts-results tr').first()).toBeVisible();
   const state=await page.evaluate(()=>window.PAINI_BOUTS.getState()),key=[state.a,state.b].sort().join('|');expect(state.a).not.toBe(state.b);expect(key).not.toBe(previous);expect(state.mode).toBe('pair');previous=key;

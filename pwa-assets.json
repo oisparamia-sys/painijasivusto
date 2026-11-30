@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "058e91a1ba9fe9c55f5d23451cffe5bf697053f894d5f2d065856df3ee44a423",
+  "release": "c62a0897f62639eee43b22536650cc812bd50e27f0092cfcdf098650ae9ffb4d",
   "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
@@ -117,7 +117,7 @@
     },
     {
       "file": "calendar.css",
-      "sha256": "89ddd4500f4a2f227166c20cc3760e6e816aeb65ac9638c7aed4e2e8caefc36b"
+      "sha256": "d03a5e51a35f0bc68bf911dcd51833b12b6d16a4f5091dfcd936ab28ca1244b3"
     },
     {
       "file": "calendar.js",
@@ -125,7 +125,7 @@
     },
     {
       "file": "data-access.js",
-      "sha256": "14ce6c3fa5dbe0769954990da17fea07378e53dfefa6a5db37826187078d8d6c"
+      "sha256": "291ee00bec5a49158dce95d64453e478b94e25f23104dd01c710ecd2ab546677"
     },
     {
       "file": "design.css",
@@ -137,7 +137,7 @@
     },
     {
       "file": "early-navigation.js",
-      "sha256": "f287b63ca22640f0a6f93c5d8e77c9823119ccfc519451ada7aef8598deb2b04"
+      "sha256": "f063277d5c8d4e5fe3de46c96d5db337e6bbf165302d742fc6fd9e7fc315410d"
     },
     {
       "file": "features.css",
@@ -145,7 +145,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "26ec6b1074d449eeb3561c8b922f1354bbb7e2e611245faee834f85401f64403"
+      "sha256": "102dd160d54f34194ff0caffc53d729092643e9a99b25d09ef34fb8f72861e87"
     },
     {
       "file": "home-preview.js",
@@ -161,7 +161,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "fab0c6d4d1e9616c1ddfe1745526cd71171fc58c9c60f0b7d7b3fdbab1579b36"
+      "sha256": "1e8d64680150e9be308e38ef2a8aa7950f425c94b6384dac8832f52a201e9b60"
     },
     {
       "file": "manifest.webmanifest",
@@ -169,7 +169,7 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "67833768898ef5a055a600f2e03e6d7dabaae9e0d675599ddfc098df07dfe601"
+      "sha256": "5ae102ab9f61f1cca24f74ee05648c5e435b3483c6d6aea8ddaf855076da0ddc"
     },
     {
       "file": "mobile.css",
@@ -201,7 +201,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "2a78b1a75b5f9673c5e56c4e47f8344fa3455472e40c785a3e2de7e7afbee6b4"
+      "sha256": "934a29525a16be770574e481aab7f140049cd00aa6abb21c85d787e5f0597feb"
     },
     {
       "file": "responsive-tables.js",
@@ -209,7 +209,7 @@
     },
     {
       "file": "responsive.css",
-      "sha256": "95acac3ebd2c658547e8bd7ef8f4f3c5409e85cbdf53538b0650344bbf35c357"
+      "sha256": "e7a0feea02c323c0a5ece824b897cc04e01f912cf5218f71fca13ddf9715ef03"
     },
     {
       "file": "script.js",
@@ -249,11 +249,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "7da9e3c4e44fe8e2194f65383c30f99cb2fa9db8db24f37e375964bfc607924f"
+      "sha256": "ca7f39ed76ab0d00eabed2806ddb748fb94e4449d15c5a669aafb0b91e9e7dd8"
     },
     {
       "file": "translations.js",
-      "sha256": "b6ed4114f879cab8d07498f60036b99a84deea5da483b9bf7105b574a49e6a29"
+      "sha256": "1e7d71f8894ab3a0ee8ec348f5f19f3ee610d20a16b9b28fb6fa06ea78dd24eb"
     }
   ]
 }

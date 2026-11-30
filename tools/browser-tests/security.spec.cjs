@@ -1,3 +1,4 @@
+const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test');
 test('CSP blocks inline scripts and local administration sends real frame restrictions',async({page,request})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
@@ -7,7 +8,7 @@ test('CSP blocks inline scripts and local administration sends real frame restri
 });
 test('a bad athlete link error disappears when leaving that view',async({page})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.evaluate(()=>location.hash='painija=painija-999999999');await expect(page.locator('#status')).toHaveAttribute('data-reason','profile-link');
- await page.locator('#nav-home').click();await expect(page.locator('#status')).toBeHidden();await page.locator('#nav-bouts').click();await expect(page.locator('#status')).toBeHidden();
+ await page.locator('#nav-home').click();await expect(page.locator('#status')).toBeHidden();await athleteView(page,'bouts');await expect(page.locator('#status')).toBeHidden();
 });
 test('feedback logout revokes the server session and clears the UI even on network failure',async({page})=>{
  let revoke=0,fail=false;

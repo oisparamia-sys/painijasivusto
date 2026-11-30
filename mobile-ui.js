@@ -2,8 +2,9 @@
 (() => {
  const media=window.matchMedia('(max-width: 700px)');
  const panels=['calendar-filter-panel','site-settings','result-filters','profile-share-details','result-help','bouts-help','profile-information','profile-charts','profile-coverage-details'];
- const labels={fi:['Etusivu','Tulokset','Ottelut','Kalenteri','Seurat'],en:['Home','Results','Bouts','Calendar','Clubs'],sv:['Hem','Resultat','Matcher','Kalender','Klubbar']};
- function language(){const values=labels[window.PAINI_I18N?.language||'fi']||labels.fi;document.querySelectorAll('.nav-mobile-label').forEach((el,i)=>el.textContent=values[i]);}
+ const navigation=['athlete','home','calendar','clubs'];
+ const labels={fi:['Painija','Etusivu','Kalenteri','Seurat'],en:['Wrestler','Home','Calendar','Clubs'],sv:['Brottare','Hem','Kalender','Klubbar']};
+ function language(){const values=labels[window.PAINI_I18N?.language||'fi']||labels.fi;navigation.forEach((id,i)=>{const label=document.getElementById('nav-'+id)?.querySelector('.nav-mobile-label');if(label)label.textContent=values[i];});}
  function layout(){for(const id of panels){const el=document.getElementById(id);if(el){const focused=el.contains(document.activeElement);el.open=!media.matches;if(media.matches&&focused)el.querySelector('summary')?.focus({preventScroll:true});}}}
  function update(){
   const ids=['competition','result-style','result-year','club','category'],count=ids.filter(id=>document.getElementById(id)?.value).length+(document.getElementById('result-sort')?.value&&document.getElementById('result-sort').value!=='newest'?1:0);

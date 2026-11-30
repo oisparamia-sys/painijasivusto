@@ -1,8 +1,9 @@
+const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test');
 const ready=async(page,path='/')=>{await page.goto(path);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);};
 const openSettings=async page=>page.locator('#site-settings').evaluate(e=>e.open=true);
 test('U01 U17 U19 U20 reset focus, context titles and mobile settings recovery',async({page})=>{
- await ready(page);await page.locator('#nav-results').click();await expect(page).toHaveTitle('Kilpailutulokset – Painija.fi');await page.locator('#result-filters').evaluate(e=>e.open=true);await page.selectOption('#result-year','2026');await page.locator('#reset-filters').click();await expect(page.locator('#search')).toBeFocused();
+ await ready(page);await athleteView(page,'results');await expect(page).toHaveTitle('Kilpailutulokset – Painija.fi');await page.locator('#result-filters').evaluate(e=>e.open=true);await page.selectOption('#result-year','2026');await page.locator('#reset-filters').click();await expect(page.locator('#search')).toBeFocused();
  await openSettings(page);await page.selectOption('#theme','dark');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');await expect(page.locator('#site-settings summary')).toBeFocused();await openSettings(page);await page.locator('#theme').focus();await page.keyboard.press('Escape');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');await expect(page.locator('#site-settings summary')).toBeFocused();
  await openSettings(page);await page.locator('#feedback-open').click();await expect(page.locator('#feedback-dialog')).toBeVisible();await page.keyboard.press('Escape');await expect(page.locator('#feedback-dialog')).toBeHidden();await page.locator('#site-settings').evaluate(e=>e.open=false);
  await page.locator('#nav-clubs').click();const card=page.locator('#club-list article').first(),name=await card.locator('h3').textContent();await card.getByRole('button').click();await expect(page).toHaveTitle(name+' – Painija.fi');

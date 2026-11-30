@@ -1,6 +1,7 @@
+const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
-async function tab(page,name){await page.locator('#nav-'+name).click();await expect(page.locator('#'+({results:'search',competitions:'competition'}[name]||name)+'-view')).toBeVisible();}
+async function tab(page,name){if(['results','bouts'].includes(name))await athleteView(page,name);else await page.locator('#nav-'+name).click();await expect(page.locator('#'+({results:'search',competitions:'competition'}[name]||name)+'-view')).toBeVisible();}
 async function brandReload(page){await Promise.all([page.waitForEvent('load'),page.locator('#brand-home').click()]);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function noOverflow(page){expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();}
 test('navigation starts each section at the top and fits a narrow phone',async({page})=>{
@@ -62,7 +63,7 @@ test('tapping Home again closes its panels and suggestions while preserving sele
 });
 
 test('competition directory belongs to administration and its result links still work',async({page,context})=>{
- await ready(page);await expect(page.locator('.view-nav button')).toHaveCount(5);await expect(page.locator('#nav-competitions, #competition-view')).toHaveCount(0);
+ await ready(page);await expect(page.locator('.view-nav button')).toHaveCount(4);await expect(page.locator('#nav-competitions, #competition-view')).toHaveCount(0);
  await page.goto('/index.html#nakyma=competitions');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(page.locator('#search-view')).toBeVisible();
  const expected=await page.evaluate(()=>({competitions:window.PAINI_SHARED_DATA.competitions.length,results:window.PAINI_SHARED_DATA.competitions.reduce((sum,c)=>sum+c.rows.length,0)}));expect(expected.competitions).toBeGreaterThan(0);
  await page.goto('/kilpailut.html');await expect(page.locator('#admin-competition-count')).toHaveText(expected.competitions+' kilpailua · '+expected.results+' tulosriviä');await page.locator('#admin-competition-query').fill('tamperen');await expect(page.locator('#admin-competition-options')).toBeVisible();await page.selectOption('#admin-competition-year','2020');
@@ -122,11 +123,11 @@ test('Kuulas and Kupari keep queries and original theme while selection closes m
  await ready(page);await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');
  for(const [slug,appearance,note] of [['kuulas','clarity','Kuulas on vaalea ulkoasu.'],['kupari','copper','Kupari on tumma ulkoasu.']]){
   await page.goto('/index.html?ilme='+slug);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(page.locator('html')).toHaveAttribute('data-appearance',appearance);await noOverflow(page);
-  await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await expect(page.locator('#search-suggestions')).toBeVisible();await page.locator('#search').press('Escape');
+  await athleteView(page,'results');await page.locator('#search').fill('Tahir');await expect(page.locator('#search-suggestions')).toBeVisible();await page.locator('#search').press('Escape');
   await page.locator('#site-settings summary').click();await expect(page.locator('#appearance-note')).toHaveText(note);await expect(page.locator('#theme')).toBeDisabled();await page.selectOption('#appearance','current');await expect(page.locator('#site-settings')).not.toHaveAttribute('open','');await expect(page.locator('#search')).toHaveValue('Tahir');
   await page.locator('#site-settings summary').click();await expect(page.locator('#theme')).toHaveValue('dark');await page.selectOption('#appearance',appearance);await expect(page.locator('#site-settings')).not.toHaveAttribute('open','');await expect(page.locator('#search')).toHaveValue('Tahir');await expect(page.locator('#search-view')).toBeVisible();await noOverflow(page);
   await page.locator('#results .name-button').first().click();await expect(page.locator('#wrestler-title')).toBeVisible();await page.locator('#nav-clubs').click();await page.locator('#club-search').fill('helsngin');await expect(page.locator('#club-list')).toContainText('Helsingin');await noOverflow(page);
-  await page.locator('#nav-bouts').click();await page.locator('#bouts-example').click();await expect(page.locator('#bouts-results tr').first()).toBeVisible();await noOverflow(page);
+  await athleteView(page,'bouts');await page.locator('#bouts-example').click();await expect(page.locator('#bouts-results tr').first()).toBeVisible();await noOverflow(page);
  }
 });
 test('all four designs are available as independent comparison previews',async({page})=>{

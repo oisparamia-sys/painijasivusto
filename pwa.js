@@ -20,7 +20,7 @@
  navigator.serviceWorker.getRegistration(base.href).then(existing=>existing?.scope===base.href?existing:navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.pathname,updateViaCache:'none'})).then(value=>{
   registration=value;registration.update().catch(()=>{});waiting();registration.addEventListener('updatefound',()=>{const worker=registration.installing;worker?.addEventListener('statechange',()=>{if(worker.state==='installed')waiting();});});
  }).catch(()=>{status.textContent='Offline-tallennusta ei voitu ottaa käyttöön. Sivustoa voi käyttää verkossa.';});
- window.addEventListener('paini-offline-cache',event=>{const notice=$('pwa-offline-status');if(notice)notice.textContent=event.detail?.saved?'':'Kaikkea aineistoa ei voitu tallentaa tähän selaimeen. Aiempi kokonainen offline-aineisto säilytettiin, jos sellainen oli ladattu.';});
+ window.addEventListener('paini-offline-cache',event=>{const notice=$('pwa-offline-status');if(notice)notice.textContent=event.detail?.saved?'Kilpailutulokset ja ottelut on tallennettu tähän selaimeen offline-käyttöä varten.':'Kaikkea aineistoa ei voitu tallentaa tähän selaimeen. Aiempi kokonainen offline-aineisto säilytettiin, jos sellainen oli ladattu.';});
  let last=Date.now();function check(){if(document.hidden||Date.now()-last<60000)return;last=Date.now();registration?.update().catch(()=>{});waiting();}
  window.addEventListener('online',check);document.addEventListener('visibilitychange',check);setInterval(check,15*60*1000);
 })();

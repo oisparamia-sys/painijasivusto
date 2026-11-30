@@ -1,3 +1,4 @@
+const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test'),crypto=require('node:crypto');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function fits(page){
@@ -19,10 +20,10 @@ test('club records fit the phone and tabs keep competitions accessible above a p
  await page.locator('#club-athlete-search').press('Escape');await page.locator('#club-athletes button').first().click();await expect(page.locator('#wrestler-view')).toBeVisible();await page.goBack();await expect(page.locator('#club-view')).toBeVisible();await expect(page.locator('#club-tab-athletes')).toHaveAttribute('aria-selected','true');await expect(page.locator('#club-athlete-search')).toHaveValue(name.slice(0,-1));
 });
 test('profile and bout annual tables fit without sideways scrolling and the main bout search starts on screen',async({page})=>{
- await ready(page);await page.locator('#nav-results').click();await page.locator('#results .name-button').first().click();await page.evaluate(()=>window.PAINI_I18N.setLanguage('en'));
+ await ready(page);await athleteView(page,'results');await page.locator('#results .name-button').first().click();await page.evaluate(()=>window.PAINI_I18N.setLanguage('en'));
  const overflow=await page.locator('#wrestler-summary dt').evaluateAll(items=>items.some(e=>e.scrollWidth>e.clientWidth+1));expect(overflow).toBe(false);
  await page.locator('#profile-charts summary').first().click();await page.locator('#yearly-heading').locator('..').locator('details summary').click();await fits(page);
- await page.locator('#nav-bouts').click();await expect(page.locator('#bouts-app')).toBeVisible();const input=await page.locator('#bout-search-a').boundingBox();expect(input.y+input.height).toBeLessThan(page.viewportSize().height-60);
+ await athleteView(page,'bouts');await expect(page.locator('#bouts-app')).toBeVisible();const input=await page.locator('#bout-search-a').boundingBox();expect(input.y+input.height).toBeLessThan(page.viewportSize().height-60);
  await page.locator('#bouts-example').click();await expect(page.locator('#bouts-results tr').first()).toBeVisible();await page.locator('#bouts-yearly details summary').click();await fits(page);
 });
 const event=(id,title,start,category,location='Kuortane')=>({id,title,start,end:start,category,location,tags:[],description:'Lisätiedot alkuperäisessä kutsussa.',sourceUrl:'https://www.painiliitto.fi/events/'+id+'/',links:[],status:'scheduled'});

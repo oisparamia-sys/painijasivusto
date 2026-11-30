@@ -42,3 +42,30 @@ test('quota exhaustion cannot replace the previous complete offline snapshot',as
  assert.equal((await io.bundle(next)).data.updatedAt,'v2');assert.equal(await io.remember(next),false);assert.equal((await io.previous()).revision,first.manifest.revision);assert.equal(pruned,false);
  first.io.clearMemory();first.setOffline();assert.deepEqual((await first.io.bundle(await first.io.previous())).data,first.data);
 });
+
+test('one online visit saves bouts for their first opening offline',async()=>{
+ const f=await fixture();await f.io.bundle(f.manifest);assert.equal(f.requests.some(url=>url.includes('ottelut-public.json')),false);
+ assert.equal(await f.io.remember(f.manifest),true);f.io.clearMemory();f.setOffline();
+ assert.equal(JSON.parse(await f.io.file(await f.io.previous(),'bouts')).version,3);
+ assert.equal(f.requests.filter(url=>url.includes('ottelut-public.json')).length,1);
+});
+test('background caching and opening bouts share a download and failed downloads can retry',async()=>{
+ const f=await fixture(),body='{"version":3}';let release,calls=0,broken=true;
+ const gate=new Promise(resolve=>release=resolve),io=create({base:'https://test/',hash,fetch:async()=>{calls++;await gate;if(broken)throw Error('offline');return{ok:true,text:async()=>body};}});
+ const a=io.file(f.manifest,'bouts'),b=io.file(f.manifest,'bouts');release();await assert.rejects(a,/offline/);await assert.rejects(b,/offline/);assert.equal(calls,1);
+ broken=false;assert.equal(await io.file(f.manifest,'bouts'),body);assert.equal(calls,2);
+});
+test('failed bout warming preserves the last complete offline version',async()=>{
+ const f=await fixture();await f.io.bundle(f.manifest);await f.io.remember(f.manifest);
+ const next=structuredClone(f.manifest);next.revision='b'.repeat(64);next.files.bouts.sha256='c'.repeat(64);f.io.clearMemory();f.setOffline();
+ assert.equal(await f.io.remember(next),false);assert.equal((await f.io.previous()).revision,f.manifest.revision);
+ assert.equal(JSON.parse(await f.io.file(f.manifest,'bouts')).version,3);
+});
+
+test('online retry can finish storage after a temporary cache write failure',async()=>{
+ const f=await fixture(),stored=new Map();let blocked=true;
+ const io=create({base:'https://test/',hash,cache:{get:async k=>stored.get(k),put:async(k,v)=>{if(blocked)throw Error('storage busy');stored.set(k,v);}},fetch:async()=>({ok:true,text:async()=>'{"version":3}'})});
+ const manifest=structuredClone(f.manifest);manifest.files.results={file:'data.js',sha256:await hash('{"version":3}')};manifest.files.coverage={file:'kattavuus.json',sha256:await hash('{"version":3}')};
+ for(const key of ['results','coverage','bouts'])await io.file(manifest,key);
+ assert.equal(await io.remember(manifest),false);blocked=false;assert.equal(await io.remember(manifest),true);
+});

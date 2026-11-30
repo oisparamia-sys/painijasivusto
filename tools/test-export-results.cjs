@@ -6,10 +6,10 @@ test('sharded public results preserve every row and stable identity while exclud
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'paini-shards-'));
  try{
  const data={version:1,updatedAt:'v1',competitions:[{title:'Test',details:'2020',rows:Array.from({length:701},(_,i)=>({resultId:'tulos-'+i,athleteId:'painija-1',place:i+1}))}],athleteRegistry:{version:1,nextAthlete:2,nextResult:702,history:[{private:'undo copy'}],revertedHistory:[{private:'undone'}],athletes:[{id:'painija-1',name:'Test',status:'unreviewed',privateNote:'do not export'}]}};
- const entry=build(data,root),metrics=JSON.stringify({resultsVersion:'v1',total:{competitions:1}});fs.writeFileSync(path.join(root,'kattavuus.json'),metrics);
- const manifest={version:2,revision:'b'.repeat(64),files:{results:entry,coverage:{file:'kattavuus.json',sha256:await hash(metrics)},bouts:{file:'ottelut-public.json',sha256:'c'.repeat(64)}}},store=new Map();let offline=false;
+ const entry=build(data,root),metrics=JSON.stringify({resultsVersion:'v1',total:{competitions:1}});fs.writeFileSync(path.join(root,'kattavuus.json'),metrics);const bouts='{"version":3}';fs.writeFileSync(path.join(root,'ottelut-public.json'),bouts);
+ const manifest={version:2,revision:'b'.repeat(64),files:{results:entry,coverage:{file:'kattavuus.json',sha256:await hash(metrics)},bouts:{file:'ottelut-public.json',sha256:await hash(bouts)}}},store=new Map();let offline=false;
  const io=create({base:'https://test/',hash,cache:{get:async k=>store.get(k),put:async(k,v)=>store.set(k,v)},fetch:async url=>{if(offline)throw Error('offline');return {ok:true,text:async()=>fs.readFileSync(path.join(root,new URL(url).pathname),'utf8')};}});
- assert.deepEqual((await io.bundle(manifest)).data,project(data));await io.remember(manifest);io.clearMemory();offline=true;assert.deepEqual((await io.bundle(await io.previous())).data,project(data));
+ assert.deepEqual((await io.bundle(manifest)).data,project(data));assert.equal(await io.remember(manifest),true);io.clearMemory();offline=true;assert.deepEqual((await io.bundle(await io.previous())).data,project(data));
  const index=JSON.parse(fs.readFileSync(path.join(root,'tulokset/index.json')));index.parts[0].file='../data.js';const text=JSON.stringify(index);fs.writeFileSync(path.join(root,'tulokset/index.json'),text);manifest.files.results.sha256=await hash(text);offline=false;await assert.rejects(()=>io.bundle(manifest),/osaviite/);
  }finally{fs.rmSync(root,{recursive:true,force:true});}
 });

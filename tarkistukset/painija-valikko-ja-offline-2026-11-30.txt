@@ -1,0 +1,65 @@
+PAINIJA-VALIKKO JA OFFLINE-KÄYTTÖ · 30.11.2026
+
+Muutokset
+- Alapalkin ensimmäinen kohta on Painija. Se avaa valinnat Tulokset ja Ottelut.
+- Muut kohdat ovat Etusivu, Kalenteri ja Seurat. Nykyiset hakutoiminnot,
+  fuzzy-haku, suodattimet, henkilölinkit ja hakutila säilyvät.
+- Valikko toimii jo aineiston latautuessa. Sulkeminen onnistuu sulkupainikkeella,
+  Escillä, ulkopuolelle painamalla ja siirtymällä toiseen näkymään.
+- Valikko toimii kaikissa neljässä ulkoasussa ja kolmella käyttöliittymäkielellä.
+- Julkiset ottelut tallennetaan verkkokäynnillä taustalla ilman Ottelut-näkymän
+  avaamista. Tulokset ja kalenteri säilyvät ennestään käytössä olleen
+  offline-tallennuksen kautta. Tallennuksen valmistumisesta näytetään ilmoitus.
+- Keskeneräinen lataus tai tallennustilan täyttyminen ei korvaa aiempaa
+  kokonaista offline-versiota. Yhteyden palatessa tallennusta yritetään uudelleen.
+- Ylläpito ja lähdearkisto tarvitsevat verkkoyhteyden. Offline-käyttö edellyttää,
+  että verkkokäynnin tallennus on ehtinyt valmistua ja selain säilyttää tiedot.
+- Kilpailu- tai otteluaineistoa, tunnisteita ja rekisterihistoriaa ei muuteta.
+
+Testaus
+- 162 työkalutestiä.
+- Offline-testi Android/Chromium-, iPhone/WebKit- ja 320 px Chromium -selaimilla:
+  palvelin sammutetaan ennen Ottelut-näkymän ensimmäistä avaamista;
+  tulokset, ottelut ja kalenteri toimivat kahden uudelleenlatauksen jälkeen.
+- Painija-valikon erilliset selaintestit: molemmat haut, hidas käynnistys,
+  kohdistus, sulkeminen, henkilölinkit, kielivalinnat ja neljä ulkoasua.
+- Koko mobiilitestisarja ja GitHubin pakolliset tarkistukset ennen julkaisua.
+
+Commit-viesti
+Yhdistä haut Painija-valikkoon ja tallenna ottelut offline-käyttöön
+
+Tähän muutokseen kuuluvat tiedostot
+- automaattihaku.html
+- calendar.css
+- data-access.js
+- early-navigation.js
+- fresh-data.js
+- index.html
+- kilpailut.html
+- lahde.html
+- mobile-ui.js
+- painijat.html
+- pwa-assets.json
+- pwa.js
+- responsive.css
+- sw.js
+- tarkistukset/painija-valikko-ja-offline-2026-11-30.txt
+- tietokanta.html
+- tietosuoja.html
+- tools/browser-tests/_navigation.cjs
+- tools/browser-tests/athlete-navigation.spec.cjs
+- tools/browser-tests/audit-fixes.spec.cjs
+- tools/browser-tests/database.spec.cjs
+- tools/browser-tests/mobile-layout.spec.cjs
+- tools/browser-tests/mobile.spec.cjs
+- tools/browser-tests/pwa.spec.cjs
+- tools/browser-tests/release-readiness.spec.cjs
+- tools/browser-tests/security.spec.cjs
+- tools/browser-tests/stability.spec.cjs
+- tools/test-data-access.cjs
+- tools/test-export-results.cjs
+- tools/test-mobile-ui.cjs
+- tools/test-refresh.cjs
+- translations.js
+- ulkoasuvertailu.html
+- yllapito.html
