@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "c827f5e0552812906faa9a38f926a2691ecbcb89662f0da83b5091489c4bbd95",
+  "release": "058e91a1ba9fe9c55f5d23451cffe5bf697053f894d5f2d065856df3ee44a423",
   "workerSha256": "cccdfcaae93a3011b2b6db70a03275b2fdccb0060649112f105492b7c75c7709",
   "files": [
     {
@@ -209,7 +209,7 @@
     },
     {
       "file": "responsive.css",
-      "sha256": "8796ef1cd77246cee4ea7efe92431987a29be136aff31967c4175c5cfa956fb0"
+      "sha256": "95acac3ebd2c658547e8bd7ef8f4f3c5409e85cbdf53538b0650344bbf35c357"
     },
     {
       "file": "script.js",

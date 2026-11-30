@@ -103,9 +103,9 @@ Kohta: mobile-ui.js
 Korjaus: Suljettavan paneelin sisällä oleva kohdistus siirtyy paneelin avauspainikkeeseen.
 Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
 
-U16 – Vähennetyn liikkeen järjestelmäasetus ei hillitse käyttöliittymän animaatioita
-Kohta: responsive.css
-Korjaus: Järjestelmän vähennetyn liikkeen valinta lyhentää animaatiot ja poistaa pehmeän vierityksen.
+U16 – Tietokannan vierityspainikkeet eivät noudata vähennetyn liikkeen asetusta
+Kohta: database-viewer.js
+Korjaus: Ohjelmallinen vieritys on välitön vähennetyn liikkeen asetuksella. Muulloin aiempi pehmeä vieritys säilyy. Julkisen käyttöliittymän jo olemassa olevaa liikeasetuksen tukea ei toteuteta uudelleen.
 Varmistus: tools/browser-tests/release-readiness.spec.cjs, vastaava U-tunnus.
 
 U17 – Seuraprofiilin ja näkymien selaimen otsikko ei kerro avattua näkymää
@@ -186,6 +186,8 @@ TESTAUS
 3 paikallisen HTTP-rajauksen testiä: onnistui.
 Nykyiset 57 144 vahvistettua ottelua hyväksyttiin uudessa viennin tarkistuksessa.
 216 paikallista selaintestiä: onnistui ilman uusintayrityksiä.
+Viimeinen tietokannan liikeasetuksen täsmennys tarkistetaan erikseen kaikilla
+kolmella selaimella ja lopullisessa koko GitHub-testiajossa.
 GitHub-testien ja julkaisun lopputulos kerrotaan keskustelussa.
 Lisäksi varsinainen rajattu julkaisupaketti muodostetaan ja avataan iPhonessa ja
 320 pikselin puhelinkoossa; kehityspalvelimen API ei ole tässä kokeessa käytössä.
@@ -218,7 +220,6 @@ mobile-ui.js
 painijat.html
 pwa-assets.json
 pwa.js
-responsive.css
 script.js
 search-assist.js
 site-features.js

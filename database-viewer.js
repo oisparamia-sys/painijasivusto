@@ -22,7 +22,7 @@
  const scroll=$('database-table-scroll'),top=$('database-scroll-top');
  function scrollState(){const max=Math.max(0,scroll.scrollWidth-scroll.clientWidth);$('database-left').disabled=scroll.scrollLeft<=0;$('database-right').disabled=scroll.scrollLeft>=max-1;top.firstElementChild.style.width=scroll.scrollWidth+'px';}
  scroll.addEventListener('scroll',()=>{top.scrollLeft=scroll.scrollLeft;scrollState();},{passive:true});top.addEventListener('scroll',()=>{scroll.scrollLeft=top.scrollLeft;},{passive:true});
- $('database-left').addEventListener('click',()=>scroll.scrollBy({left:-scroll.clientWidth*.75,behavior:'smooth'}));$('database-right').addEventListener('click',()=>scroll.scrollBy({left:scroll.clientWidth*.75,behavior:'smooth'}));
+ $('database-left').addEventListener('click',()=>scroll.scrollBy({left:-scroll.clientWidth*.75,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));$('database-right').addEventListener('click',()=>scroll.scrollBy({left:scroll.clientWidth*.75,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
  new ResizeObserver(scrollState).observe(scroll);
  function sortOptions(selected){const options=sorts[$('database-table').value]||[['id-asc','Tunnus']];$('database-sort').replaceChildren(...options.map(([value,label])=>new Option(label,value)));if(options.some(([value])=>value===selected))$('database-sort').value=selected;}
  const retry=document.createElement('button');retry.type='button';retry.textContent='Yritä hakua uudelleen';retry.id='database-retry';retry.hidden=true;$('database-count').after(retry);retry.addEventListener('click',()=>render());
