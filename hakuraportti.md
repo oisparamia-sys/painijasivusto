@@ -1,8 +1,8 @@
 # Kilpailuhaku
 
-Lisätty 0, päivitetty 0, ennallaan 65. Osittaisia kilpailuja 18. Hyväksyntäjonossa 0 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 56. Osittaisia kilpailuja 18. Hyväksyntäjonossa 1 ehdotusta.
 
-Lähteestä puuttuvat vahvistetut tulokset: 4. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 0.
+Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 10.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
@@ -29,11 +29,10 @@ Ei merkintöjä.
 - Limingan Aluemestaruuskilpailut · Liminka, 7.11.2026 · mukana 92 tulosta; osittaiset tai pois jätetyt painoluokat: Extrat 1 kg, Extrat 2 kg, Extrat 3 kg, Extrat 4 kg, Extrat 5 kg, Extrat 6 kg, Extrat 7 kg
 - Joulumaapainit · Rovaniemi, 21.11.2026 · mukana 144 tulosta; osittaiset tai pois jätetyt painoluokat: Extra 1 kg, Extra 2 kg
 
-## Lähteestä puuttuvat vahvistetut tulokset (4)
+## Lähteestä puuttuvat vahvistetut tulokset (3)
 
 Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksia. Tuloksia ei päätellä osallistujalistasta.
 
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm — Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
@@ -44,8 +43,17 @@ Lähdesivua ei saatu ladattua. Syynä voi olla esimerkiksi puuttuva sivu tai yht
 
 Ei merkintöjä.
 
-## Tiedot vaativat tarkistamista (0)
+## Tiedot vaativat tarkistamista (10)
 
 Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia.
 
-Ei merkintöjä.
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260110_Peraeseinaejoki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Kouvola/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260221_Ilmajoki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Kouvola/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Alavus/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
