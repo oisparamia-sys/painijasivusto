@@ -49,11 +49,12 @@ Pelkästä vanhan ikkunan osoitteesta ei siksi voi palauttaa sen uusinta hakua.
 Lähde: https://developer.mozilla.org/en-US/docs/Web/API/Client/url
 
 Testaus
-Paikalliset tarkistukset: 173 työkalutestiä ja 38 Python-testiä hyväksytty.
+Paikalliset tarkistukset: 175 työkalutestiä ja 38 Python-testiä hyväksytty.
 Laajan 249 tapauksen selainajon 246 tapausta hyväksyttiin. Kolme valikkotapausta
 paljasti uuden päivityspaneelin vaikutuksen puhelimen valikkoon. Asettelu ja
 testien käyttöjärjestys korjattiin, ja kaikki kolme tapausta läpäisivät
-kohdennetun uusinta-ajon. Uudet päivitystilanteet kattavat 24 selaintapausta.
+kohdennetun uusinta-ajon. Viimeistelty päivityskokonaisuus läpäisi myös kaikki 24 kohdennettua
+selaintapausta ilman uudelleenyrityksiä.
 Sama koko 249 tapauksen sarja suoritetaan pakollisena GitHubissa tarkalleen
 commitoidulle versiolle ennen yhdistämistä ja julkaisua.
 
@@ -94,6 +95,7 @@ muutoksia. Julkisen sovelluksen välilehdet päivittyvät automaattisesti.
 Tähän committiin kuuluvat tiedostot
 - .github/workflows/mobile-tests.yml
 - index.html
+- palaute.js
 - pwa-assets.json
 - pwa.css
 - pwa.js
@@ -113,3 +115,23 @@ Tähän committiin kuuluvat tiedostot
 - tools/test-pwa.cjs
 - tools/test-release-readiness.cjs
 - translations.js
+
+Tilapalautuksen lisävarmistukset
+Näkymien omat tilarajapinnat palauttavat hakunsa ennen muita kenttiä. Yleinen
+kenttien palautus ei enää kirjoita vanhaa kilpailun nimeä tai vanhaa rajausta
+niiden päälle. Palauteluonnoksesta säilytetään myös kohde, alkuperäinen linkki
+ja epävarman lähetyksen tunniste: käyttäjän itse käynnistämä uudelleenyritys
+käyttää samaa tunnistetta, eikä päivitys lähetä palautetta itsestään.
+Näille lisättiin kaksi työkalutestiä ja kolmen selaimen toiminnallinen koe.
+
+Testieristyksen korjaus ja testiviesti
+WebKitin Service Worker ohitti aluksi selaintestin verkkopyyntöjen jäljitelmän.
+Yksi testipalaute päätyi siksi oikeaan palautelaatikkoon. Käyttäjälle kerrottiin
+asiasta heti. Viestin tunniste: d05a8b0b-03de-41d4-995d-3c8b45f998fe.
+Teksti oli "Luonnos B", kohde Aurora Dean, linkki paikalliselle testipalvelimelle.
+Poistoa ei tehty: siihen ei ole ylläpitokirjautumista. Käyttäjältä kysyttiin,
+jätetäänkö tunnistettu testiviesti vai poistaako hän sen itse.
+Testisivuston sisältöturvarajaus estää nyt kaikki ulkoiset palauteyhteydet.
+Lisäksi palaute korvataan paikallisella vastauksella ennen selainverkkopyyntöä.
+Tämä koskee vain eristettyä testipalvelinta; julkisen sivuston palaute säilyy.
+Uusinta-ajo tällä kaksinkertaisella eristyksellä: kaikki kolme selainta läpäisivät.

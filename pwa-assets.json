@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "edf7534a5305473519ab84aaa7d84ff177a4cbcc0d128629a7d18a031e0b663d",
+  "release": "c81696c2917104e375865638d3094b409f822016d9d71b4b0f8f19abc0666667",
   "workerSha256": "e155bb58d328173ac5e4ead8c8151ce8734cfc7f0a4008f2ee755f8b3ee78b29",
   "files": [
     {
@@ -161,7 +161,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "2f4c16ee01e5a544a407cb315e88c4afb9b2bbd5095100ba5b59d1d50ce0be6b"
+      "sha256": "a33bd90abfa531f0eed688d929c5b2e1bc2f523c32a382b340a0fe1638a26fb3"
     },
     {
       "file": "manifest.webmanifest",
@@ -193,7 +193,7 @@
     },
     {
       "file": "palaute.js",
-      "sha256": "fff9b213c30888d41533c3f0fc74f277cf7ecfef9cd1815d68087b62f12741df"
+      "sha256": "70566880b6a8513587120ba65a3b64464122ef4e26fa9fb534362153dac450e3"
     },
     {
       "file": "pwa.css",
@@ -201,7 +201,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "36049b96a3c640b26c2d9d1d8e54e6248d79e2007919fcf3f52ce21ebdc10224"
+      "sha256": "f550609c4ee0e17700143cb5a9bf8752fda5bf585ce846b1e35e36462058cb8e"
     },
     {
       "file": "responsive-tables.js",

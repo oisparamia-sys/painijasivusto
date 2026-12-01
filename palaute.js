@@ -62,6 +62,17 @@
       dialog.showModal();
       input.focus();
     }
+    window.PAINI_FEEDBACK_DRAFT = {
+      capture:()=>({text:input.value,category:category.value,context,pending:pending?{...pending}:null,kind:status.dataset.kind,returnFocusId:returnFocus?.id||null}),
+      restore:saved=>{
+        if(send.disabled||!saved||typeof saved.text!=="string"||saved.text.length>2000||typeof saved.context!=="string"||saved.context.length>1500||!["idea","error","other"].includes(saved.category))return false;
+        context=saved.context;input.maxLength=2000-context.length;input.value=saved.text;category.value=saved.category;
+        if(contextInfo){contextInfo.textContent=context.trim();contextInfo.hidden=!context;}
+        returnFocus=saved.returnFocusId?document.getElementById(saved.returnFocusId)||opener:opener;
+        const old=saved.pending;pending=old&&/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(old.p_id||"")&&old.p_category===saved.category&&old.p_message===context+input.value.trim()?{p_id:old.p_id,p_category:old.p_category,p_message:old.p_message}:null;
+        setStatus(status,pending?"Palautteen lähettämistä ei voitu vahvistaa. Teksti säilyi lomakkeessa, ja voit yrittää uudelleen.":saved.kind==="success"&&!input.value?"Kiitos! Palautteesi on lähetetty.":"",pending?"error":saved.kind==="success"&&!input.value?"success":"");return true;
+      }
+    };
     window.PAINI_OPEN_FEEDBACK = openFeedback;
     window.dispatchEvent(new Event("paini-feedback-ready"));
     opener.hidden = false;
