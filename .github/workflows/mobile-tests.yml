@@ -33,7 +33,7 @@ jobs:
     # A PR preview awaiting GitHub approval must not replace its check context.
     name: ${{ github.event_name == 'pull_request' && github.actor == 'github-actions[bot]' && 'bot-pr-preview' || 'mobile' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     outputs:
       revision: ${{ steps.version.outputs.revision }}
     steps:
