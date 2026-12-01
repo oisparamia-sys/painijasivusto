@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T12:03:27.523Z",
+  "updatedAt": "2026-12-01T19:44:33.931Z",
   "proposals": [
     {
       "id": "2b6579e5dc506e8a45a72f470c91d726366bcc6d878933176be60907485f7518",
@@ -189561,7 +189561,7 @@
       "afterHash": "47457006971cd85fe41dea73301db7a4d4dbeaf8ac15bb1e8909c25ba177a02d",
       "status": "pending",
       "createdAt": "2026-11-30T01:36:01.948Z",
-      "lastSeen": "2026-11-30T12:03:27.523Z",
+      "lastSeen": "2026-12-01T19:44:33.930Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {
