@@ -1,5 +1,22 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+  ["Sovelluksen nykyinen ja edellinen käyttöliittymäversio säilytetään. Avoimen välilehden tarvitsema vanhempi versio säilyy turvallisen siirtymän ajan.","The current and previous app interface versions are kept. An older version needed by an open tab remains available during the safe transition.","Appens nuvarande och föregående gränssnittsversion sparas. En äldre version som behövs av en öppen flik bevaras under den säkra övergången."],
+  ["Päivitä nyt","Update now","Uppdatera nu"],
+  ["Sivustopäivitykset","Site updates","Webbplatsuppdateringar"],
+  ["Sivustoversio","Site version","Webbplatsversion"],
+  ["Tarkistetaan päivityksiä…","Checking for updates…","Söker efter uppdateringar…"],
+  ["Tarkista päivitykset","Check for updates","Sök efter uppdateringar"],
+  ["Uusi versio saatavilla","New version available","Ny version tillgänglig"],
+  ["Käytössäsi on uusin versio","You are using the latest version","Du använder den senaste versionen"],
+  ["Päivitetään avoimet näkymät…","Updating open views…","Uppdaterar öppna vyer…"],
+  ["Ladataan uutta sivustoversiota…","Downloading the new site version…","Hämtar den nya webbplatsversionen…"],
+  ["Päivityksiä ei voitu tarkistaa. Nykyinen versio säilyy käytössä.","Updates could not be checked. The current version remains available.","Det gick inte att söka efter uppdateringar. Den nuvarande versionen finns kvar."],
+  ["Päivitys ei valmistunut. Aiempi näkymä säilytettiin. Yritä päivittää uudelleen.","The update did not finish. The previous view was kept. Please try again.","Uppdateringen slutfördes inte. Den tidigare vyn bevarades. Försök igen."],
+  ["Päivitys valmistui. Kaikkia aiemman näkymän valintoja ei voitu palauttaa.","The update finished. Some previous view settings could not be restored.","Uppdateringen slutfördes. Alla tidigare vyval kunde inte återställas."],
+  ["Päivitys ei valmistunut. Aiempi versio on käytössä. Voit yrittää uudelleen.","The update did not finish. The previous version is in use. You can try again.","Uppdateringen slutfördes inte. Den tidigare versionen används. Du kan försöka igen."],
+  ["Päivitys ei valmistunut. Aiempi versio on käytössä.","The update did not finish. The previous version is in use.","Uppdateringen slutfördes inte. Den tidigare versionen används."],
+  ["Sivustopäivityksen ajaksi avoimen näkymän tila ja keskeneräinen palauteluonnos voidaan tallentaa tämän välilehden istuntomuistiin. Ne palautetaan päivityksen jälkeen ja poistetaan palautuksen valmistuttua. Luonnosta ei lähetetä automaattisesti.","During a site update, this tab may save its current view and unfinished feedback in session storage. They are restored after the update and removed when restoration finishes. The draft is not sent automatically.","Under en webbplatsuppdatering kan den öppna vyn och ett ofärdigt feedbackutkast sparas i flikens sessionsminne. De återställs efter uppdateringen och tas bort när återställningen är klar. Utkastet skickas inte automatiskt."],
+
   ["Kilpailutulokset ja ottelut on tallennettu tähän selaimeen offline-käyttöä varten.","Competition results and bouts are saved in this browser for offline use.","Tävlingsresultat och matcher har sparats i denna webbläsare för användning offline."],
   ["Tallennetut tulokset, ottelut ja kalenteri toimivat myös ilman verkkoyhteyttä. Ylläpito ja lähdearkisto tarvitsevat verkkoyhteyden.","Saved results, bouts and calendar events also work offline. Administration and the source archive need a connection.","Sparade resultat, matcher och kalenderhändelser fungerar även offline. Administrationen och källarkivet behöver nätanslutning."],
   ["Sulje Painija-valikko","Close wrestler menu","Stäng brottarmenyn"],

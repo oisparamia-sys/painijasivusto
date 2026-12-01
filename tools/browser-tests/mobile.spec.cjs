@@ -54,9 +54,10 @@ test('an archived source opens as verified text without executing its HTML',asyn
 
 test('tapping Home again closes its panels and suggestions while preserving selections',async({page})=>{
  await ready(page);
- for(const id of ['site-settings','home-customize','home-filters','notifications-details'])await page.locator('#'+id+' > summary').click();
+ for(const id of ['home-customize','home-filters','notifications-details'])await page.locator('#'+id+' > summary').click();
  await page.selectOption('#home-year','2020');await page.locator('#home-search').fill('Tahir');await expect(page.locator('#home-search-suggestions')).toBeVisible();
- await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));await page.locator('#nav-home').click();
+ await page.locator('#nav-home').click();await expect(page.locator('#home-search-suggestions')).toBeHidden();await expect(page.locator('#home-view details[open]')).toHaveCount(0);
+ for(const id of ['home-customize','home-filters','notifications-details'])await page.locator('#'+id+' > summary').click();await page.locator('#site-settings > summary').click();await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));await page.locator('#nav-home').click();
  await expect(page.locator('#site-settings[open], #home-view details[open]')).toHaveCount(0);await expect(page.locator('#home-search-suggestions')).toBeHidden();expect(await page.evaluate(()=>scrollY)).toBeLessThan(5);
  await expect(page.locator('#home-search')).toHaveValue('Tahir');await expect(page.locator('#home-year')).toHaveValue('2020');
  await page.locator('#site-settings > summary').click();await expect(page.locator('#theme')).toBeVisible();

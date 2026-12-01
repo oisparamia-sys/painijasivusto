@@ -1,0 +1,115 @@
+P1 – PAINIJA-SIVUSTON OHJELMISTOPÄIVITYKSET · 1.12.2026
+
+Juurisyy
+Vanha Service Worker kieltäytyi aktivoitumasta, kun sovelluksen ikkunalista sisälsi
+yli yhden välilehden. PAINI_UPDATE_OTHER_TABS-viesti palautti päivityspainikkeen
+käyttöön ja käski sulkemaan muut välilehdet. Tämä oli tarkoituksellinen esto,
+ei GitHub-julkaisun tai kilpailuaineiston virhe.
+
+Korjaus
+- Yksi käyttäjän hyväksyntä käynnistää uuden, kokonaisena SHA-256-tarkistetun
+  ohjelmistoversion käyttöönoton kaikissa saman sivuston ikkunoissa.
+- Välilehdet saavat tilan tallennuspyynnön ennen aktivointia. Jokainen välilehti
+  tallentaa oman näkymänsä istuntomuistiin ja lataa uuden version kerran.
+- Vanhan dokumentin resurssipyynnöt sidotaan dokumentin omaan julkaisuversioon.
+  Näin myös hetkeksi pysähtynyt tai taustalla ollut välilehti saa saman version
+  JS- ja CSS-tiedostot siirtymän ajan. Puuttuva vanha resurssi ei korvaudu
+  tarkistamatta uudemmalla tiedostolla.
+- Keskeneräinen, virheellinen tai katkennut lataus ei aktivoi uutta versiota.
+  Vanha toimiva julkaisu ja aiemmat offline-aineistot säilyvät.
+- Service Workerin oma versiohakemisto tallennetaan tarkistettuun välimuistiin,
+  jotta jo ladattu ohjelmistopäivitys ja sivusto toimivat myös ilman yhteyttä.
+- Päivitysviesteistä, välilehtimäärästä tai toistuvista tarkistuksista ei saa syntyä
+  uudelleenlataussilmukkaa. Tästä on erillinen pysyvä regressiotesti.
+- Ilmoitus: Päivitä nyt / Myöhemmin. Myöhemmin tallennetaan julkaisuversiokohtaisesti
+  eikä samaa ilmoitusta avata jatkuvasti uudelleen. Päivitä sovellus jää asetuksiin.
+- Asetuksissa näkyvät nykyinen ohjelmistoversio, uuden version saatavuus,
+  Tarkista päivitykset sekä tilanteen mukainen tilaviesti.
+- Ohjelmistopäivityksen tarkistukset: avaaminen, palaaminen, verkkoyhteyden
+  palautuminen ja 15 minuutin väli. Kilpailuaineiston ja kalenterin lataajia
+  ei yhdistetä tähän järjestelmään.
+- Tila palauttaa haut, suodattimet, profiilit, valitun kalenterikuukauden,
+  vierityskohdan sekä keskeneräisen palauteluonnoksen. Suosikit, ilmoitukset,
+  kieli, ulkoasu ja etusivun valinnat säilyvät niiden omissa tallennuksissa.
+- Salasanoja tai tiedostokenttiä ei tallenneta päivitystilaan. Palauteluonnosta
+  ei lähetetä automaattisesti. Istuntotila poistetaan palauttamisen jälkeen.
+- Tietosuojasivun tyhjennystoiminto poistaa myös uudet päivitysmuistit oman
+  projektin osalta. Muiden samaan palvelimeen kuuluvien projektien tietoja ei poisteta.
+
+Ensimmäinen siirtymä aikaisemmin julkaistusta koodista
+Vanha koodi ei toteuta tilan tallennusviestiä. Sen ensimmäisessä siirtymässä
+muut vanhat välilehdet voidaan päivittää sulkematta niitä, ja selaimeen jo
+pysyvästi tallennetut valinnat säilyvät. Vanhan välilehden tallentamattoman
+lomakeluonnoksen, myöhemmin muutetun hakutilan tai vierityskohdan säilymistä
+ensimmäisessä siirtymässä ei voi taata. Uudesta päivityskoodista eteenpäin
+näiden palautus on testattu usealla välilehdellä.
+
+Service Workerin Client.url ei päivity SPA:n saman dokumentin reitinvaihdoissa.
+Pelkästä vanhan ikkunan osoitteesta ei siksi voi palauttaa sen uusinta hakua.
+Lähde: https://developer.mozilla.org/en-US/docs/Web/API/Client/url
+
+Testaus
+Paikalliset tarkistukset: 173 työkalutestiä ja 38 Python-testiä hyväksytty.
+Laajan 249 tapauksen selainajon 246 tapausta hyväksyttiin. Kolme valikkotapausta
+paljasti uuden päivityspaneelin vaikutuksen puhelimen valikkoon. Asettelu ja
+testien käyttöjärjestys korjattiin, ja kaikki kolme tapausta läpäisivät
+kohdennetun uusinta-ajon. Uudet päivitystilanteet kattavat 24 selaintapausta.
+Sama koko 249 tapauksen sarja suoritetaan pakollisena GitHubissa tarkalleen
+commitoidulle versiolle ennen yhdistämistä ja julkaisua.
+
+Pysyvät uudet testit kattavat:
+- yhden, kahden ja viiden välilehden päivityksen,
+- automaattisen havainnon focus-, visibilitychange- ja online-tapahtumista,
+- myöhemmäksi siirron, uudelleenavaamisen ja asetuksista päivittämisen,
+- peräkkäiset A/B/C-julkaisut,
+- haut, vuoden, seuraprofiilin painimuodon, painijaprofiilin, kalenterikuukauden,
+  suosikit, kielen, ulkoasun, etusivun valinnat ja palauteluonnoksen,
+- virheellisen tarkistussumman ja yhteyden katkeamisen kesken asennuksen,
+- offline-käytön onnistuneen ja epäonnistuneen päivityksen jälkeen,
+- vanhan julkaistun päivityskoodin siirtymän sekä PWA:n standalone-käyttötilan,
+- toistuvat päivitysviestit, uudelleenlataussilmukan eston ja resurssiversioiden erottelun.
+
+Laiterajaus
+Selainkokeet käyttävät Android/Chromium-, iPhone/WebKit- ja 320 px Chromium
+-profiileja sekä erillistä tietokoneen näkymää. Standalone-käyttötila testataan
+selaimessa. Fyysistä iPhonea, Android-laitetta tai tulevaa natiivisovellusta
+nämä automaattitestit eivät korvaa.
+
+Julkaisu
+Oma kehityshaara: korjaus/pwa-paivitys-20261201.
+Pakolliset testit, haarasuojaus ja Pages-julkaisun riippuvuus testeistä säilyvät.
+Testien työvaiheen aikarajaa pidennetään 20 minuutista 30 minuuttiin uusien
+monen välilehden regressiotestien vuoksi. Testejä ei ohiteta eikä flaky-tuloksia sallita.
+Yksityinen Kisat-kehitysversio ei kuulu tähän julkiseen julkaisuun.
+
+Commit-viesti
+Korjaa PWA-päivitys useassa välilehdessä ja säilytä näkymä
+
+Ylläpidon keskeneräiset työt
+Ylläpito-, rekisteri- ja tuonti-ikkunoita ei pakoteta uudelleenlataukseen. Ne
+säilyttävät aiemman yhteisen ohjelmistoversionsa, kunnes ylläpitäjä itse päivittää
+ikkunan. Näin julkaistun sivuston päivitys ei kadota ylläpidon tallentamattomia
+muutoksia. Julkisen sovelluksen välilehdet päivittyvät automaattisesti.
+
+Tähän committiin kuuluvat tiedostot
+- .github/workflows/mobile-tests.yml
+- index.html
+- pwa-assets.json
+- pwa.css
+- pwa.js
+- storage-settings.js
+- suunnitelmat/pwa-paivitys-P1-2026-12-01.md
+- sw.js
+- tarkistukset/pwa-paivitys-P1-2026-12-01.txt
+- tietosuoja.html
+- tools/browser-tests/_pwa-releases.cjs
+- tools/browser-tests/mobile.spec.cjs
+- tools/browser-tests/pwa-update.spec.cjs
+- tools/fixtures/pwa/legacy-pwa.js
+- tools/fixtures/pwa/legacy-worker.js
+- tools/pwa-test-server.py
+- tools/service-worker-template.js
+- tools/test-pwa-ui.cjs
+- tools/test-pwa.cjs
+- tools/test-release-readiness.cjs
+- translations.js

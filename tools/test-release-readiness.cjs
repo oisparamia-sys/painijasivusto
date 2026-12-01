@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 test('O01 clearing this app retains other project cache entries',async()=>{
  let handler;const own='https://example.test/paini/',other='https://example.test/other/',removed=[];
  const keys=[own+'data?v=1',other+'data?v=1'];const element={textContent:'',addEventListener:(event,fn)=>handler=fn};
- vm.runInNewContext(fs.readFileSync('storage-settings.js','utf8'),{document:{getElementById:()=>element},URL,location:{href:own+'tietosuoja.html'},localStorage:{removeItem(){}},navigator:{serviceWorker:{getRegistrations:async()=>[]}},caches:{keys:async()=>['paini-data-v1','paini-calendar-v1','other-cache'],open:async()=>({keys:async()=>keys.map(url=>({url})),delete:async r=>removed.push(r.url)}),delete:async name=>removed.push(name)}});
+ vm.runInNewContext(fs.readFileSync('storage-settings.js','utf8'),{document:{getElementById:()=>element},URL,location:{href:own+'tietosuoja.html'},localStorage:{removeItem(){}},sessionStorage:{removeItem(){}},navigator:{serviceWorker:{getRegistrations:async()=>[]}},caches:{keys:async()=>['paini-data-v1','paini-calendar-v1','other-cache'],open:async()=>({keys:async()=>keys.map(url=>({url})),delete:async r=>removed.push(r.url)}),delete:async name=>removed.push(name)}});
  await handler();assert.equal(removed.length,2);assert.ok(removed.every(url=>url.startsWith(own)));assert.ok(!element.textContent.includes('ei voitu'));
 });
 test('O07 admin merge preserves special JSON keys without changing the object prototype',()=>{
