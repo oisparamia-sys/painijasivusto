@@ -3,6 +3,13 @@
 (function (root) {
   const copy = value => JSON.parse(JSON.stringify(value));
   const norm = value => value.normalize("NFC").trim().replace(/\s+/g, " ").toLocaleLowerCase("fi");
+  // Source suffixes distinguish category entries, not people. Keep row.name untouched.
+  const cleanPersonName = value => {
+    const name=value.normalize("NFC").trim().replace(/\s+/g," ");
+    const base=name.replace(/(?<=\p{L})\s*[1-9]\d*$/u,"");
+    return base.split(" ").length>=2 && !/\d/u.test(base) ? base : name;
+  };
+  const personNameKey = value => norm(cleanPersonName(value)).replace(/(?<=\p{L})[-\u2010\u2011\u2012\u2013\u2014\u2212](?=\p{L})/gu, "");
   const compKey = c => JSON.stringify([norm(c.title), norm(c.details)]);
   const rowKey = r => JSON.stringify([r.name, r.club, r.category, r.weight].map(norm));
   const rows = data => data.competitions.flatMap(c => c.rows);
@@ -208,6 +215,7 @@
   }
   function applyNameClub(data, plan) {
     const people=new Map(data.athleteRegistry.athletes.map(a=>[a.id,a]));
+    for(const change of plan.renames||[])people.get(change.id).name=change.after;
     const assignment=new Map();
     plan.groups.forEach(group=>{
       const target=people.get(group.target); target.status="unreviewed";
@@ -224,15 +232,14 @@
     rows(data).forEach(r => counts.set(r.athleteId, (counts.get(r.athleteId) || 0) + 1));
     const groups = new Map();
     data.athleteRegistry.athletes.forEach(person => {
-      const key = norm(person.name);
+      const key = personNameKey(person.name);
       if (person.mergedInto || !counts.has(person.id) || key.split(" ").length < 2) return;
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(person);
     });
     const blocked = new Set(differentPairs(data).map(pair => JSON.stringify(pair.sort())));
-    const plan = [], skipped = [];
+    const plan = [], skipped = [], renames = [];
     groups.forEach(people => {
-      if (people.length < 2) return;
       // Block the whole name group: a newly imported third profile must not
       // accidentally join both sides of an earlier separation.
       if (people.some((a,i) => people.slice(i+1).some(b => blocked.has(JSON.stringify([a.id,b.id].sort()))))) {
@@ -241,9 +248,12 @@
       }
       people.sort((a,b) => (b.status === "reviewed") - (a.status === "reviewed") || counts.get(b.id) - counts.get(a.id) || a.id.localeCompare(b.id));
       const [target,...sources] = people;
+      const clean=cleanPersonName(target.name);
+      if(clean!==target.name)renames.push({id:target.id,before:target.name,after:clean});
+      if(!sources.length)return;
       plan.push({name:target.name, target:target.id, sources:sources.map(p=>p.id), results:sources.reduce((n,p)=>n+counts.get(p.id),0)});
     });
-    return {groups:plan, skipped, mergedProfiles:plan.reduce((n,g)=>n+g.sources.length,0), movedResults:plan.reduce((n,g)=>n+g.results,0)};
+    return {groups:plan, skipped, renames, mergedProfiles:plan.reduce((n,g)=>n+g.sources.length,0), movedResults:plan.reduce((n,g)=>n+g.results,0)};
   }
   function autoMergeNames(input) {
     return transaction(input,"Yhdistä automaattisesti sama etu- ja sukunimi", "identity", data => applyNameClub(data,namePlan(data)));
@@ -338,5 +348,5 @@
     const json = JSON.stringify(payload, null, 2).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
     return '"use strict";\nwindow.PAINI_SHARED_DATA = ' + json + ';\n';
   }
-  root.PainiRegistry = Object.freeze({ validate, initialize, merge, split, updatePerson, importCompetitions, undo, exportSource, rows, compKey, norm, resolve, mergeUndoInfo, undoMerge, differentPairs, areDifferent, setDifferent, mergeMany, nameClubPlan, autoMergeNameClub, namePlan, autoMergeNames });
+  root.PainiRegistry = Object.freeze({ validate, initialize, merge, split, updatePerson, importCompetitions, undo, exportSource, rows, compKey, norm, resolve, mergeUndoInfo, undoMerge, differentPairs, areDifferent, setDifferent, mergeMany, nameClubPlan, autoMergeNameClub, namePlan, autoMergeNames, cleanPersonName, personNameKey });
 })(typeof window === "undefined" ? globalThis : window);

@@ -106,3 +106,9 @@ Tuontien luotettavuus ja dokumentointi:
 tools/import-calendar.cjs, tools/review-core.cjs, tools/sync-identities.cjs,
 tools/test-calendar.cjs, tools/test-data-candidate.cjs, tools/test-sync-identities.cjs,
 suunnitelmat/julkaisuvalmius-2026-12-02.md, tämä tarkistusraportti.
+
+## Viimeisin tarkistus 2.12.2026
+
+GitHubin Actions-häiriö on päättynyt. Julkisen sivun koodia ja nimiviittausten korjausta viedään samaan suojattuun muutospyyntöön #23. Paikalliset tarkistukset: 191 Node-testiä, 72 Python-testiä, 267 koko sivuston selaintestiä sekä viimeisten korjausten jälkeen 90 kohdennettua selaintestiä hyväksytty. Kaikki 40 529 alkuperäistä tulosriviä ja 57 144 ottelua säilyivät. Yksityisen Kisat-version commitit eivät kuulu tähän muutospyyntöön.
+
+Painija.fi-verkkotunnusta ei ole hankittu ja rekisterinpitäjän yhteystiedot siirrettiin käyttäjän päätöksellä myöhemmäksi. GitHubin kalenterikeruun poistoehto ei ole vielä täyttynyt: korvaavan lähdehaun ja GitHubiin tallennuksen onnistunutta koetta ei ole osoitettu. Kilpailu- ja otteluhakua ei ole poistettu käytöstä. Uusimmasta kalenterivirheraportista puuttuvia kahta tarkkaa toisto-ohjetta pyydettiin käyttäjältä; niitä ei merkitä korjatuiksi ilman toistamista.

@@ -4,7 +4,7 @@ const fs=require('node:fs'),path=require('node:path');
 const D=require('./review-data.cjs'),Q=require('./review-core.cjs');
 function syncUnlocked(root='.'){
   const state=D.load(root),plan=state.R.namePlan(state.data);
-  const data=plan.groups.length?state.R.autoMergeNames(state.data):state.data;
+  const data=(plan.groups.length||plan.renames?.length)?state.R.autoMergeNames(state.data):state.data;
   const bouts=D.rebindBouts(data,state.bouts);
   state.R.validate(data);D.validateBouts(data,bouts,state.R);
   const files=new Map();

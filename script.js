@@ -226,12 +226,12 @@ function render(keepPage = false) {
       const nameButton = document.createElement("button");
       nameButton.type = "button";
       nameButton.className = "name-button";
-      nameButton.textContent = result.name;
+      nameButton.textContent = athleteRecords.get(result.athleteId)?.name || result.name;
       nameButton.dataset.athleteId = result.athleteId || "";
       nameButton.disabled = !registryReady;
       nameButton.dataset.name = normalizePerson(result.name);
       nameButton.dataset.club = normalizePerson(result.club);
-      nameButton.setAttribute("aria-label", "Näytä tulokset: " + result.name + ", " + result.club);
+      nameButton.setAttribute("aria-label", "Näytä tulokset: " + nameButton.textContent + ", " + result.club);
       nameButton.addEventListener("click", () => openProfile(result.athleteId, nameButton));
       nameCell.append(nameButton); row.append(nameCell);
       [result.club, result.category, result.weight + " kg", item.title, item.details || "–", styleLabel(item, result)]

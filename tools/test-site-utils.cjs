@@ -23,3 +23,12 @@ test('yearly chart counts each valid result once and retains undated results sep
 test('suggestions rank exact words before prefixes and fuzzy-only matches',()=>{
  const score=require('../site-utils.js').searchScore;assert.ok(score(['aino','virtanen'],['aino'])<score(['ainoa'],['aino']));assert.ok(score(['ainoa'],['aino'])<score(['aino'],['ainoaa']));
 });
+
+
+test('hyphenated first names and surnames match joined spellings in both directions',()=>{
+ const {searchWords:words,matchesSearchWords:match}=require('../site-utils.js');
+ for(const [text,query] of [['Oliver Iso-Korpi','oliver isokorpi'],['Oliver Isokorpi','oliver iso-korpi'],['Anna‑Maria Mäki-Linna','annamaria makilinna'],['Annamaria Mäkilinna','anna-maria maki-linna']])assert.equal(match(words(text),words(query)),true,text+' / '+query);
+ assert.equal(match(words('Oliver Isokorpi'),words('Matti Meikäläinen')),false);
+});
+
+test('AM competitions are regional championships, without matching incidental letters',()=>{assert.equal(tier('AM-kilpailut'),2);assert.equal(tier('AM painit'),2);assert.equal(tier('Tampereen painit'),3);assert.equal(tier('SM-kilpailut'),0);});

@@ -94,3 +94,25 @@ test('reversing one wrestler from a batch merge leaves all other merged groups u
  assert.equal(R.undoMerge(next,0,leo).competitions[3].rows[0].athleteId,base.competitions[3].rows[0].athleteId);
  assert.equal(next.athleteRegistry.nextAthlete,merged.athleteRegistry.nextAthlete);
 });
+
+
+test('hyphen spellings and attached or spaced category suffixes share an identity without rewriting source rows',()=>{
+ const names=['Oliver Iso-Korpi','Oliver Isokorpi','Oliver Isokorpi1','Oliver Iso‑Korpi 2'];
+ const c=competition('Hyphen','Seura',names[0]);c.rows=names.map((name,i)=>({...c.rows[0],name,category:'Sarja '+i}));
+ const base=R.initialize({version:1,competitions:[c]}),before=JSON.stringify(base.competitions[0].rows.map(r=>({...r,athleteId:undefined})));
+ const merged=R.autoMergeNames(base);assert.equal(new Set(merged.competitions[0].rows.map(r=>r.athleteId)).size,1);
+ assert.equal(JSON.stringify(merged.competitions[0].rows.map(r=>({...r,athleteId:undefined}))),before);
+ const ids=JSON.stringify(merged.competitions[0].rows.map(r=>r.resultId));
+ const reimport=R.importCompetitions(merged,[c]);assert.equal(JSON.stringify(reimport.competitions[0].rows.map(r=>r.resultId)),ids);
+ assert.equal(JSON.stringify(R.autoMergeNames(merged)),JSON.stringify(merged));
+ assert.equal(R.personNameKey('Anna-Maria Mäki-Linna 2'),R.personNameKey('Annamaria Mäkilinna'));
+ assert.notEqual(R.personNameKey('Eino Lainé'),R.personNameKey('Eino Laine'));
+ assert.equal(R.cleanPersonName('U17 Pojat2'),'U17 Pojat2');assert.equal(R.cleanPersonName('Laine 2'),'Laine 2');assert.equal(R.cleanPersonName('Matti Meikäläinen III'),'Matti Meikäläinen III');
+});
+test('numeric and hyphen aliases cannot bridge permanently separated people; cleaning a standalone suffix is reversible',()=>{
+ const base=R.initialize({version:1,competitions:[competition('A','A','Anna-Maria Laine'),competition('B','B','Annamaria Laine2')]}),a=base.competitions[0].rows[0].athleteId,b=base.competitions[1].rows[0].athleteId;
+ const separated=R.setDifferent(base,a,b),next=R.importCompetitions(separated,[competition('C','C','Annamaria Laine 3')]);
+ assert.equal(new Set(next.competitions.map(c=>c.rows[0].athleteId)).size,3);assert.equal(R.namePlan(next).skipped.length,1);
+ const solo=R.initialize({version:1,competitions:[competition('D','D','Matti Meikäläinen2')]}),clean=R.autoMergeNames(solo);
+ assert.equal(clean.athleteRegistry.athletes[0].name,'Matti Meikäläinen');assert.equal(clean.competitions[0].rows[0].name,'Matti Meikäläinen2');assert.equal(R.undo(clean).athleteRegistry.athletes[0].name,'Matti Meikäläinen2');
+});
