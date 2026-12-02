@@ -24,3 +24,9 @@ tarkistukset/etusivu-vasemmalle-2026-12-02.txt
 Julkaisu tehdään suojatun muutospyynnön kautta vasta pakollisten
 GitHub-testien onnistuttua. Tämä raportti kuvaa paikalliset tarkistukset;
 GitHubin lopulliset tulokset näkyvät muutospyynnön ja julkaisun ajoissa.
+
+GitHubin tarkistusajo 46932238720 (commit d78db410):
+Kaikki pakolliset yksikkö-, aineisto- ja selaintarkistukset onnistuivat.
+https://github.com/oisparamia-sys/painijasivusto/actions/runs/46932238720
+Erikseen käynnistetty ajo ei vielä täyttänyt muutospyynnön mobile-merkintää.
+Julkaisua ei ole tässä vaiheessa tehty. Haarasuojaus säilyy voimassa.
