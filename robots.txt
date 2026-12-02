@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /painijasivusto/
+Disallow: /painijasivusto/yllapito.html
+Disallow: /painijasivusto/painijat.html
+Disallow: /painijasivusto/automaattihaku.html
+Disallow: /painijasivusto/tietokanta.html
+Disallow: /painijasivusto/lahde.html
+Disallow: /painijasivusto/tietovarasto/
+Sitemap: https://oisparamia-sys.github.io/painijasivusto/sitemap.xml

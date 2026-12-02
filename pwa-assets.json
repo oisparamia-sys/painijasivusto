@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "a0f9a6953aaa35e0e8a444b0fb0c5a6271aefadf88f7e11ede2d94b827311b88",
+  "release": "4b428861c6c939c05da88dab2db59f3478235a415fd05147978147b2dab4becf",
   "workerSha256": "e155bb58d328173ac5e4ead8c8151ce8734cfc7f0a4008f2ee755f8b3ee78b29",
   "files": [
     {
@@ -161,7 +161,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "d9ba697f2351cd7d1a8712a7ce71e14da58f30ce4bdcfbd9a1f26bbe65498cbc"
+      "sha256": "25ca9dcb7688bbb00489533f2a9187f3e19352a029139fa7f3575e242c349c73"
     },
     {
       "file": "manifest.webmanifest",
@@ -217,7 +217,7 @@
     },
     {
       "file": "search-assist.js",
-      "sha256": "8821cc643f7b22f1e6dd0b39d09df516582d07549b09cf740bf4be335f78a10c"
+      "sha256": "180456e4e6c052d5bcd40bdbfd5afbbec378bea9e84f1af91b29c424313a1a3e"
     },
     {
       "file": "security.js",
@@ -225,7 +225,7 @@
     },
     {
       "file": "site-features.js",
-      "sha256": "8e1fc55e473b57002dfce5a5123ad43753d0571d06b79c919bd2d616390e9f42"
+      "sha256": "0f9047ee24a6dbc85cb96783cec1f676e55c43800824cb5bcc01077c27dc9cfa"
     },
     {
       "file": "site-metrics.js",
@@ -233,7 +233,7 @@
     },
     {
       "file": "site-utils.js",
-      "sha256": "5d0ab59122beb8853f5f58c07056e3221803292aebecdaf7d4b74198bbc63320"
+      "sha256": "2543ec9cf073302fd21cd6c32c434c45442e767ccf954d6112fbeb2d96c54fbc"
     },
     {
       "file": "storage-settings.js",
@@ -253,7 +253,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "0cdde871d4fbb1e3e2ed8725269b89dbc150fae8f9360253d3356cab884a52fc"
+      "sha256": "dffcf70ff44a8914b8f13ecc0b5743960e4c2918ac0dbeb0cca0f1a3e149f693"
     }
   ]
 }

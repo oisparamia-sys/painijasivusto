@@ -7,6 +7,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Painija – tulokset ja tilastot</title>
 <meta name="description" content="Suomalaisten painijoiden kilpailutulokset, ottelut ja seurat yhdessä paikassa.">
+<link rel="canonical" href="https://oisparamia-sys.github.io/painijasivusto/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:site_name" content="Painija.fi">
+<meta property="og:title" content="Suomalaisten painijoiden tulokset ja ottelut">
+<meta property="og:description" content="Hae painijoita, seuroja ja kilpailutuloksia. Tarkastele otteluita ja kisakalenteria.">
+<meta property="og:url" content="https://oisparamia-sys.github.io/painijasivusto/">
 <link rel="stylesheet" href="style.css?v=20261129-stability1">
 <link rel="stylesheet" href="palaute.css?v=20261129-stability1">
 <script src="theme.js?v=20261130-release1" ></script>
@@ -72,7 +80,7 @@
 </dialog>
 <dialog id="feedback-dialog" aria-labelledby="feedback-title">
   <h2 id="feedback-title">Anna palautetta</h2>
-  <p class="hint" id="feedback-hint">Palaute näkyy sivuston ylläpitäjälle. Jätä henkilötiedot ja yhteystiedot pois.</p>
+  <p class="hint" id="feedback-hint">Palaute näkyy sivuston ylläpitäjälle.</p>
   <form id="feedback-form" method="post" aria-describedby="feedback-hint">
     <p id="feedback-context" class="hint" style="white-space:pre-wrap;overflow-wrap:anywhere" hidden></p>
     <label for="feedback-category">Aihe</label>
@@ -83,7 +91,7 @@
     </select>
     <label for="feedback-message">Palaute</label>
     <textarea id="feedback-message" rows="5" minlength="3" maxlength="2000" required></textarea>
-    <p class="hint">Enintään 2 000 merkkiä.</p>
+
     <div class="actions">
       <button type="submit" id="feedback-send" class="feedback-primary">Lähetä palaute</button>
       <button type="button" id="feedback-close">Sulje</button>
@@ -109,7 +117,7 @@
   </details>
   <section id="home-notifications" class="card notifications" aria-labelledby="notifications-heading">
   <details id="notifications-details"><summary><span id="notifications-heading">Uudet suosikkitulokset</span> <span id="notifications-count" class="filter-choice-count" hidden></span></summary>
-  <p class="hint">Näet täällä suosikkipainijoiden uudet julkaistut sijoitukset. Ilmoitukset näkyvät tässä selaimessa sivuston ollessa käytössä.</p>
+
   <label class="notifications-toggle"><input id="notifications-enabled" type="checkbox" checked> Seuraa suosikkipainijoiden uusia tuloksia</label>
   <div class="actions"><button id="notifications-read" type="button">Merkitse kaikki luetuiksi</button><button id="notifications-clear" type="button">Tyhjennä ilmoituslista</button></div>
   <p id="notifications-empty" class="hint">Ei uusia suosikkituloksia. Nykyiset tulokset muodostavat seurannan lähtötason.</p>
@@ -138,9 +146,9 @@
 <details id="result-filters" class="filter-panel" open><summary>Rajaa ja järjestä tuloksia <span id="filter-choice-count" class="filter-choice-count" aria-label="Valittuja hakuehtoja" hidden></span></summary><div class="filters">
 <div class="field competition-picker" id="competition-picker">
 <label for="competition-search">Kilpailu</label>
-<input id="competition-search" type="search" placeholder="Hae kilpailun nimellä, paikalla tai vuodella…" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="competition-suggestions" aria-describedby="competition-search-hint" autocomplete="off">
+<input id="competition-search" type="search" placeholder="Hae kilpailun nimellä, paikalla tai vuodella…" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="competition-suggestions" autocomplete="off">
 <select id="competition" hidden aria-hidden="true" tabindex="-1"></select>
-<p id="competition-search-hint" class="hint">Pienet kirjoitusvirheet sallitaan. Valitse kilpailu alla olevasta valikosta. Tyhjä haku näyttää kaikki kilpailut.</p>
+
 <div id="competition-suggestion-panel" class="competition-suggestion-panel" hidden>
 <p id="competition-suggestion-count" class="suggestion-count" role="status" aria-live="polite"></p>
 <ul id="competition-suggestions" class="competition-suggestions" role="listbox" aria-label="Sopivat kilpailut"></ul>
@@ -153,12 +161,8 @@
 <div class="field"><label for="category">Ikäluokka</label><select id="category"></select></div>
 </div>
 </details>
-<div class="actions"><button id="reset-filters" type="button" aria-describedby="reset-filters-hint">Tyhjennä hakuehdot</button></div>
-<details id="result-help" class="search-help" open><summary>Ohjeet tuloshakuun</summary>
-<p id="reset-filters-hint" class="hint">Tyhjentää hakuehdot ja palauttaa kaikki tulokset näkyviin. Tuloksia ei poisteta.</p>
-<p class="hint">Avaa painijan tulosnäkymä napsauttamalla hänen nimeään. Päivämäärättömät kilpailut ovat aikajärjestyksessä viimeisinä. Painijan omassa näkymässä näkyvät kaikkien vuosien tulokset.</p>
-<p class="hint">Painimuoto perustuu lähdesivun sarjatietoon. Puuttuva tieto näkyy muodossa ”Ei vahvistettu”.</p>
-</details>
+<div class="actions"><button id="reset-filters" type="button">Tyhjennä hakuehdot</button></div>
+<span id="reset-filters-hint" hidden></span>
 <p id="selection" class="hint"></p>
 <p id="source-line" class="hint" hidden></p>
 <p><button id="competition-report-error" type="button" hidden>Ilmoita kilpailun tiedoissa olevasta virheestä</button></p>
@@ -188,23 +192,23 @@
   <details id="calendar-filter-panel" class="calendar-filter-panel" open><summary><span id="calendar-filter-caption">Rajaa tapahtumia</span><span id="calendar-filter-count" hidden></span></summary><div class="calendar-filters"><div class="calendar-search-field"><label for="calendar-search">Hae tapahtumaa tai paikkakuntaa</label><input id="calendar-search" type="search" placeholder="Nimi, paikkakunta tai tapahtumatyyppi…"></div><div><label for="calendar-type">Tapahtumatyyppi</label><select id="calendar-type"><option value="">Kaikki tapahtumat</option></select></div></div></details>
   <div id="calendar-active-filters" class="calendar-active-filters" hidden><div id="calendar-filter-tags"></div><button id="calendar-clear-filters" type="button">Tyhjennä rajaukset</button></div>
   <p id="calendar-freshness" class="calendar-freshness" role="status" aria-live="polite"></p>
-  <div class="calendar-list-heading"><p id="calendar-count" role="status"></p><span>Klikkaa tapahtumaa avataksesi lisätiedot</span></div>
+  <div class="calendar-list-heading"><p id="calendar-count" role="status"></p></div>
   <p id="calendar-status" class="calendar-status" role="status">Ladataan kisakalenteria…</p><button id="calendar-retry" type="button" hidden>Yritä uudelleen</button>
   <p id="calendar-empty" class="calendar-empty" hidden></p><ol id="calendar-events" class="calendar-events" aria-label="Kuukauden tapahtumat"></ol>
-  <p class="calendar-footnote">Kilpailukutsut ja järjestelyt löytyvät tapahtuman lisätiedoista. Tiedot perustuvat Painiliiton kalenteriin.</p>
+
   <dialog id="calendar-event-dialog" class="calendar-dialog" aria-labelledby="calendar-event-title">
     <button id="calendar-event-close" class="calendar-dialog-close" type="button" aria-label="Sulje tapahtuman tiedot">×</button>
     <div class="calendar-dialog-art"><img id="calendar-event-image" alt="" width="144" height="144"><span id="calendar-event-kind" class="calendar-kind"></span></div>
     <h2 id="calendar-event-title" translate="no"></h2><p id="calendar-event-state" class="calendar-event-state" hidden></p>
     <dl class="calendar-event-facts"><div><dt>Ajankohta</dt><dd id="calendar-event-date"></dd></div><div><dt>Paikka</dt><dd id="calendar-event-place" translate="no"></dd></div></dl>
     <p id="calendar-event-tags" class="calendar-event-tags" translate="no"></p><p id="calendar-event-description" class="calendar-event-description" translate="no"></p>
-    <h3>Kutsut ja linkit</h3><div id="calendar-event-links" class="calendar-event-links"></div><p id="calendar-event-no-invitation" class="hint">Tarkista mahdollinen kutsu alkuperäiseltä tapahtumasivulta.</p>
+    <h3>Kutsut ja linkit</h3><div id="calendar-event-links" class="calendar-event-links"></div><p id="calendar-event-no-invitation" hidden></p>
     <a id="calendar-event-source" class="calendar-event-source" target="_blank" rel="noopener noreferrer">Avaa alkuperäinen tapahtumasivu ↗</a>
   </dialog>
 </section>
 <section id="bouts-view" class="card" aria-labelledby="bouts-heading" hidden>
   <h2 id="bouts-heading" tabindex="-1">Ottelut <span class="bout-badge">Laajeneva aineisto</span></h2>
-  <p>Hae painijan vastustajia ja ottelutuloksia tai vertaile kahden painijan keskinäisiä otteluita.</p>
+
   <p id="bouts-load-status" class="hint" role="status">Ladataan ottelutietoja…</p>
   <button id="bouts-retry" type="button" hidden>Yritä otteluiden lataamista uudelleen</button>
   <div id="bouts-app" hidden>
@@ -218,19 +222,16 @@
     <div class="filters bout-primary-search">
       <div class="field bout-picker" id="bout-picker-a">
         <label for="bout-search-a">Painija</label>
-        <input id="bout-search-a" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="bout-options-a" aria-describedby="bouts-search-help" autocomplete="off" placeholder="Hae painijan nimellä…">
+        <input id="bout-search-a" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="bout-options-a" autocomplete="off" placeholder="Hae painijan nimellä…">
         <ul id="bout-options-a" class="bout-options" role="listbox" aria-label="Painijan hakuehdotukset" hidden></ul>
       </div>
       <div class="field bout-picker" id="bout-picker-b" hidden>
         <label for="bout-search-b">Vastustaja</label>
-        <input id="bout-search-b" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="bout-options-b" aria-describedby="bouts-search-help bouts-opponent-help" autocomplete="off" placeholder="Hae vastustajan nimellä…">
+        <input id="bout-search-b" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="bout-options-b" autocomplete="off" placeholder="Hae vastustajan nimellä…">
         <ul id="bout-options-b" class="bout-options" role="listbox" aria-label="Vastustajan hakuehdotukset" hidden></ul>
       </div>
     </div>
-    <details id="bouts-help" class="search-help" open><summary>Ohjeet otteluhakuun</summary>
-    <p id="bouts-search-help" class="hint">Kirjoita nimi ja valitse painija alle avautuvasta valikosta. Haku sietää pieniä kirjoitusvirheitä. Valikossa ovat mukana olevien kilpailujen painijat.</p>
-    <p id="bouts-opponent-help" class="hint" hidden>Kun ensimmäinen painija on valittu, ehdotamme ensin hänen aiempia vastustajiaan mukana olevasta aineistosta. Muut painijat löytyvät tarkemmalla nimellä. Tyhjennä hakukenttä nähdäksesi aiemmat vastustajat.</p>
-    </details>
+    <span id="bouts-search-help" hidden></span><span id="bouts-opponent-help" hidden></span>
 <details id="bouts-filters" class="extra-filters"><summary>Rajaa hakua</summary><div class="filters"><div class="field"><label for="bouts-year">Vuosi</label><select id="bouts-year"><option value="">Kaikki vuodet</option></select></div></div></details>    <div class="field" style="margin:16px 0;max-width:100%"><label for="bouts-competition">Kilpailu</label><select id="bouts-competition"><option value="">Kaikki mukana olevat kilpailut</option></select></div>
     <p id="bouts-suggestions-status" class="hint" role="status" aria-live="polite"></p>
     <div class="actions">
@@ -243,18 +244,18 @@
     <div id="bouts-statistics" class="bout-statistics" hidden></div>
     <section id="bouts-yearly" class="yearly-chart" aria-labelledby="bouts-yearly-title" hidden>
       <h3 id="bouts-yearly-title">Otteluvoitot ja tappiot vuosittain</h3>
-      <p class="hint">Vihreä = voitot, vaaleanpunainen = tappiot, harmaa = epäselvät. Kuvaaja ja taulukko sisältävät kaikki hakuehtoihin sopivat ottelut. Pois jätettyjä otteluita ei lasketa mukaan.</p>
+
       <div id="bouts-yearly-bars" aria-hidden="true"></div>
       <details><summary>Näytä vuosittaiset luvut</summary><div class="table-wrap"><table class="yearly-table">
         <caption>Otteluvoitot ja tappiot vuosittain</caption><thead><tr><th scope="col">Vuosi</th><th scope="col">Voitot</th><th scope="col">Tappiot</th><th scope="col">Epäselvät</th><th scope="col">Yhteensä</th></tr></thead><tbody id="bouts-yearly-rows"></tbody>
       </table></div></details>
     </section>
-    <p class="hint">Ottelukortin vihreä tausta tarkoittaa valitun painijan voittoa ja vaaleanpunainen tappiota. Epäselvä tulos näkyy neutraalina. Tulos kerrotaan myös tekstinä.</p>
+
     <p id="bouts-omitted" class="hint" hidden></p>
     <nav class="result-pagination bouts-pagination" aria-label="Tuloslistan sivut ylhäällä" hidden>
       <button class="bouts-prev" type="button" aria-controls="bouts-results">← Edellinen</button><span class="bouts-page" role="status" aria-live="polite"></span><button class="bouts-next" type="button" aria-controls="bouts-results">Seuraava →</button>
     </nav>
-    <p class="hint">Lista näyttää enintään 50 ottelua kerrallaan. Yhteenveto sisältää kaikki hakuehtoja vastaavat ottelut.</p>
+
     <div id="bouts-table-wrap" class="table-wrap" hidden>
       <table aria-label="Valittujen painijoiden ottelut">
         <thead><tr><th scope="col">Kilpailu</th><th scope="col">Kierros</th><th scope="col">Valittu painija</th><th scope="col">Vastustaja</th><th scope="col">Valitun tulos</th><th scope="col">Voittotapa</th><th scope="col">Pisteet, valittu–vastustaja</th><th scope="col">Lähde</th></tr></thead>
@@ -264,7 +265,7 @@
     <nav class="result-pagination bouts-pagination" aria-label="Tuloslistan sivut alhaalla" hidden>
       <button class="bouts-prev" type="button" aria-controls="bouts-results">← Edellinen</button><span class="bouts-page" role="status" aria-live="polite"></span><button class="bouts-next" type="button" aria-controls="bouts-results">Seuraava →</button>
     </nav>
-    <p class="hint">Voittotapa ja tekniset pisteet ovat eri asioita: selätysvoiton voi saada myös pienemmillä pisteillä. Puuttuvia pisteitä ei päätellä eikä korvata luvulla 0–0.</p>
+
   </div>
 </section>
 <section id="wrestler-view" class="card" aria-labelledby="wrestler-title" hidden>
@@ -282,7 +283,7 @@
   <p id="wrestler-id" class="hint"></p>
   <p id="wrestler-aliases" class="hint"></p>
   <p id="wrestler-club" class="profile-club"></p>
-  <p class="hint">Tulokset on liitetty sivuston omaan pysyvään tunnukseen. Alkuperäiset nimi–seura-ryhmät ovat tarkistamattomia: samaan ryhmään voi kuulua samannimisiä henkilöitä. Ylläpito voi yhdistää tai erottaa merkintöjä tarkistuksen jälkeen.</p>
+
 
   </details>
   <details id="profile-share-details" class="profile-share" open><summary>Jaa painijan profiili</summary>
@@ -294,7 +295,7 @@
   <details id="profile-charts" class="profile-disclosure"><summary>Kuvaajat ja vuosittaiset tilastot</summary>
   <section class="placement-chart" aria-labelledby="placement-heading">
     <h3 id="placement-heading">Sijoitusten jakauma</h3>
-    <p class="hint">Jokainen tulosrivi lasketaan kerran. Muut sijoitukset tarkoittavat sijoja 4 ja siitä eteenpäin.</p>
+
     <div class="placement-layout">
       <div id="placement-ring" class="placement-ring" role="img"><div class="placement-center"><strong id="placement-total"></strong><span>tulosta</span></div></div>
       <ul id="placement-legend" class="placement-legend"></ul>
@@ -303,7 +304,7 @@
   </section>
   <section class="yearly-chart" aria-labelledby="yearly-heading">
     <h3 id="yearly-heading">Sijoitukset vuosittain</h3>
-    <p class="hint">Kaikkien vuosien tulosrivit. Värit: kulta = 1., hopea = 2., pronssi = 3., sininen = muut sijoitukset. Tarkat luvut ovat taulukossa.</p>
+
     <div id="yearly-bars" aria-hidden="true"></div>
     <details><summary>Näytä vuosittaiset luvut</summary><div class="table-wrap"><table class="yearly-table">
       <caption>Sijoitukset vuosittain</caption><thead><tr><th scope="col">Vuosi</th><th scope="col">1. sija</th><th scope="col">2. sija</th><th scope="col">3. sija</th><th scope="col">Muut sijoitukset</th><th scope="col">Yhteensä</th></tr></thead><tbody id="yearly-rows"></tbody>
@@ -312,11 +313,11 @@
   </details>
   <div id="same-name-clubs" class="same-name-clubs" hidden>
     <h3>Samannimisiä erillisiä merkintöjä</h3>
-    <p class="hint">Näitä merkintöjä ei ole yhdistetty tähän tunnukseen. Kyseessä voi olla eri henkilö tai vahvistamaton seuranvaihdos.</p>
+
     <div id="same-name-options" class="actions"></div>
   </div>
   <h3>Painijan kilpailutulokset</h3>
-  <p class="hint">Päivämäärättömät kilpailut ovat aikajärjestyksessä lopussa. Arvokkuus perustuu kilpailun nimeen: SM, KLL, alue- ja piirinmestaruudet, muut.</p>
+
   <div class="profile-year-filter"><label for="wrestler-sort">Tulosten järjestys</label><select id="wrestler-sort"><option value="newest">Uusimmat ensin</option><option value="oldest">Vanhimmat ensin</option><option value="place">Paras sijoitus ensin</option><option value="importance">Arvokkuus: SM, KLL, alue, muut</option></select></div>
   <div class="table-wrap">
     <table aria-label="Painijan kilpailutulokset">
@@ -332,7 +333,7 @@
 </section>
 <footer><section id="data-refresh-box" class="data-refresh-box" aria-label="Aineiston päivittäminen" data-update-available="false">
   <p id="data-refresh-status" role="status" aria-live="polite">Tiedot päivittyvät automaattisesti.</p>
-</section><a href="tietosuoja.html">Tietosuoja ja selaimen tallennukset</a><br><span>Kilpailutulokset: RingerDB/LigaDB · Kisakalenteri: Suomen Painiliitto</span><details class="photo-credit"><summary>Kuvan tiedot</summary><p><span>Kuva: © Marie-Lan Nguyen / Wikimedia Commons.</span> <a href="https://commons.wikimedia.org/wiki/File:Dukic_v_Tsirekidze_Tournoi_GPSO_2014_t143233.jpg" target="_blank" rel="noopener">Alkuperäinen kuva</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" translate="no">CC BY 3.0</a>. <span>Kuvaa on pienennetty ja sen päällä on tumma sävytys. Kuvituskuva kansainvälisestä painista.</span></p></details><details id="pwa-install-options" class="pwa-install-options"><summary>Asenna sovellus</summary><p>Voit lisätä Painija.fi:n puhelimen kotinäyttöön. Asennustapa riippuu selaimesta.</p><button id="pwa-install" type="button" hidden>Asenna Painija.fi</button><p>iPhone: avaa sivusto Safarissa, paina Jaa ja valitse Lisää Koti-valikkoon.</p><p>Android: avaa sivusto Chromessa ja valitse valikosta Asenna sovellus tai Lisää aloitusnäyttöön.</p><p>Tallennetut tulokset, ottelut ja kalenteri toimivat myös ilman verkkoyhteyttä. Ylläpito ja lähdearkisto tarvitsevat verkkoyhteyden.</p><p>Avaa asennettu sovellus ensimmäisen kerran verkkoyhteydellä, jotta aineisto tallentuu myös sovellukseen.</p><p id="pwa-install-status" role="status"></p><p id="pwa-offline-status" role="status"></p></details></footer>
+</section><a href="tietosuoja.html">Tietosuoja ja selaimen tallennukset</a><br><span>Kilpailutulokset: RingerDB/LigaDB · Kisakalenteri: Suomen Painiliitto</span><details class="photo-credit"><summary>Kuvan tiedot</summary><p><span>Kuva: © Marie-Lan Nguyen / Wikimedia Commons.</span> <a href="https://commons.wikimedia.org/wiki/File:Dukic_v_Tsirekidze_Tournoi_GPSO_2014_t143233.jpg" target="_blank" rel="noopener">Alkuperäinen kuva</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" translate="no">CC BY 3.0</a>. <span>Kuvaa on pienennetty ja sen päällä on tumma sävytys. Kuvituskuva kansainvälisestä painista.</span></p></details><details id="pwa-install-options" class="pwa-install-options"><summary>Asenna sovellus</summary><button id="pwa-install" type="button" hidden>Asenna Painija.fi</button><p id="pwa-install-status" role="status"></p><p id="pwa-offline-status" role="status"></p></details></footer>
 <noscript>Tämä sivu tarvitsee JavaScriptin.</noscript>
 </main>
 <script src="translations.js?v=20261201-pwa1" defer></script>

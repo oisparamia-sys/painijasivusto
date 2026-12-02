@@ -58,6 +58,9 @@ function matchesSearchWords(words, tokens) {
   }));
 }
 
+function searchScore(words,tokens){
+ return tokens.reduce((score,token)=>score+Math.min(...words.map(word=>word===token?0:word.startsWith(token)?1:word.includes(token)?2:4)),0);
+}
 function competitionTier(title) {
   const text = searchWords(title).join(' ');
   if (/(^| )kll( |$)/u.test(text) || text.includes('koululiikuntaliiton')) return 1;
@@ -76,7 +79,7 @@ function yearlyPlacements(entries, yearOf) {
   return [...years.values()].sort((a,b) => /^\d{4}$/.test(a.year) ? (/^\d{4}$/.test(b.year) ? Number(a.year)-Number(b.year) : -1) : 1);
 }
 
-const api={prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
+const api={searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 else root.PAINI_UTILS=api;
 })(typeof window!=="undefined"?window:globalThis);

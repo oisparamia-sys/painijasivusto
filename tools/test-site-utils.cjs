@@ -19,3 +19,7 @@ test('yearly chart counts each valid result once and retains undated results sep
  const entries=[['2024',1],['2022',3],['2024',2],['2024',8],['Ei päivämäärää',1],['2024',0]].map(([year,place])=>({item:{year},result:{place}}));
  assert.deepEqual(years(entries,item=>item.year),[{year:'2022',counts:[0,0,1,0],total:1},{year:'2024',counts:[1,1,0,1],total:3},{year:'Ei päivämäärää',counts:[1,0,0,0],total:1}]);
 });
+
+test('suggestions rank exact words before prefixes and fuzzy-only matches',()=>{
+ const score=require('../site-utils.js').searchScore;assert.ok(score(['aino','virtanen'],['aino'])<score(['ainoa'],['aino']));assert.ok(score(['ainoa'],['aino'])<score(['aino'],['ainoaa']));
+});

@@ -1,5 +1,6 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+  ["Palaute näkyy sivuston ylläpitäjälle.","Feedback is visible to the site administrator.","Responsen visas för webbplatsens administratör."],
   ["Sovelluksen nykyinen ja edellinen käyttöliittymäversio säilytetään. Avoimen välilehden tarvitsema vanhempi versio säilyy turvallisen siirtymän ajan.","The current and previous app interface versions are kept. An older version needed by an open tab remains available during the safe transition.","Appens nuvarande och föregående gränssnittsversion sparas. En äldre version som behövs av en öppen flik bevaras under den säkra övergången."],
   ["Päivitä nyt","Update now","Uppdatera nu"],
   ["Sivustopäivitykset","Site updates","Webbplatsuppdateringar"],
