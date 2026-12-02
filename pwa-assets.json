@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "c81696c2917104e375865638d3094b409f822016d9d71b4b0f8f19abc0666667",
+  "release": "a0f9a6953aaa35e0e8a444b0fb0c5a6271aefadf88f7e11ede2d94b827311b88",
   "workerSha256": "e155bb58d328173ac5e4ead8c8151ce8734cfc7f0a4008f2ee755f8b3ee78b29",
   "files": [
     {
@@ -161,7 +161,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "a33bd90abfa531f0eed688d929c5b2e1bc2f523c32a382b340a0fe1638a26fb3"
+      "sha256": "d9ba697f2351cd7d1a8712a7ce71e14da58f30ce4bdcfbd9a1f26bbe65498cbc"
     },
     {
       "file": "manifest.webmanifest",
@@ -169,7 +169,7 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "5ae102ab9f61f1cca24f74ee05648c5e435b3483c6d6aea8ddaf855076da0ddc"
+      "sha256": "3132d174252cd3689107d6786f1fa185af6e0e3a70e9afd9a9a6d920636a53e6"
     },
     {
       "file": "mobile.css",

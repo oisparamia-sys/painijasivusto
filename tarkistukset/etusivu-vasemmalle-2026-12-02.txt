@@ -1,0 +1,26 @@
+Etusivu julkisen navigaation vasempaan reunaan, 2.12.2026
+
+Pyyntö: Etusivu näytetään julkisella sivustolla vasemmassa reunassa.
+Järjestys: Etusivu, Painija, Kalenteri, Seurat.
+HTML:n järjestys ja mobiilin kielikohtaiset nimet vastaavat toisiaan.
+Painija-valikossa säilyvät tulos- ja otteluhaut.
+
+Paikalliset tarkistukset:
+- pnpm test: 175/175 onnistui.
+- Playwright athlete-navigation.spec.cjs: 9/9 onnistui.
+- Selaintesti tarkistaa elementtien järjestyksen ja sijainnin,
+  kaikki neljä ulkoasua sekä nykyisten hakujen toiminnan.
+- PWA:n tiedostoluettelo ja Service Worker muodostettiin uudelleen.
+
+Commitin tiedostot:
+index.html
+mobile-ui.js
+pwa-assets.json
+sw.js
+tools/test-mobile-ui.cjs
+tools/browser-tests/athlete-navigation.spec.cjs
+tarkistukset/etusivu-vasemmalle-2026-12-02.txt
+
+Julkaisu tehdään suojatun muutospyynnön kautta vasta pakollisten
+GitHub-testien onnistuttua. Tämä raportti kuvaa paikalliset tarkistukset;
+GitHubin lopulliset tulokset näkyvät muutospyynnön ja julkaisun ajoissa.
