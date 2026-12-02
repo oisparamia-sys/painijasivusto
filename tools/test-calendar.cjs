@@ -1,6 +1,6 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),crypto=require('node:crypto'),C=require('../calendar-core.js'),E=require('./export-calendar.cjs');
-const event=(id,start,end=start)=>({id,title:'Testileiri',start,end,location:'Kuortane',category:'camp',tags:['U17'],description:'Virallinen kutsu',sourceUrl:'https://www.painiliitto.fi/events/test/',links:[{label:'Leirikutsu',href:'https://www.painiliitto.fi/kutsu.pdf'}],status:'scheduled'});
+const event=(id,start,end=start)=>({id,title:'Testileiri',start,end,location:'Kuortane',category:'camp',tags:['U17'],description:'Virallinen kutsu',sourceUrl:'https://www.painiliitto.fi/events/'+id+'/',links:[{label:'Leirikutsu',href:'https://www.painiliitto.fi/kutsu.pdf'}],status:'scheduled'});
 const data=events=>({version:1,updatedAt:'2026-11-28T00:00:00Z',coverage:{complete:true,start:'2026-01-01',end:'2027-12-31'},events});
 test('inclusive multi-month and year-boundary events appear once in each correct month',()=>{
  const d=C.validate(data([event('one','2026-11-30','2026-12-04'),event('two','2026-12-30','2027-01-02'),event('three','2026-12-31')]));
@@ -34,4 +34,20 @@ test('translated category searches and aggregate camp/competition filters preser
 });
 test('upcoming events include ongoing events and exclude cancelled or ended ones',()=>{
  const d=data([event('past','2026-11-01'),event('ongoing','2026-11-28','2026-11-30'),event('next','2026-12-01'),{...event('cancelled','2026-11-29'),status:'cancelled'}]);assert.deepEqual(C.upcoming(d,'2026-11-29').map(e=>e.id),['ongoing','next']);
+});
+
+test('verified calendar import retains absent events, refuses stale bases and preserves source identities',()=>{
+ const I=require('./import-calendar.cjs'),raw=JSON.stringify(data([event('old','2026-01-01')])),baseSha256=crypto.createHash('sha256').update(raw).digest('hex'),input={version:1,baseSha256,checkedAt:new Date().toISOString(),events:[event('new','2026-12-01')]};
+ const files=I.prepare(raw,input),next=JSON.parse(files.get('calendar-data.json'));assert.equal(next.events.length,2);assert.deepEqual(next.coverage,data([]).coverage);assert.equal(JSON.parse(files.get('calendar-manifest.json')).sha256,crypto.createHash('sha256').update(files.get('calendar-data.json')).digest('hex'));
+ assert.throws(()=>I.prepare(raw,{...input,baseSha256:'0'.repeat(64)}));assert.throws(()=>I.prepare(raw,{...input,events:[]}));assert.throws(()=>I.prepare(raw,{...input,checkedAt:'2000-01-01T00:00:00Z'}));assert.throws(()=>I.prepare(raw,{...input,events:[{...event('new','2026-12-01'),sourceUrl:event('old','2026-01-01').sourceUrl}]}));assert.throws(()=>I.prepare(raw,{...input,events:[{...event('old','2026-01-01'),sourceUrl:'https://www.painiliitto.fi/other/'}]}));
+});
+test('calendar import writes and rolls back its data, report and manifest as one unit',()=>{
+ const I=require('./import-calendar.cjs'),root=fs.mkdtempSync(path.join(os.tmpdir(),'paini-import-test-'));
+ try{
+  const raw=JSON.stringify(data([event('old','2026-01-01')]));for(const file of ['calendar-data.json','calendar-report.json','calendar-manifest.json'])fs.writeFileSync(path.join(root,file),file==='calendar-data.json'?raw:'before');
+  const input={version:1,baseSha256:crypto.createHash('sha256').update(raw).digest('hex'),checkedAt:new Date().toISOString(),events:[event('new','2026-12-01')]},file=path.join(root,'import.json');fs.writeFileSync(file,JSON.stringify(input));
+  const rename=fs.renameSync;let failed=false;fs.renameSync=(a,b)=>{if(b===path.join(root,'calendar-report.json')&&!failed){failed=true;throw Error('disk failure');}return rename(a,b);};
+  try{assert.throws(()=>I.apply(root,file),/disk failure/);}finally{fs.renameSync=rename;}
+  assert.equal(fs.readFileSync(path.join(root,'calendar-data.json'),'utf8'),raw);assert.equal(fs.readFileSync(path.join(root,'calendar-manifest.json'),'utf8'),'before');assert.equal(I.apply(root,file).events,2);
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
 });

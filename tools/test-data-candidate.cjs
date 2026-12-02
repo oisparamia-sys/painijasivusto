@@ -92,3 +92,12 @@ test('code PRs may replace their old tests but data proposal and main revisions 
  const old=evaluate(context('pull_request','old')),next=evaluate(context('pull_request','new'));assert.equal(old.group,next.group);assert.equal(next.cancel,true);
  const bot=evaluate(context('pull_request','new',{},'github-actions[bot]')),data=evaluate(context('workflow_dispatch','new',{auto_pr:'42',revision:'new'},'github-actions[bot]')),published=evaluate(context('workflow_dispatch','new',{revision:'new'},'github-actions[bot]'));assert.equal(bot.cancel,false);assert.equal(data.cancel,false);assert.equal(published.cancel,false);assert.notEqual(data.group,bot.group);assert.notEqual(data.group,published.group);assert.notEqual(evaluate(context('push','old')).group,evaluate(context('push','new')).group);
 });
+
+
+test('data-only PR preview exclusions never include executable application or test changes',()=>{
+ const workflow=fs.readFileSync('.github/workflows/mobile-tests.yml','utf8');
+ const ignored=[...workflow.split('    paths-ignore:\n')[1].split('  workflow_dispatch:')[0].matchAll(/^      - '([^']+)'$/gm)].map(m=>m[1]);
+ for(const source of ['index.html','script.js','sw.js','pwa-assets.json','tools/test-review.cjs','.github/workflows/mobile-tests.yml'])assert.ok(!ignored.includes(source)&&!ignored.includes('**'),source);
+ for(const file of ['data.js','ottelut-data.js','aineisto-manifest.json','calendar-data.json'])assert.ok(ignored.includes(file));
+ const publisher=fs.readFileSync('tools/data-candidate.cjs','utf8');assert.match(publisher,/createWorkflowDispatch/);assert.match(publisher,/auto_pr/);
+});

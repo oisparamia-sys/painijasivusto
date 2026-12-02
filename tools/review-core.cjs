@@ -50,11 +50,11 @@ function recoverUnlocked(root='.',force=false){
  const file=path.join(root,JOURNAL);if(!fs.existsSync(file))return;
  const journal=JSON.parse(fs.readFileSync(file)),entries=Array.isArray(journal)?journal:journal.entries;
  if(!force&&journal.pid){let alive=true;try{process.kill(journal.pid,0);}catch(error){if(error.code==='ESRCH')alive=false;else throw error;}if(alive)throw Error('Hyväksynnän tallennus on vielä käynnissä. Yritä uudelleen sen valmistuttua.');}
- for(const [name,bytes]of entries){if(!['data.js','ottelut-data.js','muutosjono.json','hyvaksyntapaatokset.json'].includes(name))throw Error('Tallennuksen palautusviite ei kelpaa');const target=path.join(root,name);if(bytes===null){if(fs.existsSync(target))fs.unlinkSync(target);}else atomic(target,Buffer.from(bytes,'base64'));}
+ for(const [name,bytes]of entries){if(!['data.js','ottelut-data.js','muutosjono.json','hyvaksyntapaatokset.json','calendar-data.json','calendar-report.json','calendar-manifest.json'].includes(name))throw Error('Tallennuksen palautusviite ei kelpaa');const target=path.join(root,name);if(bytes===null){if(fs.existsSync(target))fs.unlinkSync(target);}else atomic(target,Buffer.from(bytes,'base64'));}
  fs.unlinkSync(file);
 }
 function transactionUnlocked(root,files){
- recover(root);for(const name of files.keys())if(!['data.js','ottelut-data.js','muutosjono.json','hyvaksyntapaatokset.json'].includes(name))throw Error('Tallennuksen tiedostoviite ei kelpaa');const journal=path.join(root,JOURNAL);
+ recover(root);for(const name of files.keys())if(!['data.js','ottelut-data.js','muutosjono.json','hyvaksyntapaatokset.json','calendar-data.json','calendar-report.json','calendar-manifest.json'].includes(name))throw Error('Tallennuksen tiedostoviite ei kelpaa');const journal=path.join(root,JOURNAL);
  const before=[...files.keys()].map(name=>[name,fs.existsSync(path.join(root,name))?fs.readFileSync(path.join(root,name)).toString('base64'):null]);
  atomic(journal,JSON.stringify({pid:process.pid,entries:before}));
  try{for(const [name,bytes]of files)atomic(path.join(root,name),bytes);fs.unlinkSync(journal);}
