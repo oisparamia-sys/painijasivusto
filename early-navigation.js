@@ -45,9 +45,9 @@
  document.addEventListener('click',event=>{
   if(window.PAINI_PAGE_STATE)return;
   const button=event.target.closest('button[id^="nav-"],button[data-open-view]');if(!button)return;
-  let view=button.dataset.openView||button.id.slice(4);if(view==='competitions')view='results';if(!['home','results','competitions','bouts','clubs','calendar'].includes(view))return;
+  let view=button.dataset.openView||button.id.slice(4);if(view==='competitions')view='results';if(!['home','results','competitions','bouts','clubs','calendar','kisat'].includes(view))return;
   window.PAINI_PENDING_VIEW=view;
-  for(const name of ['home','results','competitions','bouts','clubs','calendar','club']){const el=document.getElementById(({results:'search',competitions:'competition'}[name]||name)+'-view');if(el)el.hidden=name!==view;document.getElementById('nav-'+name)?.setAttribute('aria-pressed',String(name===view));}
+  for(const name of ['home','results','competitions','bouts','clubs','calendar','club','kisat']){const el=document.getElementById(({results:'search',competitions:'competition'}[name]||name)+'-view');if(el)el.hidden=name!==view;document.getElementById('nav-'+name)?.setAttribute('aria-pressed',String(name===view));}
   const heading=document.getElementById(view==='bouts'?'bouts-heading':view==='results'?'results-heading':view==='competitions'?'competition-heading':view+'-heading');window.scrollTo({top:0,left:0,behavior:"instant"});heading?.focus({preventScroll:true});
   const address=new URL(location.href);address.hash=view==='home'?'':view==='calendar'&&window.PAINI_CALENDAR?window.PAINI_CALENDAR.hashFor():new URLSearchParams({nakyma:view}).toString();history.replaceState(null,'',address.href);if(view==='calendar')window.PAINI_CALENDAR?.open();
  });

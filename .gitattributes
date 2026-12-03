@@ -1,0 +1,2 @@
+# Preserve this official Windows-1252/CRLF source fixture byte for byte.
+tools/fixtures/live-bouts/completed-list.html -text whitespace=cr-at-eol,-blank-at-eol

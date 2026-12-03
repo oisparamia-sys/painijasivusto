@@ -27,6 +27,7 @@ on:
       - 'hyvaksyntapaatokset.json'
       - 'tietovarasto/**'
       - 'tulokset/**'
+      - 'kisat-public.json'
       - 'calendar-data.json'
       - 'calendar-report.json'
       - 'calendar-manifest.json'
@@ -82,6 +83,9 @@ jobs:
       - run: python3 tools/test-partial-results.py
       - run: python3 tools/test-shared-database.py
       - run: python3 tools/test-fetch-cache.py
+      - run: python3 tools/test-live-bouts.py
+      - run: python3 tools/test-competition-feed.py
+      - run: python3 tools/test-competition-index.py
       - run: pnpm test:mobile
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: failure()

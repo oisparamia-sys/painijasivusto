@@ -8,6 +8,7 @@ ROOT_FILES={
 }
 # Public app resources and exact data families; source tools/backups/configs are excluded.
 ROOT_RESOURCES={
+ 'kisat.js','kisat-data.js','kisat-public.json','kisat.css',
  'admin-data-bootstrap.js',
  'admin-export.js',
  'aineisto-manifest.json',

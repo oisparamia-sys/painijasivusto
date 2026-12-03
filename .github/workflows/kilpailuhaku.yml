@@ -1,9 +1,9 @@
 name: Kilpailujen automaattihaku
 on:
   schedule:
-    - cron: '23 4 * * 1-4'
-      timezone: Europe/Helsinki
-    - cron: '23 */3 * * 0,5,6'
+    # One workflow, one guarded pipeline. Lightweight entry checks hourly;
+    # full result scans retain daily / weekend-three-hour frequency.
+    - cron: '23 * * * *'
       timezone: Europe/Helsinki
   workflow_dispatch:
     inputs:
@@ -11,6 +11,10 @@ on:
         description: 'auto, all, missing tai vuosiluku (2020–kuluva vuosi)'
         type: string
         default: auto
+      live_only:
+        description: 'Tarkista vain Kisat-ilmoittautumiset ja listat (sama yhteinen haku)'
+        type: boolean
+        default: false
       review_only:
         description: 'Käsittele vain ylläpidon päätökset (ei uutta lähdehakua)'
         type: boolean
@@ -67,15 +71,22 @@ jobs:
           python tools/test-scan-pipeline.py
           python tools/test-shared-database.py
           python tools/test-fetch-cache.py
+          python tools/test-live-bouts.py
+          python tools/test-competition-feed.py
+          python tools/test-competition-index.py
       - name: Testaa hyväksyntäjonon suojaukset
         run: node --test tools/test-review.cjs tools/test-identities.cjs tools/test-restore.cjs tools/test-refresh.cjs tools/test-site-utils.cjs tools/test-i18n.cjs tools/test-bouts-ui.cjs tools/test-review-ui.cjs tools/test-site-metrics.cjs tools/test-coverage-history.cjs tools/test-theme.cjs tools/test-data-access.cjs tools/test-scan-gate.cjs tools/test-home-settings.cjs tools/test-bout-report-admin.cjs tools/test-mobile-ui.cjs tools/test-export-results.cjs tools/test-notifications.cjs
       - name: Suorita yhteinen kilpailu- ja otteluhaku
         env:
           SEARCH_YEAR: ${{ inputs.year || 'auto' }}
           REVIEW_ONLY: ${{ inputs.review_only || false }}
+          LIVE_ONLY: ${{ inputs.live_only || false }}
+          SCHEDULED: ${{ github.event_name == 'schedule' }}
         run: |
           args=("$SEARCH_YEAR")
           if [ "$REVIEW_ONLY" = "true" ]; then args+=(--review-only); fi
+          if [ "$LIVE_ONLY" = "true" ] && [ "$REVIEW_ONLY" != "true" ]; then args+=(--live-only); fi
+          if [ "$SCHEDULED" = "true" ]; then args+=(--scheduled); fi
           python tools/run-scan.py "${args[@]}"
       - name: Näytä otteluhaun yhteenveto
         if: ${{ always() && inputs.review_only != true }}

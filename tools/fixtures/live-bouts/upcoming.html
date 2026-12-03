@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brottningslottningskollen - FI</title>
+<link rel='stylesheet' href='http://fonts.googleapis.com/css?family=Questrial' type='text/css'>
+<link rel='stylesheet' href='resources/css/Wrestlet.css?v=20160527' type='text/css' />
+<script>var byId = function( id ) { return document.getElementById( id ); };</script>
+<meta name='viewport' content='width=device-width, initial-scale=1.0' />
+<meta charset='UTF-8' />
+<script>
+	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+	ga('create', 'UA-45999141-1', 'brottlott.appspot.com');
+	ga('send', 'pageview');
+</script>
+</head>
+<body>
+	<img id='loadIndicator' class='loadImg' src='resources/images/orgLoader.gif'/>
+	<script>byId('loadIndicator').style.display='block';</script>
+	<div class='matchesH'>
+		<div class='headIcon'><a href='?tour=Arvo+Haavisto+Tournament'><img src='resources/images/BrottLottFlag.png'/></a></div>
+		<div class='headTxt'>Ottelut</div>
+		<div class='nav'>
+		<div id='langMenuBtn' class='menuButton' ><img src='resources/images/FI.png'/></div>
+			<ul id='langMenu'>
+				<li class='headBtn'><a href='/'><img src='resources/images/SE.png'/></a></li>
+				<li class='headBtn'><a href='/NO'><img src='resources/images/NO.png'/></a></li>
+				<li class='headBtnSel'><a href='/FI'><img src='resources/images/FI.png'/></a></li>
+				<li class='headBtn'><a href='/DK'><img src='resources/images/DK.png'/></a></li>
+				<li class='headBtn'><a href='/EE'><img src='resources/images/EE.png'/></a></li>
+			</ul>
+		</div>
+	</div>
+	<form  id='wrestF' class='wrestF' autocomplete='off' method='get' action=''>
+		<div class='tour'>
+			<div class='tourH'>Turnaus</div>
+			<div class='tourP'>
+				<select id='tourS' class='tourS' name='tour'>
+					<option class='tourHelp' value='null'>[Valitse turnaus]</option>
+					<option class='plannedT' value='Helsinki+Open+Wrestling+Tournament+2026'>Helsinki Open Wrestling Tournament 2026 (2026-12-13)</option>
+					<option class='plannedT' value='Arvo+Haavisto+Tournament' selected>Arvo Haavisto Tournament (2026-12-05)</option>
+					<option class='plannedT' value='TaPs+painit+3.12.2026'>TaPs painit 3.12.2026 (2026-12-03)</option>
+					<option class='completedT' value='SM+KILPAILUT+U17+%2F+Miehet+%2F+U20+naiset+VP'>SM KILPAILUT U17 / Miehet / U20 naiset VP (2026-11-29)</option>
+					<option class='completedT' value='Symppis+painit+%28NuVo+ja+LoVo%29'>Symppis painit (NuVo ja LoVo) (2026-11-21)</option>
+					<option class='completedT' value='OP+Keski-Suomi+painiturnaus'>OP Keski-Suomi painiturnaus (2026-11-21)</option>
+					<option class='completedT' value='Joulumaapainit'>Joulumaapainit (2026-11-21)</option>
+					<option class='completedT' value='SM-kilpailut+VP+U20+miehet+ja+U15+tyt%C3%B6t+ja+pojat'>SM-kilpailut VP U20 miehet ja U15 tytöt ja pojat (2026-11-14)</option>
+					<option class='completedT' value='Limingan+Aluemestaruuskilpailut'>Limingan Aluemestaruuskilpailut (2026-11-07)</option>
+					<option class='completedT' value='L-S+Aluemestaruskilpailut%2C+vp'>L-S Aluemestaruskilpailut, vp (2026-11-07)</option>
+					<option class='completedT' value='It%C3%A4-Suomen+aluemestaruuskilpailut%2C+vp'>Itä-Suomen aluemestaruuskilpailut, vp (2026-11-07)</option>
+					<option class='completedT' value='AM-kilpailut+%28Lounais-Suomi%2C+Uusimaa+ja+H%C3%A4me%29+AuPs'>AM-kilpailut (Lounais-Suomi, Uusimaa ja Häme) AuPs (2026-11-07)</option>
+					<option class='completedT' value='Kamppailup%C3%A4iv%C3%A4t+-+SotUL+2026'>Kamppailupäivät - SotUL 2026 (2026-11-05)</option>
+					<option class='completedT' value='Symppispainit+%28Haka%29'>Symppispainit (Haka) (2026-10-31)</option>
+					<option class='completedT' value='Kurun+Ryhdin+Marraspainit+2026'>Kurun Ryhdin Marraspainit 2026 (2026-10-31)</option>
+					<option class='completedT' value='Alavus+Hehku-painit'>Alavus Hehku-painit (2026-10-31)</option>
+					<option class='completedT' value='VVV+Mitalipainit'>VVV Mitalipainit (2026-10-28)</option>
+					<option class='completedT' value='Tampere+Cup'>Tampere Cup (2026-10-24)</option>
+					<option class='completedT' value='Pertsan+Painit+2026'>Pertsan Painit 2026 (2026-10-24)</option>
+					<option class='completedT' value='N%C3%A4%C3%A4shalli+painit+22.10.2026'>Nääshalli painit 22.10.2026 (2026-10-22)</option>
+					<option class='completedT' value='VVV+Cup+XI'>VVV Cup XI (2026-10-17)</option>
+					<option class='completedT' value='Nuorten+Suomi+Cup+%28Helsingin+Haka%29'>Nuorten Suomi Cup (Helsingin Haka) (2026-10-17)</option>
+				</select>
+				<script>byId('tourS').disabled=true;</script>
+			</div>
+		</div>
+		<div class='tourProgr'>
+			<div class='tourLNo'>Listat:&nbsp;0&nbsp;(0)</div><div class='tourMNo'>Ottelut:&nbsp;0&nbsp;(0)</div>
+		</div>
+		<div class='org'>
+			<div class='orgH'>Seura</div>
+			<div class='orgP'>
+				<select id='orgS' class='orgS' name='org'>
+					<option class='orgHelp' value='null'>[Suunniteltuja otteluita ei löytynyt]</option>
+				</select>
+				<script>byId('orgS').disabled=true;</script>
+			</div>
+		</div>
+	</form>
+	<table class='matches'>
+		<tr>
+			<td class='exitButt'>
+				<a class='exitButtRef' href='https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm'>Ottelun luettelot haetaan 'Turnierverwaltung Ringen'</a>
+			</td>
+		</tr>
+	</table>
+<script type='text/javascript' src='resources/js/Wrestlet.js?v=20140514'></script>
+<script>regHdlrs();</script>
+</body>
+</html>

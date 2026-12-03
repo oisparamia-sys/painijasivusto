@@ -10,3 +10,6 @@ collected.json
 *.paini-*.tmp
 
 candidate/
+
+.private-shared*
+.private-source.lock
