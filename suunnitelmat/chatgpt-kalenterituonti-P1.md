@@ -1,9 +1,13 @@
 # ChatGPT-kisakalenteriautomaation yhdistäminen
 
-Prioriteetti: P1. Kirjattu ja päivitetty 3.12.2026. Tila: Työn alla.
+Prioriteetti: P1. Kirjattu ja päivitetty 3.12.2026. Tila: Työn alla vain täyden lähdekattavuuden osalta. Vastaanotto, yhteinen tietokanta, automaattinen tuonti ja julkinen koejulkaisu on toteutettu ja varmennettu.
 
 Vastaanota päivittäin klo 6 Suomen aikaa ChatGPT:n tarkistama osittainen kalenteriaineisto suojatulla GitHub-ketjulla. Julkaistaan vastaanottotyökalu ja työnkulku päähaaraan, määritellään JSON ja tarkat käyttöohjeet, sisällytetään tapahtumat samaan SQLite-tietokantaan ja varmistetaan säilyvä historia sekä pysyvät tunnisteet. Puutteellisen haun poissaolo ei ole peruutus. Ajantasainen täysi lähde selvitetään; suojauksia ei kierretä. Vanha kalenterin ajastettu lähdehaku poistetaan vasta todistetun korvaavan haun ja julkaisun jälkeen. Kilpailujen ja otteluiden yhteinen automaattihaku säilyy.
 
 Lähtötilanne vahvistettu 3.12.: 173 tapahtumaa ja 61 tulevaa kilpailua. Päähaarasta puuttuvat vastaanottotiedostot ovat jo aiemmassa kehityshaarassa, jonka julkaisu viimeistellään ensin. Virallisen etusivun kalenteri näyttää joulukuun 8 tapahtumaa, mutta varsinainen kalenterin hakutulos lokakuuta. Koko kalenterin ajantasaista syötettä ei ole vahvistettu. Yksittäisille tapahtumille näkyy ICS-lataus, jonka toimivuutta ei ole vielä vahvistettu.
 
 Vanhan ajastetun lähdehaun sammutus toteutetaan valmiusmuuttujalla PAINI_CHATGPT_CALENDAR_READY. Arvo true asetetaan vasta oikean koetuonnin ja julkisen kalenterimanifestin tarkistuksen jälkeen. Manuaalinen haku ja kaikki yhteiset tarkistus- ja julkaisutoiminnot jäävät käyttöön.
+
+Toteutusvarmistus 3.12.2026: vastaanottokoodi julkaistiin #25:n kautta ja oikea kahdeksan tapahtuman JSON-tuonti #26:n kautta. Julkaistu commit on 79f7ed80a6117ba6f007f7a97b86dad8a75bf60d. Lopullinen testaus ja Pages-julkaisu 47051452599 onnistuivat. Julkiselta sivulta varmistettiin 173 tapahtuman ja kaikkien vanhojen faktatietojen säilyminen sekä samaan tietokantaan tallennettu kalenteri. Tämän jälkeen vanha ajastettu keruu poistettiin käytöstä valmiusmuuttujalla. Nykyinen klo 6:n automaatio käyttää nyt uutta vastaanottoa. Tarkat testit, rajaukset ja kopioitava tehtävänanto ovat tarkistukset-kansiossa.
+
+Avoin ulkoinen rajaus: koko Painiliiton kalenterin ajantasaista syötettä tai yleistä rajapinnan käyttöoikeutta ei ole vahvistettu. Julkisten virallisten sivujen tarkistetut osat voidaan tuoda turvallisesti; täyttä hakukattavuutta ei luvata. Tätä suunnitelmaa ei poisteta keskeneräisen lähdekattavuuden vuoksi. Seuraava varsinainen päivittäinen klo 6:n ajo tarkistetaan sen tapahduttua; nykyinen koetuonti todisti saman tiedonsiirtoketjun.
