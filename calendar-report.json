@@ -1,140 +1,166 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-02T08:17:49Z",
-  "attemptedAt": "2026-12-02T08:17:49Z",
-  "ok": true,
-  "events": 173,
-  "source": "https://www.painiliitto.fi/tapahtumia/",
-  "status": "ok",
-  "complete": true,
-  "years": [
-    2026,
-    2027
-  ],
-  "months": [
+  "status": "success",
+  "method": "verified-calendar-import",
+  "partial": true,
+  "inputVersion": 2,
+  "checks": [
     {
-      "year": 2026,
-      "month": 1,
-      "count": 13
+      "eventId": "painiliitto-19485-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 2,
-      "count": 11
+      "eventId": "painiliitto-19186-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 3,
-      "count": 8
+      "eventId": "painiliitto-21523-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 4,
-      "count": 11
+      "eventId": "painiliitto-19067-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 5,
-      "count": 10
+      "eventId": "painiliitto-19481-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 6,
-      "count": 3
+      "eventId": "painiliitto-21091-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 7,
-      "count": 5
+      "eventId": "painiliitto-21696-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     },
     {
-      "year": 2026,
-      "month": 8,
-      "count": 8
-    },
-    {
-      "year": 2026,
-      "month": 9,
-      "count": 10
-    },
-    {
-      "year": 2026,
-      "month": 10,
-      "count": 14
-    },
-    {
-      "year": 2026,
-      "month": 11,
-      "count": 13
-    },
-    {
-      "year": 2026,
-      "month": 12,
-      "count": 8
-    },
-    {
-      "year": 2027,
-      "month": 1,
-      "count": 7
-    },
-    {
-      "year": 2027,
-      "month": 2,
-      "count": 7
-    },
-    {
-      "year": 2027,
-      "month": 3,
-      "count": 4
-    },
-    {
-      "year": 2027,
-      "month": 4,
-      "count": 10
-    },
-    {
-      "year": 2027,
-      "month": 5,
-      "count": 4
-    },
-    {
-      "year": 2027,
-      "month": 6,
-      "count": 4
-    },
-    {
-      "year": 2027,
-      "month": 7,
-      "count": 1
-    },
-    {
-      "year": 2027,
-      "month": 8,
-      "count": 4
-    },
-    {
-      "year": 2027,
-      "month": 9,
-      "count": 9
-    },
-    {
-      "year": 2027,
-      "month": 10,
-      "count": 8
-    },
-    {
-      "year": 2027,
-      "month": 11,
-      "count": 4
-    },
-    {
-      "year": 2027,
-      "month": 12,
-      "count": 2
+      "eventId": "painiliitto-21472-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
     }
   ],
-  "errors": [],
-  "retainedCount": 173,
-  "fetchedCount": 172,
-  "publishedCount": 173
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/",
+      "requestedMonth": "2026-12",
+      "observedMonth": "2026-12",
+      "complete": false
+    }
+  ],
+  "changes": [],
+  "checkedAt": "2026-12-03T06:00:19Z",
+  "sourceCount": 8,
+  "retainedEvents": 173,
+  "baseSha256": "4531b2a196145437a02982d5ded233712e24b5e1a0a17be490f94ad7f9e14679"
 }
