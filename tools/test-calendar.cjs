@@ -67,3 +67,5 @@ test('automatic JSON receiver executes protected-main code and accepts only its 
  for(const file of ['calendar-data.json','calendar-report.json','calendar-manifest.json','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json'])assert.equal(D.allowed(file,'calendar'),true,file);
  for(const file of ['data.js','script.js','calendar-import.json','ottelut-data.js','.github/workflows/mobile-tests.yml','tulokset/index.json','aineisto-manifest.json'])assert.equal(D.allowed(file,'calendar'),false,file);
 });
+
+test('legacy scheduled collection stops only after readiness is explicitly proven, while manual scans remain available',()=>{const old=fs.readFileSync('.github/workflows/calendar-scan.yml','utf8');assert.match(old,/if: github.event_name != 'schedule' \|\| vars.PAINI_CHATGPT_CALENDAR_READY != 'true'/);assert.match(old,/workflow_dispatch:/);const current=fs.readFileSync('.github/workflows/calendar-import.yml','utf8');assert.match(current,/calendar-import.json/);assert.ok(!current.includes('PAINI_CHATGPT_CALENDAR_READY'));});

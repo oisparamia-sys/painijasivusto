@@ -11,6 +11,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
+    # Set only after a verified ChatGPT JSON -> GitHub -> Pages import.
+    # Manual source scans and the shared validation/publishing code remain available.
+    if: github.event_name != 'schedule' || vars.PAINI_CHATGPT_CALENDAR_READY != 'true'
     permissions:
       contents: read
     runs-on: ubuntu-latest
