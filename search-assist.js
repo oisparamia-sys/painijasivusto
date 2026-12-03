@@ -11,7 +11,7 @@
   function close(){list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');selected=-1;}
   function choose(n){if(!found[n])return;input.value=found[n].value;close();input.dispatchEvent(new Event('input',{bubbles:true}));close();input.focus({preventScroll:true});}
   function render(){const query=input.value.trim();list.replaceChildren();selected=-1;input.removeAttribute('aria-activedescendant');if(query.length<2){close();return;}
-   const tokens=U().searchWords(query),exact=query.toLocaleLowerCase('fi'),dateQuery=/\d{1,2}[./]\d{1,2}/.test(query);
+   const tokens=U().searchWords(query,false),exact=query.toLocaleLowerCase('fi'),dateQuery=/\d{1,2}[./]\d{1,2}/.test(query);
    const scores=new Map(),rank=e=>{if(!scores.has(e))scores.set(e,U().searchScore(e.words,tokens));return scores.get(e);};
    found=(provider?provider():entries).filter(e=>(!kind||e.kind===kind)&&(dateQuery?U().matchesCompetitionQuery(e.searchValue||e.value,query):U().matchesSearchWords(e.words,tokens))).sort((a,b)=>(rank(a)-rank(b))||Number(!a.value.toLocaleLowerCase('fi').startsWith(exact))-Number(!b.value.toLocaleLowerCase('fi').startsWith(exact))||a.label.localeCompare(b.label,'fi')).slice(0,8);
    found.forEach((e,n)=>{const li=document.createElement('li');li.id=list.id+'-'+n;li.role='option';li.setAttribute('aria-selected','false');const button=document.createElement('button');button.type='button';button.tabIndex=-1;button.textContent=e.label;button.translate='no';button.addEventListener('click',()=>choose(n));li.append(button);list.append(li);});list.hidden=!found.length;input.setAttribute('aria-expanded',String(!!found.length));

@@ -180,7 +180,7 @@ function render(keepPage = false) {
   if(!restoringResults)clearMissingCompetition();
   if (keepPage !== true) resultsPage = 0;
   const query = $("#search").value.trim();
-  const tokens = searchWords(query.toLocaleLowerCase("fi"));
+  const tokens = searchWords(query.toLocaleLowerCase("fi"),false);
   const style = $("#result-style").value, club = $("#club").value;
   const category = $("#category").value, order = $("#result-sort").value;
   const matchQuery=window.PAINI_UTILS.compileCompetitionQuery(query);
@@ -471,7 +471,7 @@ function competitionPicker({inputId, rootId, listId, panelId, countId, allowAll,
   function show() {
     const query = input.value.trim();
     const matches = competitions.filter(item => matchesCompetitionQuery(item.title+" "+item.details,query));
-    const tokens = searchWords(query);
+    const tokens = searchWords(query,false);
     const quality = item => {
       const words = searchWords(item.title+" "+item.details);
       return tokens.reduce((score,token) => score + (words.includes(token) ? 3 : words.some(word => word.startsWith(token)) ? 2 : words.some(word => word.includes(token)) ? 1 : 0),0);

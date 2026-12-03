@@ -26,9 +26,9 @@ test('API-owned result controls are never reapplied as stale generic form values
 test('feedback draft metadata and retry identity have one owner during update',()=>{const p=page();p.window.PAINI_FEEDBACK_DRAFT={capture:()=>({text:'Draft',context:'Profile context',pending:{p_id:'same-request'}})};p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version:'b'.repeat(64)}});const saved=JSON.parse(p.saved.get('paini-pwa-update:/paini/'));assert.equal(saved.feedbackDraft.pending.p_id,'same-request');assert.equal(saved.feedbackDraft.context,'Profile context');assert.equal(saved.fields['feedback-message'],undefined);});
 
 function registrationFixture(){
- let updates=0,resolve,fail=false,hold=false;const worker={scriptURL:'https://example.test/paini/sw.js',state:'activated',postMessage(message,ports){ports[0].postMessage({version:'a'.repeat(64),documentVersion:'a'.repeat(64)});}};
- const registration={scope:'https://example.test/paini/',active:worker,waiting:null,installing:null,addEventListener(){},async update(){updates++;if(fail)throw Error('network');if(hold)await new Promise(r=>resolve=r);}};
- return {registration,serviceWorker:{controller:worker,getRegistration:async()=>registration},get updates(){return updates;},hold(){hold=true;},release(){hold=false;resolve();},fail(){fail=true;}};
+ let updates=0,resolve,fail=false,hold=false,rapidFailure=false;const listeners={};const worker={scriptURL:'https://example.test/paini/sw.js',state:'activated',postMessage(message,ports){ports[0].postMessage({version:'a'.repeat(64),documentVersion:'a'.repeat(64)});}};
+ const registration={scope:'https://example.test/paini/',active:worker,waiting:null,installing:null,addEventListener(type,fn){listeners[type]=fn;},async update(){updates++;if(fail)throw Error('network');if(hold)await new Promise(r=>resolve=r);if(rapidFailure){const worker={state:'installing',addEventListener(){},removeEventListener(){}};this.installing=worker;listeners.updatefound?.();worker.state='redundant';this.installing=null;}}};
+ return {registration,serviceWorker:{controller:worker,getRegistration:async()=>registration},get updates(){return updates;},hold(){hold=true;},release(){hold=false;resolve();},fail(){fail=true;},failedInstall(){rapidFailure=true;}};
 }
 async function until(predicate){for(let n=0;n<1000&&!predicate();n++)await new Promise(r=>setTimeout(r,1));assert.ok(predicate());}
 test('manual update check gives immediate feedback, shares in-flight work, bypasses throttling and records success',async()=>{
@@ -42,3 +42,10 @@ test('embedded and unsupported browsers explain the unavailable check instead of
 });
 
 test('successful checks still show their timestamp when browser storage is blocked',async()=>{const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker,storageDisabled:true});await until(()=>!p.nodes.get('pwa-check-updates').disabled);assert.equal(p.nodes.get('pwa-last-check').hidden,false);assert.match(p.nodes.get('pwa-last-check').textContent,/Viimeisin onnistunut tarkistus:/);});
+
+
+test('a fast failed installation removed from registration is not reported as the latest release',async()=>{
+ const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker}),button=p.nodes.get('pwa-check-updates');await until(()=>!button.disabled);
+ const time=p.saved.get('paini-pwa-last-check:/paini/');f.failedInstall();await button.listeners.click();
+ assert.match(p.nodes.get('pwa-settings-status').textContent,/ei voitu tarkistaa/);assert.equal(p.saved.get('paini-pwa-last-check:/paini/'),time);assert.equal(button.disabled,false);assert.equal(p.reloads,0);
+});

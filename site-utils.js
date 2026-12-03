@@ -1,12 +1,12 @@
 "use strict";
 (function(root){
 // Approximate matching filters visible results only; it never changes athlete identities.
-function searchWords(value) {
+function searchWords(value,includeJoined=true) {
   const text=value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("fi");
   const words=text.match(/[\p{L}\p{N}]+/gu)||[];
   // Index both parts and the joined spelling of a hyphenated name.
   const joined=(text.match(/\p{L}+(?:[-\u2010\u2011\u2012\u2013\u2014\u2212]\p{L}+)+/gu)||[]).map(word=>word.replace(/[^\p{L}]/gu,''));
-  return [...new Set([...words,...joined])];
+  return [...new Set([...words,...(includeJoined?joined:[])])];
 }
 function wordDistance(a, b) {
   const rows = Array.from({length: a.length + 1}, () => Array(b.length + 1).fill(0));
@@ -38,7 +38,7 @@ function compileCompetitionQuery(query){
     return start !== null && end !== null && start <= end ? {start:day,end:endDay,month,year} : null;
   };
   const requestedDates=[...query.matchAll(datePattern)].map(span);
-  const tokens=searchWords(query.replace(datePattern,' '));
+  const tokens=searchWords(query.replace(datePattern,' '),false);
   const wordsCache=new Map();
   return prepared=>{
     if(requestedDates.length){const actualDates=[...prepared.text.matchAll(datePattern)].map(span).filter(Boolean);

@@ -2,7 +2,7 @@
 (() => {
  const section=document.getElementById('pwa-install-options');if(!section)return;
  const $=id=>document.getElementById(id),base=new URL('.',document.currentScript.src),install=$('pwa-install'),status=$('pwa-install-status'),banner=$('pwa-update'),notice=$('pwa-settings-status'),buttons=[$('pwa-update-now'),$('pwa-settings-apply')].filter(Boolean),key='paini-pwa-update:'+base.pathname,deferKey='paini-pwa-deferred:'+base.pathname;
- let initializing=null,prompt=null,registration=null,activating=false,reloading=false,current='',available='',activeVersion='',dismissed='',checking=null,last=0,activationTimer;
+ let latestInstalling=null,initializing=null,prompt=null,registration=null,activating=false,reloading=false,current='',available='',activeVersion='',dismissed='',checking=null,last=0,activationTimer;
  const storage=name=>{try{return window[name];}catch{return null;}},local=storage('localStorage'),session=storage('sessionStorage');
  const get=(store,k)=>{try{return store.getItem(k);}catch{return null;}},put=(store,k,v)=>{try{store.setItem(k,v);}catch{}};
  const say=text=>{if(notice)notice.textContent=text;};
@@ -62,7 +62,7 @@
  function ensureRegistration(){
   if(registration)return Promise.resolve(registration);if(initializing)return initializing;
   initializing=navigator.serviceWorker.getRegistration(base.href).then(existing=>existing?.scope===base.href?existing:navigator.serviceWorker.register(new URL('sw.js',base),{scope:base.pathname,updateViaCache:'none'})).then(value=>{
-   registration=value;registration.addEventListener('updatefound',()=>{const worker=registration.installing;say('Ladataan uutta sivustoversiota…');worker?.addEventListener('statechange',()=>{if(worker.state==='installed')waiting();else if(worker.state==='redundant'&&navigator.serviceWorker.controller)recover();});});return value;
+   registration=value;const observe=()=>{const worker=value.installing;if(!worker)return;latestInstalling=worker;say('Ladataan uutta sivustoversiota…');worker.addEventListener('statechange',()=>{if(worker.state==='installed')waiting();else if(worker.state==='redundant'&&navigator.serviceWorker.controller)recover();});};registration.addEventListener('updatefound',observe);observe();return value;
   }).finally(()=>{initializing=null;});return initializing;
  }
  async function check(force=false,manual=false,initial=false){
@@ -70,7 +70,7 @@
   if(document.hidden&&!manual&&!initial||!force&&Date.now()-last<60000)return;
   last=Date.now();say('Tarkistetaan päivityksiä…');busy(true);
   checking=(async()=>{try{
-   const value=await deadline(ensureRegistration(),15000);await identity();await deadline(value.update(),20000);await installedWorker(value.installing);
+   const value=await deadline(ensureRegistration(),15000),previousInstalling=latestInstalling;await identity();await deadline(value.update(),20000);await installedWorker(value.installing||(latestInstalling!==previousInstalling?latestInstalling:null));
    if(!value.waiting&&!value.active)await deadline(navigator.serviceWorker.ready,60000);
    await identity();await waiting();
    if(value.waiting){available=available||'waiting';$('pwa-settings-apply').hidden=false;say('Uusi versio saatavilla');}
