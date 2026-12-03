@@ -3,6 +3,33 @@ on:
   push:
     branches: [main, development]
   pull_request:
+    # Data-only proposals receive the full independently dispatched test in
+    # data-candidate.cjs. Avoid a duplicate GITHUB_TOKEN PR run awaiting approval.
+    # Code, tests, workflows, and PWA assets are never excluded here.
+    paths-ignore:
+      - 'data.js'
+      - 'ottelut-data.js'
+      - 'tietokanta.sqlite.gz'
+      - 'tietokanta-tila.json'
+      - 'database-public-index.json'
+      - 'database-issues.json'
+      - 'etusivu-aineisto.json'
+      - 'haun-tila.json'
+      - 'hakuraportti.md'
+      - 'ottelut-raportti.json'
+      - 'ottelut-raportti.md'
+      - 'ottelut-public.json'
+      - 'ottelut-manifest.json'
+      - 'kattavuus.json'
+      - 'kattavuushistoria.json'
+      - 'aineisto-manifest.json'
+      - 'muutosjono.json'
+      - 'hyvaksyntapaatokset.json'
+      - 'tietovarasto/**'
+      - 'tulokset/**'
+      - 'calendar-data.json'
+      - 'calendar-report.json'
+      - 'calendar-manifest.json'
   workflow_dispatch:
     inputs:
       revision:

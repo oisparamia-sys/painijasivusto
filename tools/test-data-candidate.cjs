@@ -17,7 +17,7 @@ test('data PR merging refuses code changes before any merge request is sent',asy
  await assert.rejects(M.merge({github,context:{eventName:'workflow_dispatch',actor:'github-actions[bot]',repo:{owner:'owner',repo:'repo'}},core:{setOutput(){}},number:1,revision}),/kiellettyjä/);assert.equal(merged,false);
 });
 test('each external Actions dependency is pinned to its verified immutable commit',()=>{
- const lock=JSON.parse(fs.readFileSync('tools/actions-lock.json'));for(const name of fs.readdirSync('.github/workflows').filter(n=>n.endsWith('.yml'))){const text=fs.readFileSync('.github/workflows/'+name,'utf8');for(const m of text.matchAll(/^\s*(?:-\s*)?uses:\s+(actions\/[\w-]+)@([^\s]+)\s+# (v\d+)/gm))assert.equal(m[2],lock.actions[m[1]+'@'+m[3]]);for(const m of text.matchAll(/^\s*(?:-\s*)?uses:\s+([^\s]+)/gm))if(!m[1].startsWith('./'))assert.match(m[1],/^actions\/[\w-]+@[a-f0-9]{40}$/);assert.match(text,/\npermissions:\n  contents: read\n/);}
+ const lock=JSON.parse(fs.readFileSync('tools/actions-lock.json'));for(const name of fs.readdirSync('.github/workflows').filter(n=>n.endsWith('.yml'))){const text=fs.readFileSync('.github/workflows/'+name,'utf8');for(const m of text.matchAll(/^\s*(?:-\s*)?uses:\s+(actions\/[\w-]+)@([^\s]+)\s+# (v\d+)/gm))assert.equal(m[2],lock.actions[m[1]+'@'+m[3]]);for(const m of text.matchAll(/^\s*(?:-\s*)?uses:\s+([^\s]+)/gm))if(!m[1].startsWith('./')){const [name,sha]=m[1].split('@');if(Object.hasOwn(lock.workflows||{},name))assert.equal(sha,lock.workflows[name]);else assert.match(m[1],/^actions\/[\w-]+@[a-f0-9]{40}$/);}assert.match(text,/\npermissions:\n  contents: read\n/);}
  const mobile=fs.readFileSync('.github/workflows/mobile-tests.yml','utf8');assert.match(mobile,/mobile:\n    permissions:\n      contents: read\n/);assert.match(mobile,/publish:\n    permissions:\n      contents: read\n      pages: write\n      id-token: write/);
 });
 
@@ -76,7 +76,7 @@ test('every reusable workflow caller supplies all permissions requested by its c
  function permissions(text,indent){const lines=text.match(new RegExp('^'+' '.repeat(indent)+'permissions:\n((?:^'+' '.repeat(indent+2)+'[a-z-]+: (?:read|write|none)\n)+)','m'))?.[1]||'';return Object.fromEntries([...lines.matchAll(/([a-z-]+): (read|write|none)/g)].map(m=>[m[1],m[2]]));}
  function jobs(text){assert.ok(text.includes('\njobs:\n'));return text.split('\njobs:\n')[1].split(/(?=^  [A-Za-z_][\w-]*:[ \t]*$)/m).filter(s=>s.trim());}
  function validate(docs){for(const [file,text] of docs)for(const job of jobs(text)){
-  const target=job.match(/^    uses: (\.\/\.github\/workflows\/[\w.-]+)[ \t]*$/m)?.[1];if(!target)continue;assert.ok(docs.has(target),target);const grant=job.includes('    permissions:')?permissions(job,4):permissions(text,0),child=docs.get(target);
+  const raw=job.match(/^    uses: ([^\s]+)[ \t]*$/m)?.[1],target=raw?.startsWith('./')?raw:raw?.startsWith('oisparamia-sys/painijasivusto/.github/workflows/persist-data.yml@')?'./.github/workflows/persist-data.yml':null;if(!target)continue;assert.ok(docs.has(target),target);const grant=job.includes('    permissions:')?permissions(job,4):permissions(text,0),child=docs.get(target);
   for(const step of jobs(child)){const request=step.includes('    permissions:')?permissions(step,4):permissions(child,0);for(const [key,value] of Object.entries(request))assert.ok((rank[grant[key]]||0)>=rank[value],`${file}: ${target} requests ${key}: ${value}, caller grants ${grant[key]||'none'}`);}
  }}
  validate(docs);for(const name of ['kilpailuhaku.yml','calendar-scan.yml']){const broken=new Map(docs),key='./'+folder+'/'+name;broken.set(key,broken.get(key).replace(/^      statuses: write\n/m,''));assert.throws(()=>validate(broken),/requests statuses: write/);}
@@ -91,4 +91,13 @@ test('code PRs may replace their old tests but data proposal and main revisions 
  const context=(event,sha,inputs={},actor='owner')=>({inputs,github:{event_name:event,sha,actor,event:event==='pull_request'?{pull_request:{number:42}}:{pull_request:{}}}}),evaluate=context=>({group:template.replace(/\$\{\{ (.*?) \}\}/g,(_,expression)=>vm.runInNewContext(expression,context,{timeout:100})),cancel:vm.runInNewContext(cancel,context,{timeout:100})});
  const old=evaluate(context('pull_request','old')),next=evaluate(context('pull_request','new'));assert.equal(old.group,next.group);assert.equal(next.cancel,true);
  const bot=evaluate(context('pull_request','new',{},'github-actions[bot]')),data=evaluate(context('workflow_dispatch','new',{auto_pr:'42',revision:'new'},'github-actions[bot]')),published=evaluate(context('workflow_dispatch','new',{revision:'new'},'github-actions[bot]'));assert.equal(bot.cancel,false);assert.equal(data.cancel,false);assert.equal(published.cancel,false);assert.notEqual(data.group,bot.group);assert.notEqual(data.group,published.group);assert.notEqual(evaluate(context('push','old')).group,evaluate(context('push','new')).group);
+});
+
+
+test('data-only PR preview exclusions never include executable application or test changes',()=>{
+ const workflow=fs.readFileSync('.github/workflows/mobile-tests.yml','utf8');
+ const ignored=[...workflow.split('    paths-ignore:\n')[1].split('  workflow_dispatch:')[0].matchAll(/^      - '([^']+)'$/gm)].map(m=>m[1]);
+ for(const source of ['index.html','script.js','sw.js','pwa-assets.json','tools/test-review.cjs','.github/workflows/mobile-tests.yml'])assert.ok(!ignored.includes(source)&&!ignored.includes('**'),source);
+ for(const file of ['data.js','ottelut-data.js','aineisto-manifest.json','calendar-data.json'])assert.ok(ignored.includes(file));
+ const publisher=fs.readFileSync('tools/data-candidate.cjs','utf8');assert.match(publisher,/createWorkflowDispatch/);assert.match(publisher,/auto_pr/);
 });

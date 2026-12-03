@@ -3,6 +3,7 @@
   let initialized = false,trial=null,dataPromise=null,lastExamplePair=null;
   let readState=()=>null,restoreState=()=>{},template=null;
   const dataBase=typeof document==='undefined'?null:new URL('.',document.currentScript?.src || location.href);
+  const inCompetitionScope=(competition,scope,year)=>!!competition&&(!scope||competition.key===scope)&&(!year||String(competition.year)===year);
   function randomExample(matches,previous=null,random=Math.random){
     const pairs=new Map();for(const match of matches){const ids=[match.red.id,match.blue.id].sort();if(!ids[0]||!ids[1]||ids[0]===ids[1])continue;const key=JSON.stringify(ids);if(!pairs.has(key))pairs.set(key,{key,red:ids[0],blue:ids[1]});}
     const available=[...pairs.values()],choices=available.length>1?available.filter(pair=>pair.key!==previous):available;
@@ -43,7 +44,11 @@
     return dataPromise;
   }
   const labels = {YPV:'Ylivoimainen pistevoitto',PV:'Pistevoitto',SV:'Selätys',VFA:'Selätys',VPO:'Pistevoitto',VPO1:'Pistevoitto',VSU:'Ylivoimainen pistevoitto',VSU1:'Ylivoimainen pistevoitto',VP:'Pistevoitto',VT:'Selätys',GS:'Ylivoimainen pistevoitto',FI:'Voitto vastustajan loukkaantumisen vuoksi',LOUK:'Voitto vastustajan loukkaantumisen vuoksi'};
-  const words = value => String(value).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('fi').match(/[\p{L}\p{N}]+/gu) || [];
+  const words = (value,includeParts=false) => {
+    const text=String(value).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('fi');
+    const joined=text.replace(/(?<=\p{L})[-\u2010\u2011\u2012\u2013\u2014\u2212](?=\p{L})/gu,'');
+    return [...new Set([...(joined.match(/[\p{L}\p{N}]+/gu)||[]),...(includeParts?text.match(/[\p{L}\p{N}]+/gu)||[]:[])])];
+  };
   function distance(a,b) {
     let previous=Array.from({length:b.length+1},(_,i)=>i),beforePrevious;
     for(let i=1;i<=a.length;i++) {
@@ -160,7 +165,7 @@
       const person=people.get(id);person.clubs.add(current.club);person.competitions.add(saved.competition);person.searchNames.add(current.name);
       byResult.set(saved.resultId,person);
     }
-    for(const person of people.values()){person.nameWords=[...new Set([...person.searchNames].flatMap(words))];person.exactName=words(person.name).join(' ');delete person.searchNames;}
+    for(const person of people.values()){person.nameWords=[...new Set([...person.searchNames].flatMap(name=>words(name,true)))];person.exactName=words(person.name).join(' ');delete person.searchNames;}
     const ids=new Set(),verifiedSources=new Set();
     const matches=bouts.matches.map(m=>{
       const red=byResult.get(m.red),blue=byResult.get(m.blue),winner=byResult.get(m.winner),competition=competitions.get(m.competition);
@@ -201,7 +206,8 @@
     // An older cached HTML page has no paging controls: keep all bouts reachable.
     const pageSize=document.querySelector('.bouts-pagination')?50:Number.MAX_SAFE_INTEGER;
     const chosenYear=()=>$('#bouts-year')?.value||'';
-    const inScope=match=>(!scope||match.competition.key===scope)&&(!chosenYear()||String(match.competition.year)===chosenYear());
+    const competitionByKey=new Map(prepared.competitions.map(c=>[c.key,c]));
+    const inScope=match=>inCompetitionScope(match.competition,scope,chosenYear());
     const scopedPeople=()=>{const key=scope+'|'+chosenYear();if(!scopeCache.has(key))scopeCache.set(key,prepared.people.filter(p=>(!scope||p.competitions.has(scope))&&(!chosenYear()||(byPerson.get(p.id)||[]).some(inScope))));return scopeCache.get(key);};
     function opponentCounts() {
       const key=a+'|'+scope+'|'+chosenYear();if(key===opponentKey)return opponentCache;
@@ -302,7 +308,7 @@
       title.textContent=pair?person.name+' – '+opponent.name:person.name;
       const relevant=row=>[row.red.id,row.blue.id].includes(a)&&(!pair||[row.red.id,row.blue.id].includes(b));
       const matches=(byPerson.get(a)||[]).filter(m=>inScope(m)&&relevant(m));
-      const missing=(excludedByPerson.get(a)||[]).filter(m=>(!scope||m.competition===scope)&&m.people.has(a)&&(!pair||m.people.has(b))).length;
+      const missing=(excludedByPerson.get(a)||[]).filter(m=>inCompetitionScope(competitionByKey.get(m.competition),scope,chosenYear())&&m.people.has(a)&&(!pair||m.people.has(b))).length;
       if(missing) {omitted.hidden=false;omitted.textContent='Tästä valinnasta jäi pois '+missing+' ottelua lähderistiriidan, puuttuvan tunnistuksen tai tarkistettavan voittotavan vuoksi. Ne eivät sisälly alla oleviin lukuihin.';}
       notice.textContent=matches.length?matches.length+' ottelua valituissa kilpailuissa. Voitot ja tappiot koskevat kaikkia hakuehtoja vastaavia otteluita.':pair?'Valinnalla ei löytynyt aineistoon mukaan otettuja otteluita. Tämä ei tarkoita, etteivät painijat olisi koskaan kohdanneet.':'Tälle painijalle ei löytynyt mukaan otettuja otteluita valituista kilpailuista. Muiden kilpailujen ottelut eivät vielä ole mukana.';
       const conflicts=matches.filter(m=>m.identityConflict).length;
@@ -381,7 +387,7 @@
     };
     initialized=true;$('#bouts-load-status').hidden=true;$('#bouts-retry').hidden=true;$('#bouts-app').hidden=false;render();
   }
-  if(typeof module==='object'&&module.exports){module.exports={randomExample,unpack,prepare,words,distance,matchesName,matchesStrictly,createSearch,boutOutcome,yearlyBouts};return;}
+  if(typeof module==='object'&&module.exports){module.exports={inCompetitionScope,randomExample,unpack,prepare,words,distance,matchesName,matchesStrictly,createSearch,boutOutcome,yearlyBouts};return;}
   window.PAINI_BOUTS=Object.freeze({isReady:()=>initialized,snapshot:()=>trial,validate:(data,registry,packed)=>prepare(data,registry,packed.version===2?packed:unpack(packed)),reset:packed=>{
     pickerController?.abort();pickerController=null;
     if(template)document.getElementById('bouts-view').replaceChildren(...template.cloneNode(true).childNodes);

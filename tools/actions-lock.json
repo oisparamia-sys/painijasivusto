@@ -69,5 +69,8 @@
     "actions/upload-pages-artifact@v5": "composite (upload-artifact v7 / Node 24)",
     "actions/configure-pages@v6": "node24",
     "actions/deploy-pages@v5": "node24"
+  },
+  "workflows": {
+    "oisparamia-sys/painijasivusto/.github/workflows/persist-data.yml": "a3c763258fc7cac93defffadf1923a2bd029095f"
   }
 }

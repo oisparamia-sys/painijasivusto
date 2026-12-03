@@ -4,7 +4,7 @@ ROOT_FILES={
  'index.html','automaattihaku.html','yllapito.html','painijat.html','kilpailut.html',
  'tietokanta.html','lahde.html','tietosuoja.html','ulkoasuvertailu.html',
  'data.js','ottelut-data.js','tietokanta.sqlite.gz',
- 'manifest.webmanifest','sw.js','offline.html',
+ 'manifest.webmanifest','sw.js','offline.html','sitemap.xml','robots.txt',
 }
 # Public app resources and exact data families; source tools/backups/configs are excluded.
 ROOT_RESOURCES={

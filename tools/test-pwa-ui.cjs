@@ -1,13 +1,15 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-function page(saved=new Map()){
+function page(saved=new Map(),options={}){
  const nodes=new Map(),swEvents={},winEvents={},fields=[{id:'feedback-message',type:'textarea',value:'Unsent feedback',closest:()=>null},{id:'login-password',type:'password',value:'never save this',closest:()=>null},{id:'language',type:'select-one',value:'fi',closest:()=>null}],session={getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)};let reloads=0;
- const node=id=>{if(!nodes.has(id))nodes.set(id,{id,hidden:false,textContent:'',open:id==='feedback-dialog',listeners:{},addEventListener(name,fn){this.listeners[name]=fn;}});return nodes.get(id);};
- const window={localStorage:session,sessionStorage:session,isSecureContext:true,matchMedia:()=>({matches:false}),addEventListener:(name,fn)=>winEvents[name]=fn,PAINI_PAGE_STATE:{capture:()=>({view:'results',results:{search:'Paini'}})}};window.top=window.self=window;
+ const node=id=>{if(!nodes.has(id))nodes.set(id,{id,hidden:false,textContent:'',attributes:{},setAttribute(name,value){this.attributes[name]=value;},removeAttribute(name){delete this.attributes[name];},open:id==='feedback-dialog',listeners:{},addEventListener(name,fn){this.listeners[name]=fn;}});return nodes.get(id);};
+ const window={localStorage:session,sessionStorage:session,isSecureContext:true,matchMedia:()=>({matches:false}),addEventListener:(name,fn)=>winEvents[name]=fn,PAINI_PAGE_STATE:{capture:()=>({view:'results',results:{search:'Paini'}})}};window.self=window;window.top=options.embedded?{}:window;
  const document={currentScript:{src:'https://example.test/paini/pwa.js'},getElementById:node,querySelectorAll:()=>fields,activeElement:fields[0],hidden:false,addEventListener(){}};
- const navigator={serviceWorker:{addEventListener:(name,fn)=>swEvents[name]=event=>fn({...event,source:event.source||{scriptURL:'https://example.test/paini/sw.js'}}),getRegistration:()=>new Promise(()=>{})}},location={reload:()=>reloads++};
+ const navigator={serviceWorker:{addEventListener:(name,fn)=>swEvents[name]=event=>fn({...event,source:event.source||{scriptURL:'https://example.test/paini/sw.js'}}),getRegistration:()=>new Promise(()=>{}),...options.serviceWorker},onLine:true},location={reload:()=>reloads++};
+ if(options.storageDisabled)Object.defineProperty(window,'localStorage',{get(){throw Error('Storage blocked');}});
+ if(options.unsupported)delete navigator.serviceWorker;
  vm.runInNewContext(fs.readFileSync('pwa.js','utf8'),{window,document,navigator,location,URL,MessageChannel,localStorage:session,sessionStorage:session,scrollX:0,scrollY:640,setTimeout,clearTimeout,setInterval:()=>0,requestAnimationFrame:fn=>fn(),Event,Date});
- return{saved,nodes,swEvents,fields,window,get reloads(){return reloads;}};
+ return{saved,nodes,swEvents,fields,window,document,get reloads(){return reloads;}};
 }
 test('multiple activation notifications cause exactly one reload and retain the draft and view',()=>{
  const p=page(),version='b'.repeat(64);for(let n=0;n<5;n++)p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version}});assert.equal(p.reloads,1);const saved=JSON.parse(p.saved.get('paini-pwa-update:/paini/'));assert.equal(saved.fields['feedback-message'].value,'Unsent feedback');assert.equal(saved.state.results.search,'Paini');assert.equal(saved.scroll.top,640);assert.equal(saved.feedback,true);assert.equal(saved.fields['login-password'],undefined);assert.equal(saved.fields.language,undefined,'global preferences retain their latest shared stored value');
@@ -22,3 +24,28 @@ test('invalid update version messages cannot start a reload loop',()=>{const p=p
 
 test('API-owned result controls are never reapplied as stale generic form values',()=>{const p=page();p.fields.push({id:'competition-search',type:'text',value:'Old competition title',closest:()=>null});p.window.PAINI_PAGE_STATE.capture=()=>({view:'results',results:{'competition-search':'Old competition title',competition:'source-id'}});p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version:'b'.repeat(64)}});const saved=JSON.parse(p.saved.get('paini-pwa-update:/paini/'));assert.equal(saved.fields['competition-search'],undefined);assert.equal(saved.state.results.competition,'source-id');});
 test('feedback draft metadata and retry identity have one owner during update',()=>{const p=page();p.window.PAINI_FEEDBACK_DRAFT={capture:()=>({text:'Draft',context:'Profile context',pending:{p_id:'same-request'}})};p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version:'b'.repeat(64)}});const saved=JSON.parse(p.saved.get('paini-pwa-update:/paini/'));assert.equal(saved.feedbackDraft.pending.p_id,'same-request');assert.equal(saved.feedbackDraft.context,'Profile context');assert.equal(saved.fields['feedback-message'],undefined);});
+
+function registrationFixture(){
+ let updates=0,resolve,fail=false,hold=false,rapidFailure=false;const listeners={};const worker={scriptURL:'https://example.test/paini/sw.js',state:'activated',postMessage(message,ports){ports[0].postMessage({version:'a'.repeat(64),documentVersion:'a'.repeat(64)});}};
+ const registration={scope:'https://example.test/paini/',active:worker,waiting:null,installing:null,addEventListener(type,fn){listeners[type]=fn;},async update(){updates++;if(fail)throw Error('network');if(hold)await new Promise(r=>resolve=r);if(rapidFailure){const worker={state:'installing',addEventListener(){},removeEventListener(){}};this.installing=worker;listeners.updatefound?.();worker.state='redundant';this.installing=null;}}};
+ return {registration,serviceWorker:{controller:worker,getRegistration:async()=>registration},get updates(){return updates;},hold(){hold=true;},release(){hold=false;resolve();},fail(){fail=true;},failedInstall(){rapidFailure=true;}};
+}
+async function until(predicate){for(let n=0;n<1000&&!predicate();n++)await new Promise(r=>setTimeout(r,1));assert.ok(predicate());}
+test('manual update check gives immediate feedback, shares in-flight work, bypasses throttling and records success',async()=>{
+ const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker}),button=p.nodes.get('pwa-check-updates');await until(()=>!button.disabled);assert.equal(f.updates,1);
+ f.hold();const first=button.listeners.click();assert.equal(button.disabled,true);assert.equal(button.attributes['aria-busy'],'true');assert.equal(p.nodes.get('pwa-settings-status').textContent,'Tarkistetaan päivityksiä…');const second=button.listeners.click();assert.equal(p.nodes.get('pwa-settings-status').textContent,'Tarkistus on jo käynnissä…');await until(()=>f.updates===2);f.release();await Promise.all([first,second]);assert.equal(f.updates,2);assert.equal(button.disabled,false);assert.equal(p.nodes.get('pwa-settings-status').textContent,'Käytössäsi on uusin versio');assert.match(p.nodes.get('pwa-last-check').textContent,/Viimeisin onnistunut tarkistus:/);
+ await button.listeners.click();assert.equal(f.updates,3,'manual checks ignore the automatic cooldown');p.document.hidden=true;await button.listeners.click();assert.equal(f.updates,4,'a user action is not silently discarded by embedded-browser visibility state');
+ const prior=p.saved.get('paini-pwa-last-check:/paini/');f.fail();await button.listeners.click();assert.equal(button.disabled,false);assert.match(p.nodes.get('pwa-settings-status').textContent,/ei voitu tarkistaa/);assert.equal(p.saved.get('paini-pwa-last-check:/paini/'),prior,'failures never overwrite the last successful check');assert.equal(p.reloads,0);
+});
+test('embedded and unsupported browsers explain the unavailable check instead of leaving a silent button',()=>{
+ for(const options of [{embedded:true},{unsupported:true}]){const p=page(new Map(),options);assert.equal(p.nodes.get('pwa-check-updates').disabled,true);assert.match(p.nodes.get('pwa-settings-status').textContent,/upotetussa|ei tue päivitystarkistusta/);}
+});
+
+test('successful checks still show their timestamp when browser storage is blocked',async()=>{const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker,storageDisabled:true});await until(()=>!p.nodes.get('pwa-check-updates').disabled);assert.equal(p.nodes.get('pwa-last-check').hidden,false);assert.match(p.nodes.get('pwa-last-check').textContent,/Viimeisin onnistunut tarkistus:/);});
+
+
+test('a fast failed installation removed from registration is not reported as the latest release',async()=>{
+ const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker}),button=p.nodes.get('pwa-check-updates');await until(()=>!button.disabled);
+ const time=p.saved.get('paini-pwa-last-check:/paini/');f.failedInstall();await button.listeners.click();
+ assert.match(p.nodes.get('pwa-settings-status').textContent,/ei voitu tarkistaa/);assert.equal(p.saved.get('paini-pwa-last-check:/paini/'),time);assert.equal(button.disabled,false);assert.equal(p.reloads,0);
+});

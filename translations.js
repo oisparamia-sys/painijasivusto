@@ -1,5 +1,15 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+  ["Selain muistaa myös viimeisimmän onnistuneen sovelluspäivityksen tarkistusajan.","The browser also remembers the time of the last successful app update check.","Webbläsaren kommer också ihåg tiden för den senaste lyckade kontrollen av appuppdateringar."],
+  ["Päivityksiä ei voitu tarkistaa. Yritä uudelleen. Nykyinen versio säilyy käytössä.", "Updates could not be checked. Try again. Your current version remains available.", "Uppdateringar kunde inte kontrolleras. Försök igen. Den nuvarande versionen är fortfarande tillgänglig."],
+  ["Tämä selain ei salli päivitystarkistusta. Avaa sivusto omassa selaimessa.", "This browser does not allow update checks. Open the site in your browser.", "Den här webbläsaren tillåter inte uppdateringskontroller. Öppna webbplatsen i din webbläsare."],
+  ["Päivitysten tarkistus kesti liian kauan. Yritä uudelleen.", "The update check took too long. Try again.", "Uppdateringskontrollen tog för lång tid. Försök igen."],
+  ["Verkkoyhteyttä ei ole. Päivityksiä ei voitu tarkistaa.", "You are offline. Updates could not be checked.", "Du är offline. Uppdateringar kunde inte kontrolleras."],
+  ["Tämä selain ei tue päivitystarkistusta. Avaa sivusto Safarissa tai Chromessa.", "This browser does not support update checks. Open the site in Safari or Chrome.", "Den här webbläsaren stöder inte uppdateringskontroller. Öppna webbplatsen i Safari eller Chrome."],
+  ["Päivityksiä ei voi tarkistaa upotetussa näkymässä. Avaa sivusto omassa selaimessa.", "Updates cannot be checked in an embedded view. Open the site in your browser.", "Uppdateringar kan inte kontrolleras i en inbäddad vy. Öppna webbplatsen i din webbläsare."],
+  ["Tarkistus on jo käynnissä…", "An update check is already in progress…", "En uppdateringskontroll pågår redan…"],
+  ["Viimeisin onnistunut tarkistus:", "Last successful check:", "Senaste lyckade kontroll:"],
+  ["Palaute näkyy sivuston ylläpitäjälle.","Feedback is visible to the site administrator.","Responsen visas för webbplatsens administratör."],
   ["Sovelluksen nykyinen ja edellinen käyttöliittymäversio säilytetään. Avoimen välilehden tarvitsema vanhempi versio säilyy turvallisen siirtymän ajan.","The current and previous app interface versions are kept. An older version needed by an open tab remains available during the safe transition.","Appens nuvarande och föregående gränssnittsversion sparas. En äldre version som behövs av en öppen flik bevaras under den säkra övergången."],
   ["Päivitä nyt","Update now","Uppdatera nu"],
   ["Sivustopäivitykset","Site updates","Webbplatsuppdateringar"],

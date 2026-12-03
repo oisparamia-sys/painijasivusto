@@ -19,3 +19,18 @@ test('yearly chart counts each valid result once and retains undated results sep
  const entries=[['2024',1],['2022',3],['2024',2],['2024',8],['Ei päivämäärää',1],['2024',0]].map(([year,place])=>({item:{year},result:{place}}));
  assert.deepEqual(years(entries,item=>item.year),[{year:'2022',counts:[0,0,1,0],total:1},{year:'2024',counts:[1,1,0,1],total:3},{year:'Ei päivämäärää',counts:[1,0,0,0],total:1}]);
 });
+
+test('suggestions rank exact words before prefixes and fuzzy-only matches',()=>{
+ const score=require('../site-utils.js').searchScore;assert.ok(score(['aino','virtanen'],['aino'])<score(['ainoa'],['aino']));assert.ok(score(['ainoa'],['aino'])<score(['aino'],['ainoaa']));
+});
+
+
+test('hyphenated first names and surnames match joined spellings in both directions',()=>{
+ const {searchWords:words,matchesSearchWords:match}=require('../site-utils.js');
+ for(const [text,query] of [['Oliver Iso-Korpi','oliver isokorpi'],['Oliver Isokorpi','oliver iso-korpi'],['Anna‑Maria Mäki-Linna','annamaria makilinna'],['Annamaria Mäkilinna','anna-maria maki-linna']])assert.equal(match(words(text),words(query)),true,text+' / '+query);
+ assert.equal(match(words('Oliver Isokorpi'),words('Matti Meikäläinen')),false);
+});
+
+test('AM competitions are regional championships, without matching incidental letters',()=>{assert.equal(tier('AM-kilpailut'),2);assert.equal(tier('AM painit'),2);assert.equal(tier('Tampereen painit'),3);assert.equal(tier('SM-kilpailut'),0);});
+
+test('hyphenated queries still match separately written club and given-name parts',()=>{assert.equal(matches('Helsingin Paini Miehet','paini-miehet'),true);assert.equal(matches('Anna Maria Laine','anna-maria laine'),true);assert.equal(matches('Oliver Iso-Korpi','oliver isokorpi'),true);assert.equal(matches('Oliver Isokorpi','oliver iso-korpi'),true);});

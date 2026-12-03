@@ -180,7 +180,7 @@ function render(keepPage = false) {
   if(!restoringResults)clearMissingCompetition();
   if (keepPage !== true) resultsPage = 0;
   const query = $("#search").value.trim();
-  const tokens = searchWords(query.toLocaleLowerCase("fi"));
+  const tokens = searchWords(query.toLocaleLowerCase("fi"),false);
   const style = $("#result-style").value, club = $("#club").value;
   const category = $("#category").value, order = $("#result-sort").value;
   const matchQuery=window.PAINI_UTILS.compileCompetitionQuery(query);
@@ -226,12 +226,12 @@ function render(keepPage = false) {
       const nameButton = document.createElement("button");
       nameButton.type = "button";
       nameButton.className = "name-button";
-      nameButton.textContent = result.name;
+      nameButton.textContent = athleteRecords.get(result.athleteId)?.name || result.name;
       nameButton.dataset.athleteId = result.athleteId || "";
       nameButton.disabled = !registryReady;
       nameButton.dataset.name = normalizePerson(result.name);
       nameButton.dataset.club = normalizePerson(result.club);
-      nameButton.setAttribute("aria-label", "Näytä tulokset: " + result.name + ", " + result.club);
+      nameButton.setAttribute("aria-label", "Näytä tulokset: " + nameButton.textContent + ", " + result.club);
       nameButton.addEventListener("click", () => openProfile(result.athleteId, nameButton));
       nameCell.append(nameButton); row.append(nameCell);
       [result.club, result.category, result.weight + " kg", item.title, item.details || "–", styleLabel(item, result)]
@@ -471,7 +471,7 @@ function competitionPicker({inputId, rootId, listId, panelId, countId, allowAll,
   function show() {
     const query = input.value.trim();
     const matches = competitions.filter(item => matchesCompetitionQuery(item.title+" "+item.details,query));
-    const tokens = searchWords(query);
+    const tokens = searchWords(query,false);
     const quality = item => {
       const words = searchWords(item.title+" "+item.details);
       return tokens.reduce((score,token) => score + (words.includes(token) ? 3 : words.some(word => word.startsWith(token)) ? 2 : words.some(word => word.includes(token)) ? 1 : 0),0);

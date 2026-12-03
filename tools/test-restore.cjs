@@ -109,7 +109,7 @@ test('restore rebuilds the shared database and its read-only publication with th
  require('node:child_process').execFileSync(process.env.PAINI_PYTHON||'python3',[path.join(__dirname,'shared-database.py'),'build','--root',root]);
  S.restore(root,1);const saved=require('./shared-database.cjs').read(root);
  assert.equal(saved.bouts.matches[0].points[0],4);assert.equal(saved.data.competitions[0].rows[0].athleteId,D.load(root).data.competitions[0].rows[0].athleteId);
- const manifest=JSON.parse(fs.readFileSync(path.join(root,'aineisto-manifest.json'))),viewer=JSON.parse(fs.readFileSync(path.join(root,'database-public-index.json')));assert.equal(manifest.databaseRevision,viewer.revision);
+ const manifest=JSON.parse(fs.readFileSync(path.join(root,'aineisto-manifest.json'))),viewer=JSON.parse(fs.readFileSync(path.join(root,'database-public-index.json')));assert.equal(manifest.databaseRevision,viewer.resultsRevision||viewer.revision);
 }));
 
 test('restoring a dataset preserves coverage history and publishes its verified descriptor',()=>fixture(({root})=>{

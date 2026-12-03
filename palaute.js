@@ -80,7 +80,13 @@
       openFeedback(null, opener);
     });
     $("feedback-close").addEventListener("click", () => dialog.close());
-    dialog.addEventListener("close", () => (returnFocus?.isConnected ? returnFocus : opener).focus());
+    let closingForRoute=false;
+    for(const event of ['popstate','hashchange'])window.addEventListener(event,()=>{if(dialog.open){closingForRoute=true;dialog.close();}});
+    dialog.addEventListener("close", () => {
+      if(closingForRoute){closingForRoute=false;return;}
+      const target=returnFocus?.isConnected&&returnFocus.getClientRects().length?returnFocus:opener;
+      if(target?.getClientRects().length)target.focus({preventScroll:true});
+    });
     form.addEventListener("submit", async event => {
       event.preventDefault();
       if (send.disabled) return;

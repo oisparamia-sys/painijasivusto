@@ -47,7 +47,7 @@
   if(!list.children.length)list.append(node('li','Et ole vielä valinnut suosikkeja.'));
  }
  function renderSuggestions(kind){
-  const input=$('home-find-'+kind),list=$('home-options-'+kind),query=input.value.trim(),tokens=hooks.utils.searchWords(query);list.replaceChildren();
+  const input=$('home-find-'+kind),list=$('home-options-'+kind),query=input.value.trim(),tokens=hooks.utils.searchWords(query,false);list.replaceChildren();
   if(query.length<2)return;
   const rows=kind==='athlete'?people:hooks.clubs;
   const year=$('favorite-year')?.value,style=$('favorite-style')?.value;

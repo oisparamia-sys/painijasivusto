@@ -2,7 +2,7 @@
 (() => {
  let data,entries=[],mounted=false;const controls=[];
  const U=()=>window.PAINI_UTILS;
- function update(next){data=next;const names=new Map();for(const c of data.competitions){names.set(c.title+' · '+c.details,{label:c.title+' · '+c.details,value:c.title+' '+c.details,kind:'competition'});for(const r of c.rows){names.set('athlete:'+r.name,{label:r.name,value:r.name,kind:'athlete'});names.set('club:'+r.club,{label:r.club,value:r.club,kind:'club'});}}entries=[...names.values()].map(e=>({...e,words:U().searchWords(e.value)}));for(const control of controls)control.close();}
+ function update(next){data=next;const people=new Map((data.athleteRegistry?.athletes||[]).map(p=>[p.id,p]));const names=new Map();for(const c of data.competitions){names.set(c.title+' · '+c.details,{label:c.title+' · '+c.details,value:c.title+' '+c.details,kind:'competition'});for(const r of c.rows){const person=people.get(r.athleteId),name=person?.name||r.name,key='athlete:'+(r.athleteId||name),entry=names.get(key);if(entry)entry.searchValue+=' '+r.name;else names.set(key,{label:name,value:name,searchValue:name+' '+r.name,kind:'athlete'});names.set('club:'+r.club,{label:r.club,value:r.club,kind:'club'});}}entries=[...names.values()].map(e=>({...e,words:U().searchWords(e.searchValue||e.value)}));for(const control of controls)control.close();}
  function attach(id,kind,provider){
   const input=document.getElementById(id);if(!input)return;
   const list=document.createElement('ul');list.id=id+'-suggestions';list.className='search-options';list.setAttribute('role','listbox');list.setAttribute('aria-label','Hakuehdotukset');list.hidden=true;input.insertAdjacentElement('afterend',list);
@@ -11,8 +11,9 @@
   function close(){list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');selected=-1;}
   function choose(n){if(!found[n])return;input.value=found[n].value;close();input.dispatchEvent(new Event('input',{bubbles:true}));close();input.focus({preventScroll:true});}
   function render(){const query=input.value.trim();list.replaceChildren();selected=-1;input.removeAttribute('aria-activedescendant');if(query.length<2){close();return;}
-   const tokens=U().searchWords(query),exact=query.toLocaleLowerCase('fi'),dateQuery=/\d{1,2}[./]\d{1,2}/.test(query);
-   found=(provider?provider():entries).filter(e=>(!kind||e.kind===kind)&&(dateQuery?U().matchesCompetitionQuery(e.searchValue||e.value,query):U().matchesSearchWords(e.words,tokens))).sort((a,b)=>Number(!a.value.toLocaleLowerCase('fi').startsWith(exact))-Number(!b.value.toLocaleLowerCase('fi').startsWith(exact))||a.label.localeCompare(b.label,'fi')).slice(0,8);
+   const tokens=U().searchWords(query,false),exact=query.toLocaleLowerCase('fi'),dateQuery=/\d{1,2}[./]\d{1,2}/.test(query);
+   const scores=new Map(),rank=e=>{if(!scores.has(e))scores.set(e,U().searchScore(e.words,tokens));return scores.get(e);};
+   found=(provider?provider():entries).filter(e=>(!kind||e.kind===kind)&&(dateQuery?U().matchesCompetitionQuery(e.searchValue||e.value,query):U().matchesSearchWords(e.words,tokens))).sort((a,b)=>(rank(a)-rank(b))||Number(!a.value.toLocaleLowerCase('fi').startsWith(exact))-Number(!b.value.toLocaleLowerCase('fi').startsWith(exact))||a.label.localeCompare(b.label,'fi')).slice(0,8);
    found.forEach((e,n)=>{const li=document.createElement('li');li.id=list.id+'-'+n;li.role='option';li.setAttribute('aria-selected','false');const button=document.createElement('button');button.type='button';button.tabIndex=-1;button.textContent=e.label;button.translate='no';button.addEventListener('click',()=>choose(n));li.append(button);list.append(li);});list.hidden=!found.length;input.setAttribute('aria-expanded',String(!!found.length));
   }
   input.addEventListener('input',render);input.addEventListener('focus',render);

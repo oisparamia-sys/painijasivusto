@@ -42,3 +42,9 @@ test('bout outcomes and yearly totals follow the selected wrestler and keep ambi
  assert.deepEqual(B.yearlyBouts(matches,'a'),[{year:'2024',win:1,loss:1,neutral:0,total:2},{year:'2025',win:1,loss:0,neutral:1,total:2},{year:'Ei päivämäärää',win:0,loss:1,neutral:0,total:1}]);
  assert.equal(B.yearlyBouts(matches,'b').reduce((n,row)=>n+row.total,0),matches.length);
 });
+
+test('omitted bouts and visible bouts apply the same competition and year scope',()=>{const {inCompetitionScope:inside}=require('../ottelut.js');assert.equal(inside({key:'A',year:2025},'', '2026'),false);assert.equal(inside({key:'A',year:2026},'', '2026'),true);assert.equal(inside({key:'A',year:2026},'B', '2026'),false);assert.equal(inside({key:'A',year:2026},'', ''),true);assert.equal(inside(undefined,'',''),false);});
+
+test('bout search indexes joined and hyphenated names in both directions',()=>{for(const [name,query] of [['Oliver Iso-Korpi','oliver isokorpi'],['Annamaria Mäkilinna','anna-maria maki-linna']]){const index=B.createSearch([{id:'p1',nameWords:B.words(name)}]);assert.ok(index.find(B.words(query)).has('p1'));}});
+
+test('hyphen indexing retains each first-name segment',()=>{assert.ok(B.createSearch([{id:'p1',nameWords:B.words('Anna-Maria Laine',true)}]).find(B.words('maria')).has('p1'));});

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "c81696c2917104e375865638d3094b409f822016d9d71b4b0f8f19abc0666667",
+  "release": "8649ff59280989e5ec597ab8d4eb54acde535c44f87184abfb5c05a43c1eeb56",
   "workerSha256": "e155bb58d328173ac5e4ead8c8151ce8734cfc7f0a4008f2ee755f8b3ee78b29",
   "files": [
     {
@@ -109,7 +109,7 @@
     },
     {
       "file": "athlete-registry.js",
-      "sha256": "7413c37e12ccf82de14454256bc173c839a79e22191ae03ee6fd048624c40b08"
+      "sha256": "c5e3ab411c84e41f3e8178994bf1acca3636074b0d47129fad7512d4942d5a31"
     },
     {
       "file": "calendar-core.js",
@@ -153,7 +153,7 @@
     },
     {
       "file": "home-settings.js",
-      "sha256": "8c73e9600da0b479aa3e23e7cdc89db24f91993af17ee34a0d7de50d11e2f509"
+      "sha256": "3bc10c16f6297fd6fad204acc9220d3ce9ca1c9a8960522ebd18c4faaad95a48"
     },
     {
       "file": "i18n.js",
@@ -161,7 +161,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "a33bd90abfa531f0eed688d929c5b2e1bc2f523c32a382b340a0fe1638a26fb3"
+      "sha256": "f7e3769e3b087f1a029204550cb7f756bc81c55037bb9157e29dfe160c7b3538"
     },
     {
       "file": "manifest.webmanifest",
@@ -169,7 +169,7 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "5ae102ab9f61f1cca24f74ee05648c5e435b3483c6d6aea8ddaf855076da0ddc"
+      "sha256": "3132d174252cd3689107d6786f1fa185af6e0e3a70e9afd9a9a6d920636a53e6"
     },
     {
       "file": "mobile.css",
@@ -185,7 +185,7 @@
     },
     {
       "file": "ottelut.js",
-      "sha256": "2ea97a325c6ea14492f448ca3b4621afe8bea4674aa9981ef12d56ad0f702699"
+      "sha256": "bbb432c4ddbcc48f9180f7b6ef307b92f0d8768d87c3991dd92c912d3da6fbc9"
     },
     {
       "file": "palaute.css",
@@ -193,7 +193,7 @@
     },
     {
       "file": "palaute.js",
-      "sha256": "70566880b6a8513587120ba65a3b64464122ef4e26fa9fb534362153dac450e3"
+      "sha256": "f8d51cdf9c3d838743f19746cb11ebfd94ce8a9350f9088ee530751ff7ffa222"
     },
     {
       "file": "pwa.css",
@@ -201,7 +201,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "f550609c4ee0e17700143cb5a9bf8752fda5bf585ce846b1e35e36462058cb8e"
+      "sha256": "e6091a6591ab1dfc805bf241af158219017091860e85e8e2db150dc8032d04cf"
     },
     {
       "file": "responsive-tables.js",
@@ -213,11 +213,11 @@
     },
     {
       "file": "script.js",
-      "sha256": "a117f52ec7a1992ffbc83fd71cc77c3e95370614ab5b10ede97467dc881932ea"
+      "sha256": "3fc35b62c81f16a52245ab5b95af122cbfdfd5395d95de711d83c8273571f999"
     },
     {
       "file": "search-assist.js",
-      "sha256": "8821cc643f7b22f1e6dd0b39d09df516582d07549b09cf740bf4be335f78a10c"
+      "sha256": "1cc329198b34e68ac7ae8c1799e690c2a86684493e756809f06a78cae475367d"
     },
     {
       "file": "security.js",
@@ -225,7 +225,7 @@
     },
     {
       "file": "site-features.js",
-      "sha256": "8e1fc55e473b57002dfce5a5123ad43753d0571d06b79c919bd2d616390e9f42"
+      "sha256": "0f9047ee24a6dbc85cb96783cec1f676e55c43800824cb5bcc01077c27dc9cfa"
     },
     {
       "file": "site-metrics.js",
@@ -233,7 +233,7 @@
     },
     {
       "file": "site-utils.js",
-      "sha256": "5d0ab59122beb8853f5f58c07056e3221803292aebecdaf7d4b74198bbc63320"
+      "sha256": "3918a3aec9a8aaefb84d83eadc28bfcdfd21abea051426bcea84af7373880aa7"
     },
     {
       "file": "storage-settings.js",
@@ -249,11 +249,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "7fe2f704d494f563bd238a83bc5d14bbb71879ec9dc3b2dab551f688c8736b59"
+      "sha256": "3c1234ea318001d9b0982d30f95fcca7b0349d24adfff6c85cf315f73d7be944"
     },
     {
       "file": "translations.js",
-      "sha256": "0cdde871d4fbb1e3e2ed8725269b89dbc150fae8f9360253d3356cab884a52fc"
+      "sha256": "a5a170ec4ea8b2e631b6092864c43238ecc4dba1fe4a66c4561ed34b3b3b8714"
     }
   ]
 }

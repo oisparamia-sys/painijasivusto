@@ -1,8 +1,12 @@
 "use strict";
 (function(root){
 // Approximate matching filters visible results only; it never changes athlete identities.
-function searchWords(value) {
-  return value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("fi").match(/[\p{L}\p{N}]+/gu) || [];
+function searchWords(value,includeJoined=true) {
+  const text=value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("fi");
+  const words=text.match(/[\p{L}\p{N}]+/gu)||[];
+  // Index both parts and the joined spelling of a hyphenated name.
+  const joined=(text.match(/\p{L}+(?:[-\u2010\u2011\u2012\u2013\u2014\u2212]\p{L}+)+/gu)||[]).map(word=>word.replace(/[^\p{L}]/gu,''));
+  return [...new Set([...words,...(includeJoined?joined:[])])];
 }
 function wordDistance(a, b) {
   const rows = Array.from({length: a.length + 1}, () => Array(b.length + 1).fill(0));
@@ -34,7 +38,7 @@ function compileCompetitionQuery(query){
     return start !== null && end !== null && start <= end ? {start:day,end:endDay,month,year} : null;
   };
   const requestedDates=[...query.matchAll(datePattern)].map(span);
-  const tokens=searchWords(query.replace(datePattern,' '));
+  const tokens=searchWords(query.replace(datePattern,' '),false);
   const wordsCache=new Map();
   return prepared=>{
     if(requestedDates.length){const actualDates=[...prepared.text.matchAll(datePattern)].map(span).filter(Boolean);
@@ -58,11 +62,14 @@ function matchesSearchWords(words, tokens) {
   }));
 }
 
+function searchScore(words,tokens){
+ return tokens.reduce((score,token)=>score+Math.min(...words.map(word=>word===token?0:word.startsWith(token)?1:word.includes(token)?2:4)),0);
+}
 function competitionTier(title) {
   const text = searchWords(title).join(' ');
   if (/(^| )kll( |$)/u.test(text) || text.includes('koululiikuntaliiton')) return 1;
   if (/(^| )(sm|suomenmestaruus\p{L}*|suomen mestaruus\p{L}*)( |$)/u.test(text)) return 0;
-  if (/(alue|piirin) mestaruus/u.test(text) || /(?:alue|piirin|piiri)mestaruus/u.test(text)) return 2;
+  if (/(^| )am( |$)/u.test(text) || /(alue|piirin) mestaruus/u.test(text) || /(?:alue|piirin|piiri)mestaruus/u.test(text)) return 2;
   return 3;
 }
 function yearlyPlacements(entries, yearOf) {
@@ -76,7 +83,7 @@ function yearlyPlacements(entries, yearOf) {
   return [...years.values()].sort((a,b) => /^\d{4}$/.test(a.year) ? (/^\d{4}$/.test(b.year) ? Number(a.year)-Number(b.year) : -1) : 1);
 }
 
-const api={prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
+const api={searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 else root.PAINI_UTILS=api;
 })(typeof window!=="undefined"?window:globalThis);

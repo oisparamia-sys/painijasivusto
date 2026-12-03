@@ -21,7 +21,7 @@
  function renderCoverages(){
   if(!H)return;
   coverageBox($('#home-coverage'),coverage?.total,coverage?coverage.total.competitions-coverage.total.withoutNotes:undefined);
-  if(profileId){coverageBox($('#profile-coverage'),coverage?.athletes[profileId]);$('#profile-coverage').append(node('p','Painijan kattavuus koskee kaikkia aineiston vuosia.','hint'));}
+  if(profileId){coverageBox($('#profile-coverage'),coverage?.athletes[profileId]);}
   if(currentClub)renderClubCoverage();
   $('#home-bout-count').textContent=coverage?String(coverage.total.matches):'…';
  }
@@ -41,7 +41,7 @@
   const club=clubList.find(c=>c.id===currentClub);if(!club)return;
   // A club's wrestler may have represented other clubs. Do not assign their
   // entire bout history to this club without source-level affiliation proof.
-  const box=$('#club-coverage');box.replaceChildren(node('p','Seuran tilastot lasketaan vain tämän seuramerkinnän tulosriveistä. Painijan muiden seurojen tuloksia ei lasketa seuran saavutuksiksi.','hint'));
+  const box=$('#club-coverage');box.replaceChildren();
  }
  function selectClubTab(tab,focus=false){
   if(!['overview','athletes','competitions'].includes(tab))return;clubTab=tab;
@@ -79,7 +79,7 @@
   if(!H)return;profileId=id;window.PAINI_HOME?.selectAthlete(id);const values=M.highlights(entries,H.date),parent=$('#career-highlights');parent.replaceChildren(node('h3','Uran kohokohdat tässä aineistossa'));
   const stats=node('div',undefined,'feature-stats');stats.append(stat('Kilpailuvoittoja',values.wins),stat('Mitalisijoituksia',values.medals));if(values.bestSm)stats.append(stat('Paras SM-sijoitus',values.bestSm.result.place+'.'));parent.append(stats);
   if(values.bestSm){const list=node('ul',undefined,'feature-results');list.append(rowLink(values.bestSm));parent.append(list);}
-  parent.append(node('h4','Viimeisimmät tulokset'));const recent=node('ul',undefined,'feature-results');values.recent.forEach(e=>recent.append(rowLink(e)));parent.append(recent,node('p','Kohokohdat koskevat koko tallennettua aineistoa. Vuosirajaus ei muuta tätä yhteenvetoa.','hint'));coverageBox($('#profile-coverage'),coverage?.athletes[id]);$('#profile-coverage').append(node('p','Painijan kattavuus koskee kaikkia aineiston vuosia.','hint'));
+  parent.append(node('h4','Viimeisimmät tulokset'));const recent=node('ul',undefined,'feature-results');values.recent.forEach(e=>recent.append(rowLink(e)));parent.append(recent);coverageBox($('#profile-coverage'),coverage?.athletes[id]);
  }
  function refreshFeatureYears(){
   const years=[...new Set(data.competitions.map(H.year))].sort((a,b)=>a==='Ei päivämäärää'?1:b==='Ei päivämäärää'?-1:Number(b)-Number(a));for(const id of ['club-year','club-list-year','home-year','bouts-year','favorite-year']){const el=$('#'+id);if(!el)continue;const selected=el.value;el.replaceChildren(new Option('Kaikki vuodet',''));for(const year of years)el.add(new Option(year,year));el.value=selected;}

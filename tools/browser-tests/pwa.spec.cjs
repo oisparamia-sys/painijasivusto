@@ -19,7 +19,7 @@ test('installed shell reloads offline with verified results, first-opened bouts 
  await page.goto(server.address+'yllapito.html');await expect(page.locator('h1')).toHaveText('Verkkoyhteyttä ei ole');
  }finally{await server.stop();}
 });
-test('installation instructions fit the phone and clearing local data removes the offline app',async({page})=>{
- await installed(page);await page.locator('#pwa-install-options summary').click();await expect(page.locator('#pwa-install-options')).toContainText('Lisää Koti-valikkoon');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+test('installation controls work without instructional text and clearing local data removes the offline app',async({page})=>{
+ await installed(page);await page.locator('#pwa-install-options summary').click();await expect(page.locator('#pwa-install-options > p:not([id])')).toHaveCount(0);await page.evaluate(()=>{window.testInstallPrompted=false;const event=new Event('beforeinstallprompt',{cancelable:true});event.prompt=async()=>{window.testInstallPrompted=true;};event.userChoice=Promise.resolve({outcome:'dismissed'});window.dispatchEvent(event);});await expect(page.locator('#pwa-install')).toBeVisible();await page.locator('#pwa-install').click();expect(await page.evaluate(()=>window.testInstallPrompted)).toBe(true);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.goto('/tietosuoja.html');await page.locator('#clear-local').click();await expect(page.locator('#clear-status')).toContainText('poistettu');expect(await page.evaluate(()=>localStorage.getItem('paini-offline-manifest:'+new URL('.',location.href).pathname))).toBeNull();expect(await page.evaluate(async()=>await navigator.serviceWorker.getRegistrations().then(r=>r.length))).toBe(0);expect(await page.evaluate(async()=> (await caches.keys()).filter(n=>n.startsWith('paini-shell-')).length)).toBe(0);
 });
