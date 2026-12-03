@@ -1,0 +1,320 @@
+{
+  "version": 2,
+  "baseSha256": "4531b2a196145437a02982d5ded233712e24b5e1a0a17be490f94ad7f9e14679",
+  "checkedAt": "2026-12-03T06:00:19Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/",
+      "requestedMonth": "2026-12",
+      "observedMonth": "2026-12",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-19485-0r",
+      "title": "Maajoukkueleiri",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "location": "",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/maajoukkueleiri-11/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/3011-04122026_Maajoukkueleiri_KR_Kuortane3.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19186-0r",
+      "title": "Arvo Haavisto (UWW)",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "Ilmajoki (IK)",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu Invitation Tulospalvelu Livestream",
+      "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-uww-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/02122026_Haavisto-turnaus_kutsu.pdf"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/05122026_Haavisto-tournament_ENG.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/arvo-haavisto-tournament-uww-5-12-2026-ilmajoki/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21523-0r",
+      "title": "Seurainfo",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "location": "Teams",
+      "category": "meeting",
+      "tags": [],
+      "description": "Perinteinen Painiliiton seurapalveluvaliokunnan järjestämä syksyn Seurainfo järjestetään keskiviikkona 9.12.2026 klo 19:30 Teams-kokouksena. I lmoittautumiset ke 9.12. klo 14 mennessä osoitteeseen info@painiliitto.net . Seurainfon aiheet varmistuvat lähempänä tilaisuutta.",
+      "sourceUrl": "https://www.painiliitto.fi/events/seurainfo-ke-9-12-klo-1930/",
+      "links": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19067-0r",
+      "title": "Helsinki Open",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "location": "Helsinki (HPM)",
+      "category": "international",
+      "tags": [],
+      "description": "Kilpailukutsu (suomenkielinen) Invitation (in English) Tulospalvelu",
+      "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19481-0r",
+      "title": "Himberg-haastajaryhmän leiri",
+      "start": "2026-12-14",
+      "end": "2026-12-17",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21091-0r",
+      "title": "Naisten ja tyttöjen maajoukkueleiri",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "location": "Kuortane OTC",
+      "category": "women-camp",
+      "tags": [
+        "Naiset",
+        "Tytöt"
+      ],
+      "description": "LEIRIKUTSU",
+      "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
+      "links": [
+        {
+          "label": "LEIRIKUTSU",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21696-0r",
+      "title": "Tyttöjen haastajaleiri",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "location": "Kuortane OTC",
+      "category": "girls-camp",
+      "tags": [
+        "Tytöt"
+      ],
+      "description": "Leirikutsu Leirin vastuuvalmentaja: Esa Ilkka Ilmoittautuminen 1.12.2026 klo 12 mennessä",
+      "sourceUrl": "https://www.painiliitto.fi/events/tyttojen-haastajaleiri-8/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_haastajaleiri_tytot_Kuortane.pdf"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21472-0r",
+      "title": "Uudenmaan ja Itä-Suomen avoin alueleiri",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "location": "Liikuntakeskus Pajulahti",
+      "category": "camp",
+      "tags": [],
+      "description": "Uudenmaan ja Itä-Suomen avoin alueleiri",
+      "sourceUrl": "https://www.painiliitto.fi/events/uudenmaan-ja-ita-suomen-avoin-alueleiri/",
+      "links": [],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-19485-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-19186-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-21523-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-19067-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-19481-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-21091-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-21696-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-21472-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-03T06:00:19Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
