@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T19:39:41.126Z",
+  "checkedAt": "2026-12-03T00:47:04.538Z",
   "updatedAt": "2026-11-28T18:20:44.625Z",
   "competitions": 348,
   "results": 40529,
@@ -846,6 +846,10 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm",
       "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
+      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
     }
   ]
 }
