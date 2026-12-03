@@ -35,3 +35,5 @@ Commitin tiedostot:
 - tools/test-data-candidate.cjs
 - tools/test-restore.cjs
 - tools/test-shared-database.py
+
+Uusin päähaara ja nimikorjausten yhdistäminen tuotiin samaan haaraan ennen julkaisemista. Kaikki 196 Node-testiä ja 8 tietokantatestiä läpäisivät tässä aineistossa. Tulos-, ottelu- ja aineisto-manifest.json-tiedostot ovat tavuittain samat kuin yhdistetyssä hyväksytyssä lähtöversiossa. Kalenteritaulussa on edelleen kaikki 173 aiempaa tapahtumaa.
