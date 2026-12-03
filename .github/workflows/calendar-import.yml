@@ -1,5 +1,8 @@
 name: Tarkistetun kalenterituonnin vastaanotto
 on:
+  push:
+    branches: ['kalenterituonti/**']
+    paths: ['calendar-import.json']
   workflow_dispatch:
     inputs:
       revision:
@@ -13,6 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   receive:
+    if: github.event_name != 'push' || github.event.deleted == false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -26,18 +30,21 @@ jobs:
       - name: Lue vain tuontitiedosto annetusta versiosta
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
         env:
-          IMPORT_REVISION: ${{ inputs.revision }}
+          IMPORT_REVISION: ${{ inputs.revision || github.event.after }}
         with:
           script: |
             const revision = process.env.IMPORT_REVISION;
             if (!/^[a-f0-9]{40}$/.test(revision)) throw Error('Virheellinen tuontiversio');
             const {data} = await github.rest.repos.getContent({...context.repo, path:'calendar-import.json', ref:revision});
-            if (data.type !== 'file' || data.encoding !== 'base64' || data.size > 10485760) throw Error('Tuontitiedosto ei kelpaa');
-            require('fs').writeFileSync(process.env.RUNNER_TEMP+'/calendar-import.json',Buffer.from(data.content,'base64'));
+            if (data.type !== 'file' || data.encoding !== 'base64' || data.size > 1000000) throw Error('Tuontitiedosto ei kelpaa');
+            const bytes=Buffer.from(data.content,'base64');if(JSON.parse(bytes).version!==2)throw Error('Automaattinen vastaanotto edellyttää JSON-versiota 2');
+            require('fs').writeFileSync(process.env.RUNNER_TEMP+'/calendar-import.json',bytes);
       - name: Tarkista ja yhdistä kalenteritiedot luotetulla päähaaran koodilla
         run: |
           node --test tools/test-calendar.cjs
           node tools/import-calendar.cjs . "$RUNNER_TEMP/calendar-import.json"
+          python3 tools/shared-database.py build
+          node -e "require('./tools/export-bouts.cjs').build('.')"
           node tools/data-candidate.cjs . candidate calendar
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
@@ -50,7 +57,20 @@ jobs:
       contents: write
       pull-requests: write
       actions: write
-    uses: ./.github/workflows/persist-data.yml
+    uses: oisparamia-sys/painijasivusto/.github/workflows/persist-data.yml@a3c763258fc7cac93defffadf1923a2bd029095f
     with:
       kind: calendar
       artifact: aineistoehdotus-calendar-import
+  validate-and-publish:
+    needs: persist
+    if: needs.persist.outputs.pull_request == ''
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+      pages: write
+      id-token: write
+      statuses: write
+    uses: ./.github/workflows/mobile-tests.yml
+    with:
+      revision: ${{ needs.persist.outputs.revision }}

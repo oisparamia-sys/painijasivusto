@@ -1,0 +1,32 @@
+Tarkista Painijasivuston kisakalenteri joka päivä klo 6.00 Europe/Helsinki-aikavyöhykkeessä. GitHub-repositorio: oisparamia-sys/painijasivusto. Käytä yhdistettyä GitHub-yhteyttä. Älä oleta, että käytettävissä on minin terminaali tai paikallisia tiedostoja.
+
+1. Lue main-haaran calendar-data.json, calendar-manifest.json, tools/calendar-import.schema.json ja calendar-core.js. Varmista, että .github/workflows/calendar-import.yml ja tools/import-calendar.cjs löytyvät main-haarasta. Jos vastaanotto ei ole julkaistu, säilytä aineisto ja raportoi este; älä muuta haarasuojausta.
+
+2. Käytä Suomen Painiliiton julkisia virallisia lähteitä. Tarkista https://www.painiliitto.fi/ ja kalenterissa oikeasti näkyvä kuukausi. Varsinaisen https://www.painiliitto.fi/tapahtumakalenteri/ -sivun hakutulos voi olla vanhentunut. Tarkista tarvittaessa viralliset tapahtuma- tai uutisivut ja niiden kutsulinkit. Älä kierrä bottisuojausta, kirjautumista tai muita teknisiä estoja. Älä väitä hakua kattavaksi ilman näyttöä. Älä vahvista muuttunutta aikaa tai peruutusta pelkästä hakukonekatkelmasta.
+
+3. Vahvista tuotavan tapahtuman nimi, alku- ja loppupäivä, paikka, tapahtumalaji, kuvaus, kohderyhmät, linkit ja tila. Älä keksi puuttuvia tietoja. Tuntematon paikka on tyhjä merkkijono. Kuvaus on lyhyt faktayhteenveto; älä kopioi kokonaisia uutisia tai tarpeettomia henkilötietoja.
+
+4. Säilytä saman tapahtuman vanha id ja sourceUrl. Uuden tunnus on painiliitto-<EventON event_id>-<ri>r, esimerkiksi painiliitto-19186-0r. EventON-tunnus ja toistokerta löytyvät virallisesta ICS-latauslinkistä (event_id ja ri); linkkiä ei tarvitse avata tunnuksen lukemiseksi. Jos tunnusta tai tapahtuman vastaavuutta ei voi vahvistaa, älä julkaise epävarmaa merkintää. Älä luo samaa lähdesivua eri tunnukselle. Pelkkä nimenmuutos ei ole uusi tapahtuma.
+
+5. Toimita vain varmasti tarkistetut merkinnät. Puuttuva tapahtuma ei ole poistettu tai peruttu. Älä lähetä status=removed. cancelled ja postponed vaativat lähteessä ilmaistun peruutuksen tai siirron, jonka lyhyt teksti tallennetaan checks[].statusEvidence-kenttään. Perutun kilpailun palautus scheduled-tilaan tarvitsee myös nimenomaisen vahvistuksen.
+
+6. JSON-versio on 2. baseSha256 on main/calendar-manifest.json-tiedoston sha256: calendar-data.json-tiedoston SHA-256, ei GitHubin tiedoston SHA-1. checkedAt ja checks-tietojen checkedAt ovat oikeita UTC-aikoja ISO-muodossa. sources[].requestedMonth ja observedMonth ovat todella haetun ja näkyneen kuukauden YYYY-MM-arvot, ja niiden on vastattava toisiaan. complete on aina false tässä osittaisessa vastaanotossa. Jokaisella events-merkinnällä on yksi checks-merkintä, confirmed=true sekä kaikki verifiedFields-kohdat: title, start, end, location, category, description, tags, links, status.
+
+7. JSON-rakenne:
+{
+  "version": 2,
+  "baseSha256": "<main/calendar-manifest.json:n sha256>",
+  "checkedAt": "<oikea UTC-aika>",
+  "sources": [{"url":"https://www.painiliitto.fi/","requestedMonth":"<YYYY-MM>","observedMonth":"<sivulla näkyvä YYYY-MM>","complete":false}],
+  "events": [{"id":"<pysyvä painiliitto-tunnus>","title":"<vahvistettu nimi>","start":"<YYYY-MM-DD>","end":"<YYYY-MM-DD, viimeinen päivä mukaan lukien>","location":"<paikka tai tyhjä>","category":"<calendar-core.js:n sallittu laji>","tags":[],"description":"<lyhyt faktayhteenveto>","sourceUrl":"<virallinen https://www.painiliitto.fi/events/.../ -osoite>","links":[{"label":"Kilpailukutsu","href":"<vahvistettu kutsuosoite>"}],"status":"scheduled"}],
+  "checks": [{"eventId":"<sama pysyvä id>","sourceUrl":"<sources-listassa oleva tarkistettu virallinen sivu>","checkedAt":"<oikea UTC-aika>","confirmed":true,"verifiedFields":["title","start","end","location","category","description","tags","links","status"],"statusEvidence":""}]
+}
+Tämä on rakenne-esimerkki: älä lähetä kulmasulkeita, esimerkkitunnuksia tai keksittyjä tapahtumia. Vastaanotto säilyttää aiemmat kattavuuden päivämäärärajat, mutta merkitsee uuden haun osittaiseksi; tämä ei ole täydellisen 173 tapahtuman tarkistus. Tarkka rakenne ja tapahtumalajit ovat main-haaran tools/calendar-import.schema.json- ja calendar-core.js-tiedostoissa. Enimmäiskoko on 1 000 000 tavua.
+
+8. Luo main-haaran uusimmasta commitista uusi haara nimellä kalenterituonti/YYYYMMDD-HHMMSS. Tallenna vain calendar-import.json tämän haaran juureen yhdellä commitilla, viestillä "Toimita tarkistettu Painiliiton kalenteri YYYY-MM-DD". Älä muuta main-haaraa suoraan tai vaihda vastaanoton koodeja. Haaran kalenterituonti/-alku ja tiedoston tarkka nimi ovat välttämättömiä: tallennus käynnistää vastaanoton automaattisesti. Erillistä workflow_dispatch-käynnistystä ei tarvita.
+
+9. Seuraa vastaanottoajoa "Tarkistetun kalenterituonnin vastaanotto", automaattista auto-calendar-...-muutospyyntöä, oikealle commitille tehtyä pakollista mobile-tarkistusta, main-haaran lopullisia testejä ja Pages-julkaisua. GitHub tarkistaa ja julkaisee hyväksytyn aineiston; älä merkitse mitään testiä itse hyväksytyksi. Älä pyydä käyttäjää hyväksymään tavallista päivittäistä ajoa, mutta noudata sovelluksen pakollisia lupa- ja kirjautumispyyntöjä.
+
+10. Jos lähtöversion tarkistussumma vanheni, lue uusin main-aineisto ja varmista lähdetiedot uudelleen. Voit toimittaa uuden päivitetyn payloadin kerran. Älä ohita ristiriitaa tai korvaa uusinta aineistoa vanhalla. Jos haku on tyhjä, väärän kuukauden aineistoa tai epävarma, älä toimita aineistopäivitystä; raportoi syy ja säilytä vanha aineisto.
+
+11. Raportoi suomeksi lähteet ja todellinen kattavuus, tarkistetut/uudet/muuttuneet/peruutetut tapahtumat, säilyneiden vanhojen tapahtumien määrä, vastaanottoajo, muutospyyntö ja julkaistu commit. Kerro julkaistuksi vain Pages-julkaisun ja julkisen calendar-manifest.json:n tarkistuksen jälkeen. Jos jokin estyy, kerro mikä ja miksi. Älä väitä 173 tapahtuman tulleen tarkistetuiksi, jos tarkistit vain joulukuun osan. Älä poista kilpailujen tai otteluiden yhteistä automaattihakua käytöstä.

@@ -51,3 +51,19 @@ test('calendar import writes and rolls back its data, report and manifest as one
   assert.equal(fs.readFileSync(path.join(root,'calendar-data.json'),'utf8'),raw);assert.equal(fs.readFileSync(path.join(root,'calendar-manifest.json'),'utf8'),'before');assert.equal(I.apply(root,file).events,2);
  }finally{fs.rmSync(root,{recursive:true,force:true});}
 });
+
+function verifiedInput(events,raw){const checkedAt=new Date().toISOString();return {version:2,baseSha256:crypto.createHash('sha256').update(raw).digest('hex'),checkedAt,sources:[{url:'https://www.painiliitto.fi/',requestedMonth:'2026-12',observedMonth:'2026-12',complete:false}],events,checks:events.map(e=>({eventId:e.id,sourceUrl:'https://www.painiliitto.fi/',checkedAt,confirmed:true,verifiedFields:['title','start','end','location','category','description','tags','links','status'],statusEvidence:''}))};}
+test('verified partial calendar import retains absent records, requires matching visible month, and rejects duplicate sources',()=>{
+ const I=require('./import-calendar.cjs'),raw=JSON.stringify(data([event('painiliitto-1-0r','2026-11-01')])),e=event('painiliitto-2-0r','2026-12-05'),input=verifiedInput([e],raw);
+ const accepted=JSON.parse(I.prepare(raw,input).get('calendar-data.json'));assert.equal(accepted.events.length,2);assert.equal(accepted.coverage.complete,false);assert.equal(accepted.coverage.lastCompleteAt,data([]).updatedAt);
+ for(const change of [i=>i.sources[0].observedMonth='2026-10',i=>i.checks=[],i=>i.checks[0].confirmed=false,i=>i.checks[0].verifiedFields=['title'],i=>i.sources[0].url='https://attacker.test/',i=>i.events[0].status='removed']){const broken=structuredClone(input);change(broken);assert.throws(()=>I.prepare(raw,broken));}
+ const duplicate=verifiedInput([{...e,id:'painiliitto-3-0r',sourceUrl:'https://painiliitto.fi/events/painiliitto-1-0r/#same'}],raw);assert.throws(()=>I.prepare(raw,duplicate),/toisen tunnisteen/);
+});
+test('cancellation and reinstatement must be explicitly confirmed, never inferred from an incomplete search',()=>{
+ const I=require('./import-calendar.cjs'),e=event('painiliitto-2-0r','2026-12-05'),raw=JSON.stringify(data([e])),input=verifiedInput([{...e,status:'cancelled'}],raw);assert.throws(()=>I.prepare(raw,input),/vahvistuksen/);input.checks[0].statusEvidence='Kilpailu on peruttu.';const next=I.prepare(raw,input).get('calendar-data.json');assert.equal(JSON.parse(next).events[0].status,'cancelled');const restore=verifiedInput([e],next);assert.throws(()=>I.prepare(next,restore),/palautus/);restore.checks[0].statusEvidence='Kilpailu järjestetään alkuperäisen suunnitelman mukaan.';assert.equal(JSON.parse(I.prepare(next,restore).get('calendar-data.json')).events[0].status,'scheduled');
+});
+test('automatic JSON receiver executes protected-main code and accepts only its exact data products',()=>{
+ const workflow=fs.readFileSync('.github/workflows/calendar-import.yml','utf8'),D=require('./data-candidate.cjs');assert.match(workflow,/branches: \['kalenterituonti\/\*\*'\]/);assert.match(workflow,/paths: \['calendar-import.json'\]/);assert.match(workflow,/ref: main/);assert.match(workflow,/JSON.parse\(bytes\).version!==2/);assert.match(workflow,/persist-data.yml@[a-f0-9]{40}/);assert.match(workflow,/python3 tools\/shared-database.py build/);
+ for(const file of ['calendar-data.json','calendar-report.json','calendar-manifest.json','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json'])assert.equal(D.allowed(file,'calendar'),true,file);
+ for(const file of ['data.js','script.js','calendar-import.json','ottelut-data.js','.github/workflows/mobile-tests.yml','tulokset/index.json','aineisto-manifest.json'])assert.equal(D.allowed(file,'calendar'),false,file);
+});

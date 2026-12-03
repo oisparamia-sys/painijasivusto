@@ -5,6 +5,15 @@ class SharedDatabase(unittest.TestCase):
   data={'version':1,'athleteRegistry':{'athletes':[{'id':'a','name':'A'},{'id':'b','name':'B'}],'history':[{'old':'keep'}]},'competitions':[{'source':'event','title':'Test','details':'2020','rows':[{'resultId':i,'athleteId':i,'name':i,'club':'Club','category':'U17','weight':'50','place':n} for n,i in enumerate(['a','b'],1)]}]}
   bouts={'participants':[{'resultId':i,'athleteId':i,'competition':'event'} for i in ['a','b']],'matches':[{'id':'m','competition':'event','red':'a','blue':'b','winner':'a','code':'PV','points':[4,2],'round':'1'}],'issues':[{'source':'source','reason':'Missing'}],'excluded':[]}
   (root/'data.js').write_text('window.PAINI_SHARED_DATA = '+json.dumps(data)+';');(root/'ottelut-data.js').write_text('window.PAINI_BOUTS_DATA = '+json.dumps(bouts)+';');return data,bouts
+ def test_calendar_is_in_the_same_database_and_changes_do_not_rewrite_results(self):
+  with tempfile.TemporaryDirectory() as temporary:
+   root=pathlib.Path(temporary);data,bouts=self.fixture(root)
+   event={'id':'painiliitto-1-0r','title':'Arvo Haavisto','start':'2026-12-05','end':'2026-12-05','location':'Ilmajoki','category':'international','status':'scheduled','sourceUrl':'https://www.painiliitto.fi/events/test/','links':[{'href':'event'}]}
+   calendar={'version':1,'events':[event]};(root/'calendar-data.json').write_text(json.dumps(calendar));first=D.build(root)
+   self.assertEqual(D.read(root)['calendar'],calendar);self.assertEqual(D.rows(root,'calendar_events',query='haavisto')['count'],1)
+   with D.connection(root)as db:self.assertEqual(db.execute('select competition_id from calendar_events').fetchone()[0],'event')
+   calendar['events'][0]['status']='cancelled';(root/'calendar-data.json').write_text(json.dumps(calendar));second=D.build(root);self.assertNotEqual(first['revision'],second['revision']);self.assertEqual(D.read(root)['data'],data);self.assertEqual(D.read(root)['bouts'],bouts)
+   with D.connection(root)as db:self.assertEqual(db.execute('select status from calendar_events').fetchone()[0],'cancelled');self.assertEqual(db.execute('pragma integrity_check').fetchone()[0],'ok')
  def test_roundtrip_and_read_only_browsing(self):
   with tempfile.TemporaryDirectory() as temporary:
    root=pathlib.Path(temporary);data,bouts=self.fixture(root);D.build(root);saved=D.read(root);self.assertEqual(saved['data'],data);self.assertEqual(saved['bouts'],bouts);self.assertEqual(D.rows(root,'matches')['rows'][0][6],'[4,2]');self.assertEqual(D.rows(root,'placements',query='Club')['count'],2);self.assertEqual(D.rows(root,'athlete_stats')['rows'][0][4],1)

@@ -1,7 +1,7 @@
 """One atomic SQLite store for verified standings, bouts and archived source evidence."""
 import argparse,contextlib,gzip,hashlib,json,pathlib,sqlite3,tempfile,os,unicodedata,fcntl,re,stat,time
 NAME='tietokanta.sqlite.gz'
-TABLES={'athlete_stats':('id','name','competitions','matches','wins','losses'),'competitions':('id','title','details'),'athletes':('id','name'),'placements':('id','athlete_id','competition_id','name','club','category','weight','place'),'matches':('id','competition_id','red','blue','winner','code','points','round'),'participants':('id','athlete_id','competition_id'),'issues':('id','source','reason'),'excluded':('id','competition_id','reason'),'source_versions':('id','source','sha256','fetched_at')}
+TABLES={'calendar_events':('id','title','start_date','end_date','location','category','status','source','competition_id','verified_at'),'athlete_stats':('id','name','competitions','matches','wins','losses'),'competitions':('id','title','details'),'athletes':('id','name'),'placements':('id','athlete_id','competition_id','name','club','category','weight','place'),'matches':('id','competition_id','red','blue','winner','code','points','round'),'participants':('id','athlete_id','competition_id'),'issues':('id','source','reason'),'excluded':('id','competition_id','reason'),'source_versions':('id','source','sha256','fetched_at')}
 def js(path,marker):return json.JSONDecoder().raw_decode(path.read_text().split(marker,1)[1])[0]
 def encode(value):return json.dumps(value,ensure_ascii=False,separators=(',',':'))
 def cached_database(root,open_connection=False):
@@ -70,8 +70,8 @@ def rows(root,table,page=0,query='',sort='id-asc'):
   values=db.execute('select '+','.join(columns)+' from '+table+where+' order by '+order+' limit 50 offset ?',params+[page*50]).fetchall()
   return {'columns':columns,'rows':values,'count':count,'page':page,'pageSize':50}
 def build(root='.'):
- root=pathlib.Path(root);a=root/'data.js';b=root/'ottelut-data.js';archive=root/'tietovarasto';history=archive/'lahdehistoria.jsonl';history_text=history.read_bytes().decode('utf-8') if history.exists() else ''
- revision=hashlib.sha256(b'v3\n'+a.read_bytes()+b.read_bytes()+history_text.encode()).hexdigest()
+ root=pathlib.Path(root);a=root/'data.js';b=root/'ottelut-data.js';archive=root/'tietovarasto';history=archive/'lahdehistoria.jsonl';history_text=history.read_bytes().decode('utf-8') if history.exists() else '';calendar_file=root/'calendar-data.json';calendar_raw=calendar_file.read_bytes() if calendar_file.exists() else b'';calendar=json.loads(calendar_raw) if calendar_raw else None
+ results_revision=hashlib.sha256(b'v3\n'+a.read_bytes()+b.read_bytes()+history_text.encode()).hexdigest();revision=hashlib.sha256(b'v4\n'+results_revision.encode()+calendar_raw).hexdigest()
  if (root/NAME).exists():
   with connection(root) as old:previous_revision=old.execute("select value from metadata where key='revision'").fetchone()[0]
   if previous_revision==revision:
@@ -84,6 +84,7 @@ def build(root='.'):
   create table documents(key text primary key,payload blob not null);
   create table competitions(id text primary key,title text not null,details text not null);
   create table athletes(id text primary key,name text not null);
+  create table calendar_events(id text primary key,title text not null,start_date text not null,end_date text not null,location text,category text,status text,source text not null unique,competition_id text references competitions(id),verified_at text,payload text not null);
   create table placements(id text primary key,athlete_id text not null references athletes(id),competition_id text not null references competitions(id),name text,club text,category text,weight text,place integer);
   create table participants(id text primary key references placements(id),athlete_id text references athletes(id),competition_id text references competitions(id));
   create table matches(id text primary key,competition_id text references competitions(id),red text references participants(id),blue text references participants(id),winner text references participants(id),code text,points text,round text,check(red<>blue and winner in (red,blue)));
@@ -100,12 +101,19 @@ def build(root='.'):
   create table source_versions(id text primary key,source text not null,sha256 text references source_blobs(sha256),fetched_at text);
   create index placement_athlete on placements(athlete_id);create index placement_competition on placements(competition_id);create index match_competition on matches(competition_id);create index source_url on source_versions(source);
   ''')
-  db.executemany('insert into metadata values (?,?)',[('revision',revision),('data_sha256',hashlib.sha256(a.read_bytes()).hexdigest()),('bouts_sha256',hashlib.sha256(b.read_bytes()).hexdigest()),('archive_sha256',hashlib.sha256(history_text.encode()).hexdigest())])
+  db.executemany('insert into metadata values (?,?)',[('revision',revision),('results_revision',results_revision),('data_sha256',hashlib.sha256(a.read_bytes()).hexdigest()),('bouts_sha256',hashlib.sha256(b.read_bytes()).hexdigest()),('archive_sha256',hashlib.sha256(history_text.encode()).hexdigest()),('calendar_sha256',hashlib.sha256(calendar_raw).hexdigest())])
   for key,value in [('data',data),('bouts',bouts)]:db.execute('insert into documents values (?,?)',(key,gzip.compress(encode(value).encode(),mtime=0)))
   for person in data['athleteRegistry']['athletes']:db.execute('insert into athletes values (?,?)',(person['id'],person['name']))
   for i,c in enumerate(data['competitions']):
    cid=c.get('source') or 'competition-'+str(i);db.execute('insert into competitions values (?,?,?)',(cid,c['title'],c['details']))
    db.executemany('insert into placements values (?,?,?,?,?,?,?,?)',[(r['resultId'],r['athleteId'],cid,r['name'],r['club'],r['category'],r['weight'],r['place']) for r in c['rows']])
+  if calendar is not None:
+   if calendar.get('version')!=1 or not isinstance(calendar.get('events'),list):raise ValueError('Kalenteriaineisto ei kelpaa tietokantaan')
+   db.execute('insert into documents values (?,?)',('calendar',gzip.compress(encode(calendar).encode(),mtime=0)))
+   known={c.get('source'):'competition-'+str(i) if not c.get('source') else c['source'] for i,c in enumerate(data['competitions'])}
+   for e in calendar['events']:
+    matched={known[link['href']] for link in e.get('links',[]) if link.get('href') in known}
+    db.execute('insert into calendar_events values (?,?,?,?,?,?,?,?,?,?,?)',(e['id'],e['title'],e['start'],e['end'],e['location'],e['category'],e['status'],e['sourceUrl'],next(iter(matched)) if len(matched)==1 else None,e.get('verifiedAt'),encode(e)))
   db.executemany('insert into participants values (?,?,?)',[(p['resultId'],p['athleteId'],p['competition']) for p in bouts['participants']])
   db.executemany('insert into matches values (?,?,?,?,?,?,?,?)',[(m['id'],m['competition'],m['red'],m['blue'],m['winner'],m['code'],encode(m.get('points')),m['round']) for m in bouts['matches']])
   db.executemany('insert into issues(source,reason) values (?,?)',[(i.get('source',''),i.get('reason','')) for i in bouts.get('issues',[])])

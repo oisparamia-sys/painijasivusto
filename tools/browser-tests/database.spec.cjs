@@ -38,3 +38,9 @@ test('desktop database retains aligned columns and horizontal controls',async({p
  await page.setViewportSize({width:1280,height:900});await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await page.selectOption('#database-table','placements');await expect(page.locator('#database-rows tr')).toHaveCount(50);await expect(page.locator('#database-right')).toBeVisible();await expect(page.locator('#database-right')).toBeEnabled();await page.locator('#database-right').click();await expect.poll(()=>page.locator('#database-table-scroll').evaluate(el=>el.scrollLeft)).toBeGreaterThan(0);
  const aligned=await page.evaluate(()=>{const body=document.querySelector('#database-rows'),header=[...document.querySelectorAll('#database-columns th')],cells=[...body.querySelector('tr').cells];return getComputedStyle(body).display==='table-row-group'&&header.every((th,n)=>Math.abs(th.getBoundingClientRect().left-cells[n].getBoundingClientRect().left)<2)});expect(aligned).toBe(true);
 });
+
+for(const mode of ['local','public'])test(`calendar events share the read-only database in ${mode} mode`,async({page})=>{
+ if(mode==='public')await page.route('**/api/database*',route=>route.fulfill({status:404,body:'not local'}));
+ await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await page.selectOption('#database-table','calendar_events');await expect(page.locator('#database-rows tr')).toHaveCount(50);
+ await page.locator('#database-query').fill('painiliitto-19186-0r');await expect(page.locator('#database-rows tr')).toHaveCount(1);await expect(page.locator('#database-rows')).toContainText('Arvo Haavisto');await expect(page.locator('#database-rows')).toContainText('2026-12-05');expect(await page.locator('#database-rows input,#database-rows textarea').count()).toBe(0);
+});
