@@ -2,7 +2,7 @@
 
 Lisätty 0, päivitetty 0, ennallaan 56. Osittaisia kilpailuja 18. Hyväksyntäjonossa 1 ehdotusta.
 
-Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 10.
+Lähteestä puuttuvat vahvistetut tulokset: 4. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 10.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
@@ -29,13 +29,14 @@ Ei merkintöjä.
 - Limingan Aluemestaruuskilpailut · Liminka, 7.11.2026 · mukana 92 tulosta; osittaiset tai pois jätetyt painoluokat: Extrat 1 kg, Extrat 2 kg, Extrat 3 kg, Extrat 4 kg, Extrat 5 kg, Extrat 6 kg, Extrat 7 kg
 - Joulumaapainit · Rovaniemi, 21.11.2026 · mukana 144 tulosta; osittaiset tai pois jätetyt painoluokat: Extra 1 kg, Extra 2 kg
 
-## Lähteestä puuttuvat vahvistetut tulokset (3)
+## Lähteestä puuttuvat vahvistetut tulokset (4)
 
 Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksia. Tuloksia ei päätellä osallistujalistasta.
 
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 
 ## Lähde ei lataudu (0)
 
