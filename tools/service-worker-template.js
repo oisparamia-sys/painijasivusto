@@ -47,6 +47,7 @@ self.addEventListener('message',event=>{
   event.waitUntil((async()=>{let p=await pinned(source.id);if(message.type==='PAINI_CLIENT_HELLO'){p={version:p?.version||VERSION,protocol:2};await pin(source.id,p);}event.ports?.[0]?.postMessage({version:VERSION,documentVersion:p?.version||VERSION});})());return;
  }
  if(message?.type!=='PAINI_ACTIVATE_UPDATE')return;
+ try{event.ports?.[0]?.postMessage({type:'PAINI_ACTIVATION_ACK',version:VERSION});}catch{}
  if(!upgrading)upgrading=(async()=>{
   try{await verifyReady();await pinExisting();const clients=await appWindows(),prepared=await Promise.all(clients.map(prepare));await writeMeta('pending:'+VERSION,{source:source.id,prepared:clients.filter((_,i)=>prepared[i]).map(c=>c.id)});await self.skipWaiting();}
   catch{source.postMessage({type:'PAINI_UPDATE_FAILED',version:VERSION});upgrading=null;}

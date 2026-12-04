@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='2054646df58608b313482778ed73b81615d8c7a07b575fff65f85ec4c1773b4f',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
+const VERSION='d43269340edab249092b92d488397d8b49c76c70e00844c5c1bc9aa02fb4a88f',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
 let assets,upgrading;const pins=new Map();
 const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
 async function validManifest(value){
@@ -47,6 +47,7 @@ self.addEventListener('message',event=>{
   event.waitUntil((async()=>{let p=await pinned(source.id);if(message.type==='PAINI_CLIENT_HELLO'){p={version:p?.version||VERSION,protocol:2};await pin(source.id,p);}event.ports?.[0]?.postMessage({version:VERSION,documentVersion:p?.version||VERSION});})());return;
  }
  if(message?.type!=='PAINI_ACTIVATE_UPDATE')return;
+ try{event.ports?.[0]?.postMessage({type:'PAINI_ACTIVATION_ACK',version:VERSION});}catch{}
  if(!upgrading)upgrading=(async()=>{
   try{await verifyReady();await pinExisting();const clients=await appWindows(),prepared=await Promise.all(clients.map(prepare));await writeMeta('pending:'+VERSION,{source:source.id,prepared:clients.filter((_,i)=>prepared[i]).map(c=>c.id)});await self.skipWaiting();}
   catch{source.postMessage({type:'PAINI_UPDATE_FAILED',version:VERSION});upgrading=null;}
