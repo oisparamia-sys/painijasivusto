@@ -12,6 +12,7 @@ on:
       - 'tietokanta.sqlite.gz'
       - 'tietokanta-tila.json'
       - 'database-public-index.json'
+      - 'database-live.json'
       - 'database-issues.json'
       - 'etusivu-aineisto.json'
       - 'haun-tila.json'
@@ -28,6 +29,8 @@ on:
       - 'tietovarasto/**'
       - 'tulokset/**'
       - 'kisat-public.json'
+      - 'toimintakunto.json'
+      - 'tulosmuutokset.json'
       - 'calendar-data.json'
       - 'calendar-report.json'
       - 'calendar-manifest.json'
@@ -86,6 +89,7 @@ jobs:
       - run: python3 tools/test-live-bouts.py
       - run: python3 tools/test-competition-feed.py
       - run: python3 tools/test-competition-index.py
+      - run: python3 tools/test-ops-health.py
       - run: pnpm test:mobile
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: failure()

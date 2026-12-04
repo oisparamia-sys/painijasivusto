@@ -14,3 +14,6 @@ test('result references filter the current database window instead of losing its
 test('source digests open only a bounded archived source path',()=>{
  const link=L.linkFor('sha256','a'.repeat(64),{},base);assert.equal(new URL(link.href).pathname,'/painijasivusto/lahde.html');assert.equal(new URL(link.href).searchParams.get('sha256'),'a'.repeat(64));assert.equal(L.linkFor('sha256','../secret',{},base),null);
 });
+test('Kisat database competition IDs and aliases open the canonical competition without linking participant IDs as competitions',()=>{
+ const id='a'.repeat(24),target='b'.repeat(24);for(const column of ['id','competition_id']){const link=L.linkFor(column,id,{_table:'live_competitions',_competitionAlias:target},base),params=new URLSearchParams(new URL(link.href).hash.slice(1));assert.equal(params.get('nakyma'),'kisat');assert.equal(params.get('kisa'),target);}assert.equal(L.linkFor('id',id,{_table:'live_participants'},base),null);
+});

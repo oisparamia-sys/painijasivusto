@@ -64,4 +64,23 @@ class SharedDatabase(unittest.TestCase):
     (archive/'lahdehistoria.jsonl').write_text(json.dumps({'id':'s','source':'https://example.test','sha256':hashlib.sha256(raw).hexdigest(),'blob':blob})+'\n')
     with self.assertRaisesRegex(ValueError,'tiedostoviite'):D.build(root)
     self.assertFalse((root/D.NAME).exists())
+ def test_clean_calendar_rebuild_keeps_live_rows_and_review_without_network(self):
+  from unittest.mock import patch
+  import sys,importlib.util
+  with tempfile.TemporaryDirectory() as temporary:
+   root=pathlib.Path(temporary);self.fixture(root);D.build(root)
+   spec=importlib.util.spec_from_file_location('preserve_fixture',pathlib.Path(__file__).with_name('competition-feed.py'));F=importlib.util.module_from_spec(spec);spec.loader.exec_module(F);service=F.Collector(root)
+   with service.database() as db:
+    db.execute('insert into live_competitions values (?,?,?,?,?,?,?)',('c'*24,'Future','2026-12-05','https://www.painiliitto.fi/events/future/',1,'2026-12-04T06:00:00Z','upcoming'))
+    db.execute('insert into live_participants values (?,?,?,?,?,?,?,?)',('p','c'*24,'A','Club','U17','50','a','https://www.painiliitto.fi/events/future/'))
+    db.execute('insert into live_review values (?,?,?,?,?,?)',('review','c'*24,'pending',None,'{}','2026-12-04T06:00:00Z'))
+   F.export_shared(service)
+   for file in root.glob('.private-*'):
+    if file.is_file():file.unlink()
+   calendar={'version':1,'events':[{'id':'future','title':'Future','start':'2026-12-05','end':'2026-12-05','location':'Lahti','category':'competition','status':'cancelled','sourceUrl':'https://www.painiliitto.fi/events/future/','links':[]}]};(root/'calendar-data.json').write_text(json.dumps(calendar))
+   with patch('source_http.open_source',side_effect=AssertionError('unexpected network')) as network:
+    D.build(root);self.assertEqual(network.call_count,0)
+   with D.connection(root) as db:
+    self.assertEqual(db.execute('select count(*) from live_participants').fetchone()[0],1);self.assertEqual(db.execute('select count(*) from live_review').fetchone()[0],1);self.assertEqual(db.execute('select status from calendar_events').fetchone()[0],'cancelled');self.assertEqual(db.execute('pragma integrity_check').fetchone()[0],'ok')
+   live=D.read(root)['live'];self.assertEqual(live['live_participants']['rows'][0][2],'A');self.assertIn('mat',live['live_match_details']['columns']);self.assertEqual(live['live_match_details']['rows'],[])
 if __name__=='__main__':unittest.main()

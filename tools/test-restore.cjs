@@ -138,3 +138,21 @@ test('O06 existing backup reuse refuses a blob reference outside its content-add
 test('O02 restoration refuses linked result parts before preparing a replacement',()=>fixture(({root,newer})=>{
  const index=JSON.parse(fs.readFileSync(path.join(root,'tulokset/index.json'))),part=path.join(root,index.parts[0].file),outside=path.join(root,'outside.json');fs.copyFileSync(part,outside);fs.unlinkSync(part);fs.symlinkSync(outside,part);assert.throws(()=>S.restore(root,1),/tiedostoviite/);assert.deepEqual(contents(root),newer);
 }));
+
+test('shared database restore retains the current calendar and live review queue and rebinds the Kisat feed',()=>fixture(({root})=>{
+ const {execFileSync}=require('node:child_process'),python=process.env.PAINI_PYTHON||'python3',tools=__dirname;
+ const calendar={version:1,events:[{id:'future',title:'Future',description:'',start:'2026-12-05',end:'2026-12-05',location:'Lahti',category:'competition',status:'scheduled',sourceUrl:'https://www.painiliitto.fi/events/future/',verifiedAt:'2026-12-04T06:00:00Z',tags:[],links:[]}]};fs.writeFileSync(path.join(root,'calendar-data.json'),JSON.stringify(calendar));
+ execFileSync(python,[path.join(tools,'shared-database.py'),'build','--root',root]);
+ execFileSync(python,['-c',`import importlib.util,sys
+sys.path.insert(0,sys.argv[1]);s=importlib.util.spec_from_file_location('f',sys.argv[1]+'/competition-feed.py');f=importlib.util.module_from_spec(s);s.loader.exec_module(f);service=f.Collector(sys.argv[2])
+with service.database() as db:db.execute('insert into live_review values (?,?,?,?,?,?)',('pending-fixture','future','pending',None,'{}','2026-12-04T00:00:00Z'))
+f.export_shared(service)
+`,tools,root]);
+ S.restore(root,1);const shared=require('./shared-database.cjs').read(root),feed=JSON.parse(fs.readFileSync(path.join(root,'kisat-public.json')));assert.equal(shared.calendar.events.length,1);assert.equal(feed.resultsRevision,shared.metadata.results_revision);
+ execFileSync(python,['-c',`import importlib.util,sys
+s=importlib.util.spec_from_file_location('d',sys.argv[1]+'/shared-database.py');d=importlib.util.module_from_spec(s);s.loader.exec_module(d)
+with d.connection(sys.argv[2]) as db:
+ assert db.execute('select count(*) from live_review where id=?',('pending-fixture',)).fetchone()[0]==1
+ assert db.execute('select count(*) from calendar_events').fetchone()[0]==1
+`,tools,root]);
+}));

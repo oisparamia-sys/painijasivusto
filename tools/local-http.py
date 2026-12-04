@@ -1,6 +1,7 @@
 """Shared loopback HTTP boundary; never expose a project as an arbitrary filesystem."""
 import pathlib,urllib.parse,re
 ROOT_FILES={
+ '404.html','toimintakunto.html',
  'index.html','automaattihaku.html','yllapito.html','painijat.html','kilpailut.html',
  'tietokanta.html','lahde.html','tietosuoja.html','ulkoasuvertailu.html',
  'data.js','ottelut-data.js','tietokanta.sqlite.gz',
@@ -8,6 +9,8 @@ ROOT_FILES={
 }
 # Public app resources and exact data families; source tools/backups/configs are excluded.
 ROOT_RESOURCES={
+ 'database-live.json',
+ 'anonymous-stats.js','analytics-config.json','operations.js','personal-tools.js','site-extras.js','tiedotteet.json','tulosmuutokset.json','toimintakunto.json',
  'kisat.js','kisat-data.js','kisat-public.json','kisat.css',
  'admin-data-bootstrap.js',
  'admin-export.js',
@@ -132,7 +135,7 @@ class LocalBoundary:
  def end_headers(self):
   self.send_header('X-Content-Type-Options','nosniff')
   self.send_header('Cross-Origin-Resource-Policy','same-origin')
-  admin=urllib.parse.unquote(urllib.parse.urlsplit(self.path).path).rsplit('/',1)[-1] in {'yllapito.html','painijat.html','automaattihaku.html','kilpailut.html','tietokanta.html','lahde.html'}
+  admin=urllib.parse.unquote(urllib.parse.urlsplit(self.path).path).rsplit('/',1)[-1] in {'toimintakunto.html','yllapito.html','painijat.html','automaattihaku.html','kilpailut.html','tietokanta.html','lahde.html'}
   self.send_header('X-Frame-Options','DENY' if admin else 'SAMEORIGIN')
   self.send_header('Referrer-Policy','strict-origin-when-cross-origin')
   # Full app CSP is supplied by the HTML. Framing cannot be controlled with a meta tag.

@@ -331,7 +331,7 @@
             if(index===4) {const badge=document.createElement('span');badge.className=match.identityConflict?'':match.winner.id===a?'bout-win':'bout-loss';badge.textContent=value;cell.replaceChildren(badge);}
             row.append(cell);
           });
-          const source=document.createElement('td'),link=document.createElement('a');link.href=match.source;link.textContent='Ottelulista ↗';link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Avaa lähde: '+person.name+' ja '+other.name+', '+match.round);source.append(link);row.append(source);
+          const source=document.createElement('td'),link=document.createElement('a');link.href=match.source;link.textContent='Ottelulista ↗';link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Avaa lähde: '+person.name+' ja '+other.name+', '+match.round);source.append(link);if(typeof window.PAINI_OPEN_FEEDBACK==='function'){const report=document.createElement('button');report.type='button';report.textContent='Ilmoita ottelun virheestä';report.addEventListener('click',()=>window.PAINI_OPEN_FEEDBACK({label:match.competition.title+' · '+person.name+' – '+other.name+' · '+match.id,url:location.href},report));source.append(report);}row.append(source);
           [...row.cells].forEach((cell,i)=>cell.dataset.label=headers[i]);
           fragment.append(row);
         }

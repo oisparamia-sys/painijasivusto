@@ -72,3 +72,5 @@ html[data-theme] .public-site .athlete-navigation-actions button{display:flex;al
 .athlete-navigation-actions svg{display:block;flex:0 0 28px;width:28px;height:28px}
 html[data-theme] .public-site .athlete-navigation-actions button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
 @media(max-width:700px){html[data-theme] .public-site .athlete-navigation-dialog{position:fixed;inset:auto 12px calc(88px + env(safe-area-inset-bottom,0px));margin:0 auto;width:calc(100% - 24px);max-height:calc(100dvh - 130px);overflow:auto}}
+
+.personal-actions{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.personal-actions button,#recent-views a{min-height:44px;overflow-wrap:anywhere}.personal-actions input{min-width:0;max-width:100%}#recent-views a{display:inline-flex;align-items:center}#service-notice{border:2px solid var(--accent);border-radius:12px;padding:12px 18px;background:var(--surface);color:var(--text);margin:16px 0}.data-freshness{color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}#bouts-results td:last-child button{display:block;margin-top:8px;white-space:normal;min-height:44px}

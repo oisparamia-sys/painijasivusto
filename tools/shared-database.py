@@ -58,7 +58,13 @@ def connection(root):
  try:yield db
  finally:db.close()
 def read(root):
- with connection(root) as db:return {**{key:json.loads(gzip.decompress(payload)) for key,payload in db.execute('select key,payload from documents')},'metadata':dict(db.execute('select key,value from metadata'))}
+ with connection(root) as db:
+  live={}
+  for table,columns in TABLES.items():
+   if table.startswith('live_'):
+    rows=db.execute('select '+','.join(columns)+' from '+table).fetchall() if db.execute("select 1 from sqlite_master where name=?",(table,)).fetchone() else []
+    live[table]={'columns':list(columns),'rows':rows}
+  return {**{key:json.loads(gzip.decompress(payload)) for key,payload in db.execute('select key,payload from documents')},'metadata':dict(db.execute('select key,value from metadata')),'live':live}
 TABLES.update({'live_competitions':('id','title','date','source','registration_count','checked_at','state'),'live_participants':('id','competition_id','name','club','category','weight','athlete_id','source'),'live_matches':('id','competition_id','number','red','blue','state','winner','result','points','source'),'live_review':('id','competition_id','reason','created_at'),'live_refresh':('competition_id','kind','checked_at','interval_seconds','stale'),'live_match_details':('id','competition_id','category','weight','mat','estimated_start','red_athlete_id','blue_athlete_id','result_state')})
 def stats(root):
  with connection(root) as db:return {'version':1,'revision':db.execute("select value from metadata where key='revision'").fetchone()[0],'tables':{table:db.execute('select count(*) from '+table).fetchone()[0] for table in TABLES if db.execute("select 1 from sqlite_master where name=?",(table,)).fetchone()}}
@@ -79,10 +85,19 @@ def rows(root,table,page=0,query='',sort='id-asc'):
 def build(root='.'):
  root=pathlib.Path(root);a=root/'data.js';b=root/'ottelut-data.js';archive=root/'tietovarasto';history=archive/'lahdehistoria.jsonl';history_text=history.read_bytes().decode('utf-8') if history.exists() else '';calendar_file=root/'calendar-data.json';calendar_raw=calendar_file.read_bytes() if calendar_file.exists() else b'';calendar=json.loads(calendar_raw) if calendar_raw else None
  results_revision=hashlib.sha256(b'v3\n'+a.read_bytes()+b.read_bytes()+history_text.encode()).hexdigest();revision=hashlib.sha256(b'v4\n'+results_revision.encode()+calendar_raw).hexdigest()
+ feed=None
  if (root/NAME).exists():
-  with connection(root) as old:previous_revision=old.execute("select value from metadata where key='revision'").fetchone()[0]
+  with connection(root) as old:
+   previous_revision=old.execute("select value from metadata where key='revision'").fetchone()[0]
+   has_live=bool(old.execute("select 1 from sqlite_master where name='live_documents'").fetchone())
   if previous_revision==revision:
    result=stats(root);(root/'tietokanta-tila.json').write_text(encode(result)+'\n');return result
+  if has_live:
+   # Keep a checked private checkpoint before replacing the accepted core.
+   # Calendar-only GitHub jobs also start from a clean checkout.
+   import importlib.util
+   spec=importlib.util.spec_from_file_location('preserved_feed',pathlib.Path(__file__).with_name('competition-feed.py'));feed=importlib.util.module_from_spec(spec);spec.loader.exec_module(feed)
+   with feed.Collector(root).database():pass
  data=js(a,'window.PAINI_SHARED_DATA = ');bouts=js(b,'window.PAINI_BOUTS_DATA = ')
  with tempfile.TemporaryDirectory(prefix='paini-db-build-') as temporary:
   file=pathlib.Path(temporary)/'database.sqlite';db=sqlite3.connect(file);db.execute('pragma foreign_keys=on')
@@ -140,6 +155,7 @@ def build(root='.'):
   if db.execute('select m.id from matches m join participants r on r.id=m.red join participants b on b.id=m.blue join placements rp on rp.id=r.id join placements bp on bp.id=b.id where r.competition_id<>m.competition_id or b.competition_id<>m.competition_id or rp.category<>bp.category or rp.weight<>bp.weight limit 1').fetchone():raise ValueError('Ottelun kilpailu, sarja tai painoluokka ei täsmää')
   db.commit();assert db.execute('pragma integrity_check').fetchone()[0]=='ok';db.close()
   target=root/(NAME+'.tmp');target.write_bytes(gzip.compress(file.read_bytes(),compresslevel=6,mtime=0));target.replace(root/NAME)
+ if feed is not None:feed.export_only(feed.Collector(root))
  result=stats(root);(root/'tietokanta-tila.json').write_text(encode(result)+'\n');return result
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('action',choices=['build','read','stats','rows']);p.add_argument('--root',default='.');p.add_argument('--table',default='competitions');p.add_argument('--page',type=int,default=0);p.add_argument('--query',default='');p.add_argument('--sort',default='id-asc');a=p.parse_args()
