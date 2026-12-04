@@ -34,3 +34,9 @@ Tiedostot:
 - tools/test-competition-feed.py
 - suunnitelmat/kisat-lahdehistoria-2026-12-04.md
 - tarkistukset/kisat-lahdehistoria-2026-12-04.md
+
+## Otteluaineiston virhetilatestin ajoitus
+
+PR-ajossa 47411195695 359 selaintestiä onnistui ja yksi läpäisi vasta uusinnalla, mikä esti hyväksynnän oikein. Pienen Chromium-puhelinkoon testissä vain ensimmäinen otteluaineistopyyntö katkaistiin; alustuksen toinen hyväksyttävä latausyritys saattoi valmistua ennen virhetilan tarkistusta. Testi pitää nyt lähteen poikki, kunnes se on varmistanut epäonnistuneen pyynnön, näkyvän uudelleenyrityspainikkeen ja piilossa olevan ottelusovelluksen. Verkkopalautus sallitaan vasta juuri ennen testin tekemää uudelleenyritystä. Tuotannon latauslogiikkaa, testien aikarajaa tai failOnFlakyTests-vaatimusta ei muuteta.
+
+Lisäcommitin tiedostot: tools/browser-tests/mobile.spec.cjs ja tämä raportti. Viesti: Vakauta otteluaineiston katkon ja uudelleenyrityksen testi.
