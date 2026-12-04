@@ -2,13 +2,14 @@
 // No code from a downloaded candidate is ever executed by the write-enabled job.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{execFileSync}=require('node:child_process');
 const P=require('./result-parts.cjs');
-const results=new Set(['data.js','ottelut-data.js','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','etusivu-aineisto.json','haun-tila.json','hakuraportti.md','ottelut-raportti.json','ottelut-raportti.md','ottelut-public.json','ottelut-manifest.json','kattavuus.json','kattavuushistoria.json','aineisto-manifest.json','muutosjono.json','hyvaksyntapaatokset.json','tietovarasto/index.json','tietovarasto/lahdehistoria.jsonl']);
+const results=new Set(['kisat-public.json','data.js','ottelut-data.js','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','etusivu-aineisto.json','haun-tila.json','hakuraportti.md','ottelut-raportti.json','ottelut-raportti.md','ottelut-public.json','ottelut-manifest.json','kattavuus.json','kattavuushistoria.json','aineisto-manifest.json','muutosjono.json','hyvaksyntapaatokset.json','tietovarasto/index.json','tietovarasto/lahdehistoria.jsonl']);
 const calendar=new Set(['calendar-data.json','calendar-report.json','calendar-manifest.json','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json']);
 const git=(root,args)=>execFileSync('git',args,{cwd:root,maxBuffer:32*1024*1024}).toString().trim();
 const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
 function allowed(file,kind){return typeof file==='string'&&!file.includes('..')&&!file.includes('\\')&&!file.startsWith('/')&&(kind==='calendar'?calendar.has(file):kind==='results'&&(results.has(file)||/^tulokset\/(?:index|previous-index|(?:competitions|athletes)-[a-f0-9]{64})\.json$/.test(file)||/^tietovarasto\/(?:lahteet|versiot)\/[a-f0-9]{64}\.gz$/.test(file)));}
 function safeFile(root,file){const p=path.resolve(root,file);if(!p.startsWith(path.resolve(root)+path.sep)||fs.lstatSync(p).isSymbolicLink()||!fs.lstatSync(p).isFile()||!fs.realpathSync(p).startsWith(fs.realpathSync(root)+path.sep))throw Error('Aineistoehdotuksen tiedostoviite ei kelpaa');return p;}
 function validateContent(file,bytes){
+ if(file==='kisat-public.json'){if(bytes.length>16*1024*1024)throw Error('Kisat-aineisto ylittää kokorajan');require('../kisat-data.js').validate(JSON.parse(bytes));return;}
  if(file==='data.js'){require('../data-access.js').parseResults(bytes.toString('utf8'));}
  else if(file==='ottelut-data.js'){const m=bytes.toString('utf8').match(/^\s*(?:["']use strict["'];\s*)?window\.PAINI_BOUTS_DATA\s*=\s*([\s\S]*?)\s*;?\s*$/);if(!m)throw Error('Otteluaineisto ei ole pelkkä JSON-asiakirja');JSON.parse(m[1]);}
  else if(file.endsWith('.json'))JSON.parse(bytes.toString('utf8'));

@@ -4,10 +4,15 @@ NAME='tietokanta.sqlite.gz'
 TABLES={'calendar_events':('id','title','start_date','end_date','location','category','status','source','competition_id','verified_at'),'athlete_stats':('id','name','competitions','matches','wins','losses'),'competitions':('id','title','details'),'athletes':('id','name'),'placements':('id','athlete_id','competition_id','name','club','category','weight','place'),'matches':('id','competition_id','red','blue','winner','code','points','round'),'participants':('id','athlete_id','competition_id'),'issues':('id','source','reason'),'excluded':('id','competition_id','reason'),'source_versions':('id','source','sha256','fetched_at')}
 def js(path,marker):return json.JSONDecoder().raw_decode(path.read_text().split(marker,1)[1])[0]
 def encode(value):return json.dumps(value,ensure_ascii=False,separators=(',',':'))
-def cached_database(root,open_connection=False):
+def cached_database(root,open_connection=False,prefer_active=True):
  project=pathlib.Path(root).resolve();original=project/NAME
  if original.is_symlink():raise ValueError('Tietokantaviite ei saa osoittaa projektin ulkopuolelle tai toiseen tiedostoon')
  source=original.resolve();st=source.stat()
+ active=project/'.private-shared.sqlite'
+ if prefer_active and active.exists():
+  a=active.lstat()
+  if not stat.S_ISREG(a.st_mode) or a.st_uid!=os.getuid() or a.st_mode & 0o077:raise ValueError('Yhteinen kehitystietokanta ei ole yksityinen')
+  if a.st_mtime_ns>st.st_mtime_ns:return sqlite3.connect(active.as_uri()+'?mode=ro',uri=True) if open_connection else active
  if source.parent!=project:raise ValueError('Tietokanta ei kuulu projektikansioon')
  directory=pathlib.Path(tempfile.gettempdir())/('paini-db-cache-'+str(os.getuid()))
  directory.mkdir(mode=0o700,exist_ok=True)
@@ -54,11 +59,13 @@ def connection(root):
  finally:db.close()
 def read(root):
  with connection(root) as db:return {**{key:json.loads(gzip.decompress(payload)) for key,payload in db.execute('select key,payload from documents')},'metadata':dict(db.execute('select key,value from metadata'))}
+TABLES.update({'live_competitions':('id','title','date','source','registration_count','checked_at','state'),'live_participants':('id','competition_id','name','club','category','weight','athlete_id','source'),'live_matches':('id','competition_id','number','red','blue','state','winner','result','points','source'),'live_review':('id','competition_id','reason','created_at'),'live_refresh':('competition_id','kind','checked_at','interval_seconds','stale'),'live_match_details':('id','competition_id','category','weight','mat','estimated_start','red_athlete_id','blue_athlete_id','result_state')})
 def stats(root):
- with connection(root) as db:return {'version':1,'revision':db.execute("select value from metadata where key='revision'").fetchone()[0],'tables':{table:db.execute('select count(*) from '+table).fetchone()[0] for table in TABLES}}
+ with connection(root) as db:return {'version':1,'revision':db.execute("select value from metadata where key='revision'").fetchone()[0],'tables':{table:db.execute('select count(*) from '+table).fetchone()[0] for table in TABLES if db.execute("select 1 from sqlite_master where name=?",(table,)).fetchone()}}
 def rows(root,table,page=0,query='',sort='id-asc'):
  if table not in TABLES:raise ValueError('Tuntematon taulu')
  field,_,direction=sort.rpartition('-')
+ if field=='id' and 'id' not in TABLES[table]:field=TABLES[table][0]
  if field not in TABLES[table] or direction not in ['asc','desc']:raise ValueError('Lajitteluperuste ei kelpaa')
  page=max(0,min(int(page),100000));query=unicodedata.normalize('NFKC',str(query)[:200]).casefold();columns=TABLES[table]
  where=' where '+' or '.join('paini_fold('+c+') like ? escape \'\\\'' for c in columns) if query else ''
@@ -66,7 +73,7 @@ def rows(root,table,page=0,query='',sort='id-asc'):
  with connection(root) as db:
   count=db.execute('select count(*) from '+table+where,params).fetchone()[0]
   page=min(page,max(0,(count-1)//50))
-  order=('paini_fold('+field+')' if field in ['name','title','club','category'] else field)+' '+direction+', id asc'
+  order=('paini_fold('+field+')' if field in ['name','title','club','category'] else field)+' '+direction+', '+('id' if 'id' in columns else ', '.join(columns[:2]))+' asc'
   values=db.execute('select '+','.join(columns)+' from '+table+where+' order by '+order+' limit 50 offset ?',params+[page*50]).fetchall()
   return {'columns':columns,'rows':values,'count':count,'page':page,'pageSize':50}
 def build(root='.'):

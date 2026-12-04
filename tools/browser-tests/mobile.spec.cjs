@@ -64,7 +64,7 @@ test('tapping Home again closes its panels and suggestions while preserving sele
 });
 
 test('competition directory belongs to administration and its result links still work',async({page,context})=>{
- await ready(page);await expect(page.locator('.view-nav button')).toHaveCount(4);await expect(page.locator('#nav-competitions, #competition-view')).toHaveCount(0);
+ await ready(page);await expect(page.locator('.view-nav button')).toHaveCount(5);await expect(page.locator('#nav-competitions, #competition-view')).toHaveCount(0);
  await page.goto('/index.html#nakyma=competitions');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(page.locator('#search-view')).toBeVisible();
  const expected=await page.evaluate(()=>({competitions:window.PAINI_SHARED_DATA.competitions.length,results:window.PAINI_SHARED_DATA.competitions.reduce((sum,c)=>sum+c.rows.length,0)}));expect(expected.competitions).toBeGreaterThan(0);
  await page.goto('/kilpailut.html');await expect(page.locator('#admin-competition-count')).toHaveText(expected.competitions+' kilpailua · '+expected.results+' tulosriviä');await page.locator('#admin-competition-query').fill('tamperen');await expect(page.locator('#admin-competition-options')).toBeVisible();await page.selectOption('#admin-competition-year','2020');

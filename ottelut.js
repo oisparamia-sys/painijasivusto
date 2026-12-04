@@ -24,7 +24,7 @@
     };
     const matches=value.matches.map(m=>({id:m[0],competition:key(m[1]),category:m[2],weight:m[3],round:m[4],red:person(m[5]),blue:person(m[6]),winner:person(m[7]),code:m[8],points:m[9],source:source(m[1],m[10])}));
     const excluded=value.excluded.map(e=>({competition:key(e[0]),people:e[1].map(person)}));
-    return {version:2,checkedAt:value.checkedAt,competitions,participants,matches,excluded,searchSummary:value.searchSummary,coverageMissing:value.coverageMissing};
+    return {version:2,methodLabels:labels,checkedAt:value.checkedAt,competitions,participants,matches,excluded,searchSummary:value.searchSummary,coverageMissing:value.coverageMissing};
   }
   function loadTrial() {
     if(dataPromise)return dataPromise;
@@ -388,7 +388,7 @@
     initialized=true;$('#bouts-load-status').hidden=true;$('#bouts-retry').hidden=true;$('#bouts-app').hidden=false;render();
   }
   if(typeof module==='object'&&module.exports){module.exports={inCompetitionScope,randomExample,unpack,prepare,words,distance,matchesName,matchesStrictly,createSearch,boutOutcome,yearlyBouts};return;}
-  window.PAINI_BOUTS=Object.freeze({isReady:()=>initialized,snapshot:()=>trial,validate:(data,registry,packed)=>prepare(data,registry,packed.version===2?packed:unpack(packed)),reset:packed=>{
+  window.PAINI_BOUTS=Object.freeze({unpack,isReady:()=>initialized,snapshot:()=>trial,validate:(data,registry,packed)=>prepare(data,registry,packed.version===2?packed:unpack(packed)),reset:packed=>{
     pickerController?.abort();pickerController=null;
     if(template)document.getElementById('bouts-view').replaceChildren(...template.cloneNode(true).childNodes);
     initialized=false;trial=null;dataPromise=packed?Promise.resolve(packed.version===2?packed:unpack(packed)):null;readState=()=>null;restoreState=()=>{};

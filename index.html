@@ -19,8 +19,8 @@
 <link rel="stylesheet" href="palaute.css?v=20261129-stability1">
 <script src="theme.js?v=20261130-release1" ></script>
 <script src="appearance.js?v=20261129-stability1"></script>
-<script src="early-navigation.js?v=20261130-athlete-menu1"></script>
-<script src="mobile-ui.js?v=20261202-homefirst1" defer></script>
+<script src="early-navigation.js?v=20261201-kisat1"></script>
+<script src="mobile-ui.js?v=20261201-kisat1" defer></script>
 <link rel="stylesheet" href="features.css?v=20261129-stability1">
 
 <style>
@@ -57,6 +57,7 @@
 <link rel="stylesheet" href="calendar.css?v=20261130-athlete-menu1">
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#bf1520"><link rel="apple-touch-icon" href="assets/app/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Painija.fi"><link rel="stylesheet" href="pwa.css?v=20261201-pwa1"><script src="pwa.js?v=20261201-pwa1" defer></script>
 <link rel="stylesheet" href="responsive.css?v=20261130-athlete-menu1">
+<link rel="stylesheet" href="kisat.css?v=20261201-kisat1">
 </head>
 <body class="public-site">
 <aside id="pwa-update" class="pwa-update" role="status" hidden><p>Uusi sivustoversio on valmis. Päivitä, kun olet valmis jatkamaan.</p><button id="pwa-update-now" type="button">Päivitä nyt</button><button id="pwa-update-later" type="button">Myöhemmin</button><span id="pwa-update-status" class="pwa-update-status"></span></aside>
@@ -67,6 +68,7 @@
 <nav class="view-nav" aria-label="Sivuston näkymät">
   <button id="nav-home" type="button" aria-pressed="true"><svg class="nav-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8 M5 10v11h5v-6h4v6h5V10"/></svg><span class="nav-desktop-label">Etusivu</span><span class="nav-mobile-label" translate="no">Etusivu</span></button>
   <button id="nav-athlete" type="button" aria-pressed="false" aria-expanded="false" aria-haspopup="dialog" aria-controls="athlete-navigation-dialog"><svg class="nav-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2M8 21v-3m8 3v-3"/></svg><span class="nav-desktop-label">Painija</span><span class="nav-mobile-label" translate="no">Painija</span></button>
+  <button id="nav-kisat" type="button" aria-pressed="false" aria-controls="kisat-view"><svg class="nav-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v6a4 4 0 0 1-8 0V3ZM8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v5m-4 3h8m-6-3h4"/></svg><span class="nav-desktop-label">Kisat</span><span class="nav-mobile-label" translate="no">Kisat</span></button>
   <button id="nav-calendar" type="button" aria-pressed="false" aria-controls="calendar-view"><svg class="nav-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M7 14h3m4 0h3m-10 4h3"/></svg><span class="nav-desktop-label">Kisakalenteri</span><span class="nav-mobile-label" translate="no">Kalenteri</span></button>
   <button id="nav-clubs" type="button" aria-pressed="false"><svg class="nav-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2 3 6v6c0 5 4 8 9 10 5-2 9-5 9-10V6l-9-4Z M8 9h8 M8 13h8 M10 17h4"/></svg><span class="nav-desktop-label">Seurat</span><span class="nav-mobile-label" translate="no">Seurat</span></button>
 </nav>
@@ -130,6 +132,14 @@
   <section id="home-block-latest" aria-labelledby="home-latest-heading"><div class="heading"><h2 id="home-latest-heading">Uusimmat tallennetut kilpailut</h2></div><div id="home-latest" class="feature-grid"></div></section>
   </div>
 </section>
+<section id="kisat-view" class="app-feature-view kisat-view" aria-labelledby="kisat-heading" hidden>
+<div class="kisat-intro"><div><h1 id="kisat-heading" tabindex="-1">Kisat</h1><p id="kisat-weekend"></p></div></div>
+<nav id="kisat-groups" class="kisat-groups" aria-label="Kilpailujen tila"><button type="button" data-group="upcoming" aria-pressed="true">Tulevat</button><button type="button" data-group="live" aria-pressed="false">Käynnissä</button><button type="button" data-group="finished" aria-pressed="false">Päättyneet</button></nav>
+<label for="kisat-event-query">Hae kilpailua tai paikkakuntaa</label><input id="kisat-event-query" type="search" placeholder="Kilpailun nimi tai paikkakunta…"><div id="kisat-competition-list" class="kisat-competition-list"></div><button id="kisat-more-competitions" type="button" hidden>Näytä lisää kilpailuja</button>
+<button id="kisat-back-list" type="button" hidden>Takaisin kilpailuluetteloon</button><h2 id="kisat-profile-title" tabindex="-1" hidden></h2><p id="kisat-profile-state" class="kisat-checked"></p><p id="kisat-registration" class="kisat-checked"></p>
+<nav id="kisat-panels" class="kisat-panels" aria-label="Kilpailun tiedot"></nav><details id="kisat-filters" class="extra-filters" open><summary>Rajaa hakua</summary><div class="kisat-controls"><div><label for="kisat-competition">Kilpailu</label><select id="kisat-competition"><option value="">Valitse kilpailu</option></select></div><div><label for="kisat-club">Näytä seuran ottelut</label><select id="kisat-club"><option value="">Kaikki seurat</option></select></div><div class="kisat-search"><label for="kisat-query">Hae painijaa, seuraa tai ottelunumeroa</label><input id="kisat-query" type="search" placeholder="Nimi, seura tai ottelunumero…"></div><div><label for="kisat-state">Ottelut</label><select id="kisat-state"><option value="">Kaikki julkaistut ottelut</option><option value="upcoming">Ilman tulosta</option><option value="finished">Päättyneet</option><option value="unrecognized">Tarkistettavat tulokset</option></select></div><div><label for="kisat-interval">Päivitysväli</label><select id="kisat-interval"><option value="60">1 minuutti</option><option value="30">30 sekuntia</option></select></div></div>
+</details><div class="kisat-actions"><button id="kisat-refresh" type="button">Tarkista nyt</button><button id="kisat-clear" type="button">Tyhjennä rajaukset</button></div><p id="kisat-status" class="kisat-status" role="status" aria-live="polite">Ottelulistat haetaan, kun avaat Kisat-näkymän.</p><p id="kisat-checked" class="kisat-checked"></p>
+<div id="kisat-links" class="kisat-source-links" hidden><a id="kisat-source" target="_blank" rel="noopener noreferrer">Kilpailun lähde</a></div><section id="kisat-detail" class="kisat-detail" hidden></section><h2 id="kisat-count" aria-live="polite"></h2><div id="kisat-matches" class="kisat-matches"></div></section>
 <section id="clubs-view" class="card app-feature-view" aria-labelledby="clubs-heading" hidden><h2 id="clubs-heading" tabindex="-1">Seurat</h2>
 <p>Seurat perustuvat tulosten lähdemerkintöihin. KLL-paikkakuntia ei yhdistetä seuroihin eikä kirjoitusasuja arvata samoiksi.</p><label for="club-search">Etsi seuraa tai lähdemerkintää</label><input id="club-search" type="search" placeholder="Kirjoita seuran nimi…"><details id="club-filters" class="extra-filters"><summary>Rajaa hakua</summary><div class="filters"><div class="field"><label for="club-list-year">Vuosi</label><select id="club-list-year"><option value="">Kaikki vuodet</option></select></div><div class="field"><label for="club-list-style">Painimuoto</label><select id="club-list-style"><option value="">Kaikki painimuodot</option><option value="greco">Kreikkalais-roomalainen</option><option value="freestyle">Vapaapaini</option><option value="women">Naispaini</option><option value="unknown">Ei vahvistettu</option></select></div><div class="field"><label for="club-list-kind">Lähdemerkinnän tyyppi</label><select id="club-list-kind"><option value="">Kaikki merkinnät</option><option value="club">Seuramerkinnät</option><option value="kll">Vain KLL-merkinnät</option></select></div></div></details><p id="club-unavailable" role="status" tabindex="-1" hidden></p><button id="club-unavailable-clear" type="button" hidden>Tyhjennä seurahaun rajaukset</button><p id="club-count" role="status"></p><div id="club-list" class="feature-grid"></div><button id="club-list-more" class="club-roster-more" type="button" hidden>Näytä lisää seuroja</button></section>
 <section id="club-view" class="card app-feature-view" aria-labelledby="club-title" hidden><button type="button" data-open-view="clubs">Takaisin seuroihin</button><h2 id="club-title" translate="no" tabindex="-1"></h2><button id="favorite-club" type="button" aria-pressed="false" hidden>Lisää seura suosikiksi</button>
@@ -337,14 +347,15 @@
 <noscript>Tämä sivu tarvitsee JavaScriptin.</noscript>
 </main>
 <script src="translations.js?v=20261201-pwa1" defer></script>
-<script src="i18n.js?v=20261129-stability1" defer></script>
+<script src="i18n.js?v=20261202-kisat1" defer></script>
 <script src="palaute.js?v=20261201-pwa1" defer></script>
 <script src="site-utils.js?v=20261129-stability1" defer></script>
 <script src="search-assist.js?v=20261130-release1" defer></script>
 <script src="calendar-core.js?v=20261129-stability1" defer></script>
 <script src="calendar.js?v=20261130-release1" defer></script>
 <script src="responsive-tables.js?v=20261129-stability1" defer></script>
-<script src="fresh-data.js?v=20261130-athlete-menu1" defer></script>
+<script src="fresh-data.js?v=20261201-kisat1" defer></script>
+<script src="kisat-data.js?v=20261203-p1" defer></script><script src="kisat.js?v=20261201-kisat1" defer></script>
 </body>
 </html>
 

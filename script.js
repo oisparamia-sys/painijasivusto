@@ -33,6 +33,7 @@ function loadBouts() {
   }).finally(()=>{boutsBusy=false;});
   return boutsLoading;
 }
+window.PAINI_LOAD_BOUTS=loadBouts;
 let sharedData = window.PAINI_SHARED_DATA;
 const sharedReady = sharedData && sharedData.version === 1 &&
   Array.isArray(sharedData.competitions) && sharedData.competitions.every(valid) &&
@@ -49,7 +50,7 @@ let profileState = null;
 let profileOpener = null;
 let resultsScroll = null;
 let profileReturnView = "results";
-const featureViewNames=["home","clubs","club","calendar"];
+const featureViewNames=["home","clubs","club","calendar","kisat"];
 let restoreGeneration = 0;
 let restoringResults = false;
 let resetRestoreScroll = false;
@@ -286,7 +287,7 @@ function openProfile(athleteId, opener = null, updateUrl = true, focus = true) {
   $("#wrestler-report-error").hidden = typeof window.PAINI_OPEN_FEEDBACK !== "function";
   if (updateUrl) writeProfileRoute(athleteId);
   featureViewNames.forEach(view=>{const el=document.getElementById(view+"-view");if(el)el.hidden=true;});
-  ["home","clubs","calendar","compare"].forEach(view=>document.getElementById("nav-"+view)?.setAttribute("aria-pressed","false"));
+  ["home","clubs","calendar","compare","kisat"].forEach(view=>document.getElementById("nav-"+view)?.setAttribute("aria-pressed","false"));
   $("#search-view").hidden = true;
   if ($("#bouts-view")) $("#bouts-view").hidden = true;
   $("#nav-bouts")?.setAttribute("aria-pressed", "false");
@@ -420,7 +421,7 @@ function showView(view, focus = true, updateUrl = true) {
   if(view!=="results")clearMissingCompetition();
   if(featureViewNames.includes(view)&&!document.getElementById(view+"-view"))view="results";
   if (updateUrl) {saveResultRoute();writeSectionRoute(view);}
-  document.title = ({home:defaultPageTitle,results:"Kilpailutulokset – Painija.fi",clubs:"Seurat – Painija.fi",calendar:"Kisakalenteri – Painija.fi",bouts:"Ottelut – Painija.fi"})[view] || defaultPageTitle;
+  document.title = ({home:defaultPageTitle,results:"Kilpailutulokset – Painija.fi",clubs:"Seurat – Painija.fi",calendar:"Kisakalenteri – Painija.fi",kisat:"Kisat – Painija.fi",bouts:"Ottelut – Painija.fi"})[view] || defaultPageTitle;
   profileState = null;
   profileOpener = null;
   $("#wrestler-view").hidden = true;
@@ -428,10 +429,10 @@ function showView(view, focus = true, updateUrl = true) {
   if ($("#bouts-view")) $("#bouts-view").hidden = view !== "bouts";
   $("#nav-bouts")?.setAttribute("aria-pressed", String(view === "bouts"));
   $("#nav-results").setAttribute("aria-pressed", String(view === "results"));
-  if(document.getElementById("site-title"))$("#site-title").hidden=view==="home"||view==="calendar";
+  if(document.getElementById("site-title"))$("#site-title").hidden=view==="home"||view==="calendar"||view==="kisat";
   if(document.getElementById("search-intro"))$("#search-intro").hidden=view!=="results";
   featureViewNames.forEach(name=>{const el=document.getElementById(name+"-view");if(el)el.hidden=view!==name;});
-  ["home","clubs","calendar","compare"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club")));
+  ["home","clubs","calendar","compare","kisat"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club")));
   window.PAINI_FEATURES?.onView(view);
   if (view === "bouts") loadBouts();
   if(view==="calendar")window.PAINI_CALENDAR?.open();else window.PAINI_CALENDAR?.close();
@@ -542,7 +543,7 @@ let searchTimer;
 $("#search").addEventListener("input",()=>{clearTimeout(searchTimer);$("#results").setAttribute("aria-busy","true");$("#results").querySelectorAll("button").forEach(button=>button.disabled=true);searchTimer=setTimeout(render,120);});
 $("#club").addEventListener("change", render);
 $("#category").addEventListener("change", render);
-["home","clubs","calendar","compare"].forEach(view=>document.getElementById("nav-"+view)?.addEventListener("click",()=>showView(view)));
+["home","clubs","calendar","compare","kisat"].forEach(view=>document.getElementById("nav-"+view)?.addEventListener("click",()=>showView(view)));
 $("#nav-results").addEventListener("click", () => showView("results"));
 $('#nav-bouts')?.addEventListener('click',()=>showView('bouts'));
 $('#bouts-view')?.addEventListener('click',event=>{if(event.target.closest('#bouts-retry'))loadBouts();});
