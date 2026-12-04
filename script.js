@@ -632,7 +632,7 @@ function routeProfileFromUrl() {
   if (!params.has("painija")) {
     clearProfileLinkError();
     if(params.has('seura')){if(!window.PAINI_FEATURES.openClubFromRoute(params))showView('clubs',false,false);return;}
-    const view=params.get('nakyma');if(view==='results')restoreResultRoute(params);showView(['results','competitions','bouts',...featureViewNames].includes(view)?view:document.getElementById('home-view')?'home':'results',false,false);return;
+    const view=params.get('nakyma');if(view&&!['results','competitions','bouts',...featureViewNames].includes(view)){showView('home',false,false);status('Osoitetta ei tunnistettu. Voit palata etusivulle.','error');return;}if(view==='results')restoreResultRoute(params);showView(['results','competitions','bouts',...featureViewNames].includes(view)?view:document.getElementById('home-view')?'home':'results',false,false);return;
   }
   if (!registryReady) return;
   const requested = params.get("painija");

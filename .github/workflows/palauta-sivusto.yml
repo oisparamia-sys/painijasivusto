@@ -1,0 +1,95 @@
+name: Palauta viimeinen toimiva sivusto
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Onnistuneen päähaaran Puhelinselainten testit -ajon tunnus'
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: pages-recovery
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+      sha: ${{ steps.check.outputs.sha }}
+      cached: ${{ steps.check.outputs.cached }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        id: check
+        env:
+          RESTORE_RUN: ${{ inputs.run_id }}
+        with:
+          script: |
+            const result=await require('./tools/verify-release.cjs').verify({github,context,runId:process.env.RESTORE_RUN});
+            for(const [key,value] of Object.entries(result))core.setOutput(key,String(value));
+  restore:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - if: needs.verify.outputs.cached == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: github-pages
+          path: restored
+          run-id: ${{ needs.verify.outputs.run }}
+          github-token: ${{ github.token }}
+      - if: needs.verify.outputs.cached == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: github-pages
+          path: restored/artifact.tar
+          retention-days: 1
+      # If the original artifact expired, rebuild and retest that exact approved
+      # commit instead of increasing artifact retention or bypassing tests.
+      - if: needs.verify.outputs.cached != 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ needs.verify.outputs.sha }}
+      - if: needs.verify.outputs.cached != 'true'
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - if: needs.verify.outputs.cached != 'true'
+        run: |
+          npm install -g pnpm@12.23.0
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium webkit
+          pnpm test
+          python3 tools/test-calendar.py
+          python3 tools/test-local-security.py
+          python3 tools/test-partial-results.py
+          python3 tools/test-shared-database.py
+          python3 tools/test-fetch-cache.py
+          pnpm test:mobile
+          python3 tools/build-pages.py --root . --output _site
+      - if: needs.verify.outputs.cached != 'true'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: _site
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+        id: deployment
+      - name: Kirjaa palautus
+        env:
+          RESTORED_SHA: ${{ needs.verify.outputs.sha }}
+        run: echo "Palautettu aiemmin testattu ja julkaistu paketti $RESTORED_SHA. Päähaaran tietokanta ja tunnisteet säilyivät. Julkinen aineisto vastaa palautettua pakettia." >> "$GITHUB_STEP_SUMMARY"

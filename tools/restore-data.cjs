@@ -50,7 +50,17 @@ function prepare(root,number){
  try{
   fs.writeFileSync(path.join(temp,'ottelut-data.js'),files.get('ottelut-data.js'));
   fs.writeFileSync(path.join(temp,'data.js'),files.get('data.js'));
-  if(fs.existsSync(path.join(root,'tietokanta.sqlite.gz'))){fs.symlinkSync(path.resolve(root,'tietovarasto'),path.join(temp,'tietovarasto'),'dir');execFileSync(process.env.PAINI_PYTHON||'python3',[path.join(__dirname,'shared-database.py'),'build','--root',temp],{maxBuffer:1024*1024});}
+  for(const name of ['calendar-data.json','tulosmuutokset.json'])if(fs.existsSync(path.join(root,name)))fs.copyFileSync(path.join(root,name),path.join(temp,name));
+  if(fs.existsSync(path.join(root,'tietokanta.sqlite.gz'))){
+   const archive=path.join(temp,'tietovarasto');fs.mkdirSync(archive);
+   for(const name of ['index.json','lahdehistoria.jsonl'])if(fs.existsSync(path.join(root,'tietovarasto',name)))fs.copyFileSync(path.join(root,'tietovarasto',name),path.join(archive,name));
+   if(!fs.existsSync(path.join(archive,'lahdehistoria.jsonl'))){fs.writeFileSync(path.join(archive,'lahdehistoria.jsonl'),'');files.set('tietovarasto/lahdehistoria.jsonl',Buffer.alloc(0));}
+   for(const name of ['lahteet','versiot'])if(fs.existsSync(path.join(root,'tietovarasto',name)))fs.symlinkSync(path.resolve(root,'tietovarasto',name),path.join(archive,name),'dir');
+   const python=process.env.PAINI_PYTHON||'python3';
+   execFileSync(python,['-c',"import importlib.util,sys,pathlib,sqlite3,os; spec=importlib.util.spec_from_file_location('restore_db',sys.argv[3]); db=importlib.util.module_from_spec(spec); spec.loader.exec_module(db); target=pathlib.Path(sys.argv[2])/'.private-shared.sqlite'; source=db.cached_database(sys.argv[1],open_connection=True); output=sqlite3.connect(target); source.backup(output); output.close(); source.close(); os.chmod(target,0o600)",path.resolve(root),temp,path.join(__dirname,'shared-database.py')],{maxBuffer:1024*1024});
+   execFileSync(python,[path.join(__dirname,'shared-database.py'),'build','--root',temp],{maxBuffer:1024*1024});
+   execFileSync(python,[path.join(__dirname,'competition-feed.py'),'--export-only'],{cwd:temp,maxBuffer:1024*1024});
+  }
   if(fs.existsSync(path.join(root,'kattavuushistoria.json')))fs.copyFileSync(path.join(root,'kattavuushistoria.json'),path.join(temp,'kattavuushistoria.json'));
   const parts=path.join(root,'tulokset');if(fs.existsSync(parts)){
    if(!fs.lstatSync(parts).isDirectory()||fs.lstatSync(parts).isSymbolicLink())throw Error('Tulosaineiston hakemistoviite ei kelpaa');
@@ -61,7 +71,7 @@ function prepare(root,number){
   }
   E.build(temp);
   for(const file of ['ottelut-public.json','ottelut-manifest.json','kattavuus.json','aineisto-manifest.json','etusivu-aineisto.json'])files.set(file,fs.readFileSync(path.join(temp,file)));
-  for(const file of ['tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','kattavuushistoria.json'])if(fs.existsSync(path.join(temp,file)))files.set(file,fs.readFileSync(path.join(temp,file)));
+  for(const file of ['tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','kattavuushistoria.json','kisat-public.json','tulosmuutokset.json'])if(fs.existsSync(path.join(temp,file)))files.set(file,fs.readFileSync(path.join(temp,file)));
   for(const file of fs.readdirSync(path.join(temp,'tulokset')))files.set('tulokset/'+file,fs.readFileSync(path.join(temp,'tulokset',file)));
  }finally{fs.rmSync(temp,{recursive:true,force:true});}
  return {files,summary:{number,at:run.at,label:run.label,competitions:data.competitions.length,results:R.rows(data).length,matches:bouts.matches.length,

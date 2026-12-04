@@ -1,0 +1,80 @@
+name: Sivuston toimintakunto
+on:
+  schedule:
+    - cron: '15 7 * * *'
+      timezone: Europe/Helsinki
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Puhelinselainten testit', 'Kilpailujen automaattihaku', 'Tarkistetun kalenterituonnin vastaanotto']
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: toimintakunto-${{ github.event_name }}
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name != 'workflow_run'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      healthy: ${{ steps.result.outputs.healthy }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - name: Tarkista julkaistu sivusto ja yhteinen tietokanta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/ops-health.py
+      - id: result
+        run: node -e "require('fs').appendFileSync(process.env.GITHUB_OUTPUT, 'healthy='+JSON.parse(require('fs').readFileSync('toimintakunto.json')).ok+'\n')"
+      - run: node tools/data-candidate.cjs . candidate results
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: aineistoehdotus-health
+          path: candidate/
+          retention-days: 30
+  persist:
+    needs: check
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    uses: ./.github/workflows/persist-data.yml
+    with:
+      kind: results
+      artifact: aineistoehdotus-health
+  notify-health:
+    needs: check
+    if: needs.check.outputs.healthy == 'false'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        with:
+          script: |
+            await require('./tools/ops-alert.cjs').notify({github,context,key:'health',name:'Sivuston päivittäinen kuntotarkistus',url:'https://github.com/'+context.repo.owner+'/'+context.repo.repo+'/actions/runs/'+context.runId});
+  alert:
+    if: github.event_name == 'workflow_run' && (github.event.workflow_run.head_branch == 'main' || startsWith(github.event.workflow_run.head_branch, 'auto-results-') || startsWith(github.event.workflow_run.head_branch, 'auto-calendar-')) && (github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'timed_out' || github.event.workflow_run.conclusion == 'startup_failure')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        with:
+          script: |
+            const run=context.payload.workflow_run;
+            if(await require('./tools/ops-alert.cjs').superseded({github,context,run})){core.notice('Uudempi pääversio korvasi tämän jo testatun julkaisuehdotuksen.');return;}
+            await require('./tools/ops-alert.cjs').notify({github,context,key:String(run.workflow_id),name:run.name,url:run.html_url});

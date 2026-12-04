@@ -1,6 +1,6 @@
 "use strict";
 document.getElementById('clear-local')?.addEventListener('click',async()=>{
- let failed=false;for(const key of ['paini-home-v1','paini-notifications-v1','paini-language','paini-theme','paini-appearance-v1','paini-calendar-v1','paini-pwa-deferred:'+new URL('.',location.href).pathname,'paini-offline-manifest:'+new URL('.',location.href).pathname])try{localStorage.removeItem(key);}catch{failed=true;}
+ let failed=false;for(const key of ['paini-recent-v1','paini-stats-consent','paini-home-v1','paini-notifications-v1','paini-language','paini-theme','paini-appearance-v1','paini-calendar-v1','paini-pwa-deferred:'+new URL('.',location.href).pathname,'paini-offline-manifest:'+new URL('.',location.href).pathname])try{localStorage.removeItem(key);}catch{failed=true;}
  try{sessionStorage.removeItem('paini-pwa-update:'+new URL('.',location.href).pathname);sessionStorage.removeItem('paini-pwa-update:'+new URL('.',location.href).pathname+':reloaded');}catch{failed=true;}
  try{
   const prefix='paini-shell-'+encodeURIComponent(new URL('.',location.href).pathname)+'-';

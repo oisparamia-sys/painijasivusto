@@ -2,7 +2,7 @@
 // No code from a downloaded candidate is ever executed by the write-enabled job.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{execFileSync}=require('node:child_process');
 const P=require('./result-parts.cjs');
-const results=new Set(['kisat-public.json','data.js','ottelut-data.js','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','etusivu-aineisto.json','haun-tila.json','hakuraportti.md','ottelut-raportti.json','ottelut-raportti.md','ottelut-public.json','ottelut-manifest.json','kattavuus.json','kattavuushistoria.json','aineisto-manifest.json','muutosjono.json','hyvaksyntapaatokset.json','tietovarasto/index.json','tietovarasto/lahdehistoria.jsonl']);
+const results=new Set(['toimintakunto.json','tulosmuutokset.json','kisat-public.json','data.js','ottelut-data.js','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','etusivu-aineisto.json','haun-tila.json','hakuraportti.md','ottelut-raportti.json','ottelut-raportti.md','ottelut-public.json','ottelut-manifest.json','kattavuus.json','kattavuushistoria.json','aineisto-manifest.json','muutosjono.json','hyvaksyntapaatokset.json','tietovarasto/index.json','tietovarasto/lahdehistoria.jsonl']);
 const calendar=new Set(['calendar-data.json','calendar-report.json','calendar-manifest.json','tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json']);
 const git=(root,args)=>execFileSync('git',args,{cwd:root,maxBuffer:32*1024*1024}).toString().trim();
 const digest=b=>crypto.createHash('sha256').update(b).digest('hex');

@@ -42,6 +42,7 @@ function build(directory='.',{recordHistory=false,at=new Date().toISOString()}={
     const digest=text=>crypto.createHash('sha256').update(text).digest('hex');
     const descriptors={results:require('./export-results.cjs').build(context.window.PAINI_SHARED_DATA,directory),bouts:{file:'ottelut-public.json',sha256:digest(content+'\n')},coverage:{file:'kattavuus.json',sha256:digest(JSON.stringify(coverage)+'\n')}};
     const data=context.window.PAINI_SHARED_DATA;
+    require("./result-updates.cjs").build(data,directory,at);
     const date=c=>{const m=c.details.match(/(\d{1,2})(?:[.–-]\d{1,2})?[./](\d{1,2})[./](20\d{2})/);return m?Date.UTC(+m[3],+m[2]-1,+m[1]):0;};
     const overview={version:1,resultsVersion:coverage.resultsVersion,total:{competitions:data.competitions.length,results:coverage.total.results,matches:coverage.total.matches},years:[...new Set(data.competitions.map(c=>new Date(date(c)).getUTCFullYear()).filter(y=>y>=2020))].sort((a,b)=>b-a),latest:[...data.competitions].sort((a,b)=>date(b)-date(a)||a.title.localeCompare(b.title,'fi')).slice(0,6).map(c=>({source:c.source,title:c.title,details:c.details,date:date(c),rows:c.rows.length}))};
     const overviewText=JSON.stringify(overview)+'\n';files.push(['etusivu-aineisto.json',overviewText.trimEnd()]);descriptors.home={file:'etusivu-aineisto.json',sha256:digest(overviewText)};

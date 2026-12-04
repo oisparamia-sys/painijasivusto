@@ -82,5 +82,5 @@
   $('favorite-athlete')?.addEventListener('click',()=>{if(athleteId)toggleAthlete(athleteId);});$('favorite-club')?.addEventListener('click',()=>{if(clubId)toggleClub(clubId);});
   window.addEventListener('storage',event=>{if(event.key!==KEY&&event.key!==null)return;state=read(storage());window.PAINI_NOTIFICATIONS?.update(hooks.data,state.athletes);applyLayout();renderControls();renderSelected();renderFavorites();renderSuggestions('athlete');renderSuggestions('club');});
  }
- root.PAINI_HOME={mount,update,favoriteAthletes:()=>state.athletes.map(f=>({...f})),selectAthlete:id=>{if(!hooks)return;athleteId=id;renderFavorites();},selectClub:id=>{if(!hooks)return;clubId=id;renderFavorites();}};
+ root.PAINI_HOME={mount,update,exportFavorites:()=>({app:'painija-favorites',version:1,athletes:state.athletes.map(p=>({...p})),clubs:state.clubs.map(p=>({...p}))}),importFavorites:value=>{const merged=normalize(window.PAINI_PERSONAL.favorites(value,state));if(!write(storage(),merged))throw Error('storage');state=merged;commit();},favoriteAthletes:()=>state.athletes.map(f=>({...f})),selectAthlete:id=>{if(!hooks)return;athleteId=id;renderFavorites();},selectClub:id=>{if(!hooks)return;clubId=id;renderFavorites();}};
 })(typeof window==='undefined'?globalThis:window);
