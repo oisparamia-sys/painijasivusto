@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "release": "2054646df58608b313482778ed73b81615d8c7a07b575fff65f85ec4c1773b4f",
-  "workerSha256": "e155bb58d328173ac5e4ead8c8151ce8734cfc7f0a4008f2ee755f8b3ee78b29",
+  "release": "d43269340edab249092b92d488397d8b49c76c70e00844c5c1bc9aa02fb4a88f",
+  "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
       "file": "alternatives.css",
@@ -221,7 +221,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "e6091a6591ab1dfc805bf241af158219017091860e85e8e2db150dc8032d04cf"
+      "sha256": "d74fcd8e1cd69238fe9113bf28536ae55303fb76a2abfb46da091e5210ee8537"
     },
     {
       "file": "responsive-tables.js",

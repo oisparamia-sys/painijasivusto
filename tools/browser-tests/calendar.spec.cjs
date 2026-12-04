@@ -34,7 +34,7 @@ test('an unverified update cannot replace the accepted calendar or its filters',
 });
 test('the calendar and event details fit all four selectable designs',async({page})=>{
  await source(page);for(const slug of ['nykyinen','sinikulta','kuulas','kupari']){
-  await page.goto('/index.html?ilme='+slug+'#nakyma=calendar&kuukausi=2026-11');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await fits(page);await page.locator('#calendar-events button').first().click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();expect(await page.locator('#calendar-event-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);await page.locator('#calendar-event-close').click();
+  await page.goto('/index.html?ilme='+slug+'#nakyma=calendar&kuukausi=2026-11');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await fits(page);await page.locator('#calendar-events button').first().click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();expect(await page.locator('#calendar-event-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);await page.locator('#calendar-event-close').click();await page.waitForURL(url=>!url.hash.includes('kalenteritapahtuma'));await expect(page.locator('#calendar-event-dialog')).toBeHidden();
  }
 });
 test('language and full data refresh preserve the calendar view and selected month',async({page})=>{
