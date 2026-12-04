@@ -72,3 +72,9 @@ Commitviesti: Julkaise Kisat-osio ja yhteinen tunnittainen tietohaku.
 - `tools/test-mobile-ui.cjs`
 - `tools/test-scan-pipeline.py`
 - `translations.js`
+
+## Päähaaran ajantasaisuus 4.12.2026
+
+Ensimmäinen pakollinen GitHub-testiajo 47122505882 onnistui. Paikallisen koko kierroksen 315 muuta testiä onnistuivat; vanhat neljän navigointipainikkeen odotukset korjattiin ja koko navigointi-/mobiilitiedostojen 63 testiä läpäisivät uusintatarkistuksen.
+
+Päähaaraan tuli yön aikana kolme hyväksyttyä aineistopäivitystä (#28, #29 ja #30). Ne yhdistettiin julkaisuhaaraan. Uusin hyväksytty SQLite säilytettiin ja täydentävä Kisat-aineisto kohdistettiin siihen uudelleen. Tulokset ja ottelut muodostettiin työkaluilla; uutta lähdehakua tai hyväksymättömiä tulosmuutoksia ei tehty. Yhdistetty versio testataan uudelleen GitHubissa ennen julkaisua.

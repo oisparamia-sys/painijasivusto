@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:00:19Z",
+  "updatedAt": "2026-12-04T04:03:25Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2099,7 +2099,7 @@
       "location": "Ilmajoki (IK)",
       "category": "international",
       "tags": [],
-      "description": "Kilpailukutsu Invitation Tulospalvelu Livestream",
+      "description": "Ilmajoki-halli: kilpailut alkavat klo 11.00, finaalit klo 17.30.",
       "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-uww-2/",
       "links": [
         {
@@ -2120,7 +2120,7 @@
         }
       ],
       "status": "scheduled",
-      "verifiedAt": "2026-12-03T06:00:19Z"
+      "verifiedAt": "2026-12-04T04:03:25Z"
     },
     {
       "id": "painiliitto-21523-0r",
@@ -2143,8 +2143,16 @@
       "end": "2026-12-13",
       "location": "Helsinki (HPM)",
       "category": "international",
-      "tags": [],
-      "description": "Kilpailukutsu (suomenkielinen) Invitation (in English) Tulospalvelu",
+      "tags": [
+        "Vapaapaini",
+        "U9",
+        "U11",
+        "U13",
+        "U14",
+        "U15",
+        "U17"
+      ],
+      "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22, Helsinki. Ilmoittautuminen päättyy 6.12. tai 900 painijan täyttyessä; lauantain 17+-sarjojen ajoissa kutsussa ristiriita.",
       "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
       "links": [
         {
@@ -2161,7 +2169,7 @@
         }
       ],
       "status": "scheduled",
-      "verifiedAt": "2026-12-03T06:00:19Z"
+      "verifiedAt": "2026-12-04T04:03:25Z"
     },
     {
       "id": "painiliitto-19481-0r",
