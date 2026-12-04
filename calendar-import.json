@@ -1,0 +1,117 @@
+{
+  "version": 2,
+  "baseSha256": "3362f9e8ae7efa9e235e2593c6a3832c83e8341ef99a69371bc0e76a33ea2b74",
+  "checkedAt": "2026-12-04T04:03:25Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/",
+      "requestedMonth": "2026-12",
+      "observedMonth": "2026-12",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-19186-0r",
+      "title": "Arvo Haavisto (UWW)",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "location": "Ilmajoki (IK)",
+      "category": "international",
+      "tags": [],
+      "description": "Ilmajoki-halli: kilpailut alkavat klo 11.00, finaalit klo 17.30.",
+      "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-uww-2/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/02122026_Haavisto-turnaus_kutsu.pdf"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/05122026_Haavisto-tournament_ENG.pdf"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm"
+        },
+        {
+          "label": "Livestream",
+          "href": "https://painitv.fi/arvo-haavisto-tournament-uww-5-12-2026-ilmajoki/"
+        }
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-19067-0r",
+      "title": "Helsinki Open",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "location": "Helsinki (HPM)",
+      "category": "international",
+      "tags": [
+        "Vapaapaini",
+        "U9",
+        "U11",
+        "U13",
+        "U14",
+        "U15",
+        "U17"
+      ],
+      "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22, Helsinki. Ilmoittautuminen päättyy 6.12. tai 900 painijan täyttyessä; lauantain 17+-sarjojen ajoissa kutsussa ristiriita.",
+      "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-19186-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-04T04:03:25Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    },
+    {
+      "eventId": "painiliitto-19067-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-04T04:03:25Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
