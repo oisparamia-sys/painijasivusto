@@ -71,7 +71,7 @@ function prepare(root,number){
   }
   E.build(temp);
   for(const file of ['ottelut-public.json','ottelut-manifest.json','kattavuus.json','aineisto-manifest.json','etusivu-aineisto.json'])files.set(file,fs.readFileSync(path.join(temp,file)));
-  for(const file of ['tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','kattavuushistoria.json','kisat-public.json','tulosmuutokset.json'])if(fs.existsSync(path.join(temp,file)))files.set(file,fs.readFileSync(path.join(temp,file)));
+  for(const file of ['tietokanta.sqlite.gz','tietokanta-tila.json','database-public-index.json','database-issues.json','kattavuushistoria.json','kisat-public.json','tulosmuutokset.json','database-live.json'])if(fs.existsSync(path.join(temp,file)))files.set(file,fs.readFileSync(path.join(temp,file)));
   for(const file of fs.readdirSync(path.join(temp,'tulokset')))files.set('tulokset/'+file,fs.readFileSync(path.join(temp,'tulokset',file)));
  }finally{fs.rmSync(temp,{recursive:true,force:true});}
  return {files,summary:{number,at:run.at,label:run.label,competitions:data.competitions.length,results:R.rows(data).length,matches:bouts.matches.length,

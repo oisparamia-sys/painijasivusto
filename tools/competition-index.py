@@ -59,7 +59,7 @@ def catalog(service,remote,resolve_sources=True):
   # Conflicting references are never guessed into one competition.
   source=next(iter(sources)) if len(sources)==1 else canonical(event['sourceUrl'])
   prior=events.get(source,{})
-  events[source]={**prior,'id':ident(source),'title':event['title'],'date':event['start'],'end':event['end'],'location':event['location'],'sourceUrl':prior.get('sourceUrl',next(iter(sources)) if len(sources)==1 else event['sourceUrl']),'hasLiveSource':len(sources)==1,'calendarSource':event['sourceUrl'],'calendarId':event['id'],'calendarStatus':event['status'],'description':event['description'],'links':event['links'],'origin':prior.get('origin','calendar'),'verifiedAt':event.get('verifiedAt')}
+  events[source]={**prior,'id':ident(source),'title':event['title'],'date':event['start'],'end':event['end'],'location':event['location'],'sourceUrl':prior.get('sourceUrl',next(iter(sources)) if len(sources)==1 else event['sourceUrl']),'hasLiveSource':len(sources)==1,'calendarSource':event['sourceUrl'],'calendarId':event['id'],'calendarStatus':event['status'],'description':event.get('description',''),'links':event['links'],'origin':prior.get('origin','calendar'),'verifiedAt':event.get('verifiedAt')}
  # A partial catalog or a network failure must retain previously resolved sources.
  for prior in saved.get('competitions',[]):
   if prior.get('liveId') and prior.get('sourceUrl'):

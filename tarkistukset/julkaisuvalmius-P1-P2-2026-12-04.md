@@ -95,3 +95,13 @@ Tiedote poistuu päättymisaikanaan myös sivun pysyessä avoinna ja yhteyden ka
 Lopullinen henkilökohtaisten toimintojen, tiedotteen vanhenemisen ja rinnakkaisen käynnistyksen 30 testin kierros läpäisi tarkistuksen kahdella työntekijällä ilman uusintayrityksiä. CI:n lopullinen sarja sisältää 357 tapausta. Testipalvelinkorjaus ja tiedotteen ajastettu poistuminen kirjataan erilliseen committiin viestillä Korjaa tiedotteen vanheneminen ja rinnakkaistestien yhteysjono.
 
 Lisäcommitin tiedostot: anonymous-stats.js, site-extras.js, pwa-assets.json, sw.js, tools/dev-server.py, tools/browser-tests/personal-tools.spec.cjs ja tämä raportti.
+
+## Julkisen tietokantanäkymän Kisat-taulut
+
+Lopputarkistus löysi kaksi siirtokohdan puutetta. Paikallinen tietokantanäkymä luki Kisat-taulut API:sta, mutta julkisen sivuston uudet valinnat päätyivät vanhaan lähdehistoriavarapolkuun. Korjaus vie kuusi nimenomaisesti sallittua Kisat-taulua suoraan samasta SQLite-tietokannasta database-live.json-tiedostoon. Julkinen tietokantaindeksi sisältää tarkistussumman, ja selain tarkistaa myös tietokannan sekä tulosaineiston version. Sisäisiä lähdevälimuisteja tai tarkistusjonon hyväksyttyjä/ehdotettuja kokonaiskopioita ei lisätä tähän katseluvientiin. Tyhjissä tauluissa sarakkeet säilyvät. Vanhat kilpailualiaslinkit ohjaavat oikeaan Kisat-profiiliin; osallistujatunnusta ei käsitellä kilpailutunnuksena.
+
+Lisäksi puhtaan GitHub-työkopion kalenteripäivitys saattoi muodostaa uuden SQLite-ytimen ilman aiempia live-tauluja. Yhteinen muodostaja ottaa nyt tarkistetun välivarmistuksen ja palauttaa/kohdistaa täydentävät taulut ilman verkkohakua. Uusi testi poistaa ensin kaikki yksityiset välimuistit, muuttaa kalenteria ja varmistaa osallistujien, tarkistusjonon ja kalenterimuutoksen säilymisen samassa ehjässä tietokannassa.
+
+208 JavaScript-testiä hyväksytty. Yhteisen tietokannan 9 Python-testiä ja kerääjän/hakemistojen/hakuketjun regressiotestit onnistuivat. Julkisen tietokannan oikeiden Kisat-taulujen, tyhjien sarakkeiden ja toimivan kilpailulinkin 3 selaintestiä läpäisivät tarkistuksen. Lopullinen CI-sarja sisältää 360 selaintestitapausta.
+
+Korjauscommitin viesti: Korjaa julkisen tietokantanäkymän Kisat-taulut ja niiden säilyminen. Tiedostot: database-live.json, database-links.js, database-viewer.js, database-public-index.json, tietokanta.html, tools/shared-database.py, tools/competition-index.py, tools/export-bouts.cjs, tools/data-candidate.cjs, tools/local-http.py, tools/restore-data.cjs, tools/test-shared-database.py, tools/test-database-links.cjs, tools/browser-tests/database-live.spec.cjs, .github/workflows/mobile-tests.yml ja tämä raportti.

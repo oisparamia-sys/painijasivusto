@@ -12,6 +12,7 @@ on:
       - 'tietokanta.sqlite.gz'
       - 'tietokanta-tila.json'
       - 'database-public-index.json'
+      - 'database-live.json'
       - 'database-issues.json'
       - 'etusivu-aineisto.json'
       - 'haun-tila.json'
