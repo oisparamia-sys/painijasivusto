@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T11:09:45.971Z",
-  "updatedAt": "2026-12-02T19:45:00.284Z",
-  "competitions": 348,
-  "results": 40529,
-  "added": 0,
+  "checkedAt": "2026-12-04T22:40:46.264Z",
+  "updatedAt": "2026-12-04T22:40:46.264Z",
+  "competitions": 349,
+  "results": 40561,
+  "added": 1,
   "changed": 0,
   "unchanged": 56,
   "pending": 1,
-  "changes": [],
+  "changes": [
+    {
+      "partial": false,
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
+      "kind": "added",
+      "title": "TaPs painit 3.12.2026",
+      "details": "Tampere, 3.12.2026",
+      "rows": 32
+    }
+  ],
   "partial": [
     {
       "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2026",
@@ -846,10 +855,6 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm",
       "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
-    },
-    {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
-      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
     }
   ]
 }

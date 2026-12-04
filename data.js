@@ -375388,12 +375388,318 @@ window.PAINI_SHARED_DATA = {
       "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
       "textSource": "",
       "fileInfo": "LigaDB · ajastettu haku · 2026-11-28"
+    },
+    {
+      "title": "TaPs painit 3.12.2026",
+      "details": "Tampere, 3.12.2026",
+      "rows": [
+        {
+          "place": 1,
+          "name": "Kasperi Kulmala",
+          "club": "Tampereen Painiseura",
+          "weight": "45",
+          "category": "Pojat ja Tytöt U17",
+          "resultId": "tulos-040531",
+          "athleteId": "painija-000054"
+        },
+        {
+          "place": 2,
+          "name": "Eelis Wihinen",
+          "club": "Tampereen Painiseura",
+          "weight": "45",
+          "category": "Pojat ja Tytöt U17",
+          "resultId": "tulos-040532",
+          "athleteId": "painija-000466"
+        },
+        {
+          "place": 3,
+          "name": "Elias Seifi",
+          "club": "Tampereen Painiseura",
+          "weight": "45",
+          "category": "Pojat ja Tytöt U17",
+          "resultId": "tulos-040533",
+          "athleteId": "painija-001308"
+        },
+        {
+          "place": 4,
+          "name": "Leo Kannisto",
+          "club": "Tampereen Painiseura",
+          "weight": "45",
+          "category": "Pojat ja Tytöt U17",
+          "resultId": "tulos-040534",
+          "athleteId": "painija-000444"
+        },
+        {
+          "place": 5,
+          "name": "Joel Olan",
+          "club": "Tampereen Painiseura",
+          "weight": "45",
+          "category": "Pojat ja Tytöt U17",
+          "resultId": "tulos-040535",
+          "athleteId": "painija-000448"
+        },
+        {
+          "place": 1,
+          "name": "Joel Alopaeus",
+          "club": "Tampereen Painiseura",
+          "weight": "24",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040536",
+          "athleteId": "painija-016104"
+        },
+        {
+          "place": 2,
+          "name": "Daian Karimi",
+          "club": "Tampereen Painiseura",
+          "weight": "24",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040537",
+          "athleteId": "painija-016111"
+        },
+        {
+          "place": 3,
+          "name": "Terho Laine",
+          "club": "Tampereen Painiseura",
+          "weight": "24",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040538",
+          "athleteId": "painija-016105"
+        },
+        {
+          "place": 4,
+          "name": "Henri Pukarinen",
+          "club": "Tampereen Painiseura",
+          "weight": "24",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040539",
+          "athleteId": "painija-016112"
+        },
+        {
+          "place": 1,
+          "name": "Topias Wihinen",
+          "club": "Tampereen Painiseura",
+          "weight": "28",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040540",
+          "athleteId": "painija-016115"
+        },
+        {
+          "place": 2,
+          "name": "Kaihan Nabizada",
+          "club": "Tampereen Painiseura",
+          "weight": "28",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040541",
+          "athleteId": "painija-000485"
+        },
+        {
+          "place": 3,
+          "name": "Joona Pekkanen",
+          "club": "Tampereen Painiseura",
+          "weight": "28",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040542",
+          "athleteId": "painija-000454"
+        },
+        {
+          "place": 4,
+          "name": "Luka Muli",
+          "club": "Tampereen Painiseura",
+          "weight": "28",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040543",
+          "athleteId": "painija-016117"
+        },
+        {
+          "place": 5,
+          "name": "Aatos Koskela",
+          "club": "Tampereen Painiseura",
+          "weight": "28",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040544",
+          "athleteId": "painija-016118"
+        },
+        {
+          "place": 1,
+          "name": "Rohan Nabizada",
+          "club": "Tampereen Painiseura",
+          "weight": "32",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040545",
+          "athleteId": "painija-000486"
+        },
+        {
+          "place": 2,
+          "name": "Otso Koskela",
+          "club": "Tampereen Painiseura",
+          "weight": "32",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040546",
+          "athleteId": "painija-000489"
+        },
+        {
+          "place": 3,
+          "name": "Meri Eronen",
+          "club": "Tampereen Painiseura",
+          "weight": "32",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040547",
+          "athleteId": "painija-000488"
+        },
+        {
+          "place": 4,
+          "name": "Beea Viikki",
+          "club": "Tampereen Painiseura",
+          "weight": "32",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040548",
+          "athleteId": "painija-040158"
+        },
+        {
+          "place": 5,
+          "name": "Aku Tapio",
+          "club": "Tampereen Painiseura",
+          "weight": "32",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040549",
+          "athleteId": "painija-016125"
+        },
+        {
+          "place": 1,
+          "name": "Daniel Karimi",
+          "club": "Tampereen Painiseura",
+          "weight": "33",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040550",
+          "athleteId": "painija-000452"
+        },
+        {
+          "place": 2,
+          "name": "Eetu Radmer-Jensen",
+          "club": "Tampereen Painiseura",
+          "weight": "33",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040551",
+          "athleteId": "painija-001409"
+        },
+        {
+          "place": 3,
+          "name": "Hugo Leponen",
+          "club": "Tampereen Painiseura",
+          "weight": "33",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040552",
+          "athleteId": "painija-000456"
+        },
+        {
+          "place": 4,
+          "name": "Alvar Lehtonen",
+          "club": "Tampereen Painiseura",
+          "weight": "33",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040553",
+          "athleteId": "painija-000471"
+        },
+        {
+          "place": 1,
+          "name": "Vilja Heinonen",
+          "club": "Tampereen Painiseura",
+          "weight": "38",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040554",
+          "athleteId": "painija-016138"
+        },
+        {
+          "place": 2,
+          "name": "Elias Kannisto",
+          "club": "Tampereen Painiseura",
+          "weight": "38",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040555",
+          "athleteId": "painija-000453"
+        },
+        {
+          "place": 1,
+          "name": "Oskari Taalikka",
+          "club": "Tampereen Painiseura",
+          "weight": "52",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040556",
+          "athleteId": "painija-040166"
+        },
+        {
+          "place": 2,
+          "name": "Tytti Komu",
+          "club": "Tampereen Painiseura",
+          "weight": "52",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040557",
+          "athleteId": "painija-016149"
+        },
+        {
+          "place": 3,
+          "name": "Feliks Tuomonen",
+          "club": "Tampereen Painiseura",
+          "weight": "52",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040558",
+          "athleteId": "painija-000476"
+        },
+        {
+          "place": 4,
+          "name": "Frans Tuomonen",
+          "club": "Tampereen Painiseura",
+          "weight": "52",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040559",
+          "athleteId": "painija-000477"
+        },
+        {
+          "place": 5,
+          "name": "Florian Hasanaj",
+          "club": "Tampereen Painiseura",
+          "weight": "52",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040560",
+          "athleteId": "painija-040170"
+        },
+        {
+          "place": 1,
+          "name": "Kaspar Kampus",
+          "club": "Tampereen Painiseura",
+          "weight": "61",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040561",
+          "athleteId": "painija-000479"
+        },
+        {
+          "place": 2,
+          "name": "Elmeri Lehtimäki",
+          "club": "Tampereen Painiseura",
+          "weight": "61",
+          "category": "Pojat ja Tytöt U12",
+          "resultId": "tulos-040562",
+          "athleteId": "painija-016146"
+        }
+      ],
+      "skipped": 0,
+      "categoryStyles": {
+        "Pojat ja Tytöt U17": "freestyle",
+        "Pojat ja Tytöt U12": "freestyle"
+      },
+      "styleSources": {
+        "Pojat ja Tytöt U17": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN20884934396tlges.htm",
+        "Pojat ja Tytöt U12": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN20884934399tlges.htm"
+      },
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
+      "textSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN2088493439_tab.txt",
+      "fileInfo": "LigaDB · ajastettu haku · 2026-12-04"
     }
   ],
   "athleteRegistry": {
     "version": 1,
-    "nextAthlete": 40141,
-    "nextResult": 40531,
+    "nextAthlete": 40173,
+    "nextResult": 40563,
     "athletes": [
       {
         "id": "painija-000001",
@@ -609228,6 +609534,195 @@ window.PAINI_SHARED_DATA = {
         "name": "Kaste Kanerva",
         "status": "unreviewed",
         "mergedInto": "painija-003067"
+      },
+      {
+        "id": "painija-040141",
+        "name": "Kasperi Kulmala",
+        "status": "unreviewed",
+        "mergedInto": "painija-000054"
+      },
+      {
+        "id": "painija-040142",
+        "name": "Eelis Wihinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000466"
+      },
+      {
+        "id": "painija-040143",
+        "name": "Elias Seifi",
+        "status": "unreviewed",
+        "mergedInto": "painija-001308"
+      },
+      {
+        "id": "painija-040144",
+        "name": "Leo Kannisto",
+        "status": "unreviewed",
+        "mergedInto": "painija-000444"
+      },
+      {
+        "id": "painija-040145",
+        "name": "Joel Olan",
+        "status": "unreviewed",
+        "mergedInto": "painija-000448"
+      },
+      {
+        "id": "painija-040146",
+        "name": "Joel Alopaeus",
+        "status": "unreviewed",
+        "mergedInto": "painija-016104"
+      },
+      {
+        "id": "painija-040147",
+        "name": "Daian Karimi",
+        "status": "unreviewed",
+        "mergedInto": "painija-016111"
+      },
+      {
+        "id": "painija-040148",
+        "name": "Terho Laine",
+        "status": "unreviewed",
+        "mergedInto": "painija-016105"
+      },
+      {
+        "id": "painija-040149",
+        "name": "Henri Pukarinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-016112"
+      },
+      {
+        "id": "painija-040150",
+        "name": "Topias Wihinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-016115"
+      },
+      {
+        "id": "painija-040151",
+        "name": "Kaihan Nabizada",
+        "status": "unreviewed",
+        "mergedInto": "painija-000485"
+      },
+      {
+        "id": "painija-040152",
+        "name": "Joona Pekkanen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000454"
+      },
+      {
+        "id": "painija-040153",
+        "name": "Luka Muli",
+        "status": "unreviewed",
+        "mergedInto": "painija-016117"
+      },
+      {
+        "id": "painija-040154",
+        "name": "Aatos Koskela",
+        "status": "unreviewed",
+        "mergedInto": "painija-016118"
+      },
+      {
+        "id": "painija-040155",
+        "name": "Rohan Nabizada",
+        "status": "unreviewed",
+        "mergedInto": "painija-000486"
+      },
+      {
+        "id": "painija-040156",
+        "name": "Otso Koskela",
+        "status": "unreviewed",
+        "mergedInto": "painija-000489"
+      },
+      {
+        "id": "painija-040157",
+        "name": "Meri Eronen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000488"
+      },
+      {
+        "id": "painija-040158",
+        "name": "Beea Viikki",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040159",
+        "name": "Aku Tapio",
+        "status": "unreviewed",
+        "mergedInto": "painija-016125"
+      },
+      {
+        "id": "painija-040160",
+        "name": "Daniel Karimi",
+        "status": "unreviewed",
+        "mergedInto": "painija-000452"
+      },
+      {
+        "id": "painija-040161",
+        "name": "Eetu Radmer-Jensen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001409"
+      },
+      {
+        "id": "painija-040162",
+        "name": "Hugo Leponen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000456"
+      },
+      {
+        "id": "painija-040163",
+        "name": "Alvar Lehtonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000471"
+      },
+      {
+        "id": "painija-040164",
+        "name": "Vilja Heinonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-016138"
+      },
+      {
+        "id": "painija-040165",
+        "name": "Elias Kannisto",
+        "status": "unreviewed",
+        "mergedInto": "painija-000453"
+      },
+      {
+        "id": "painija-040166",
+        "name": "Oskari Taalikka",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040167",
+        "name": "Tytti Komu",
+        "status": "unreviewed",
+        "mergedInto": "painija-016149"
+      },
+      {
+        "id": "painija-040168",
+        "name": "Feliks Tuomonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000476"
+      },
+      {
+        "id": "painija-040169",
+        "name": "Frans Tuomonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000477"
+      },
+      {
+        "id": "painija-040170",
+        "name": "Florian Hasanaj",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040171",
+        "name": "Kaspar Kampus",
+        "status": "unreviewed",
+        "mergedInto": "painija-000479"
+      },
+      {
+        "id": "painija-040172",
+        "name": "Elmeri Lehtimäki",
+        "status": "unreviewed",
+        "mergedInto": "painija-016146"
       }
     ],
     "history": [
@@ -1667561,9 +1668056,646 @@ window.PAINI_SHARED_DATA = {
           }
         ],
         "competitions": []
+      },
+      {
+        "label": "Hyväksy kilpailutuonti (1)",
+        "kind": "import",
+        "at": "2026-12-04T22:40:46.193Z",
+        "people": [
+          {
+            "id": "painija-040141",
+            "before": null,
+            "after": {
+              "id": "painija-040141",
+              "name": "Kasperi Kulmala",
+              "status": "unreviewed",
+              "mergedInto": "painija-000054"
+            }
+          },
+          {
+            "id": "painija-040142",
+            "before": null,
+            "after": {
+              "id": "painija-040142",
+              "name": "Eelis Wihinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000466"
+            }
+          },
+          {
+            "id": "painija-040143",
+            "before": null,
+            "after": {
+              "id": "painija-040143",
+              "name": "Elias Seifi",
+              "status": "unreviewed",
+              "mergedInto": "painija-001308"
+            }
+          },
+          {
+            "id": "painija-040144",
+            "before": null,
+            "after": {
+              "id": "painija-040144",
+              "name": "Leo Kannisto",
+              "status": "unreviewed",
+              "mergedInto": "painija-000444"
+            }
+          },
+          {
+            "id": "painija-040145",
+            "before": null,
+            "after": {
+              "id": "painija-040145",
+              "name": "Joel Olan",
+              "status": "unreviewed",
+              "mergedInto": "painija-000448"
+            }
+          },
+          {
+            "id": "painija-040146",
+            "before": null,
+            "after": {
+              "id": "painija-040146",
+              "name": "Joel Alopaeus",
+              "status": "unreviewed",
+              "mergedInto": "painija-016104"
+            }
+          },
+          {
+            "id": "painija-040147",
+            "before": null,
+            "after": {
+              "id": "painija-040147",
+              "name": "Daian Karimi",
+              "status": "unreviewed",
+              "mergedInto": "painija-016111"
+            }
+          },
+          {
+            "id": "painija-040148",
+            "before": null,
+            "after": {
+              "id": "painija-040148",
+              "name": "Terho Laine",
+              "status": "unreviewed",
+              "mergedInto": "painija-016105"
+            }
+          },
+          {
+            "id": "painija-040149",
+            "before": null,
+            "after": {
+              "id": "painija-040149",
+              "name": "Henri Pukarinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-016112"
+            }
+          },
+          {
+            "id": "painija-040150",
+            "before": null,
+            "after": {
+              "id": "painija-040150",
+              "name": "Topias Wihinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-016115"
+            }
+          },
+          {
+            "id": "painija-040151",
+            "before": null,
+            "after": {
+              "id": "painija-040151",
+              "name": "Kaihan Nabizada",
+              "status": "unreviewed",
+              "mergedInto": "painija-000485"
+            }
+          },
+          {
+            "id": "painija-040152",
+            "before": null,
+            "after": {
+              "id": "painija-040152",
+              "name": "Joona Pekkanen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000454"
+            }
+          },
+          {
+            "id": "painija-040153",
+            "before": null,
+            "after": {
+              "id": "painija-040153",
+              "name": "Luka Muli",
+              "status": "unreviewed",
+              "mergedInto": "painija-016117"
+            }
+          },
+          {
+            "id": "painija-040154",
+            "before": null,
+            "after": {
+              "id": "painija-040154",
+              "name": "Aatos Koskela",
+              "status": "unreviewed",
+              "mergedInto": "painija-016118"
+            }
+          },
+          {
+            "id": "painija-040155",
+            "before": null,
+            "after": {
+              "id": "painija-040155",
+              "name": "Rohan Nabizada",
+              "status": "unreviewed",
+              "mergedInto": "painija-000486"
+            }
+          },
+          {
+            "id": "painija-040156",
+            "before": null,
+            "after": {
+              "id": "painija-040156",
+              "name": "Otso Koskela",
+              "status": "unreviewed",
+              "mergedInto": "painija-000489"
+            }
+          },
+          {
+            "id": "painija-040157",
+            "before": null,
+            "after": {
+              "id": "painija-040157",
+              "name": "Meri Eronen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000488"
+            }
+          },
+          {
+            "id": "painija-040158",
+            "before": null,
+            "after": {
+              "id": "painija-040158",
+              "name": "Beea Viikki",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040159",
+            "before": null,
+            "after": {
+              "id": "painija-040159",
+              "name": "Aku Tapio",
+              "status": "unreviewed",
+              "mergedInto": "painija-016125"
+            }
+          },
+          {
+            "id": "painija-040160",
+            "before": null,
+            "after": {
+              "id": "painija-040160",
+              "name": "Daniel Karimi",
+              "status": "unreviewed",
+              "mergedInto": "painija-000452"
+            }
+          },
+          {
+            "id": "painija-040161",
+            "before": null,
+            "after": {
+              "id": "painija-040161",
+              "name": "Eetu Radmer-Jensen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001409"
+            }
+          },
+          {
+            "id": "painija-040162",
+            "before": null,
+            "after": {
+              "id": "painija-040162",
+              "name": "Hugo Leponen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000456"
+            }
+          },
+          {
+            "id": "painija-040163",
+            "before": null,
+            "after": {
+              "id": "painija-040163",
+              "name": "Alvar Lehtonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000471"
+            }
+          },
+          {
+            "id": "painija-040164",
+            "before": null,
+            "after": {
+              "id": "painija-040164",
+              "name": "Vilja Heinonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-016138"
+            }
+          },
+          {
+            "id": "painija-040165",
+            "before": null,
+            "after": {
+              "id": "painija-040165",
+              "name": "Elias Kannisto",
+              "status": "unreviewed",
+              "mergedInto": "painija-000453"
+            }
+          },
+          {
+            "id": "painija-040166",
+            "before": null,
+            "after": {
+              "id": "painija-040166",
+              "name": "Oskari Taalikka",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040167",
+            "before": null,
+            "after": {
+              "id": "painija-040167",
+              "name": "Tytti Komu",
+              "status": "unreviewed",
+              "mergedInto": "painija-016149"
+            }
+          },
+          {
+            "id": "painija-040168",
+            "before": null,
+            "after": {
+              "id": "painija-040168",
+              "name": "Feliks Tuomonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000476"
+            }
+          },
+          {
+            "id": "painija-040169",
+            "before": null,
+            "after": {
+              "id": "painija-040169",
+              "name": "Frans Tuomonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000477"
+            }
+          },
+          {
+            "id": "painija-040170",
+            "before": null,
+            "after": {
+              "id": "painija-040170",
+              "name": "Florian Hasanaj",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040171",
+            "before": null,
+            "after": {
+              "id": "painija-040171",
+              "name": "Kaspar Kampus",
+              "status": "unreviewed",
+              "mergedInto": "painija-000479"
+            }
+          },
+          {
+            "id": "painija-040172",
+            "before": null,
+            "after": {
+              "id": "painija-040172",
+              "name": "Elmeri Lehtimäki",
+              "status": "unreviewed",
+              "mergedInto": "painija-016146"
+            }
+          }
+        ],
+        "assignments": [],
+        "competitions": [
+          {
+            "key": "[\"taps painit 3.12.2026\",\"tampere, 3.12.2026\"]",
+            "before": null,
+            "after": {
+              "title": "TaPs painit 3.12.2026",
+              "details": "Tampere, 3.12.2026",
+              "rows": [
+                {
+                  "place": 1,
+                  "name": "Kasperi Kulmala",
+                  "club": "Tampereen Painiseura",
+                  "weight": "45",
+                  "category": "Pojat ja Tytöt U17",
+                  "resultId": "tulos-040531",
+                  "athleteId": "painija-000054"
+                },
+                {
+                  "place": 2,
+                  "name": "Eelis Wihinen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "45",
+                  "category": "Pojat ja Tytöt U17",
+                  "resultId": "tulos-040532",
+                  "athleteId": "painija-000466"
+                },
+                {
+                  "place": 3,
+                  "name": "Elias Seifi",
+                  "club": "Tampereen Painiseura",
+                  "weight": "45",
+                  "category": "Pojat ja Tytöt U17",
+                  "resultId": "tulos-040533",
+                  "athleteId": "painija-001308"
+                },
+                {
+                  "place": 4,
+                  "name": "Leo Kannisto",
+                  "club": "Tampereen Painiseura",
+                  "weight": "45",
+                  "category": "Pojat ja Tytöt U17",
+                  "resultId": "tulos-040534",
+                  "athleteId": "painija-000444"
+                },
+                {
+                  "place": 5,
+                  "name": "Joel Olan",
+                  "club": "Tampereen Painiseura",
+                  "weight": "45",
+                  "category": "Pojat ja Tytöt U17",
+                  "resultId": "tulos-040535",
+                  "athleteId": "painija-000448"
+                },
+                {
+                  "place": 1,
+                  "name": "Joel Alopaeus",
+                  "club": "Tampereen Painiseura",
+                  "weight": "24",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040536",
+                  "athleteId": "painija-016104"
+                },
+                {
+                  "place": 2,
+                  "name": "Daian Karimi",
+                  "club": "Tampereen Painiseura",
+                  "weight": "24",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040537",
+                  "athleteId": "painija-016111"
+                },
+                {
+                  "place": 3,
+                  "name": "Terho Laine",
+                  "club": "Tampereen Painiseura",
+                  "weight": "24",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040538",
+                  "athleteId": "painija-016105"
+                },
+                {
+                  "place": 4,
+                  "name": "Henri Pukarinen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "24",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040539",
+                  "athleteId": "painija-016112"
+                },
+                {
+                  "place": 1,
+                  "name": "Topias Wihinen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "28",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040540",
+                  "athleteId": "painija-016115"
+                },
+                {
+                  "place": 2,
+                  "name": "Kaihan Nabizada",
+                  "club": "Tampereen Painiseura",
+                  "weight": "28",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040541",
+                  "athleteId": "painija-000485"
+                },
+                {
+                  "place": 3,
+                  "name": "Joona Pekkanen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "28",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040542",
+                  "athleteId": "painija-000454"
+                },
+                {
+                  "place": 4,
+                  "name": "Luka Muli",
+                  "club": "Tampereen Painiseura",
+                  "weight": "28",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040543",
+                  "athleteId": "painija-016117"
+                },
+                {
+                  "place": 5,
+                  "name": "Aatos Koskela",
+                  "club": "Tampereen Painiseura",
+                  "weight": "28",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040544",
+                  "athleteId": "painija-016118"
+                },
+                {
+                  "place": 1,
+                  "name": "Rohan Nabizada",
+                  "club": "Tampereen Painiseura",
+                  "weight": "32",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040545",
+                  "athleteId": "painija-000486"
+                },
+                {
+                  "place": 2,
+                  "name": "Otso Koskela",
+                  "club": "Tampereen Painiseura",
+                  "weight": "32",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040546",
+                  "athleteId": "painija-000489"
+                },
+                {
+                  "place": 3,
+                  "name": "Meri Eronen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "32",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040547",
+                  "athleteId": "painija-000488"
+                },
+                {
+                  "place": 4,
+                  "name": "Beea Viikki",
+                  "club": "Tampereen Painiseura",
+                  "weight": "32",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040548",
+                  "athleteId": "painija-040158"
+                },
+                {
+                  "place": 5,
+                  "name": "Aku Tapio",
+                  "club": "Tampereen Painiseura",
+                  "weight": "32",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040549",
+                  "athleteId": "painija-016125"
+                },
+                {
+                  "place": 1,
+                  "name": "Daniel Karimi",
+                  "club": "Tampereen Painiseura",
+                  "weight": "33",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040550",
+                  "athleteId": "painija-000452"
+                },
+                {
+                  "place": 2,
+                  "name": "Eetu Radmer-Jensen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "33",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040551",
+                  "athleteId": "painija-001409"
+                },
+                {
+                  "place": 3,
+                  "name": "Hugo Leponen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "33",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040552",
+                  "athleteId": "painija-000456"
+                },
+                {
+                  "place": 4,
+                  "name": "Alvar Lehtonen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "33",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040553",
+                  "athleteId": "painija-000471"
+                },
+                {
+                  "place": 1,
+                  "name": "Vilja Heinonen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "38",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040554",
+                  "athleteId": "painija-016138"
+                },
+                {
+                  "place": 2,
+                  "name": "Elias Kannisto",
+                  "club": "Tampereen Painiseura",
+                  "weight": "38",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040555",
+                  "athleteId": "painija-000453"
+                },
+                {
+                  "place": 1,
+                  "name": "Oskari Taalikka",
+                  "club": "Tampereen Painiseura",
+                  "weight": "52",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040556",
+                  "athleteId": "painija-040166"
+                },
+                {
+                  "place": 2,
+                  "name": "Tytti Komu",
+                  "club": "Tampereen Painiseura",
+                  "weight": "52",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040557",
+                  "athleteId": "painija-016149"
+                },
+                {
+                  "place": 3,
+                  "name": "Feliks Tuomonen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "52",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040558",
+                  "athleteId": "painija-000476"
+                },
+                {
+                  "place": 4,
+                  "name": "Frans Tuomonen",
+                  "club": "Tampereen Painiseura",
+                  "weight": "52",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040559",
+                  "athleteId": "painija-000477"
+                },
+                {
+                  "place": 5,
+                  "name": "Florian Hasanaj",
+                  "club": "Tampereen Painiseura",
+                  "weight": "52",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040560",
+                  "athleteId": "painija-040170"
+                },
+                {
+                  "place": 1,
+                  "name": "Kaspar Kampus",
+                  "club": "Tampereen Painiseura",
+                  "weight": "61",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040561",
+                  "athleteId": "painija-000479"
+                },
+                {
+                  "place": 2,
+                  "name": "Elmeri Lehtimäki",
+                  "club": "Tampereen Painiseura",
+                  "weight": "61",
+                  "category": "Pojat ja Tytöt U12",
+                  "resultId": "tulos-040562",
+                  "athleteId": "painija-016146"
+                }
+              ],
+              "skipped": 0,
+              "categoryStyles": {
+                "Pojat ja Tytöt U17": "freestyle",
+                "Pojat ja Tytöt U12": "freestyle"
+              },
+              "styleSources": {
+                "Pojat ja Tytöt U17": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN20884934396tlges.htm",
+                "Pojat ja Tytöt U12": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN20884934399tlges.htm"
+              },
+              "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
+              "textSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN2088493439_tab.txt",
+              "fileInfo": "LigaDB · ajastettu haku · 2026-12-04"
+            }
+          }
+        ]
       }
     ]
   },
-  "exportedAt": "2026-12-02T19:45:00.446Z",
-  "updatedAt": "2026-12-02T19:45:00.284Z"
+  "exportedAt": "2026-12-04T22:40:46.482Z",
+  "updatedAt": "2026-12-04T22:40:46.264Z"
 };
