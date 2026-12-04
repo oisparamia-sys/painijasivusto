@@ -33,7 +33,7 @@ Commitviesti: Viimeistele julkaisun palaute-, suosikki- ja toimintakuntotoiminno
 
 ## Lopulliset paikalliset tarkistukset
 
-Koko sivuston 342 selaintestiä läpäisivät tarkistuksen (7,9 min). Uusien DNT/GPC-tapausten sekä PWA:n päivitysten ja offline-tilan 57 testin kierros kahdella rinnakkaisella työntekijällä onnistui ilman uusintayrityksiä. Lisäksi ylläpidon uuden kuntoraportin ja tiedotteen tiedostoviennin 3 testiä läpäisivät tarkistuksen. Nämä kattavat yhteensä kaikki 351 eri selaintestitapausta. CI ajaa koko 351 tapauksen sarjan kahdella työntekijällä, ja epäluotettavasti uusinnalla läpäisty testi on edelleen virhe.
+Koko sivuston 342 selaintestiä läpäisivät tarkistuksen (7,9 min). Uusien DNT/GPC-tapausten sekä PWA:n päivitysten ja offline-tilan 57 testin kierros kahdella rinnakkaisella työntekijällä onnistui ilman uusintayrityksiä. Lisäksi ylläpidon uuden kuntoraportin ja tiedotteen tiedostoviennin 3 testiä läpäisivät tarkistuksen. Nämä kattavat yhteensä kaikki 351 eri selaintestitapausta ennen kahta viimeistä regressiotestiä. CI ajaa lopullisen koko sarjan kahdella työntekijällä, ja epäluotettavasti uusinnalla läpäisty testi on edelleen virhe.
 
 Python-kierroksella kaikki 69 testiä läpäisivät tarkistuksen. Työnkulkujen YAML jäsennettiin erikseen. Palautustesti tarkistaa myös kalenterin ja Kisat-jonon säilymisen sekä Kisat-viennin ja tietokannan tulosversion vastaavuuden.
 
@@ -87,3 +87,11 @@ GitHubin REST-tarkistukset käyttävät versiota 2026-03-10. Tuetut versiot tark
 - `translations.js`
 - `tulosmuutokset.json`
 - `yllapito.html`
+
+## Tiedotteen vanheneminen ja testipalvelin
+
+Tiedote poistuu päättymisaikanaan myös sivun pysyessä avoinna ja yhteyden katketessa. Lisäksi rinnakkaisen testipalvelimen viiden yhteyden oletusjono ruuhkautui: yhdestä käynnistyksestä puuttui useita JavaScript-tiedostoja (ERR_CONNECTION_RESET / ERR_SOCKET_NOT_CONNECTED). Loopback-palvelimen jono nostettiin 128 yhteyteen; julkisen sivuston pääsynrajausta ei muutettu. Uusi testi avaa kolme erillistä selainistuntoa samanaikaisesti ja tarkistaa alustuksen sekä JavaScript-virheettömyyden.
+
+Lopullinen henkilökohtaisten toimintojen, tiedotteen vanhenemisen ja rinnakkaisen käynnistyksen 30 testin kierros läpäisi tarkistuksen kahdella työntekijällä ilman uusintayrityksiä. CI:n lopullinen sarja sisältää 357 tapausta. Testipalvelinkorjaus ja tiedotteen ajastettu poistuminen kirjataan erilliseen committiin viestillä Korjaa tiedotteen vanheneminen ja rinnakkaistestien yhteysjono.
+
+Lisäcommitin tiedostot: anonymous-stats.js, site-extras.js, pwa-assets.json, sw.js, tools/dev-server.py, tools/browser-tests/personal-tools.spec.cjs ja tämä raportti.
