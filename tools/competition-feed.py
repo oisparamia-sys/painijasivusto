@@ -294,7 +294,11 @@ def export_shared(service):
  (service.root/'tietokanta-tila.json').write_text(S.encode(S.stats(service.root))+'\n')
 def collect(root='.',export=False):
  service=Collector(root);result=service.collect_due()
- if export:export_public(service);export_shared(service)
+ if export:
+  # Source requests append evidence to the shared archive. Rebuild its core
+  # revision after collecting, preserving live rows through S.build's checkpoint.
+  S.build(service.root)
+  export_public(service);export_shared(service)
  return result
 
 def export_public(service,catalog=None):

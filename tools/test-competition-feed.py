@@ -30,6 +30,23 @@ class Feed(unittest.TestCase):
    with service.database()as db:db.execute("update live_source_cache set checked_at='2020-01-01T00:00:00+00:00'")
    service.catalog();F.Collector(root,reader()).catalog();self.assertEqual(len(calls),2)
    with F.S.connection(root)as db:self.assertEqual(db.execute('select count(*) from source_versions').fetchone()[0],1)
+ def test_export_after_new_source_evidence_keeps_core_and_live_rows_in_one_revision(self):
+  from unittest.mock import patch
+  import hashlib
+  with tempfile.TemporaryDirectory()as tmp:
+   root=pathlib.Path(tmp);data={'athleteRegistry':{'athletes':[{'id':'a','name':'A'}]},'competitions':[{'source':'event','title':'Test','details':'2026','rows':[{'resultId':'r','athleteId':'a','name':'A','club':'Club','category':'U17','weight':'50','place':1}]}]};bouts={'participants':[],'matches':[],'issues':[],'excluded':[]}
+   (root/'data.js').write_text('window.PAINI_SHARED_DATA = '+json.dumps(data)+';');(root/'ottelut-data.js').write_text('window.PAINI_BOUTS_DATA = '+json.dumps(bouts)+';');archive=root/'tietovarasto';archive.mkdir();history=archive/'lahdehistoria.jsonl';history.write_text('');F.S.build(root)
+   cycle=[0]
+   def scan(service):
+    cycle[0]+=1
+    with service.database()as db:
+     db.execute('insert or replace into live_competitions values (?,?,?,?,?,?,?)',('c'*24,'Future','2026-12-05','https://example.test/event',1,'2026-12-04T06:00:00Z','upcoming'));db.execute('insert or replace into live_participants values (?,?,?,?,?,?,?,?)',('p','c'*24,'A','Club','U17','50','a','https://example.test/event'));db.execute('insert or replace into live_review values (?,?,?,?,?,?)',('review','c'*24,'pending',None,'{}','2026-12-04T06:00:00Z'))
+    raw=('new source evidence '+str(cycle[0])).encode();digest=hashlib.sha256(raw).hexdigest();blob='source-'+str(cycle[0])+'.gz';(archive/blob).write_bytes(gzip.compress(raw));history.write_text(history.read_text()+json.dumps({'id':'new-source-'+str(cycle[0]),'source':'https://example.test/event','sha256':digest,'blob':blob})+'\n');return {'competitions':1,'participants':1}
+   with patch.object(F.Collector,'collect_due',scan),patch('source_http.open_source',side_effect=AssertionError('unexpected network')):
+    for _ in range(2):self.assertEqual(F.collect(root,export=True)['participants'],1)
+   saved=F.S.read(root);self.assertEqual(saved['data'],data);self.assertEqual(saved['bouts'],bouts);self.assertEqual(saved['metadata']['archive_sha256'],hashlib.sha256(history.read_bytes()).hexdigest());self.assertEqual(json.loads((root/'kisat-public.json').read_text())['resultsRevision'],saved['metadata']['results_revision'])
+   with F.S.connection(root)as db:
+    self.assertEqual(db.execute('select count(*) from live_participants').fetchone()[0],1);self.assertEqual(db.execute('select count(*) from live_review').fetchone()[0],1);self.assertEqual(db.execute('select count(*) from source_versions').fetchone()[0],2);self.assertEqual(db.execute('pragma integrity_check').fetchone()[0],'ok');self.assertEqual(db.execute('pragma foreign_key_check').fetchall(),[])
  def test_registration_parser_keeps_a_real_source_count_and_rejects_mismatches(self):
   page='<table><tr><td class="StdTitel">60 kg</td><td>Senior</td><td>(1 Meld.)</td></tr><tr><td></td><td>Aino</td><td>Seura</td></tr></table>'
   rows=F.L.parse_entries(page,'https://turniereklassisch.ringerdb.de/FT/2026/FI/test/ENG1mld60.htm','60');self.assertEqual(len(rows),1);self.assertEqual(rows[0]['name'],'Aino')
