@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T11:09:50.115626+00:00",
+  "checkedAt": "2026-12-04T22:40:50.165100+00:00",
   "scope": "auto",
   "events": [
     {
@@ -398,15 +398,21 @@
       "status": "updated",
       "matches": 92,
       "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
+      "status": "updated",
+      "matches": 57,
+      "reason": null
     }
   ],
   "summary": {
-    "updated": 64,
+    "updated": 65,
     "preserved": 2,
     "failed": 0,
-    "attempted": 66,
-    "competitions": 346,
-    "matches": 57144,
+    "attempted": 67,
+    "competitions": 347,
+    "matches": 57201,
     "excluded": 2493,
     "sourceIssues": 366,
     "coverageMissing": 2
@@ -6197,7 +6203,8 @@
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Nummela/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Vaajakoski/indexFIN.htm"
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Vaajakoski/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm"
   ],
   "excluded": [
     {
@@ -29809,8 +29816,8 @@
       "matches": 11689
     },
     "2026": {
-      "competitions": 66,
-      "matches": 10201
+      "competitions": 67,
+      "matches": 10258
     }
   }
 }
