@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "d43269340edab249092b92d488397d8b49c76c70e00844c5c1bc9aa02fb4a88f",
+  "release": "ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -149,7 +149,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "eff3ba6c1922a1d22845b2dce350283d360a866d5784b83be1434e59cf77a784"
+      "sha256": "c96bacf51cd2c80dacd32610cde483cea9dd21e449c015c847195de64d5fdbe2"
     },
     {
       "file": "home-preview.js",
@@ -277,7 +277,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "8ca20adf7881995316b5f553699b2e913a6105a5d8973527a2bbb01d41400a17"
+      "sha256": "79e0a9bc48f3fe4ff6abf07c13effae17039646d540fac7ef690996db6fc6c6f"
     }
   ]
 }
