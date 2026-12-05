@@ -68,3 +68,11 @@ Viesti: **Lisää Mestarit-testiulkoasu ja yhteinen Painija-hakukortti**.
 ## Julkaisu
 
 Toteutunut GitHub-testien ja julkaisun tulos kirjataan alle. Oletusilme ei vaihdu.
+
+## Suoran esikatselulinkin sivunvaihto
+
+Erillinen tietosuojasivu ei aiemmin säilyttänyt pelkällä URL-parametrilla avattua testiulkoasua, koska esikatselulinkki ei tarkoituksella kirjoita selaimen pysyvää ulkoasuvalintaa. Uusi valinta välittää parametrin erillisten julkisten sivujen keskinäisiin linkkeihin. Muihin osoitteisiin tai tallennettuun mieltymykseen ei kosketa. Uusi regressio avaa tietosuojasivun ja palaa etusivulle samalla ilmeellä sekä tarkistaa, että pysyvä ulkoasuvalinta säilyy tyhjänä.
+
+Korjauksen jälkeen kaikki 210 JavaScript-testiä ja 87 kohdistettua selaintestiä hyväksyttiin ilman uusintoja. Kierros kattaa uuden ilmeen, sivunvaihdon, mobiilinavigoinnin, kaikki vanhat ulkoasut, manuaalisen päivitystarkistuksen ja offline-toiminnot. Koko GitHub-sarja sisältää uuden kolmen selainprofiilin regression myötä 381 tapausta.
+
+Ensimmäinen commit: c5a0fd5e2cd332ec275ac0bc7d8ace6e3184a52c, Lisää Mestarit-testiulkoasu ja yhteinen Painija-hakukortti. Sivunvaihtokorjauksen commitviesti: Säilytä Mestarit-esikatselu julkisten sivujen välillä. Sen tiedostot: appearance.js, pwa-assets.json, sw.js, tools/browser-tests/champions.spec.cjs ja tämä raportti.

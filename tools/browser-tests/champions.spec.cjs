@@ -25,3 +25,7 @@ test('all main views, dialogs and search suggestions fit small and rotated scree
 test('preview labels and profile tabs have Finnish English and Swedish names',async({page})=>{
  await ready(page);await athlete(page);for(const [lang,label,overview] of [['en','Champions · preview','Overview'],['sv','Mästare · test','Översikt'],['fi','Mestarit · testi','Yleiskatsaus']]){await settings(page);await page.selectOption('#language',lang);await expect(page.locator('#appearance option[value=champions]')).toHaveText(label);await expect(page.locator('#champion-tab-overview')).toHaveText(overview);await fits(page);}
 });
+
+test('direct preview links retain the design across privacy and Home without saving a new preference',async({page})=>{
+ await ready(page);expect(await page.evaluate(()=>localStorage.getItem('paini-appearance-v1'))).toBeNull();await page.locator('footer a[href*="tietosuoja.html"]').click();await expect(page.locator('html')).toHaveAttribute('data-appearance','champions');await expect(page.locator('h1')).toContainText('Tietosuoja');await page.locator('.privacy-back').click();await page.waitForFunction(()=>window.PAINI_PAGE_STATE);await expect(page.locator('html')).toHaveAttribute('data-appearance','champions');expect(await page.evaluate(()=>localStorage.getItem('paini-appearance-v1'))).toBeNull();
+});

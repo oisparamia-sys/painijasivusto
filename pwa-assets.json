@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "a27150aa93097b82cbf155cd16035202cefe16be5078aa5f3c98627b3c516d3d",
+  "release": "5f8df710b5511aa80534f1339662cd1bd654ed4950aba77bfe128c9a1dd7db7d",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "file": "appearance.js",
-      "sha256": "0762f0ac9cfbf1a48e517517905cfbea48697c08c6a51563467fa631d8fc7a5b"
+      "sha256": "6b5cedec6c2fab188a5e2d0122d466f1c98e3dd65c0a4114dbf1fd9e80b6f910"
     },
     {
       "file": "arena.css",
