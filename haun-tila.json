@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T04:33:55.002Z",
-  "updatedAt": "2026-12-04T22:40:46.264Z",
-  "competitions": 349,
-  "results": 40561,
-  "added": 0,
+  "checkedAt": "2026-12-05T14:35:46.515Z",
+  "updatedAt": "2026-12-05T14:35:46.515Z",
+  "competitions": 350,
+  "results": 40629,
+  "added": 1,
   "changed": 0,
   "unchanged": 57,
   "pending": 1,
-  "changes": [],
+  "changes": [
+    {
+      "partial": true,
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "kind": "added",
+      "title": "Symppis painit + piirinmestaruus (HyPk)",
+      "details": "Hyvinkää, 5.12.2026",
+      "rows": 68
+    }
+  ],
   "partial": [
     {
       "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2026",
@@ -792,6 +801,33 @@
         }
       ],
       "status": "unchanged"
+    },
+    {
+      "title": "Symppis painit + piirinmestaruus (HyPk)",
+      "details": "Hyvinkää, 5.12.2026",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "rows": 68,
+      "notes": [
+        {
+          "category": "PM Pojat",
+          "weight": "33",
+          "included": 0,
+          "excluded": 4,
+          "unranked": 4,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "PM Pojat",
+          "weight": "60",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "added"
     }
   ],
   "errors": [
@@ -801,7 +837,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
-      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T04:33:59.136236+00:00",
+  "checkedAt": "2026-12-05T14:35:50.480548+00:00",
   "scope": "auto",
   "events": [
     {
@@ -404,17 +404,23 @@
       "status": "updated",
       "matches": 57,
       "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "status": "updated",
+      "matches": 76,
+      "reason": null
     }
   ],
   "summary": {
-    "updated": 65,
+    "updated": 66,
     "preserved": 2,
     "failed": 0,
-    "attempted": 67,
-    "competitions": 347,
-    "matches": 57201,
-    "excluded": 2493,
-    "sourceIssues": 366,
+    "attempted": 68,
+    "competitions": 348,
+    "matches": 57277,
+    "excluded": 2503,
+    "sourceIssues": 368,
     "coverageMissing": 2
   },
   "proposals": [
@@ -6204,7 +6210,8 @@
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Nummela/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Vaajakoski/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm"
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm"
   ],
   "excluded": [
     {
@@ -27977,6 +27984,72 @@
       ],
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Vaajakoski/FIN525656448451beg.htm",
       "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123360beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123360beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [
+        "tulos-040587",
+        "tulos-040589"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123122beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "people": [
+        "tulos-040586",
+        "tulos-040589"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123122beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
     }
   ],
   "sourceIssues": [
@@ -29770,6 +29843,16 @@
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/FIN4580888323929beg.htm",
       "reason": "Ottelutulos puuttuu tai on epäselvä",
       "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123360beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN120906112KF0004.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 30
     }
   ],
   "coverageMissing": [
@@ -29816,8 +29899,8 @@
       "matches": 11689
     },
     "2026": {
-      "competitions": 67,
-      "matches": 10258
+      "competitions": 68,
+      "matches": 10334
     }
   }
 }
