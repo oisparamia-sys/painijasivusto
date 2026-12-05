@@ -22,7 +22,7 @@
  function ask(worker,type){return new Promise(resolve=>{if(!worker){resolve(null);return;}const channel=new MessageChannel(),finish=value=>{clearTimeout(timer);channel.port1.close();resolve(value);},timer=setTimeout(()=>finish(null),2000);channel.port1.onmessage=e=>finish(e.data);try{worker.postMessage({type},[channel.port2]);}catch{finish(null);}});}
  function capture(target){
   const state=window.PAINI_PAGE_STATE?.capture(),draft=window.PAINI_FEEDBACK_DRAFT?.capture(),owned=new Set([...Object.keys(state?.results||{}),...Object.keys(state?.features?.fields||{}),...(state?.features?['club-style']:[]),...(draft?['feedback-message','feedback-category']:[])]);
-  const fields={};for(const e of document.querySelectorAll('input[id],select[id],textarea[id]'))if(!['password','file','hidden','submit','button'].includes(e.type)&&!['language','theme','appearance'].includes(e.id)&&!e.closest('#home-customize')&&!owned.has(e.id)&&!(state?.calendar&&e.id.startsWith('calendar-'))&&!(state?.bouts&&/^bouts?-/.test(e.id)))fields[e.id]={value:e.value,checked:e.checked};
+  const fields={};for(const e of document.querySelectorAll('input[id],select[id],textarea[id]'))if(!['password','file','hidden','submit','button'].includes(e.type)&&!['language','theme','appearance','stats-consent'].includes(e.id)&&!e.closest('#home-customize')&&!owned.has(e.id)&&!(state?.calendar&&e.id.startsWith('calendar-'))&&!(state?.bouts&&/^bouts?-/.test(e.id)))fields[e.id]={value:e.value,checked:e.checked};
   put(session,key,JSON.stringify({target,time:Date.now(),state,feedbackDraft:draft,scroll:{left:scrollX,top:scrollY},fields,feedback:!!$('feedback-dialog')?.open,focus:document.activeElement?.id}));
  }
  function reloadTo(version){
@@ -34,7 +34,7 @@
   let attempts=0;const finish=async()=>{if(!window.PAINI_PAGE_STATE){if(++attempts<1800)setTimeout(finish,50);return;}
    try{
     let complete=!saved.state||await window.PAINI_PAGE_STATE.restore(saved.state);
-    for(const[id,value]of Object.entries(saved.fields||{})){const e=$(id);if(!e||['password','file','hidden','submit','button'].includes(e.type))continue;if(e.tagName==='SELECT'&&![...e.options].some(o=>o.value===value.value))continue;if(e.value!==value.value||typeof value.checked==='boolean'&&e.checked!==value.checked){e.value=value.value;if(typeof value.checked==='boolean')e.checked=value.checked;e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}}
+    for(const[id,value]of Object.entries(saved.fields||{})){const e=$(id);if(!e||id==='stats-consent'||['password','file','hidden','submit','button'].includes(e.type))continue;if(e.tagName==='SELECT'&&![...e.options].some(o=>o.value===value.value))continue;if(e.value!==value.value||typeof value.checked==='boolean'&&e.checked!==value.checked){e.value=value.value;if(typeof value.checked==='boolean')e.checked=value.checked;e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}}
     if(saved.feedbackDraft&&window.PAINI_FEEDBACK_DRAFT&&!window.PAINI_FEEDBACK_DRAFT.restore(saved.feedbackDraft))complete=false;
     if(saved.feedback&&$('feedback-dialog')&&!$('feedback-dialog').open)$('feedback-dialog').showModal();
     const focus=$(saved.focus);if(focus&&!focus.closest('[hidden]'))focus.focus({preventScroll:true});
