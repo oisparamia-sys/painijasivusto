@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T04:03:25Z",
+  "updatedAt": "2026-12-05T03:57:13Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2152,7 +2152,7 @@
         "U15",
         "U17"
       ],
-      "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22, Helsinki. Ilmoittautuminen päättyy 6.12. tai 900 painijan täyttyessä; lauantain 17+-sarjojen ajoissa kutsussa ristiriita.",
+      "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
       "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
       "links": [
         {
@@ -2169,7 +2169,7 @@
         }
       ],
       "status": "scheduled",
-      "verifiedAt": "2026-12-04T04:03:25Z"
+      "verifiedAt": "2026-12-05T03:57:13Z"
     },
     {
       "id": "painiliitto-19481-0r",
