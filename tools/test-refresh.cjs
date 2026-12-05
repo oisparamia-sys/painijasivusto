@@ -2,15 +2,15 @@
 const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'../fresh-data.js'),'utf8');
 const settle=async()=>{for(let i=0;i<12;i++)await new Promise(resolve=>setImmediate(resolve));};
-function page({storage,browserCache}={}){
+function page({storage,browserCache,retryTimers}={}){
  let cacheAdapter;const events={},docEvents={},intervals=[],updates=[],restores=[],scrolls=[];let rev='old',offline=false,invalid=false,focused=false,resolveBundle;
  const notice={},status={dataset:{}},state={view:'bouts',bouts:{a:'painija-000001',b:'painija-000002',mode:'pair',scope:'source',page:2},results:{search:'Urho'},page:3};
  const io={manifest:async()=>{if(offline)throw Error();return {revision:rev};},bundle:async()=>{if(resolveBundle)await resolveBundle;if(invalid)throw Error();return {data:{version:1,competitions:[]},coverage:{}};},previous:async()=>({revision:"old"}),remember:async()=>{},clearMemory(){},file:async()=>'{"version":3}'};
  const api={snapshot:()=>({data:{},coverage:{}}),capture:()=>structuredClone(state),busy:()=>false,validate(){},update:async bundle=>updates.push(bundle),restore:async saved=>{restores.push(saved);return true;}};
  const window={localStorage:storage,caches:browserCache,scrollX:0,scrollY:720,PAINI_DATA_IO:{create:options=>{cacheAdapter=options.cache;return io}},PAINI_BOUTS:{isReady:()=>true},PainiRegistry:{validate(){}},addEventListener:(name,fn)=>events[name]=fn,dispatchEvent(){},scrollTo:value=>scrolls.push(value)};
  const document={currentScript:{src:'https://example.test/paini/fresh-data.js'},hidden:false,get activeElement(){return {matches:()=>focused};},querySelector:s=>s==='#data-refresh-status'?notice:s==='#status'?status:null,addEventListener:(name,fn)=>docEvents[name]=fn,createElement:()=>({remove(){}}),head:{append(script){if(script.src.includes('/script.js'))window.PAINI_PAGE_STATE=api;queueMicrotask(()=>script.onload());}}};
- vm.runInNewContext(source,{window,document,URL,navigator:{onLine:true},CustomEvent:class{constructor(type,options){this.type=type;this.detail=options.detail;}},Event:class{},setTimeout,clearTimeout,setInterval:(fn,ms)=>intervals.push({fn,ms}),requestAnimationFrame:fn=>queueMicrotask(fn),Date,Promise,crypto:{},TextEncoder,Response});
- return {io,window,cache:()=>cacheAdapter,api,events,document,docEvents,state,updates,restores,scrolls,intervals,notice,setRev:value=>rev=value,setOffline:()=>offline=true,setInvalid:()=>invalid=true,setFocus:value=>focused=value,delay:promise=>resolveBundle=promise};
+ vm.runInNewContext(source,{window,document,URL,navigator:{onLine:true},CustomEvent:class{constructor(type,options){this.type=type;this.detail=options.detail;}},Event:class{},setTimeout:(fn,ms)=>{if(retryTimers&&ms>=1000){const timer={fn,ms,unref(){}};retryTimers.push(timer);return timer;}return setTimeout(fn,ms);},clearTimeout:timer=>{if(timer?.fn){timer.cancelled=true;return;}clearTimeout(timer);},setInterval:(fn,ms)=>intervals.push({fn,ms}),requestAnimationFrame:fn=>queueMicrotask(fn),Date,Promise,crypto:{},TextEncoder,Response});
+ return {io,window,cache:()=>cacheAdapter,api,events,document,docEvents,state,updates,restores,scrolls,intervals,notice,setRev:value=>rev=value,setOffline:(value=true)=>offline=value,setInvalid:(value=true)=>invalid=value,setFocus:value=>focused=value,delay:promise=>resolveBundle=promise};
 }
 test('checks every 15 minutes, on return and online without reloading unchanged data',async()=>{
  const p=page();await settle();assert.equal(p.intervals[0].ms,900000);await p.events.online();await p.events.online();assert.equal(p.updates.length,0);assert.equal(typeof p.docEvents.visibilitychange,'function');
@@ -58,4 +58,12 @@ test('a disappeared selected target opens its recovery message at the top instea
 test('returning online retries an incomplete offline snapshot without changing the displayed revision',async()=>{
  const p=page();let attempts=0;p.io.remember=async()=>++attempts>1;await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'unavailable');
  await p.events.online();await settle();assert.equal(p.window.PAINI_OFFLINE_CACHE.state,'ready');assert.equal(attempts,2);assert.equal(p.updates.length,0);
+});
+
+
+test('a short server outage retries without a new focus, online event or manual reload',async()=>{
+ const timers=[],p=page({retryTimers:timers});await settle();p.setRev('new');p.setOffline();await p.events.online();assert.match(p.notice.textContent,/Aiemmat tiedot/);assert.equal(p.updates.length,0);assert.equal(timers[0]?.ms,2000);p.setOffline(false);await timers[0].fn();await settle();assert.equal(p.updates.length,1);assert.equal(p.window.PAINI_DATA_ACCESS.current.revision,'new');assert.match(p.notice.textContent,/automaattisesti/);
+});
+test('startup fallback retries a restored server and invalid data remains rejected across bounded retries',async()=>{
+ const timers=[],p=page({retryTimers:timers});p.setOffline();await settle();assert.match(p.notice.textContent,/Aiemmin ladatut/);assert.equal(timers[0]?.ms,2000);p.setOffline(false);p.setRev('new');p.setInvalid();await timers[0].fn();await settle();assert.equal(p.updates.length,0);assert.equal(timers[1]?.ms,10000);await timers[1].fn();await settle();assert.equal(timers[2]?.ms,30000);p.setInvalid(false);await timers[2].fn();await settle();assert.equal(p.updates.length,1);assert.equal(p.window.PAINI_DATA_ACCESS.current.revision,'new');
 });
