@@ -49,3 +49,11 @@ Viesti: **Lisää vapaaehtoisten käyttötilastojen suostumuskortti**.
 - suunnitelmat/tilastolupa-2026-12-05.md
 - tarkistukset/tilastolupa-2026-12-05.md
 - tarkistukset/tilastolupa-kuvat-2026-12-05/ (15 kuvaa)
+
+## Lopullinen yhdistetty paikallinen tarkistus
+
+Päähaaran kriittinen aineiston palautumiskorjaus 4351ad3f yhdistettiin tähän kehityshaaraan normaalilla merge-commitilla b858738e. Generoidut PWA-tiedostot muodostettiin uudelleen; molempien muutosten käännökset säilytettiin.
+
+Yhdistetty versio läpäisi kaikki 212 JavaScript-testiä, kaikki 411 selaintestiä ilman uusintoja (6,1 minuuttia) ja kaikki kolme paikallisen palvelimen suojaustestiä. Lisäksi suostumuskortin erillinen yhteensopivuuskierros läpäisi 108 PWA-, kalenteri- ja mobiilitestiä. Suostumuskortin 27 kohdistettua regressiota ja 15 kuvakaappausta kattavat kaikki viisi ulkoasua. Koekäyttö ei lähettänyt tuotantoon tilastorivejä.
+
+GitHubin tämän yhdistetyn version pakolliset tarkistukset ja julkaisu varmistetaan ennen muutospyynnön yhdistämistä. Aineiston korjaus julkaistaan ja tarkistetaan ensin erikseen. Tämän toteutusvaiheen commitit: c5a0fd5e, 272c88a6, fa1ae1e2 ja b858738e. Aiemmat keskeneräiset käyttäjän tiedostot eivät kuulu näihin muutoksiin.

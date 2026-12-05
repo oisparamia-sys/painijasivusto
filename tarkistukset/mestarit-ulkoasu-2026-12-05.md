@@ -76,3 +76,11 @@ Erillinen tietosuojasivu ei aiemmin säilyttänyt pelkällä URL-parametrilla av
 Korjauksen jälkeen kaikki 210 JavaScript-testiä ja 87 kohdistettua selaintestiä hyväksyttiin ilman uusintoja. Kierros kattaa uuden ilmeen, sivunvaihdon, mobiilinavigoinnin, kaikki vanhat ulkoasut, manuaalisen päivitystarkistuksen ja offline-toiminnot. Koko GitHub-sarja sisältää uuden kolmen selainprofiilin regression myötä 381 tapausta.
 
 Ensimmäinen commit: c5a0fd5e2cd332ec275ac0bc7d8ace6e3184a52c, Lisää Mestarit-testiulkoasu ja yhteinen Painija-hakukortti. Sivunvaihtokorjauksen commitviesti: Säilytä Mestarit-esikatselu julkisten sivujen välillä. Sen tiedostot: appearance.js, pwa-assets.json, sw.js, tools/browser-tests/champions.spec.cjs ja tämä raportti.
+
+## Lopullinen yhdistetty paikallinen tarkistus
+
+Päähaaran kriittinen aineiston palautumiskorjaus 4351ad3f yhdistettiin tähän kehityshaaraan normaalilla merge-commitilla b858738e. Generoidut PWA-tiedostot muodostettiin uudelleen; molempien muutosten käännökset säilytettiin.
+
+Yhdistetty versio läpäisi kaikki 212 JavaScript-testiä, kaikki 411 selaintestiä ilman uusintoja (6,1 minuuttia) ja kaikki kolme paikallisen palvelimen suojaustestiä. Lisäksi suostumuskortin erillinen yhteensopivuuskierros läpäisi 108 PWA-, kalenteri- ja mobiilitestiä. Suostumuskortin 27 kohdistettua regressiota ja 15 kuvakaappausta kattavat kaikki viisi ulkoasua. Koekäyttö ei lähettänyt tuotantoon tilastorivejä.
+
+GitHubin tämän yhdistetyn version pakolliset tarkistukset ja julkaisu varmistetaan ennen muutospyynnön yhdistämistä. Aineiston korjaus julkaistaan ja tarkistetaan ensin erikseen. Tämän toteutusvaiheen commitit: c5a0fd5e, 272c88a6, fa1ae1e2 ja b858738e. Aiemmat keskeneräiset käyttäjän tiedostot eivät kuulu näihin muutoksiin.
