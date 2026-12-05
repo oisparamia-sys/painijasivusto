@@ -40,4 +40,20 @@ Tiedostot:
 - suunnitelmat/pwa-aktivointi-2026-12-04.md
 - tarkistukset/pwa-aktivointi-2026-12-04.md
 
-GitHub-testauksen, yhdistämisen ja julkaisun toteutunut lopputulos täydennetään erikseen.
+GitHub-testauksen, yhdistämisen ja julkaisun toteutunut lopputulos on alla.
+
+## Lopputarkistus 5.12.2026
+
+PWA-korjauksen muutospyyntö #36 läpäisi kaikki 363 selaintestiä ajossa 47429915920. Päähaaran commit 31eba463c7f7c3e9a731191e85cbfe43130f2201 läpäisi pakollisen kierroksen ja Pages-julkaisun 47432779808. JavaScript-testejä on korjauksen jälkeen 209; lähdehistorian korjauksen yhteydessä kaikki 13 Python-sarjan 102 tapausta läpäisivät tarkistukset. Paikallinen laaja PWA-/kalenterikierros: 69 hyväksyttyä, ei uusintoja. Haarasuojausta, eheystarkistuksia tai failOnFlakyTests-vaatimusta ei heikennetty.
+
+Yön automaattiset aineistopäivitykset jatkuivat muutospyynnöillä #37–#39. Viimeksi tarkistettu julkinen versio on 15feb5a4489bebfa36606ab772a6627588a0e81a. Sen testaus ja Pages-julkaisu onnistuivat ajossa 47481500141. Yön välikierros 47478221748 epäonnistui; sitä ei kutsuta onnistuneeksi julkaisuksi. Uusin pääversion pakollinen testaus ja julkaisu onnistuivat. PWA:n ja sovelluksen lähdekoodi ei muuttunut näissä aineistopäivityksissä.
+
+Julkiselta HTTPS-sivustolta verrattiin tavuilleen yhdeksän tiedostoa uusimpaan julkaistuun commitiin: index.html, pwa-assets.json, pwa.js, sw.js, site-extras.js, database-public-index.json, database-live.json, kisat-public.json ja 404.html. Kaikki vastasivat. Ensimmäinen vertailu vanhempaan 31eba463-versioon poikkesi kolmessa aineistotiedostossa, koska uusi suojattu automaattipäivitys oli jo julkaistu; vertailu oikeaan uusimpaan versioon onnistui.
+
+Oikean julkisen sivuston Chromium- ja WebKit-puhelinkokoisissa selaimissa onnistuivat puuttuvan kilpailun palautelomakkeen avaaminen ilman lähettämistä, suosikkien JSON-vienti, kalenterin ICS-vienti, Kisat-profiilin jakaminen sekä tietokantanäkymän osallistuja- ja tyhjien mattosarakkeiden tarkistus. Osallistujaviennissä näkyi 919 merkintää. Kummassakaan selaimessa ei tullut sovelluksen JavaScript-virheitä. Chromiumin verkkoyhteyden katkaisu ja julkisen sivun uudelleenavaus säilyttivät Kisat-näkymän. WebKitin offline-varmistus perustuu hyväksyttyihin oikean testipalvelimen katkaiseviin regressiotesteihin. Fyysisiä puhelimia ei käytetty.
+
+Yhden, kahden ja viiden välilehden päivitys, asennetun sovelluksen tila, peräkkäiset versiot, Myöhemmin/asetuspäivitys, epäonnistunut aktivointi ja offline-palautuminen sisältyvät hyväksyttyyn automaattiseen testaukseen. Erillinen viiden oikean julkisen välilehden yöksi jätetty koe ehti aikakatkaisuun odottaessaan julkaisuvahvistusta; sitä ei lasketa hyväksytyksi julkisen sivun päivityskokeeksi. Automaattinen viiden välilehden testi hyväksyttiin.
+
+Alkuperäinen projektikansio päivitettiin turvallisesti versioon 15feb5a4. Sen Git-tila verrattiin ennen ja jälkeen tavuilleen samaksi: aiemmat keskeneräiset muutokset säilyivät. Yksityistä kehityshaaraa tai sen avaimia ei julkaistu. Korjatun yhteisen automaattihaun häiriöilmoitus #33 suljettiin vasta julkisen aineiston tarkistamisen jälkeen.
+
+Tämä lopputarkistus tallennetaan erilliseen dokumentointihaaraan dokumentointi/julkaisuraportti-20261204. Dokumentointicommit ei muuta jo julkaistua sovellusta eikä aineistoa. Commitviesti: Kirjaa varmennetut julkaisut ja automaattihaun lopputulokset.

@@ -78,3 +78,9 @@ Commitviesti: Julkaise Kisat-osio ja yhteinen tunnittainen tietohaku.
 Ensimmäinen pakollinen GitHub-testiajo 47122505882 onnistui. Paikallisen koko kierroksen 315 muuta testiä onnistuivat; vanhat neljän navigointipainikkeen odotukset korjattiin ja koko navigointi-/mobiilitiedostojen 63 testiä läpäisivät uusintatarkistuksen.
 
 Päähaaraan tuli yön aikana kolme hyväksyttyä aineistopäivitystä (#28, #29 ja #30). Ne yhdistettiin julkaisuhaaraan. Uusin hyväksytty SQLite säilytettiin ja täydentävä Kisat-aineisto kohdistettiin siihen uudelleen. Tulokset ja ottelut muodostettiin työkaluilla; uutta lähdehakua tai hyväksymättömiä tulosmuutoksia ei tehty. Yhdistetty versio testataan uudelleen GitHubissa ennen julkaisua.
+
+## Toteutunut julkinen julkaisu 4.12.2026
+
+Muutospyyntö #27 julkaistiin päähaaraan commitilla 654697f3f67f8f322473d2c106ac90f0ece9126b. Lopullinen PR-testi 47352806747 ja päähaaran testaus/Pages-julkaisu 47357964599 onnistuivat. Julkisen sivuston tiedostot vastasivat julkaistua commitia ja Kisat-profiili avautui Chromium- ja WebKit-puhelinkoossa ilman JavaScript-virheitä tai sivusuuntaista ylivuotoa. Yksityinen palvelin, avaimet ja testibanneri jäivät pois julkisesta paketista. Julkaisun jälkeinen lisätoimintojen tarkistus on raportissa julkaisuvalmius-P1-P2-2026-12-04.md; oikean yhteisen haun arkistoversion korjaus ja end-to-end-ketju on raportissa kisat-lahdehistoria-2026-12-04.md.
+
+Jatkotyön julkaisu ja julkisen sivun lopputarkistus valmistuivat 5.12.2026. Viimeksi varmennettu pääversio: 15feb5a4, testaus ja Pages-julkaisu 47481500141 onnistuivat. Yksityiskohtainen raportti: tarkistukset/julkaisuvalmius-P1-P2-2026-12-04.md.
