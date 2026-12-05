@@ -1,16 +1,16 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-05T04:33:59.136236+00:00
+Tarkistettu: 2026-12-05T22:33:32.911954+00:00
 
 ```json
 {
-  "updated": 65,
-  "preserved": 2,
-  "failed": 0,
-  "attempted": 67,
-  "competitions": 347,
-  "matches": 57201,
-  "excluded": 2493,
+  "updated": 343,
+  "preserved": 5,
+  "failed": 2,
+  "attempted": 350,
+  "competitions": 348,
+  "matches": 57286,
+  "excluded": 2495,
   "sourceIssues": 366,
   "coverageMissing": 2
 }
@@ -26,11 +26,16 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 67 kilpailua, 10258 ottelua
+- 2026: 68 kilpailua, 10343 ottelua
 
 ## Tarkistettavat kilpailut
 
+- https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/VT/2020/FI/200229_Seinaejoki/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
+- https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
+- https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm — preserved: Yhtään ottelua ei voitu vahvistaa
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita

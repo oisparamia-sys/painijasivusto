@@ -375694,12 +375694,707 @@ window.PAINI_SHARED_DATA = {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
       "textSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/FIN2088493439_tab.txt",
       "fileInfo": "LigaDB · ajastettu haku · 2026-12-04"
+    },
+    {
+      "title": "Symppis painit + piirinmestaruus (HyPk)",
+      "details": "Hyvinkää, 5.12.2026",
+      "rows": [
+        {
+          "place": 1,
+          "name": "Elma Kauppinen",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "21",
+          "category": "Symppis tytöt",
+          "resultId": "tulos-040563",
+          "athleteId": "painija-001176"
+        },
+        {
+          "place": 2,
+          "name": "Emilia Härkänen",
+          "club": "Järvenpään Voimailijat",
+          "weight": "21",
+          "category": "Symppis tytöt",
+          "resultId": "tulos-040564",
+          "athleteId": "painija-040174"
+        },
+        {
+          "place": 3,
+          "name": "Anni Nyström",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "21",
+          "category": "Symppis tytöt",
+          "resultId": "tulos-040565",
+          "athleteId": "painija-015803"
+        },
+        {
+          "place": 1,
+          "name": "Dominic Tumasevits",
+          "club": "Järvenpään Voimailijat",
+          "weight": "19",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040566",
+          "athleteId": "painija-033073"
+        },
+        {
+          "place": 2,
+          "name": "Sefer Arifi",
+          "club": "Kirkkonummen Urheilijat",
+          "weight": "19",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040567",
+          "athleteId": "painija-040177"
+        },
+        {
+          "place": 3,
+          "name": "Omar Chaichai",
+          "club": "Vantaan Sampo",
+          "weight": "19",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040568",
+          "athleteId": "painija-001173"
+        },
+        {
+          "place": 1,
+          "name": "Oliver Leinonen",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "20",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040569",
+          "athleteId": "painija-040179"
+        },
+        {
+          "place": 2,
+          "name": "Lucas Tönts",
+          "club": "Vantaan Sampo",
+          "weight": "20",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040570",
+          "athleteId": "painija-016057"
+        },
+        {
+          "place": 3,
+          "name": "Jone Tallberg",
+          "club": "Järvenpään Voimailijat",
+          "weight": "20",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040571",
+          "athleteId": "painija-034528"
+        },
+        {
+          "place": 1,
+          "name": "Faruk Turluev",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "22",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040572",
+          "athleteId": "painija-040182"
+        },
+        {
+          "place": 2,
+          "name": "Matias Kokkonen",
+          "club": "Helsingin Haka",
+          "weight": "22",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040573",
+          "athleteId": "painija-013132"
+        },
+        {
+          "place": 3,
+          "name": "Eemeli Lappalainen",
+          "club": "Helsingin Haka",
+          "weight": "22",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040574",
+          "athleteId": "painija-015816"
+        },
+        {
+          "place": 4,
+          "name": "Oiva Saariaho",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "22",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040575",
+          "athleteId": "painija-040185"
+        },
+        {
+          "place": 1,
+          "name": "Aaro Koski",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "23",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040576",
+          "athleteId": "painija-015823"
+        },
+        {
+          "place": 2,
+          "name": "Abdulhalim Turluev",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "23",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040577",
+          "athleteId": "painija-040187"
+        },
+        {
+          "place": 3,
+          "name": "Werner Vesterinen",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "23",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040578",
+          "athleteId": "painija-001180"
+        },
+        {
+          "place": 1,
+          "name": "Joel Sulkama",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "24",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040579",
+          "athleteId": "painija-016070"
+        },
+        {
+          "place": 2,
+          "name": "Luka Piira",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "24",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040580",
+          "athleteId": "painija-040190"
+        },
+        {
+          "place": 1,
+          "name": "Miro Hulkkonen",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "25",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040581",
+          "athleteId": "painija-001184"
+        },
+        {
+          "place": 2,
+          "name": "Roni Tallberg",
+          "club": "Järvenpään Voimailijat",
+          "weight": "25",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040582",
+          "athleteId": "painija-000011"
+        },
+        {
+          "place": 3,
+          "name": "Rejan Arifi",
+          "club": "Kirkkonummen Urheilijat",
+          "weight": "25",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040583",
+          "athleteId": "painija-040193"
+        },
+        {
+          "place": 4,
+          "name": "Konrad Eklund",
+          "club": "Porvoon Weikot",
+          "weight": "25",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040584",
+          "athleteId": "painija-001127"
+        },
+        {
+          "place": 1,
+          "name": "Oiva Kauppala",
+          "club": "Järvenpään Voimailijat",
+          "weight": "26",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040585",
+          "athleteId": "painija-001125"
+        },
+        {
+          "place": 2,
+          "name": "Devin Johansson",
+          "club": "Porvoon Weikot",
+          "weight": "26",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040586",
+          "athleteId": "painija-000503"
+        },
+        {
+          "place": 3,
+          "name": "Ilmari Matkaniemi",
+          "club": "Järvenpään Voimailijat",
+          "weight": "26",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040587",
+          "athleteId": "painija-033094"
+        },
+        {
+          "place": 4,
+          "name": "Ibrahim Chaichai",
+          "club": "Vantaan Sampo",
+          "weight": "26",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040588",
+          "athleteId": "painija-001191"
+        },
+        {
+          "place": 1,
+          "name": "Mattias Vainika",
+          "club": "Vantaan Sampo",
+          "weight": "27",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040589",
+          "athleteId": "painija-000496"
+        },
+        {
+          "place": 2,
+          "name": "Leon Sadeniitty",
+          "club": "Lohjan Voimailijat",
+          "weight": "27",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040590",
+          "athleteId": "painija-001134"
+        },
+        {
+          "place": 3,
+          "name": "Aron Wikstedt",
+          "club": "Kirkkonummen Urheilijat",
+          "weight": "27",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040591",
+          "athleteId": "painija-034540"
+        },
+        {
+          "place": 4,
+          "name": "Niki Grönholm",
+          "club": "Järvenpään Voimailijat",
+          "weight": "27",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040592",
+          "athleteId": "painija-000505"
+        },
+        {
+          "place": 1,
+          "name": "Theodor Graf",
+          "club": "Karkkilan Urheilijat",
+          "weight": "28",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040593",
+          "athleteId": "painija-000504"
+        },
+        {
+          "place": 2,
+          "name": "Abdul-Malik Osmaev",
+          "club": "Helsingin Paini-Miehet",
+          "weight": "28",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040594",
+          "athleteId": "painija-040204"
+        },
+        {
+          "place": 3,
+          "name": "Nyyti Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "28",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040595",
+          "athleteId": "painija-000018"
+        },
+        {
+          "place": 1,
+          "name": "Oiva Alhonen",
+          "club": "Lohjan Voimailijat",
+          "weight": "29",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040596",
+          "athleteId": "painija-000512"
+        },
+        {
+          "place": 2,
+          "name": "Kasmir Eklund",
+          "club": "Porvoon Weikot",
+          "weight": "29",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040597",
+          "athleteId": "painija-000507"
+        },
+        {
+          "place": 1,
+          "name": "Konsta Pippuri",
+          "club": "Vantaan Sampo",
+          "weight": "32",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040598",
+          "athleteId": "painija-001141"
+        },
+        {
+          "place": 2,
+          "name": "Oscar Zerilli",
+          "club": "Vantaan Sampo",
+          "weight": "32",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040599",
+          "athleteId": "painija-001138"
+        },
+        {
+          "place": 1,
+          "name": "Nuppu Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "34",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040600",
+          "athleteId": "painija-000005"
+        },
+        {
+          "place": 2,
+          "name": "Hugo Grönholm",
+          "club": "Järvenpään Voimailijat",
+          "weight": "34",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040601",
+          "athleteId": "painija-000021"
+        },
+        {
+          "place": 3,
+          "name": "Jikolas Torjama",
+          "club": "Karkkilan Urheilijat",
+          "weight": "34",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040602",
+          "athleteId": "painija-001214"
+        },
+        {
+          "place": 1,
+          "name": "Bahoz Dadkoush",
+          "club": "Porvoon Weikot",
+          "weight": "37",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040603",
+          "athleteId": "painija-001159"
+        },
+        {
+          "place": 2,
+          "name": "Viljo Varis",
+          "club": "Hyvinkään Painiklubi",
+          "weight": "37",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040604",
+          "athleteId": "painija-001219"
+        },
+        {
+          "place": 3,
+          "name": "Aleksi Lappalainen",
+          "club": "Helsingin Haka",
+          "weight": "37",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040605",
+          "athleteId": "painija-034568"
+        },
+        {
+          "place": 1,
+          "name": "Onni Wallenius",
+          "club": "Lohjan Voimailijat",
+          "weight": "45",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040606",
+          "athleteId": "painija-001232"
+        },
+        {
+          "place": 2,
+          "name": "Markus Vainika",
+          "club": "Vantaan Sampo",
+          "weight": "45",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040607",
+          "athleteId": "painija-040217"
+        },
+        {
+          "place": 3,
+          "name": "Alma Casalegno",
+          "club": "Järvenpään Voimailijat",
+          "weight": "45",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040608",
+          "athleteId": "painija-000539"
+        },
+        {
+          "place": 4,
+          "name": "Jaslak Torjama",
+          "club": "Karkkilan Urheilijat",
+          "weight": "45",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040609",
+          "athleteId": "painija-001237"
+        },
+        {
+          "place": 1,
+          "name": "Jemi Torjama",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040610",
+          "athleteId": "painija-001238"
+        },
+        {
+          "place": 2,
+          "name": "Jompe Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040611",
+          "athleteId": "painija-000031"
+        },
+        {
+          "place": 3,
+          "name": "Jippu Torjama",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040612",
+          "athleteId": "painija-001240"
+        },
+        {
+          "place": 4,
+          "name": "Jessika Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "Symppis pojat",
+          "resultId": "tulos-040613",
+          "athleteId": "painija-000534"
+        },
+        {
+          "place": 1,
+          "name": "Elma Kauppinen",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "20",
+          "category": "PM Pojat",
+          "resultId": "tulos-040614",
+          "athleteId": "painija-001176"
+        },
+        {
+          "place": 2,
+          "name": "Dominic Tumasevits",
+          "club": "Järvenpään Voimailijat",
+          "weight": "20",
+          "category": "PM Pojat",
+          "resultId": "tulos-040615",
+          "athleteId": "painija-033073"
+        },
+        {
+          "place": 1,
+          "name": "Aaro Koski",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "25",
+          "category": "PM Pojat",
+          "resultId": "tulos-040616",
+          "athleteId": "painija-015823"
+        },
+        {
+          "place": 2,
+          "name": "Roni Tallberg",
+          "club": "Järvenpään Voimailijat",
+          "weight": "25",
+          "category": "PM Pojat",
+          "resultId": "tulos-040617",
+          "athleteId": "painija-000011"
+        },
+        {
+          "place": 3,
+          "name": "Niki Grönholm",
+          "club": "Järvenpään Voimailijat",
+          "weight": "25",
+          "category": "PM Pojat",
+          "resultId": "tulos-040618",
+          "athleteId": "painija-000505"
+        },
+        {
+          "place": 4,
+          "name": "Konrad Eklund",
+          "club": "Porvoon Weikot",
+          "weight": "25",
+          "category": "PM Pojat",
+          "resultId": "tulos-040619",
+          "athleteId": "painija-001127"
+        },
+        {
+          "place": 1,
+          "name": "Mattias Vainika",
+          "club": "Vantaan Sampo",
+          "weight": "27",
+          "category": "PM Pojat",
+          "resultId": "tulos-040620",
+          "athleteId": "painija-000496"
+        },
+        {
+          "place": 2,
+          "name": "Oiva Kauppala",
+          "club": "Järvenpään Voimailijat",
+          "weight": "27",
+          "category": "PM Pojat",
+          "resultId": "tulos-040621",
+          "athleteId": "painija-001125"
+        },
+        {
+          "place": 3,
+          "name": "Devin Johansson",
+          "club": "Porvoon Weikot",
+          "weight": "27",
+          "category": "PM Pojat",
+          "resultId": "tulos-040622",
+          "athleteId": "painija-000503"
+        },
+        {
+          "place": 4,
+          "name": "Ilmari Matkaniemi",
+          "club": "Järvenpään Voimailijat",
+          "weight": "27",
+          "category": "PM Pojat",
+          "resultId": "tulos-040623",
+          "athleteId": "painija-033094"
+        },
+        {
+          "place": 1,
+          "name": "Theodor Graf",
+          "club": "Karkkilan Urheilijat",
+          "weight": "30",
+          "category": "PM Pojat",
+          "resultId": "tulos-040624",
+          "athleteId": "painija-000504"
+        },
+        {
+          "place": 2,
+          "name": "Kasmir Eklund",
+          "club": "Porvoon Weikot",
+          "weight": "30",
+          "category": "PM Pojat",
+          "resultId": "tulos-040625",
+          "athleteId": "painija-000507"
+        },
+        {
+          "place": 3,
+          "name": "Nyyti Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "30",
+          "category": "PM Pojat",
+          "resultId": "tulos-040626",
+          "athleteId": "painija-000018"
+        },
+        {
+          "place": 1,
+          "name": "Hugo Grönholm",
+          "club": "Järvenpään Voimailijat",
+          "weight": "33",
+          "category": "PM Pojat",
+          "resultId": "tulos-040627",
+          "athleteId": "painija-000021"
+        },
+        {
+          "place": 2,
+          "name": "Eemil Hietala",
+          "club": "Ylä-Tikkurilan Kipinä",
+          "weight": "33",
+          "category": "PM Pojat",
+          "resultId": "tulos-040628",
+          "athleteId": "painija-000042"
+        },
+        {
+          "place": 3,
+          "name": "Nuppu Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "33",
+          "category": "PM Pojat",
+          "resultId": "tulos-040629",
+          "athleteId": "painija-000005"
+        },
+        {
+          "place": 4,
+          "name": "Oscar Zerilli",
+          "club": "Vantaan Sampo",
+          "weight": "33",
+          "category": "PM Pojat",
+          "resultId": "tulos-040630",
+          "athleteId": "painija-001138"
+        },
+        {
+          "place": 1,
+          "name": "Alma Casalegno",
+          "club": "Järvenpään Voimailijat",
+          "weight": "42",
+          "category": "PM Pojat",
+          "resultId": "tulos-040631",
+          "athleteId": "painija-000539"
+        },
+        {
+          "place": 2,
+          "name": "Bahoz Dadkoush",
+          "club": "Porvoon Weikot",
+          "weight": "42",
+          "category": "PM Pojat",
+          "resultId": "tulos-040632",
+          "athleteId": "painija-001159"
+        },
+        {
+          "place": 1,
+          "name": "Jompe Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "52",
+          "category": "PM Pojat",
+          "resultId": "tulos-040633",
+          "athleteId": "painija-000031"
+        },
+        {
+          "place": 2,
+          "name": "Markus Vainika",
+          "club": "Vantaan Sampo",
+          "weight": "52",
+          "category": "PM Pojat",
+          "resultId": "tulos-040634",
+          "athleteId": "painija-040217"
+        },
+        {
+          "place": 1,
+          "name": "Jemi Torjama",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "PM Pojat",
+          "resultId": "tulos-040635",
+          "athleteId": "painija-001238"
+        },
+        {
+          "place": 2,
+          "name": "Jippu Torjama",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "PM Pojat",
+          "resultId": "tulos-040636",
+          "athleteId": "painija-001240"
+        },
+        {
+          "place": 3,
+          "name": "Jessika Utriainen",
+          "club": "Karkkilan Urheilijat",
+          "weight": "60",
+          "category": "PM Pojat",
+          "resultId": "tulos-040637",
+          "athleteId": "painija-000534"
+        }
+      ],
+      "skipped": 0,
+      "categoryStyles": {
+        "Symppis tytöt": "freestyle",
+        "Symppis pojat": "freestyle",
+        "PM Pojat": "freestyle"
+      },
+      "styleSources": {
+        "Symppis tytöt": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611230tlges.htm",
+        "Symppis pojat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611231tlges.htm",
+        "PM Pojat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233tlges.htm"
+      },
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "textSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN120906112_tab.txt",
+      "fileInfo": "LigaDB · ajastettu haku · 2026-12-05"
     }
   ],
   "athleteRegistry": {
     "version": 1,
-    "nextAthlete": 40173,
-    "nextResult": 40563,
+    "nextAthlete": 40248,
+    "nextResult": 40638,
     "athletes": [
       {
         "id": "painija-000001",
@@ -609723,6 +610418,446 @@ window.PAINI_SHARED_DATA = {
         "name": "Elmeri Lehtimäki",
         "status": "unreviewed",
         "mergedInto": "painija-016146"
+      },
+      {
+        "id": "painija-040173",
+        "name": "Elma Kauppinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001176"
+      },
+      {
+        "id": "painija-040174",
+        "name": "Emilia Härkänen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040175",
+        "name": "Anni Nyström",
+        "status": "unreviewed",
+        "mergedInto": "painija-015803"
+      },
+      {
+        "id": "painija-040176",
+        "name": "Dominic Tumasevits",
+        "status": "unreviewed",
+        "mergedInto": "painija-033073"
+      },
+      {
+        "id": "painija-040177",
+        "name": "Sefer Arifi",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040178",
+        "name": "Omar Chaichai",
+        "status": "unreviewed",
+        "mergedInto": "painija-001173"
+      },
+      {
+        "id": "painija-040179",
+        "name": "Oliver Leinonen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040180",
+        "name": "Lucas Tönts",
+        "status": "unreviewed",
+        "mergedInto": "painija-016057"
+      },
+      {
+        "id": "painija-040181",
+        "name": "Jone Tallberg",
+        "status": "unreviewed",
+        "mergedInto": "painija-034528"
+      },
+      {
+        "id": "painija-040182",
+        "name": "Faruk Turluev",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040183",
+        "name": "Matias Kokkonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-013132"
+      },
+      {
+        "id": "painija-040184",
+        "name": "Eemeli Lappalainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-015816"
+      },
+      {
+        "id": "painija-040185",
+        "name": "Oiva Saariaho",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040186",
+        "name": "Aaro Koski",
+        "status": "unreviewed",
+        "mergedInto": "painija-015823"
+      },
+      {
+        "id": "painija-040187",
+        "name": "Abdulhalim Turluev",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040188",
+        "name": "Werner Vesterinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001180"
+      },
+      {
+        "id": "painija-040189",
+        "name": "Joel Sulkama",
+        "status": "unreviewed",
+        "mergedInto": "painija-016070"
+      },
+      {
+        "id": "painija-040190",
+        "name": "Luka Piira",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040191",
+        "name": "Miro Hulkkonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001184"
+      },
+      {
+        "id": "painija-040192",
+        "name": "Roni Tallberg",
+        "status": "unreviewed",
+        "mergedInto": "painija-000011"
+      },
+      {
+        "id": "painija-040193",
+        "name": "Rejan Arifi",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040194",
+        "name": "Konrad Eklund",
+        "status": "unreviewed",
+        "mergedInto": "painija-001127"
+      },
+      {
+        "id": "painija-040195",
+        "name": "Oiva Kauppala",
+        "status": "unreviewed",
+        "mergedInto": "painija-001125"
+      },
+      {
+        "id": "painija-040196",
+        "name": "Devin Johansson",
+        "status": "unreviewed",
+        "mergedInto": "painija-000503"
+      },
+      {
+        "id": "painija-040197",
+        "name": "Ilmari Matkaniemi",
+        "status": "unreviewed",
+        "mergedInto": "painija-033094"
+      },
+      {
+        "id": "painija-040198",
+        "name": "Ibrahim Chaichai",
+        "status": "unreviewed",
+        "mergedInto": "painija-001191"
+      },
+      {
+        "id": "painija-040199",
+        "name": "Mattias Vainika",
+        "status": "unreviewed",
+        "mergedInto": "painija-000496"
+      },
+      {
+        "id": "painija-040200",
+        "name": "Leon Sadeniitty",
+        "status": "unreviewed",
+        "mergedInto": "painija-001134"
+      },
+      {
+        "id": "painija-040201",
+        "name": "Aron Wikstedt",
+        "status": "unreviewed",
+        "mergedInto": "painija-034540"
+      },
+      {
+        "id": "painija-040202",
+        "name": "Niki Grönholm",
+        "status": "unreviewed",
+        "mergedInto": "painija-000505"
+      },
+      {
+        "id": "painija-040203",
+        "name": "Theodor Graf",
+        "status": "unreviewed",
+        "mergedInto": "painija-000504"
+      },
+      {
+        "id": "painija-040204",
+        "name": "Abdul-Malik Osmaev",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040205",
+        "name": "Nyyti Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000018"
+      },
+      {
+        "id": "painija-040206",
+        "name": "Oiva Alhonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000512"
+      },
+      {
+        "id": "painija-040207",
+        "name": "Kasmir Eklund",
+        "status": "unreviewed",
+        "mergedInto": "painija-000507"
+      },
+      {
+        "id": "painija-040208",
+        "name": "Konsta Pippuri",
+        "status": "unreviewed",
+        "mergedInto": "painija-001141"
+      },
+      {
+        "id": "painija-040209",
+        "name": "Oscar Zerilli",
+        "status": "unreviewed",
+        "mergedInto": "painija-001138"
+      },
+      {
+        "id": "painija-040210",
+        "name": "Nuppu Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000005"
+      },
+      {
+        "id": "painija-040211",
+        "name": "Hugo Grönholm",
+        "status": "unreviewed",
+        "mergedInto": "painija-000021"
+      },
+      {
+        "id": "painija-040212",
+        "name": "Jikolas Torjama",
+        "status": "unreviewed",
+        "mergedInto": "painija-001214"
+      },
+      {
+        "id": "painija-040213",
+        "name": "Bahoz Dadkoush",
+        "status": "unreviewed",
+        "mergedInto": "painija-001159"
+      },
+      {
+        "id": "painija-040214",
+        "name": "Viljo Varis",
+        "status": "unreviewed",
+        "mergedInto": "painija-001219"
+      },
+      {
+        "id": "painija-040215",
+        "name": "Aleksi Lappalainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-034568"
+      },
+      {
+        "id": "painija-040216",
+        "name": "Onni Wallenius",
+        "status": "unreviewed",
+        "mergedInto": "painija-001232"
+      },
+      {
+        "id": "painija-040217",
+        "name": "Markus Vainika",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040218",
+        "name": "Alma Casalegno",
+        "status": "unreviewed",
+        "mergedInto": "painija-000539"
+      },
+      {
+        "id": "painija-040219",
+        "name": "Jaslak Torjama",
+        "status": "unreviewed",
+        "mergedInto": "painija-001237"
+      },
+      {
+        "id": "painija-040220",
+        "name": "Jemi Torjama",
+        "status": "unreviewed",
+        "mergedInto": "painija-001238"
+      },
+      {
+        "id": "painija-040221",
+        "name": "Jompe Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000031"
+      },
+      {
+        "id": "painija-040222",
+        "name": "Jippu Torjama",
+        "status": "unreviewed",
+        "mergedInto": "painija-001240"
+      },
+      {
+        "id": "painija-040223",
+        "name": "Jessika Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000534"
+      },
+      {
+        "id": "painija-040224",
+        "name": "Elma Kauppinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-001176"
+      },
+      {
+        "id": "painija-040225",
+        "name": "Dominic Tumasevits",
+        "status": "unreviewed",
+        "mergedInto": "painija-033073"
+      },
+      {
+        "id": "painija-040226",
+        "name": "Aaro Koski",
+        "status": "unreviewed",
+        "mergedInto": "painija-015823"
+      },
+      {
+        "id": "painija-040227",
+        "name": "Roni Tallberg",
+        "status": "unreviewed",
+        "mergedInto": "painija-000011"
+      },
+      {
+        "id": "painija-040228",
+        "name": "Niki Grönholm",
+        "status": "unreviewed",
+        "mergedInto": "painija-000505"
+      },
+      {
+        "id": "painija-040229",
+        "name": "Konrad Eklund",
+        "status": "unreviewed",
+        "mergedInto": "painija-001127"
+      },
+      {
+        "id": "painija-040230",
+        "name": "Mattias Vainika",
+        "status": "unreviewed",
+        "mergedInto": "painija-000496"
+      },
+      {
+        "id": "painija-040231",
+        "name": "Oiva Kauppala",
+        "status": "unreviewed",
+        "mergedInto": "painija-001125"
+      },
+      {
+        "id": "painija-040232",
+        "name": "Devin Johansson",
+        "status": "unreviewed",
+        "mergedInto": "painija-000503"
+      },
+      {
+        "id": "painija-040233",
+        "name": "Ilmari Matkaniemi",
+        "status": "unreviewed",
+        "mergedInto": "painija-033094"
+      },
+      {
+        "id": "painija-040234",
+        "name": "Theodor Graf",
+        "status": "unreviewed",
+        "mergedInto": "painija-000504"
+      },
+      {
+        "id": "painija-040235",
+        "name": "Kasmir Eklund",
+        "status": "unreviewed",
+        "mergedInto": "painija-000507"
+      },
+      {
+        "id": "painija-040236",
+        "name": "Nyyti Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000018"
+      },
+      {
+        "id": "painija-040237",
+        "name": "Hugo Grönholm",
+        "status": "unreviewed",
+        "mergedInto": "painija-000021"
+      },
+      {
+        "id": "painija-040238",
+        "name": "Eemil Hietala",
+        "status": "unreviewed",
+        "mergedInto": "painija-000042"
+      },
+      {
+        "id": "painija-040239",
+        "name": "Nuppu Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000005"
+      },
+      {
+        "id": "painija-040240",
+        "name": "Oscar Zerilli",
+        "status": "unreviewed",
+        "mergedInto": "painija-001138"
+      },
+      {
+        "id": "painija-040241",
+        "name": "Alma Casalegno",
+        "status": "unreviewed",
+        "mergedInto": "painija-000539"
+      },
+      {
+        "id": "painija-040242",
+        "name": "Bahoz Dadkoush",
+        "status": "unreviewed",
+        "mergedInto": "painija-001159"
+      },
+      {
+        "id": "painija-040243",
+        "name": "Jompe Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000031"
+      },
+      {
+        "id": "painija-040244",
+        "name": "Markus Vainika",
+        "status": "unreviewed",
+        "mergedInto": "painija-040217"
+      },
+      {
+        "id": "painija-040245",
+        "name": "Jemi Torjama",
+        "status": "unreviewed",
+        "mergedInto": "painija-001238"
+      },
+      {
+        "id": "painija-040246",
+        "name": "Jippu Torjama",
+        "status": "unreviewed",
+        "mergedInto": "painija-001240"
+      },
+      {
+        "id": "painija-040247",
+        "name": "Jessika Utriainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000534"
       }
     ],
     "history": [
@@ -1668693,9 +1669828,1458 @@ window.PAINI_SHARED_DATA = {
             }
           }
         ]
+      },
+      {
+        "label": "Hyväksy kilpailutuonti (1)",
+        "kind": "import",
+        "at": "2026-12-05T22:33:27.237Z",
+        "people": [
+          {
+            "id": "painija-040173",
+            "before": null,
+            "after": {
+              "id": "painija-040173",
+              "name": "Elma Kauppinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001176"
+            }
+          },
+          {
+            "id": "painija-040174",
+            "before": null,
+            "after": {
+              "id": "painija-040174",
+              "name": "Emilia Härkänen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040175",
+            "before": null,
+            "after": {
+              "id": "painija-040175",
+              "name": "Anni Nyström",
+              "status": "unreviewed",
+              "mergedInto": "painija-015803"
+            }
+          },
+          {
+            "id": "painija-040176",
+            "before": null,
+            "after": {
+              "id": "painija-040176",
+              "name": "Dominic Tumasevits",
+              "status": "unreviewed",
+              "mergedInto": "painija-033073"
+            }
+          },
+          {
+            "id": "painija-040177",
+            "before": null,
+            "after": {
+              "id": "painija-040177",
+              "name": "Sefer Arifi",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040178",
+            "before": null,
+            "after": {
+              "id": "painija-040178",
+              "name": "Omar Chaichai",
+              "status": "unreviewed",
+              "mergedInto": "painija-001173"
+            }
+          },
+          {
+            "id": "painija-040179",
+            "before": null,
+            "after": {
+              "id": "painija-040179",
+              "name": "Oliver Leinonen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040180",
+            "before": null,
+            "after": {
+              "id": "painija-040180",
+              "name": "Lucas Tönts",
+              "status": "unreviewed",
+              "mergedInto": "painija-016057"
+            }
+          },
+          {
+            "id": "painija-040181",
+            "before": null,
+            "after": {
+              "id": "painija-040181",
+              "name": "Jone Tallberg",
+              "status": "unreviewed",
+              "mergedInto": "painija-034528"
+            }
+          },
+          {
+            "id": "painija-040182",
+            "before": null,
+            "after": {
+              "id": "painija-040182",
+              "name": "Faruk Turluev",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040183",
+            "before": null,
+            "after": {
+              "id": "painija-040183",
+              "name": "Matias Kokkonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-013132"
+            }
+          },
+          {
+            "id": "painija-040184",
+            "before": null,
+            "after": {
+              "id": "painija-040184",
+              "name": "Eemeli Lappalainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-015816"
+            }
+          },
+          {
+            "id": "painija-040185",
+            "before": null,
+            "after": {
+              "id": "painija-040185",
+              "name": "Oiva Saariaho",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040186",
+            "before": null,
+            "after": {
+              "id": "painija-040186",
+              "name": "Aaro Koski",
+              "status": "unreviewed",
+              "mergedInto": "painija-015823"
+            }
+          },
+          {
+            "id": "painija-040187",
+            "before": null,
+            "after": {
+              "id": "painija-040187",
+              "name": "Abdulhalim Turluev",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040188",
+            "before": null,
+            "after": {
+              "id": "painija-040188",
+              "name": "Werner Vesterinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001180"
+            }
+          },
+          {
+            "id": "painija-040189",
+            "before": null,
+            "after": {
+              "id": "painija-040189",
+              "name": "Joel Sulkama",
+              "status": "unreviewed",
+              "mergedInto": "painija-016070"
+            }
+          },
+          {
+            "id": "painija-040190",
+            "before": null,
+            "after": {
+              "id": "painija-040190",
+              "name": "Luka Piira",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040191",
+            "before": null,
+            "after": {
+              "id": "painija-040191",
+              "name": "Miro Hulkkonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001184"
+            }
+          },
+          {
+            "id": "painija-040192",
+            "before": null,
+            "after": {
+              "id": "painija-040192",
+              "name": "Roni Tallberg",
+              "status": "unreviewed",
+              "mergedInto": "painija-000011"
+            }
+          },
+          {
+            "id": "painija-040193",
+            "before": null,
+            "after": {
+              "id": "painija-040193",
+              "name": "Rejan Arifi",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040194",
+            "before": null,
+            "after": {
+              "id": "painija-040194",
+              "name": "Konrad Eklund",
+              "status": "unreviewed",
+              "mergedInto": "painija-001127"
+            }
+          },
+          {
+            "id": "painija-040195",
+            "before": null,
+            "after": {
+              "id": "painija-040195",
+              "name": "Oiva Kauppala",
+              "status": "unreviewed",
+              "mergedInto": "painija-001125"
+            }
+          },
+          {
+            "id": "painija-040196",
+            "before": null,
+            "after": {
+              "id": "painija-040196",
+              "name": "Devin Johansson",
+              "status": "unreviewed",
+              "mergedInto": "painija-000503"
+            }
+          },
+          {
+            "id": "painija-040197",
+            "before": null,
+            "after": {
+              "id": "painija-040197",
+              "name": "Ilmari Matkaniemi",
+              "status": "unreviewed",
+              "mergedInto": "painija-033094"
+            }
+          },
+          {
+            "id": "painija-040198",
+            "before": null,
+            "after": {
+              "id": "painija-040198",
+              "name": "Ibrahim Chaichai",
+              "status": "unreviewed",
+              "mergedInto": "painija-001191"
+            }
+          },
+          {
+            "id": "painija-040199",
+            "before": null,
+            "after": {
+              "id": "painija-040199",
+              "name": "Mattias Vainika",
+              "status": "unreviewed",
+              "mergedInto": "painija-000496"
+            }
+          },
+          {
+            "id": "painija-040200",
+            "before": null,
+            "after": {
+              "id": "painija-040200",
+              "name": "Leon Sadeniitty",
+              "status": "unreviewed",
+              "mergedInto": "painija-001134"
+            }
+          },
+          {
+            "id": "painija-040201",
+            "before": null,
+            "after": {
+              "id": "painija-040201",
+              "name": "Aron Wikstedt",
+              "status": "unreviewed",
+              "mergedInto": "painija-034540"
+            }
+          },
+          {
+            "id": "painija-040202",
+            "before": null,
+            "after": {
+              "id": "painija-040202",
+              "name": "Niki Grönholm",
+              "status": "unreviewed",
+              "mergedInto": "painija-000505"
+            }
+          },
+          {
+            "id": "painija-040203",
+            "before": null,
+            "after": {
+              "id": "painija-040203",
+              "name": "Theodor Graf",
+              "status": "unreviewed",
+              "mergedInto": "painija-000504"
+            }
+          },
+          {
+            "id": "painija-040204",
+            "before": null,
+            "after": {
+              "id": "painija-040204",
+              "name": "Abdul-Malik Osmaev",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040205",
+            "before": null,
+            "after": {
+              "id": "painija-040205",
+              "name": "Nyyti Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000018"
+            }
+          },
+          {
+            "id": "painija-040206",
+            "before": null,
+            "after": {
+              "id": "painija-040206",
+              "name": "Oiva Alhonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000512"
+            }
+          },
+          {
+            "id": "painija-040207",
+            "before": null,
+            "after": {
+              "id": "painija-040207",
+              "name": "Kasmir Eklund",
+              "status": "unreviewed",
+              "mergedInto": "painija-000507"
+            }
+          },
+          {
+            "id": "painija-040208",
+            "before": null,
+            "after": {
+              "id": "painija-040208",
+              "name": "Konsta Pippuri",
+              "status": "unreviewed",
+              "mergedInto": "painija-001141"
+            }
+          },
+          {
+            "id": "painija-040209",
+            "before": null,
+            "after": {
+              "id": "painija-040209",
+              "name": "Oscar Zerilli",
+              "status": "unreviewed",
+              "mergedInto": "painija-001138"
+            }
+          },
+          {
+            "id": "painija-040210",
+            "before": null,
+            "after": {
+              "id": "painija-040210",
+              "name": "Nuppu Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000005"
+            }
+          },
+          {
+            "id": "painija-040211",
+            "before": null,
+            "after": {
+              "id": "painija-040211",
+              "name": "Hugo Grönholm",
+              "status": "unreviewed",
+              "mergedInto": "painija-000021"
+            }
+          },
+          {
+            "id": "painija-040212",
+            "before": null,
+            "after": {
+              "id": "painija-040212",
+              "name": "Jikolas Torjama",
+              "status": "unreviewed",
+              "mergedInto": "painija-001214"
+            }
+          },
+          {
+            "id": "painija-040213",
+            "before": null,
+            "after": {
+              "id": "painija-040213",
+              "name": "Bahoz Dadkoush",
+              "status": "unreviewed",
+              "mergedInto": "painija-001159"
+            }
+          },
+          {
+            "id": "painija-040214",
+            "before": null,
+            "after": {
+              "id": "painija-040214",
+              "name": "Viljo Varis",
+              "status": "unreviewed",
+              "mergedInto": "painija-001219"
+            }
+          },
+          {
+            "id": "painija-040215",
+            "before": null,
+            "after": {
+              "id": "painija-040215",
+              "name": "Aleksi Lappalainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-034568"
+            }
+          },
+          {
+            "id": "painija-040216",
+            "before": null,
+            "after": {
+              "id": "painija-040216",
+              "name": "Onni Wallenius",
+              "status": "unreviewed",
+              "mergedInto": "painija-001232"
+            }
+          },
+          {
+            "id": "painija-040217",
+            "before": null,
+            "after": {
+              "id": "painija-040217",
+              "name": "Markus Vainika",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040218",
+            "before": null,
+            "after": {
+              "id": "painija-040218",
+              "name": "Alma Casalegno",
+              "status": "unreviewed",
+              "mergedInto": "painija-000539"
+            }
+          },
+          {
+            "id": "painija-040219",
+            "before": null,
+            "after": {
+              "id": "painija-040219",
+              "name": "Jaslak Torjama",
+              "status": "unreviewed",
+              "mergedInto": "painija-001237"
+            }
+          },
+          {
+            "id": "painija-040220",
+            "before": null,
+            "after": {
+              "id": "painija-040220",
+              "name": "Jemi Torjama",
+              "status": "unreviewed",
+              "mergedInto": "painija-001238"
+            }
+          },
+          {
+            "id": "painija-040221",
+            "before": null,
+            "after": {
+              "id": "painija-040221",
+              "name": "Jompe Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000031"
+            }
+          },
+          {
+            "id": "painija-040222",
+            "before": null,
+            "after": {
+              "id": "painija-040222",
+              "name": "Jippu Torjama",
+              "status": "unreviewed",
+              "mergedInto": "painija-001240"
+            }
+          },
+          {
+            "id": "painija-040223",
+            "before": null,
+            "after": {
+              "id": "painija-040223",
+              "name": "Jessika Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000534"
+            }
+          },
+          {
+            "id": "painija-040224",
+            "before": null,
+            "after": {
+              "id": "painija-040224",
+              "name": "Elma Kauppinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-001176"
+            }
+          },
+          {
+            "id": "painija-040225",
+            "before": null,
+            "after": {
+              "id": "painija-040225",
+              "name": "Dominic Tumasevits",
+              "status": "unreviewed",
+              "mergedInto": "painija-033073"
+            }
+          },
+          {
+            "id": "painija-040226",
+            "before": null,
+            "after": {
+              "id": "painija-040226",
+              "name": "Aaro Koski",
+              "status": "unreviewed",
+              "mergedInto": "painija-015823"
+            }
+          },
+          {
+            "id": "painija-040227",
+            "before": null,
+            "after": {
+              "id": "painija-040227",
+              "name": "Roni Tallberg",
+              "status": "unreviewed",
+              "mergedInto": "painija-000011"
+            }
+          },
+          {
+            "id": "painija-040228",
+            "before": null,
+            "after": {
+              "id": "painija-040228",
+              "name": "Niki Grönholm",
+              "status": "unreviewed",
+              "mergedInto": "painija-000505"
+            }
+          },
+          {
+            "id": "painija-040229",
+            "before": null,
+            "after": {
+              "id": "painija-040229",
+              "name": "Konrad Eklund",
+              "status": "unreviewed",
+              "mergedInto": "painija-001127"
+            }
+          },
+          {
+            "id": "painija-040230",
+            "before": null,
+            "after": {
+              "id": "painija-040230",
+              "name": "Mattias Vainika",
+              "status": "unreviewed",
+              "mergedInto": "painija-000496"
+            }
+          },
+          {
+            "id": "painija-040231",
+            "before": null,
+            "after": {
+              "id": "painija-040231",
+              "name": "Oiva Kauppala",
+              "status": "unreviewed",
+              "mergedInto": "painija-001125"
+            }
+          },
+          {
+            "id": "painija-040232",
+            "before": null,
+            "after": {
+              "id": "painija-040232",
+              "name": "Devin Johansson",
+              "status": "unreviewed",
+              "mergedInto": "painija-000503"
+            }
+          },
+          {
+            "id": "painija-040233",
+            "before": null,
+            "after": {
+              "id": "painija-040233",
+              "name": "Ilmari Matkaniemi",
+              "status": "unreviewed",
+              "mergedInto": "painija-033094"
+            }
+          },
+          {
+            "id": "painija-040234",
+            "before": null,
+            "after": {
+              "id": "painija-040234",
+              "name": "Theodor Graf",
+              "status": "unreviewed",
+              "mergedInto": "painija-000504"
+            }
+          },
+          {
+            "id": "painija-040235",
+            "before": null,
+            "after": {
+              "id": "painija-040235",
+              "name": "Kasmir Eklund",
+              "status": "unreviewed",
+              "mergedInto": "painija-000507"
+            }
+          },
+          {
+            "id": "painija-040236",
+            "before": null,
+            "after": {
+              "id": "painija-040236",
+              "name": "Nyyti Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000018"
+            }
+          },
+          {
+            "id": "painija-040237",
+            "before": null,
+            "after": {
+              "id": "painija-040237",
+              "name": "Hugo Grönholm",
+              "status": "unreviewed",
+              "mergedInto": "painija-000021"
+            }
+          },
+          {
+            "id": "painija-040238",
+            "before": null,
+            "after": {
+              "id": "painija-040238",
+              "name": "Eemil Hietala",
+              "status": "unreviewed",
+              "mergedInto": "painija-000042"
+            }
+          },
+          {
+            "id": "painija-040239",
+            "before": null,
+            "after": {
+              "id": "painija-040239",
+              "name": "Nuppu Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000005"
+            }
+          },
+          {
+            "id": "painija-040240",
+            "before": null,
+            "after": {
+              "id": "painija-040240",
+              "name": "Oscar Zerilli",
+              "status": "unreviewed",
+              "mergedInto": "painija-001138"
+            }
+          },
+          {
+            "id": "painija-040241",
+            "before": null,
+            "after": {
+              "id": "painija-040241",
+              "name": "Alma Casalegno",
+              "status": "unreviewed",
+              "mergedInto": "painija-000539"
+            }
+          },
+          {
+            "id": "painija-040242",
+            "before": null,
+            "after": {
+              "id": "painija-040242",
+              "name": "Bahoz Dadkoush",
+              "status": "unreviewed",
+              "mergedInto": "painija-001159"
+            }
+          },
+          {
+            "id": "painija-040243",
+            "before": null,
+            "after": {
+              "id": "painija-040243",
+              "name": "Jompe Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000031"
+            }
+          },
+          {
+            "id": "painija-040244",
+            "before": null,
+            "after": {
+              "id": "painija-040244",
+              "name": "Markus Vainika",
+              "status": "unreviewed",
+              "mergedInto": "painija-040217"
+            }
+          },
+          {
+            "id": "painija-040245",
+            "before": null,
+            "after": {
+              "id": "painija-040245",
+              "name": "Jemi Torjama",
+              "status": "unreviewed",
+              "mergedInto": "painija-001238"
+            }
+          },
+          {
+            "id": "painija-040246",
+            "before": null,
+            "after": {
+              "id": "painija-040246",
+              "name": "Jippu Torjama",
+              "status": "unreviewed",
+              "mergedInto": "painija-001240"
+            }
+          },
+          {
+            "id": "painija-040247",
+            "before": null,
+            "after": {
+              "id": "painija-040247",
+              "name": "Jessika Utriainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000534"
+            }
+          }
+        ],
+        "assignments": [],
+        "competitions": [
+          {
+            "key": "[\"symppis painit + piirinmestaruus (hypk)\",\"hyvinkää, 5.12.2026\"]",
+            "before": null,
+            "after": {
+              "title": "Symppis painit + piirinmestaruus (HyPk)",
+              "details": "Hyvinkää, 5.12.2026",
+              "rows": [
+                {
+                  "place": 1,
+                  "name": "Elma Kauppinen",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "21",
+                  "category": "Symppis tytöt",
+                  "resultId": "tulos-040563",
+                  "athleteId": "painija-001176"
+                },
+                {
+                  "place": 2,
+                  "name": "Emilia Härkänen",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "21",
+                  "category": "Symppis tytöt",
+                  "resultId": "tulos-040564",
+                  "athleteId": "painija-040174"
+                },
+                {
+                  "place": 3,
+                  "name": "Anni Nyström",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "21",
+                  "category": "Symppis tytöt",
+                  "resultId": "tulos-040565",
+                  "athleteId": "painija-015803"
+                },
+                {
+                  "place": 1,
+                  "name": "Dominic Tumasevits",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "19",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040566",
+                  "athleteId": "painija-033073"
+                },
+                {
+                  "place": 2,
+                  "name": "Sefer Arifi",
+                  "club": "Kirkkonummen Urheilijat",
+                  "weight": "19",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040567",
+                  "athleteId": "painija-040177"
+                },
+                {
+                  "place": 3,
+                  "name": "Omar Chaichai",
+                  "club": "Vantaan Sampo",
+                  "weight": "19",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040568",
+                  "athleteId": "painija-001173"
+                },
+                {
+                  "place": 1,
+                  "name": "Oliver Leinonen",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "20",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040569",
+                  "athleteId": "painija-040179"
+                },
+                {
+                  "place": 2,
+                  "name": "Lucas Tönts",
+                  "club": "Vantaan Sampo",
+                  "weight": "20",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040570",
+                  "athleteId": "painija-016057"
+                },
+                {
+                  "place": 3,
+                  "name": "Jone Tallberg",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "20",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040571",
+                  "athleteId": "painija-034528"
+                },
+                {
+                  "place": 1,
+                  "name": "Faruk Turluev",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "22",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040572",
+                  "athleteId": "painija-040182"
+                },
+                {
+                  "place": 2,
+                  "name": "Matias Kokkonen",
+                  "club": "Helsingin Haka",
+                  "weight": "22",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040573",
+                  "athleteId": "painija-013132"
+                },
+                {
+                  "place": 3,
+                  "name": "Eemeli Lappalainen",
+                  "club": "Helsingin Haka",
+                  "weight": "22",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040574",
+                  "athleteId": "painija-015816"
+                },
+                {
+                  "place": 4,
+                  "name": "Oiva Saariaho",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "22",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040575",
+                  "athleteId": "painija-040185"
+                },
+                {
+                  "place": 1,
+                  "name": "Aaro Koski",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "23",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040576",
+                  "athleteId": "painija-015823"
+                },
+                {
+                  "place": 2,
+                  "name": "Abdulhalim Turluev",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "23",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040577",
+                  "athleteId": "painija-040187"
+                },
+                {
+                  "place": 3,
+                  "name": "Werner Vesterinen",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "23",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040578",
+                  "athleteId": "painija-001180"
+                },
+                {
+                  "place": 1,
+                  "name": "Joel Sulkama",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "24",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040579",
+                  "athleteId": "painija-016070"
+                },
+                {
+                  "place": 2,
+                  "name": "Luka Piira",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "24",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040580",
+                  "athleteId": "painija-040190"
+                },
+                {
+                  "place": 1,
+                  "name": "Miro Hulkkonen",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "25",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040581",
+                  "athleteId": "painija-001184"
+                },
+                {
+                  "place": 2,
+                  "name": "Roni Tallberg",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "25",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040582",
+                  "athleteId": "painija-000011"
+                },
+                {
+                  "place": 3,
+                  "name": "Rejan Arifi",
+                  "club": "Kirkkonummen Urheilijat",
+                  "weight": "25",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040583",
+                  "athleteId": "painija-040193"
+                },
+                {
+                  "place": 4,
+                  "name": "Konrad Eklund",
+                  "club": "Porvoon Weikot",
+                  "weight": "25",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040584",
+                  "athleteId": "painija-001127"
+                },
+                {
+                  "place": 1,
+                  "name": "Oiva Kauppala",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "26",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040585",
+                  "athleteId": "painija-001125"
+                },
+                {
+                  "place": 2,
+                  "name": "Devin Johansson",
+                  "club": "Porvoon Weikot",
+                  "weight": "26",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040586",
+                  "athleteId": "painija-000503"
+                },
+                {
+                  "place": 3,
+                  "name": "Ilmari Matkaniemi",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "26",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040587",
+                  "athleteId": "painija-033094"
+                },
+                {
+                  "place": 4,
+                  "name": "Ibrahim Chaichai",
+                  "club": "Vantaan Sampo",
+                  "weight": "26",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040588",
+                  "athleteId": "painija-001191"
+                },
+                {
+                  "place": 1,
+                  "name": "Mattias Vainika",
+                  "club": "Vantaan Sampo",
+                  "weight": "27",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040589",
+                  "athleteId": "painija-000496"
+                },
+                {
+                  "place": 2,
+                  "name": "Leon Sadeniitty",
+                  "club": "Lohjan Voimailijat",
+                  "weight": "27",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040590",
+                  "athleteId": "painija-001134"
+                },
+                {
+                  "place": 3,
+                  "name": "Aron Wikstedt",
+                  "club": "Kirkkonummen Urheilijat",
+                  "weight": "27",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040591",
+                  "athleteId": "painija-034540"
+                },
+                {
+                  "place": 4,
+                  "name": "Niki Grönholm",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "27",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040592",
+                  "athleteId": "painija-000505"
+                },
+                {
+                  "place": 1,
+                  "name": "Theodor Graf",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "28",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040593",
+                  "athleteId": "painija-000504"
+                },
+                {
+                  "place": 2,
+                  "name": "Abdul-Malik Osmaev",
+                  "club": "Helsingin Paini-Miehet",
+                  "weight": "28",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040594",
+                  "athleteId": "painija-040204"
+                },
+                {
+                  "place": 3,
+                  "name": "Nyyti Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "28",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040595",
+                  "athleteId": "painija-000018"
+                },
+                {
+                  "place": 1,
+                  "name": "Oiva Alhonen",
+                  "club": "Lohjan Voimailijat",
+                  "weight": "29",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040596",
+                  "athleteId": "painija-000512"
+                },
+                {
+                  "place": 2,
+                  "name": "Kasmir Eklund",
+                  "club": "Porvoon Weikot",
+                  "weight": "29",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040597",
+                  "athleteId": "painija-000507"
+                },
+                {
+                  "place": 1,
+                  "name": "Konsta Pippuri",
+                  "club": "Vantaan Sampo",
+                  "weight": "32",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040598",
+                  "athleteId": "painija-001141"
+                },
+                {
+                  "place": 2,
+                  "name": "Oscar Zerilli",
+                  "club": "Vantaan Sampo",
+                  "weight": "32",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040599",
+                  "athleteId": "painija-001138"
+                },
+                {
+                  "place": 1,
+                  "name": "Nuppu Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "34",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040600",
+                  "athleteId": "painija-000005"
+                },
+                {
+                  "place": 2,
+                  "name": "Hugo Grönholm",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "34",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040601",
+                  "athleteId": "painija-000021"
+                },
+                {
+                  "place": 3,
+                  "name": "Jikolas Torjama",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "34",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040602",
+                  "athleteId": "painija-001214"
+                },
+                {
+                  "place": 1,
+                  "name": "Bahoz Dadkoush",
+                  "club": "Porvoon Weikot",
+                  "weight": "37",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040603",
+                  "athleteId": "painija-001159"
+                },
+                {
+                  "place": 2,
+                  "name": "Viljo Varis",
+                  "club": "Hyvinkään Painiklubi",
+                  "weight": "37",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040604",
+                  "athleteId": "painija-001219"
+                },
+                {
+                  "place": 3,
+                  "name": "Aleksi Lappalainen",
+                  "club": "Helsingin Haka",
+                  "weight": "37",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040605",
+                  "athleteId": "painija-034568"
+                },
+                {
+                  "place": 1,
+                  "name": "Onni Wallenius",
+                  "club": "Lohjan Voimailijat",
+                  "weight": "45",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040606",
+                  "athleteId": "painija-001232"
+                },
+                {
+                  "place": 2,
+                  "name": "Markus Vainika",
+                  "club": "Vantaan Sampo",
+                  "weight": "45",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040607",
+                  "athleteId": "painija-040217"
+                },
+                {
+                  "place": 3,
+                  "name": "Alma Casalegno",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "45",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040608",
+                  "athleteId": "painija-000539"
+                },
+                {
+                  "place": 4,
+                  "name": "Jaslak Torjama",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "45",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040609",
+                  "athleteId": "painija-001237"
+                },
+                {
+                  "place": 1,
+                  "name": "Jemi Torjama",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040610",
+                  "athleteId": "painija-001238"
+                },
+                {
+                  "place": 2,
+                  "name": "Jompe Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040611",
+                  "athleteId": "painija-000031"
+                },
+                {
+                  "place": 3,
+                  "name": "Jippu Torjama",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040612",
+                  "athleteId": "painija-001240"
+                },
+                {
+                  "place": 4,
+                  "name": "Jessika Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "Symppis pojat",
+                  "resultId": "tulos-040613",
+                  "athleteId": "painija-000534"
+                },
+                {
+                  "place": 1,
+                  "name": "Elma Kauppinen",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "20",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040614",
+                  "athleteId": "painija-001176"
+                },
+                {
+                  "place": 2,
+                  "name": "Dominic Tumasevits",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "20",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040615",
+                  "athleteId": "painija-033073"
+                },
+                {
+                  "place": 1,
+                  "name": "Aaro Koski",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "25",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040616",
+                  "athleteId": "painija-015823"
+                },
+                {
+                  "place": 2,
+                  "name": "Roni Tallberg",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "25",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040617",
+                  "athleteId": "painija-000011"
+                },
+                {
+                  "place": 3,
+                  "name": "Niki Grönholm",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "25",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040618",
+                  "athleteId": "painija-000505"
+                },
+                {
+                  "place": 4,
+                  "name": "Konrad Eklund",
+                  "club": "Porvoon Weikot",
+                  "weight": "25",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040619",
+                  "athleteId": "painija-001127"
+                },
+                {
+                  "place": 1,
+                  "name": "Mattias Vainika",
+                  "club": "Vantaan Sampo",
+                  "weight": "27",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040620",
+                  "athleteId": "painija-000496"
+                },
+                {
+                  "place": 2,
+                  "name": "Oiva Kauppala",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "27",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040621",
+                  "athleteId": "painija-001125"
+                },
+                {
+                  "place": 3,
+                  "name": "Devin Johansson",
+                  "club": "Porvoon Weikot",
+                  "weight": "27",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040622",
+                  "athleteId": "painija-000503"
+                },
+                {
+                  "place": 4,
+                  "name": "Ilmari Matkaniemi",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "27",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040623",
+                  "athleteId": "painija-033094"
+                },
+                {
+                  "place": 1,
+                  "name": "Theodor Graf",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "30",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040624",
+                  "athleteId": "painija-000504"
+                },
+                {
+                  "place": 2,
+                  "name": "Kasmir Eklund",
+                  "club": "Porvoon Weikot",
+                  "weight": "30",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040625",
+                  "athleteId": "painija-000507"
+                },
+                {
+                  "place": 3,
+                  "name": "Nyyti Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "30",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040626",
+                  "athleteId": "painija-000018"
+                },
+                {
+                  "place": 1,
+                  "name": "Hugo Grönholm",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "33",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040627",
+                  "athleteId": "painija-000021"
+                },
+                {
+                  "place": 2,
+                  "name": "Eemil Hietala",
+                  "club": "Ylä-Tikkurilan Kipinä",
+                  "weight": "33",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040628",
+                  "athleteId": "painija-000042"
+                },
+                {
+                  "place": 3,
+                  "name": "Nuppu Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "33",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040629",
+                  "athleteId": "painija-000005"
+                },
+                {
+                  "place": 4,
+                  "name": "Oscar Zerilli",
+                  "club": "Vantaan Sampo",
+                  "weight": "33",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040630",
+                  "athleteId": "painija-001138"
+                },
+                {
+                  "place": 1,
+                  "name": "Alma Casalegno",
+                  "club": "Järvenpään Voimailijat",
+                  "weight": "42",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040631",
+                  "athleteId": "painija-000539"
+                },
+                {
+                  "place": 2,
+                  "name": "Bahoz Dadkoush",
+                  "club": "Porvoon Weikot",
+                  "weight": "42",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040632",
+                  "athleteId": "painija-001159"
+                },
+                {
+                  "place": 1,
+                  "name": "Jompe Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "52",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040633",
+                  "athleteId": "painija-000031"
+                },
+                {
+                  "place": 2,
+                  "name": "Markus Vainika",
+                  "club": "Vantaan Sampo",
+                  "weight": "52",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040634",
+                  "athleteId": "painija-040217"
+                },
+                {
+                  "place": 1,
+                  "name": "Jemi Torjama",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040635",
+                  "athleteId": "painija-001238"
+                },
+                {
+                  "place": 2,
+                  "name": "Jippu Torjama",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040636",
+                  "athleteId": "painija-001240"
+                },
+                {
+                  "place": 3,
+                  "name": "Jessika Utriainen",
+                  "club": "Karkkilan Urheilijat",
+                  "weight": "60",
+                  "category": "PM Pojat",
+                  "resultId": "tulos-040637",
+                  "athleteId": "painija-000534"
+                }
+              ],
+              "skipped": 0,
+              "categoryStyles": {
+                "Symppis tytöt": "freestyle",
+                "Symppis pojat": "freestyle",
+                "PM Pojat": "freestyle"
+              },
+              "styleSources": {
+                "Symppis tytöt": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611230tlges.htm",
+                "Symppis pojat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611231tlges.htm",
+                "PM Pojat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233tlges.htm"
+              },
+              "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+              "textSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN120906112_tab.txt",
+              "fileInfo": "LigaDB · ajastettu haku · 2026-12-05"
+            }
+          }
+        ]
       }
     ]
   },
-  "exportedAt": "2026-12-04T22:40:46.482Z",
-  "updatedAt": "2026-12-04T22:40:46.264Z"
+  "exportedAt": "2026-12-05T22:33:27.656Z",
+  "updatedAt": "2026-12-05T22:33:27.307Z"
 };
