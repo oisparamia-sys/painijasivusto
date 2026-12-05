@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359",
+  "release": "def2cca79b21f02f59365f9afeb5005659efdcb82a1af54eedcb933df307bdbd",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -221,7 +221,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "d74fcd8e1cd69238fe9113bf28536ae55303fb76a2abfb46da091e5210ee8537"
+      "sha256": "cd601ff34e41e82e1fd7091de2a07009f293f1e0d700feb3c7800d135edce6bf"
     },
     {
       "file": "responsive-tables.js",
@@ -277,7 +277,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "79e0a9bc48f3fe4ff6abf07c13effae17039646d540fac7ef690996db6fc6c6f"
+      "sha256": "8369d5ba85883307a834ef508407304ba488813652e021b32f7d76e3223a1fac"
     }
   ]
 }
