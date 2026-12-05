@@ -6,27 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-19186-0r",
-      "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-04T04:03:25Z",
-      "confirmed": true,
-      "verifiedFields": [
-        "title",
-        "start",
-        "end",
-        "location",
-        "category",
-        "description",
-        "tags",
-        "links",
-        "status"
-      ],
-      "statusEvidence": ""
-    },
-    {
       "eventId": "painiliitto-19067-0r",
       "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-04T04:03:25Z",
+      "checkedAt": "2026-12-05T03:57:13Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -52,100 +34,8 @@
   ],
   "changes": [
     {
-      "id": "painiliitto-19186-0r",
-      "before": {
-        "id": "painiliitto-19186-0r",
-        "title": "Arvo Haavisto (UWW)",
-        "start": "2026-12-05",
-        "end": "2026-12-05",
-        "location": "Ilmajoki (IK)",
-        "category": "international",
-        "tags": [],
-        "description": "Kilpailukutsu Invitation Tulospalvelu Livestream",
-        "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-uww-2/",
-        "links": [
-          {
-            "label": "Kilpailukutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/02122026_Haavisto-turnaus_kutsu.pdf"
-          },
-          {
-            "label": "Invitation",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/05122026_Haavisto-tournament_ENG.pdf"
-          },
-          {
-            "label": "Tulospalvelu",
-            "href": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm"
-          },
-          {
-            "label": "Livestream",
-            "href": "https://painitv.fi/arvo-haavisto-tournament-uww-5-12-2026-ilmajoki/"
-          }
-        ],
-        "status": "scheduled",
-        "verifiedAt": "2026-12-03T06:00:19Z"
-      },
-      "after": {
-        "id": "painiliitto-19186-0r",
-        "title": "Arvo Haavisto (UWW)",
-        "start": "2026-12-05",
-        "end": "2026-12-05",
-        "location": "Ilmajoki (IK)",
-        "category": "international",
-        "tags": [],
-        "description": "Ilmajoki-halli: kilpailut alkavat klo 11.00, finaalit klo 17.30.",
-        "sourceUrl": "https://www.painiliitto.fi/events/arvo-haavisto-uww-2/",
-        "links": [
-          {
-            "label": "Kilpailukutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2025/11/02122026_Haavisto-turnaus_kutsu.pdf"
-          },
-          {
-            "label": "Invitation",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/09/05122026_Haavisto-tournament_ENG.pdf"
-          },
-          {
-            "label": "Tulospalvelu",
-            "href": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm"
-          },
-          {
-            "label": "Livestream",
-            "href": "https://painitv.fi/arvo-haavisto-tournament-uww-5-12-2026-ilmajoki/"
-          }
-        ],
-        "status": "scheduled",
-        "verifiedAt": "2026-12-04T04:03:25Z"
-      }
-    },
-    {
       "id": "painiliitto-19067-0r",
       "before": {
-        "id": "painiliitto-19067-0r",
-        "title": "Helsinki Open",
-        "start": "2026-12-11",
-        "end": "2026-12-13",
-        "location": "Helsinki (HPM)",
-        "category": "international",
-        "tags": [],
-        "description": "Kilpailukutsu (suomenkielinen) Invitation (in English) Tulospalvelu",
-        "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
-        "links": [
-          {
-            "label": "Kilpailukutsu",
-            "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
-          },
-          {
-            "label": "Invitation",
-            "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
-          },
-          {
-            "label": "Tulospalvelu",
-            "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
-          }
-        ],
-        "status": "scheduled",
-        "verifiedAt": "2026-12-03T06:00:19Z"
-      },
-      "after": {
         "id": "painiliitto-19067-0r",
         "title": "Helsinki Open",
         "start": "2026-12-11",
@@ -179,11 +69,46 @@
         ],
         "status": "scheduled",
         "verifiedAt": "2026-12-04T04:03:25Z"
+      },
+      "after": {
+        "id": "painiliitto-19067-0r",
+        "title": "Helsinki Open",
+        "start": "2026-12-11",
+        "end": "2026-12-13",
+        "location": "Helsinki (HPM)",
+        "category": "international",
+        "tags": [
+          "Vapaapaini",
+          "U9",
+          "U11",
+          "U13",
+          "U14",
+          "U15",
+          "U17"
+        ],
+        "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
+        "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+        "links": [
+          {
+            "label": "Kilpailukutsu",
+            "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
+          },
+          {
+            "label": "Invitation",
+            "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
+          },
+          {
+            "label": "Tulospalvelu",
+            "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+          }
+        ],
+        "status": "scheduled",
+        "verifiedAt": "2026-12-05T03:57:13Z"
       }
     }
   ],
-  "checkedAt": "2026-12-04T04:03:25Z",
-  "sourceCount": 2,
+  "checkedAt": "2026-12-05T03:57:13Z",
+  "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "3362f9e8ae7efa9e235e2593c6a3832c83e8341ef99a69371bc0e76a33ea2b74"
+  "baseSha256": "0c70284fd79e847e0403c14bb4843cbd736b669f9aa18302dadf58c127937142"
 }
