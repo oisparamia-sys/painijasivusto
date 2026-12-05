@@ -1,0 +1,26 @@
+'use strict';
+// Read-only local preview capture; no feedback is sent and no production data is written.
+const {chromium,webkit}=require('@playwright/test'),fs=require('node:fs/promises'),path=require('node:path');
+const base=process.env.PAINI_PREVIEW_URL||'http://127.0.0.1:8875/';
+if(!['127.0.0.1','localhost','[::1]'].includes(new URL(base).hostname))throw Error('Kuvakaappaukset otetaan vain paikallisesta esikatselusta.');
+const destination=path.resolve('tarkistukset/mestarit-kuvat-2026-12-05');
+(async()=>{await fs.mkdir(destination,{recursive:true});const list=[];
+ for(const [name,type,width,height] of [['puhelin',chromium,390,844],['iphone',webkit,390,844],['pieni-puhelin',chromium,320,740],['tabletti',chromium,768,1024],['tietokone',chromium,1280,900]]){
+  const browser=await type.launch();try{const context=await browser.newContext({viewport:{width,height},isMobile:width<701,hasTouch:width<701,reducedMotion:'reduce',serviceWorkers:'allow'}),page=await context.newPage();page.setDefaultTimeout(45000);
+  async function shot(view,fullPage=false){await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:path.join(destination,name+'-'+view+'.jpg'),type:'jpeg',quality:86,fullPage});list.push({file:name+'-'+view+'.jpg',width,height,view});}
+  await page.goto(base+'?ilme=mestarit');await page.waitForFunction(()=>window.PAINI_PAGE_STATE&&window.PAINI_CHAMPIONS);await page.waitForFunction(()=>document.querySelector('.hero-picture img').complete);await page.waitForFunction(async()=>{await navigator.serviceWorker.ready;return !!navigator.serviceWorker.controller;});await page.waitForFunction(()=>document.querySelector('#pwa-current-version').textContent.trim().length===12);await shot('etusivu');if(name==='puhelin')await shot('etusivu-kokonaan',true);
+  if(name==='puhelin'||name==='iphone'){
+   await page.locator('#champion-open-athlete').click();await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await page.locator('#search').press('Escape');await page.waitForFunction(()=>document.querySelector('#results .name-button')?.textContent.includes('Tahir'));await shot('tuloshaku');await page.locator('#results .name-button').first().click();await page.locator('#favorite-athlete').click();await page.locator('#favorite-notice').waitFor({state:'hidden'});await page.evaluate(()=>scrollTo(0,0));await shot('painijaprofiili',true);
+   await page.locator('#champion-tab-results').click();await page.locator('#champion-tab-results').scrollIntoViewIfNeeded();await shot('painijatulokset');await page.locator('#champion-tab-history').click();await page.locator('#profile-charts summary').first().click();await page.locator('#profile-charts').scrollIntoViewIfNeeded();await shot('painijahistoria');
+   await page.locator('#nav-athlete').click();await shot('painijavalikko');await page.locator('#nav-bouts').click();await page.locator('#bouts-app').waitFor({state:'visible'});await page.locator('#bout-search-a').fill('Tahir');await page.locator('#bout-options-a [role=option]').filter({hasText:'Tahir Albayrak'}).first().click();await shot('ottelut');
+   await page.locator('#nav-clubs').click();await page.locator('#club-search').fill('Helsingin');await page.locator('#club-search').press('Escape');await shot('seurat');await page.locator('#club-list article button').first().click();await shot('seuraprofiili');
+   await page.locator('#nav-calendar').click();await page.waitForFunction(()=>document.querySelector('#calendar-view').dataset.loaded==='true');await shot('kalenteri');await page.locator('#calendar-events button').first().click();await shot('tapahtuma');await page.locator('#calendar-event-close').click();await page.waitForURL(u=>!u.hash.includes('kalenteritapahtuma'));
+   await page.locator('#nav-kisat').click();await page.locator('#kisat-competition-list button').first().waitFor({state:'visible'});await page.evaluate(()=>scrollTo(0,0));await shot('kisat');await page.locator('#kisat-competition-list button').first().click();await page.locator('#kisat-profile-title').waitFor({state:'visible'});await page.locator('#kisat-profile-title').scrollIntoViewIfNeeded();await shot('kilpailuprofiili');
+   await page.locator('#nav-home').click();await page.locator('#home-customize').evaluate(e=>e.open=true);await page.locator('#home-customize').scrollIntoViewIfNeeded();await shot('suosikit');await page.locator('#notifications-details').evaluate(e=>e.open=true);await page.locator('#home-notifications').scrollIntoViewIfNeeded();await shot('ilmoitukset');await page.evaluate(()=>scrollTo(0,0));if(!await page.locator('#site-settings').evaluate(e=>e.open))await page.locator('#site-settings summary').click();await shot('asetukset');
+   await page.goto(base+'tietosuoja.html?ilme=mestarit');await page.locator('h1').waitFor();await shot('tietosuoja');
+  }
+  if(name==='tietokone'){await page.locator('#site-settings summary').click();await shot('asetukset');}
+  }finally{await browser.close();}
+ }
+ await fs.writeFile(path.join(destination,'index.json'),JSON.stringify(list,null,2)+'\n');console.log(JSON.stringify({screenshots:list.length,directory:destination}));
+})().catch(error=>{console.error(error);process.exitCode=1;});
