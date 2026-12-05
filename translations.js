@@ -1,5 +1,19 @@
 "use strict";
 const PAINI_TRANSLATIONS = [
+ ["Salli","Allow","Tillåt"],
+ ["Tietosuoja","Privacy","Integritet"],
+ ["Auta parantamaan Painija.fi:tä", "Help improve Painija.fi", "Hjälp oss förbättra Painija.fi"],
+ ["Sallimalla nimettömät käyttötilastot autat meitä kehittämään sivustoa entistä paremmaksi.", "By allowing anonymous usage statistics, you help us make the site better.", "Genom att tillåta anonym användningsstatistik hjälper du oss att förbättra webbplatsen."],
+ ["Valintasi ei vaikuta sivuston käyttämiseen.", "Your choice does not affect using the site.", "Ditt val påverkar inte användningen av webbplatsen."],
+ ["Älä salli", "Do not allow", "Tillåt inte"],
+ ["Sulje tilastokysely", "Close statistics request", "Stäng statistikfrågan"],
+ ["Voit muuttaa valintaasi myöhemmin asetuksissa.", "You can change your choice later in settings.", "Du kan ändra ditt val senare i inställningarna."],
+ ["Selaimesi seurannanestovalinta estää tilastojen keruun.", "Your browser privacy setting blocks statistics collection.", "Webbläsarens integritetsinställning blockerar statistikinsamlingen."],
+ ["Valinta koskee vain tätä sivua, koska selain esti tallennuksen.", "This choice applies only to this page because the browser blocked saving it.", "Valet gäller endast denna sida eftersom webbläsaren blockerade lagringen."],
+ ["Tilastolupa tallennetaan tähän selaimeen. Jos suljet kyselyn valitsematta, uusi kysely voidaan näyttää aikaisintaan seitsemän päivän kuluttua. Sulkeminen ei anna suostumusta. Kieltäytyminen estää uudet tilastopyynnöt. Jos selain estää valinnan tallentamisen, valinta koskee vain avointa sivua.", "Your statistics choice is saved in this browser. If you close the request without choosing, it may be shown again no sooner than seven days later. Closing does not grant consent. Declining prevents new statistics requests. If saving is blocked, the choice applies only to the open page.", "Ditt statistikval sparas i denna webbläsare. Om du stänger frågan utan att välja kan den visas igen tidigast efter sju dagar. Stängning ger inte samtycke. Ett nej stoppar nya statistikförfrågningar. Om lagring blockeras gäller valet endast den öppna sidan."],
+ ["Supabasen tekniset API-yhteyslokit voivat sisältää IP-osoitteen ja selaimen teknisiä tietoja. Näitä ei tallenneta Painija.fi:n näkymälaskureihin eikä yhdistetä hakuihin tai suosikkeihin. Palvelun kaikkia verkkolokeja ei siksi kuvata täysin anonyymeiksi.", "Supabase technical API connection logs may contain an IP address and technical browser information. This information is not stored in Painija.fi view counters or linked to searches or favourites. Not all network logs are therefore described as completely anonymous.", "Supabases tekniska API-anslutningsloggar kan innehålla IP-adress och teknisk webbläsarinformation. Dessa uppgifter lagras inte i Painija.fi:s visningsräknare och kopplas inte till sökningar eller favoriter. Alla nätverksloggar beskrivs därför inte som helt anonyma."],
+ ["Supabasen lokien kuvaus", "Supabase log documentation", "Supabases loggdokumentation"],
+
 ["Animaatiokuvitus: Painija.fi","Animated illustrations: Painija.fi","Animationsillustrationer: Painija.fi"],
 ["Mestarit · testi","Champions · preview","Mästare · test"],
 ["Mestarit · testiulkoasu","Champions · preview design","Mästare · testutseende"],

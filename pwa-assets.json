@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "5f8df710b5511aa80534f1339662cd1bd654ed4950aba77bfe128c9a1dd7db7d",
+  "release": "5000450280ef77be1f9705da1505768c9dd476abf7fbc447f5e0598d26c4193f",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "file": "anonymous-stats.js",
-      "sha256": "2fe8fbe1ba777c9c73e8096a1dad708760796c0e928191053a16d5eefc24b59e"
+      "sha256": "905bf7f36882ed3c01a84d2d73cba5bdfe83b6c70ab9b912523601c9c61c58fd"
     },
     {
       "file": "appearance.js",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "1510d4c7db2b6ff8c4240401b2e84cad92c68f40283926861344ac4624e36708"
+      "sha256": "2331644c2d46d092f31f2957dcec350d092f08292c9dc7107c198c5c20b8e01e"
     },
     {
       "file": "kisat-data.js",
@@ -245,7 +245,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "d74fcd8e1cd69238fe9113bf28536ae55303fb76a2abfb46da091e5210ee8537"
+      "sha256": "618f695caef6a78b6dc6551ed037389302e1651c6faf8053770b1f0600746cd6"
     },
     {
       "file": "responsive-tables.js",
@@ -284,8 +284,12 @@
       "sha256": "3918a3aec9a8aaefb84d83eadc28bfcdfd21abea051426bcea84af7373880aa7"
     },
     {
+      "file": "stats-consent.css",
+      "sha256": "57cc0c2d2b3cc407eba6d5cf9cbe7df9f85f700d82de5f799fe5204f16fe6833"
+    },
+    {
       "file": "storage-settings.js",
-      "sha256": "97eb877c99d9fa785fa0ac454f4242df2e11f5d04f398c4d41bce2036789e375"
+      "sha256": "59c23399164d16994edec5a8485a749d7e75edcb1ddf69786719497a79b0a4df"
     },
     {
       "file": "style.css",
@@ -297,11 +301,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "7c75093d126a06ca52d1ba2f3ad2517109a5c76b2fde2cdfce9feac671470e60"
+      "sha256": "91e9b70bfed2beea64813b1ff885f5c0b2a74f4d6ed846ae3c72af09000e471c"
     },
     {
       "file": "translations.js",
-      "sha256": "3b91f98140698f0e252d06469fb1ed79837e337c62c3c61a1d4be0fc118cdec9"
+      "sha256": "fd787d5a57fe95500189f5ceab8cc09c2e3807bd3a0effbacbb98ade650f84e8"
     }
   ]
 }
