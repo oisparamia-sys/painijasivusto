@@ -44,3 +44,8 @@ Yhdistetty versio 19f0ca83 läpäisi kaikki 214 JavaScript-testiä ja kaikki 438
 Rinnakkaisten paikallisten komentojen tilapäinen testipalvelin ehti yhdessä välitarkistuksessa sammua toisen tarkistuksen alta. Viimeinen 57 testin ajo tehtiin erillisellä jatkuvalla portin 8891 testipalvelimella ja omalla raporttihakemistolla. Tämä oli paikallisen koejärjestelyn ongelma, ei muutoksia tuotantopalvelimen toimintaan.
 
 Kaikkien 10 tietokantafunktion palvelimelle tallennettu sisältö vastasi tools/notices.sql-tiedostoa tarkistussummavertailussa. Päiväystarkistuksen täydentävä migraatio on 20261206090926_paini_notice_finite_dates. Alkuperäisten käyttäjätiedostojen muutoksia ei sisällytetty. Tarkat koneelliset tulokset: tiedotteet-yllapidosta-2026-12-06-tulokset.json.
+
+
+## Ajantasainen aineisto ja testiajan varaus
+
+Päähaaran yön aikana hyväksytyt aineisto- ja kalenteripäivitykset (#45, #46 ja #47, pääversio f0241a73) yhdistettiin normaalilla merge-commitilla a01f54cb. Hyväksyttyjä aineistomuutoksia ei korvattu vanhalla kopiolla. Pakollisen GitHub-kokotestityön enimmäisaika nostettiin 30 minuutista 45 minuuttiin, jotta kasvaneen 441 selaintestin kokonaisuus ja virheraporttien tallennus ehtivät valmistua hitaammassakin ajossa. Testien väitteet, testikohtaiset rajat, epäluotettavan läpäisyn esto, haarasuojaus ja julkaisun riippuvuus testituloksesta säilyvät.
