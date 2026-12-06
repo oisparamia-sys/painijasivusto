@@ -12,7 +12,7 @@ ROOT_RESOURCES={
  'stats-consent.css',
  'champions.js','champions.css',
  'database-live.json',
- 'anonymous-stats.js','analytics-config.json','operations.js','personal-tools.js','site-extras.js','tiedotteet.json','tulosmuutokset.json','toimintakunto.json',
+ 'notices.js','notices.css','notices-admin.js','anonymous-stats.js','analytics-config.json','operations.js','personal-tools.js','site-extras.js','tiedotteet.json','tulosmuutokset.json','toimintakunto.json',
  'kisat.js','kisat-data.js','kisat-public.json','kisat.css',
  'admin-data-bootstrap.js',
  'admin-export.js',

@@ -1,1 +1,1 @@
-{"name":"painijasivusto","private":true,"scripts":{"test":"node --test tools/test*.cjs","test:mobile":"playwright test"},"devDependencies":{"@playwright/test":"1.61.1"},"packageManager":"pnpm@12.23.0"}
+{"name":"painijasivusto","private":true,"scripts":{"test":"node --test tools/test*.cjs","test:mobile":"playwright test"},"devDependencies":{"@electric-sql/pglite":"0.6.1","@playwright/test":"1.61.1"},"packageManager":"pnpm@12.23.0"}
