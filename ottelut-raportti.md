@@ -1,6 +1,6 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-05T22:33:32.911954+00:00
+Tarkistettu: 2026-12-06T04:11:46.872833+00:00
 
 ```json
 {
