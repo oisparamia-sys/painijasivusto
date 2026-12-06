@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "0bcdcedf30bdbae7c84b08c6a7d617bd573602b89eca0d3d1e0e61045ebc2b18",
+  "release": "87594afc9493a8406b78b0d3f815e3a0623b1ef2da0080ea1494803d816fae9d",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "file": "anonymous-stats.js",
-      "sha256": "905bf7f36882ed3c01a84d2d73cba5bdfe83b6c70ab9b912523601c9c61c58fd"
+      "sha256": "73d04ea126435f5fc0c02e95d4057729b94f5719c3155efb0f1f6181bcb9cca2"
     },
     {
       "file": "appearance.js",
@@ -253,7 +253,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "618f695caef6a78b6dc6551ed037389302e1651c6faf8053770b1f0600746cd6"
+      "sha256": "6039194c9dfce6ae1ac649f4bf77571d2373236de694bce270f4947b8154757e"
     },
     {
       "file": "responsive-tables.js",
@@ -313,7 +313,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "7debec000f9b7f662526aee305582712a7c49a393f0d76de508c76306ba2679d"
+      "sha256": "dc8000aa1804d16fd27b59ac64b52ba5fe2800f8ca0c38396c27bf12295f8d77"
     }
   ]
 }

@@ -51,3 +51,15 @@ Viesti: **Palauta aineiston automaattinen päivitys yhteyskatkon jälkeen**.
 - tarkistukset/aineiston-palautuminen-2026-12-05.md
 
 Minin yksityiseen kehityshaaraan sovellettiin sama lataajan korjaus ja sen käännökset sekä muodostettiin yksityinen PWA-kuori uudelleen. Sen yksityisiä tiedostoja tai haaraa ei pushata julkiseen repositorioon. Käyttäjän muut keskeneräiset muutokset säilytetään.
+
+## Toteutunut julkaisu ja julkisen sivun lopputarkistus
+
+Päähaaran ajo 47509510220 onnistui kokonaan: mobile = success ja publish = success. Julkaistu ohjelmiston PWA-revisio on ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359. Julkaisucommit on 4351ad3fc9113c60124029c80637b23e042d2afd.
+
+Oikean julkisen GitHub Pages -sivun puhtaissa Chromium- ja WebKit-istunnoissa avattiin erikseen etusivu, tulokset, ottelut, Kisat, kalenteri ja seurat. Kaikissa näkyi normaali automaattipäivityksen tila, offline-välimuisti oli valmis, uusi retry-koodi oli oikeasti julkaistu eikä JavaScript-virheitä tullut. Ottelun esimerkkihaku ja seuralista latautuivat.
+
+Lisäksi kummassakin selaimessa pidettiin kaksi oikean julkisen sivun vanhaa välilehteä avoinna jo ennen julkaisua. Julkaistun version havaittuaan vanha ohjelma tarkisti päivityksen ja päivitti kaikki välilehdet olemassa olevalla normaalilla PWA-päivityksellä. Molemmat Tahir-haut säilyivät, jokainen välilehti oli edelleen auki ja offline-tallennus valmistui. Välimuistia ei tyhjennetty eikä Service Workeria poistettu. Tämä täydentää pysyviä yhden, kahden ja viiden välilehden regressioita oikealla julkisella alkuperällä.
+
+Myös vanhan 31eba463-julkaisun oikeista JSON-tiedostoista aloittava aineistosiirtymä suoritettiin uudelleen korjatulta julkiselta sivulta: molemmat selaimet päivittivät 9f6aa1f3-aineistosta 6f7f9f83-aineistoon onnistuneesti. Testissä ei julkaistu koetuloksia.
+
+Projektin varsinaisen paikallisen Git-kansion päivityksessä kaikki kahdeksan ennestään keskeneräistä tiedostoa säilyivät samoilla tiloilla ja SHA-256-arvoilla. Commit-viesti on **Palauta aineiston automaattinen päivitys yhteyskatkon jälkeen**; käyttäjältä ei tarvita paikallista commitia tai julkaisukomentoa.
