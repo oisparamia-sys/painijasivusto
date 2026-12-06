@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- const $=id=>document.getElementById(id);if(!$('notice-admin'))return;
+ const $=id=>document.getElementById(id);if(!$('notice-admin'))return;if(window.top!==window.self){$('notice-admin').replaceChildren();return;}
  const base='https://wufqfkrcbduahtibktdi.supabase.co',key='sb_publishable_Ujrr8qyAJxSszBVeAeVIUA_FSOoScXO';
  let token='',session=0,expiry=0,expiryTimer,busy=false,offset=0,selected=null,historyOffset=0;const pending=new Set();
  const status=text=>$('notice-status').textContent=text;

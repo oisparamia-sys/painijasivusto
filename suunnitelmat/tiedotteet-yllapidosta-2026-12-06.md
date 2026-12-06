@@ -12,7 +12,7 @@ Yhtä tiedotetta muokataan revision perusteella. Vanhentunut tallennus estetää
 
 ## Tietokanta ja rajapinta
 
-Toteutus: tools/notices.sql. Supabasen migraatio: 20261206085829_paini_notices_admin_publication.
+Toteutus: tools/notices.sql. Supabasen migraatio: 20261206085829_paini_notices_admin_publication ja 20261206090926_paini_notice_finite_dates.
 
 Taulut paini_notices_private.notices ja paini_notices_private.history ovat yksityisessä skeemassa, RLS käytössä ja suorat oikeudet peruttu. Julkisen skeeman RPC:t käyttävät SECURITY INVOKER -oikeuksia. Tarvittavat tarkoin rajatut SECURITY DEFINER -toteutukset sijaitsevat yksityisessä skeemassa tyhjällä search_path-asetuksella. Julkinen luku palauttaa vain voimassa olevat julkaisut. Ylläpidon toiminnot tarkistavat palvelimella auth.uid()-tunnuksen jäsenyyden nykyisessä paini_palaute_private.admin-taulussa jokaisella kutsulla.
 

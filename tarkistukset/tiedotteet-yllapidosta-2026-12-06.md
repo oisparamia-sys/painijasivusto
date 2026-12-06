@@ -8,7 +8,7 @@ Julkinen sivu lukee voimassa olevat julkaisut 30 sekunnin välein sekä sivulle 
 
 ## Tietokannan oikea palvelinkoe
 
-Supabase-migraatiot: 20261206085829_paini_notices_admin_publication ja paini_notice_finite_dates. Jälkimmäinen täydntää palvelimen päiväystarkistusta hylkäämään PostgreSQL:n erityiset äärettömät aikaleimat. Lopullinen skeema ja funktiot ovat tiedostossa tools/notices.sql.
+Supabase-migraatiot: 20261206085829_paini_notices_admin_publication ja paini_notice_finite_dates. Jälkimmäinen täydentää palvelimen päiväystarkistusta hylkäämään PostgreSQL:n erityiset äärettömät aikaleimat. Lopullinen skeema ja funktiot ovat tiedostossa tools/notices.sql.
 
 Oikeassa Supabase-tietokannassa tehtiin yhden peruttavan tapahtuman sisällä nykyisen ylläpitäjän käyttöoikeudella luonnos, julkaisu, vanhentuneen revision tallennusyritys ja näkyvistä poisto. Muutoshistoria syntyi oikein, luonnos ei näkynyt julkisessa luvussa ja vanhentunut revisio estettiin. Ei-ylläpitäjän ylläpito- ja historiakutsut estettiin. Anonyymi luku onnistui, anonyymi ylläpitokutsu ja suora taululuku estettiin. ROLLBACK-testin jälkeen julkaistuja, tallennettuja ja historiarivejä oli kaikkia 0. Koetiedotteet eivät olleet näkyvissä tapahtuman ulkopuolelle.
 
@@ -35,3 +35,12 @@ Tietokannan rajapinta on käytössä. Käyttöliittymän GitHub-tarkistukset ja 
 notices.js, notices-admin.js, notices.css, toimintakunto.html, operations.js, yllapito.html, index.html, site-extras.js, storage-settings.js, tietosuoja.html, tools/notices.sql, tools/test-notices.cjs, tools/browser-tests/notices.spec.cjs, tools/browser-tests/operations.spec.cjs, tools/browser-tests/personal-tools.spec.cjs, tools/local-http.py, tools/export-pwa.cjs, package.json, pnpm-lock.yaml, pwa-assets.json ja sw.js sekä tämän ominaisuuden suunnitelma, raportti ja neljä tarkistuskuvaa.
 
 Commit-viesti: Lisää suoraan ylläpidosta julkaistavat ja ajastettavat tiedotteet.
+
+
+## Lopullinen paikallinen yhteistulos
+
+Yhdistetty versio 19f0ca83 läpäisi kaikki 214 JavaScript-testiä ja kaikki 438 selaintestiä ilman uusintoja (12,6 minuuttia). Tämän jälkeen lisättiin ylläpitolomakkeen varasuojaus upotettuja sivuja vastaan. Lopulliset 57 tiedotteiden, toimintakunnon, suosikkien ja tietosuojan kohdistettua selaintestiä läpäistiin kaikissa kolmessa selainprofiilissa (54,6 sekuntia). Upotustestissä simuloidaan GitHub Pagesia poistamalla vain testivastauksesta paikallisen palvelimen X-Frame-Options- ja frame-ancestors-otsakkeet; palvelimen varsinaisia suojauksia ei poisteta. Kaikki kolme paikallisen palvelimen turvatestiä hyväksyttiin edelleen.
+
+Rinnakkaisten paikallisten komentojen tilapäinen testipalvelin ehti yhdessä välitarkistuksessa sammua toisen tarkistuksen alta. Viimeinen 57 testin ajo tehtiin erillisellä jatkuvalla portin 8891 testipalvelimella ja omalla raporttihakemistolla. Tämä oli paikallisen koejärjestelyn ongelma, ei muutoksia tuotantopalvelimen toimintaan.
+
+Kaikkien 10 tietokantafunktion palvelimelle tallennettu sisältö vastasi tools/notices.sql-tiedostoa tarkistussummavertailussa. Päiväystarkistuksen täydentävä migraatio on 20261206090926_paini_notice_finite_dates. Alkuperäisten käyttäjätiedostojen muutoksia ei sisällytetty. Tarkat koneelliset tulokset: tiedotteet-yllapidosta-2026-12-06-tulokset.json.

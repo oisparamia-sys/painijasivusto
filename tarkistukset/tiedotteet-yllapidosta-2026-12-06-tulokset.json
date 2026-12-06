@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "local": {
+    "unitPassed": 214,
+    "combinedBrowserPassed": 438,
+    "finalFocusedBrowserPassed": 57,
+    "localSecurityPassed": 3,
+    "browserProfiles": [
+      "android-chromium",
+      "iphone-webkit",
+      "small-chromium"
+    ],
+    "screenshots": 4
+  },
+  "database": {
+    "migrations": [
+      "20261206085829_paini_notices_admin_publication",
+      "20261206090926_paini_notice_finite_dates"
+    ],
+    "sourceFunctionsChecked": 10,
+    "sourceMatchesDatabase": true,
+    "rollbackTest": true,
+    "storedTestNoticesAfterRollback": 0,
+    "historyRowsAfterRollback": 0,
+    "anonymousPublicRead": 200,
+    "anonymousAdminRead": 401,
+    "anonymousAdminWrite": 401,
+    "newSecurityWarnings": 0
+  },
+  "publication": {
+    "frontendVerified": false,
+    "databaseInstalled": true
+  }
+}
