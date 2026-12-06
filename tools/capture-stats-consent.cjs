@@ -1,0 +1,6 @@
+'use strict';
+const {chromium,webkit}=require('@playwright/test'),fs=require('node:fs/promises'),path=require('node:path');
+(async()=>{const root=path.resolve('tarkistukset/tilastolupa-kuvat-2026-12-05');await fs.mkdir(root,{recursive:true});let count=0;
+ for(const [name,type,width,height]of [['puhelin',chromium,390,844],['iphone',webkit,390,844],['tietokone',chromium,1280,900]]){const browser=await type.launch();try{for(const slug of ['nykyinen','sinikulta','kuulas','kupari','mestarit']){const context=await browser.newContext({viewport:{width,height},isMobile:width<701,hasTouch:width<701,reducedMotion:'reduce',serviceWorkers:'allow'}),page=await context.newPage();await page.route('**/rest/v1/rpc/paini_count_view',route=>route.abort());await page.goto('http://127.0.0.1:8875/?ilme='+slug);await page.locator('#stats-consent-panel').waitFor({state:'visible'});await page.waitForFunction(()=>document.querySelector('#pwa-current-version').textContent.trim().length===12);await page.screenshot({path:path.join(root,name+'-'+slug+'.jpg'),type:'jpeg',quality:86});count++;await context.close();}}finally{await browser.close();}}
+ console.log(JSON.stringify({screenshots:count,directory:root}));
+})().catch(error=>{console.error(error);process.exitCode=1;});
