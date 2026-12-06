@@ -62,3 +62,8 @@ GitHubin tämän yhdistetyn version pakolliset tarkistukset ja julkaisu varmiste
 ## Viivästetyn suostumuskortin sijoittelu 6.12.2026
 
 GitHub-ajossa 47510192191 kaksi mobiiliasettelun testiä osoitti, että 2,5 sekunnin jälkeen ilmestyvä kortti työnsi otteluhaun tärkeimmän kentän ruudun alle. Kortti sijoitetaan nyt näkyvän näkymän päähaun tai rajauksen jälkeen. Se pysyy tavallisessa sivuvirrassa eikä peitä alavalikon painikkeita. Uusi regressio tarkistaa kentän muuttumattoman sijainnin myös kortin viivästetyn avautumisen jälkeen. Kaikki 54 suostumus- ja mobiiliasettelun testiä läpäistiin paikallisesti.
+
+
+## Lopullinen yhteistarkistus 6.12.2026
+
+Päivitysjonon korjaus ja WebKit-testikellon korjaus yhdistettiin normaalilla merge-commitilla 61d4981c. Kaikki 213 JavaScript-testiä ja kaikki 417 selaintestiä läpäistiin ilman uusintoja (12,3 minuuttia). Suostumuskortin 15 tarkistuskuvaa muodostettiin uudelleen korjatusta sijoittelusta. Tähän kokonaisuuteen ei kuulu tietokannan tiedotetyökalun kehityshaara.
