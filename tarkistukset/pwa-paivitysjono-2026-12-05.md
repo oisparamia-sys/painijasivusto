@@ -44,3 +44,8 @@ Tehtävän tiedostot:
 - tarkistukset/pwa-paivitysjono-2026-12-05.md
 
 GitHubin pakolliset tarkistukset, julkaisucommit ja julkisen sivun lopputarkistus täydennetään toteutumisen jälkeen. Korjausta ei merkitä julkaistuksi pelkkien paikallisten testien perusteella. Varsinaisiin kilpailu-, ottelu- tai henkilötunnisteaineistoihin ei tehty muutoksia.
+
+
+## GitHubin iPhone-testikellon korjaus 6.12.2026
+
+Ajo 47573282795 läpäisi 212 JavaScript-testiä ja 368 selaintestiä. Uusi WebKit-regressio epäonnistui kellon valmisteluun (`Cannot fast-forward to the past`): Node-prosessin kellonaika ehti jäädä selaimessa jo käynnistyneen testikellon taakse. Testille asetettiin kiinteä lähtöaika ja pysäytys yhden minuutin päähän samasta lähtöajasta. Kaikki varsinaiset päivitysjonon, kutsumäärän, aikakatkaisujen ja myöhäisen uuden version tunnistamisen tarkistukset säilyivät. Muutos ei muuta sovelluskoodia eikä julkaisuversiota.
