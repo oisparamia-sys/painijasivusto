@@ -15,3 +15,12 @@ test('installed PWA checks provide a successful timestamp',async({page})=>{
 test('embedded views explain why their update check is disabled',async({page})=>{
  const server=await releases();try{await ready(page,server.address);await page.evaluate(address=>{const frame=document.createElement('iframe');frame.id='pwa-embedded-check';frame.src=address;document.body.append(frame);},server.address);const frame=page.frameLocator('#pwa-embedded-check');await frame.locator('#site-settings').evaluate(e=>e.open=true);await expect(frame.locator('#pwa-check-updates')).toBeDisabled();await expect(frame.locator('#pwa-settings-status')).toContainText('upotetussa näkymässä');}finally{await server.close();}
 });
+
+test('a native check that outlives its deadline is reused and its late release still becomes available',async({page})=>{
+ test.setTimeout(150000);await page.addInitScript(()=>Object.defineProperty(navigator,'standalone',{value:true,configurable:true}));const server=await releases();try{
+  await ready(page,server.address);const clockStart=new Date('2030-01-01T12:00:00Z');await page.clock.install({time:clockStart});await page.clock.pauseAt(new Date(+clockStart+60000));await page.evaluate(()=>{window.painiNativeCalls=0;const original=ServiceWorkerRegistration.prototype.update;ServiceWorkerRegistration.prototype.update=function(){window.painiNativeCalls++;return new Promise((resolve,reject)=>{window.releasePainiNative=()=>original.call(this).then(resolve,reject);});};});
+  const button=page.locator('#pwa-check-updates'),before=await page.locator('#pwa-last-check').textContent();await button.click();await page.waitForFunction(()=>window.painiNativeCalls===1);await page.clock.fastForward(20001);await expect(button).toBeEnabled();await expect(page.locator('#pwa-settings-status')).toContainText('sovellus uudelleen');await expect(page.locator('#pwa-last-check')).toHaveText(before);
+  for(let n=0;n<3;n++){await button.click();await page.clock.runFor(2100);expect(await page.evaluate(()=>window.painiNativeCalls)).toBe(1);await page.clock.fastForward(20001);await expect(button).toBeEnabled();}
+  server.publish('B');await page.evaluate(()=>window.releasePainiNative());await expect(page.locator('#pwa-settings-status')).toHaveText('Uusi versio saatavilla');await expect(page.locator('#pwa-settings-apply')).toBeVisible();expect(await page.evaluate(()=>window.painiNativeCalls)).toBe(1);expect(await page.locator('#pwa-last-check').textContent()).not.toBe(before);await expect(button).toBeEnabled();
+ }finally{await server.close();}
+});
