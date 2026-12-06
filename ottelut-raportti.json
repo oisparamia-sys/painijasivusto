@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T22:33:32.911954+00:00",
+  "checkedAt": "2026-12-06T04:11:46.872833+00:00",
   "scope": "auto",
   "events": [
     {
@@ -7847,11 +7847,11 @@
           "details": "Jyväskylä, 26.11.2022",
           "year": 2022,
           "stats": {
-            "candidateMatches": 263,
-            "accepted": 258,
-            "excluded": 5,
-            "unmatchedNumbered": 1,
-            "unreadable": 1
+            "candidateMatches": 245,
+            "accepted": 241,
+            "excluded": 4,
+            "unmatchedNumbered": 19,
+            "unreadable": 2
           },
           "comparisonMethod": "numbered-list"
         },
@@ -12985,295 +12985,6 @@
             "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0014.htm"
           },
           {
-            "id": "ottelu-b110ae3a3644d1cb6690",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "1",
-            "red": "tulos-005490",
-            "blue": "tulos-005486",
-            "winner": "tulos-005486",
-            "code": "PV",
-            "points": [
-              8,
-              9
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0003.htm"
-          },
-          {
-            "id": "ottelu-70170d3cc6c1442c408c",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "1",
-            "red": "tulos-005484",
-            "blue": "tulos-005492",
-            "winner": "tulos-005484",
-            "code": "SV",
-            "points": [
-              2,
-              0
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0003.htm"
-          },
-          {
-            "id": "ottelu-b21783945d0409bea60d",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "1",
-            "red": "tulos-005491",
-            "blue": "tulos-005488",
-            "winner": "tulos-005488",
-            "code": "YPV",
-            "points": [
-              0,
-              10
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0003.htm"
-          },
-          {
-            "id": "ottelu-da809d135233e3004e87",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "1",
-            "red": "tulos-005485",
-            "blue": "tulos-005493",
-            "winner": "tulos-005485",
-            "code": "SV",
-            "points": [
-              2,
-              0
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0003.htm"
-          },
-          {
-            "id": "ottelu-1d210f5387023ec62ab2",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "1",
-            "red": "tulos-005483",
-            "blue": "tulos-005487",
-            "winner": "tulos-005483",
-            "code": "YPV",
-            "points": [
-              10,
-              0
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0003.htm"
-          },
-          {
-            "id": "ottelu-cb20a720d49fdcaad4d6",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "2",
-            "red": "tulos-005486",
-            "blue": "tulos-005491",
-            "winner": "tulos-005486",
-            "code": "SV",
-            "points": [
-              7,
-              6
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0006.htm"
-          },
-          {
-            "id": "ottelu-48c86eb9cc90a5c449e0",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "2",
-            "red": "tulos-005492",
-            "blue": "tulos-005488",
-            "winner": "tulos-005488",
-            "code": "SV",
-            "points": [
-              1,
-              7
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0006.htm"
-          },
-          {
-            "id": "ottelu-dbf68d10a40ad028285a",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "2",
-            "red": "tulos-005489",
-            "blue": "tulos-005485",
-            "winner": "tulos-005485",
-            "code": "SV",
-            "points": [
-              0,
-              10
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0006.htm"
-          },
-          {
-            "id": "ottelu-484b24bba1626db074a6",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "2",
-            "red": "tulos-005493",
-            "blue": "tulos-005483",
-            "winner": "tulos-005483",
-            "code": "YPV",
-            "points": [
-              0,
-              10
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0006.htm"
-          },
-          {
-            "id": "ottelu-fe9f9523f694aab3778a",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "3",
-            "red": "tulos-005486",
-            "blue": "tulos-005484",
-            "winner": "tulos-005484",
-            "code": "SV",
-            "points": [
-              7,
-              6
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0009.htm"
-          },
-          {
-            "id": "ottelu-ab50d53f3f2cc9dbd3c0",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "3",
-            "red": "tulos-005487",
-            "blue": "tulos-005489",
-            "winner": "tulos-005487",
-            "code": "SV",
-            "points": [
-              2,
-              0
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0009.htm"
-          },
-          {
-            "id": "ottelu-8171b9f03d16f0ebc71e",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "3",
-            "red": "tulos-005485",
-            "blue": "tulos-005483",
-            "winner": "tulos-005483",
-            "code": "PV",
-            "points": [
-              1,
-              7
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0009.htm"
-          },
-          {
-            "id": "ottelu-df020cc2dd733a6e5837",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "4",
-            "red": "tulos-005488",
-            "blue": "tulos-005486",
-            "winner": "tulos-005486",
-            "code": "PV",
-            "points": [
-              4,
-              5
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0011.htm"
-          },
-          {
-            "id": "ottelu-b063c667b70574bd1439",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "4",
-            "red": "tulos-005487",
-            "blue": "tulos-005485",
-            "winner": "tulos-005485",
-            "code": "SV",
-            "points": [
-              6,
-              5
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0011.htm"
-          },
-          {
-            "id": "ottelu-a39622314aafdae2947e",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "5",
-            "red": "tulos-005484",
-            "blue": "tulos-005488",
-            "winner": "tulos-005484",
-            "code": "PV",
-            "points": [
-              9,
-              3
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0012.htm"
-          },
-          {
-            "id": "ottelu-9803c75e9b954eccba7b",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "Sijat 3-4",
-            "red": "tulos-005486",
-            "blue": "tulos-005485",
-            "winner": "tulos-005485",
-            "code": "YPV",
-            "points": [
-              0,
-              10
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0013.htm"
-          },
-          {
-            "id": "ottelu-61189bb820c361035862",
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "category": "U15 pojat",
-            "weight": "62",
-            "round": "Sijat 1-2",
-            "red": "tulos-005484",
-            "blue": "tulos-005483",
-            "winner": "tulos-005483",
-            "code": "YPV",
-            "points": [
-              0,
-              12
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "comparisonSource": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN3203456KF0014.htm"
-          },
-          {
             "id": "ottelu-3566739b4924e73bf35c",
             "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
             "category": "U15 pojat",
@@ -13531,21 +13242,16 @@
             ],
             "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562257beg.htm",
             "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
-          },
-          {
-            "competition": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
-            "people": [
-              "tulos-005490",
-              "tulos-005484"
-            ],
-            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
-            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
           }
         ],
         "issues": [
           {
             "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN320345626tlges.htm",
             "reason": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+          },
+          {
+            "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/FIN32034562262beg.htm",
+            "reason": "<urlopen error timed out>"
           }
         ]
       }
@@ -68631,7 +68337,7 @@
       "title": "Mannin Matsit, Suomi Cup osak. ja L-S:n aluem.",
       "details": "Seinäjoki, 29.2.2020",
       "year": 2020,
-      "checkedAt": "2026-12-05T22:33:32.911954+00:00",
+      "checkedAt": "2026-12-06T04:11:46.872833+00:00",
       "reason": "Yhtään ottelua ei voitu vahvistaa"
     },
     {
@@ -68639,7 +68345,7 @@
       "title": "Kuortane OTC, Junior Tournament",
       "details": "Kuortane, 25.7.2020",
       "year": 2020,
-      "checkedAt": "2026-12-05T22:33:32.911954+00:00",
+      "checkedAt": "2026-12-06T04:11:46.872833+00:00",
       "reason": "Yhtään ottelua ei voitu vahvistaa"
     }
   ],

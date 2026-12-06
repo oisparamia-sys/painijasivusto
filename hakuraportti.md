@@ -1,12 +1,12 @@
 # Kilpailuhaku
 
-Lisätty 1, päivitetty 0, ennallaan 311. Osittaisia kilpailuja 59. Hyväksyntäjonossa 4 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 312. Osittaisia kilpailuja 59. Hyväksyntäjonossa 4 ehdotusta.
 
 Lähteestä puuttuvat vahvistetut tulokset: 5. Lähde ei lataudu: 2. Tiedot vaativat tarkistamista: 39.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
-- Symppis painit + piirinmestaruus (HyPk) · Hyvinkää, 5.12.2026
+Ei merkintöjä.
 
 ## Osittain tuodut kilpailut
 
