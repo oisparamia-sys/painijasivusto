@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "87594afc9493a8406b78b0d3f815e3a0623b1ef2da0080ea1494803d816fae9d",
+  "release": "623a43d15c30f825d99757c700f5b38576c7996007761e2974e1692868047d1a",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -313,7 +313,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "dc8000aa1804d16fd27b59ac64b52ba5fe2800f8ca0c38396c27bf12295f8d77"
+      "sha256": "24f967c26750358ce0c250de814cb21984f35aa6a7debd5490676f69fb09560c"
     }
   ]
 }

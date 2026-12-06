@@ -49,3 +49,10 @@ Kaikkien 10 tietokantafunktion palvelimelle tallennettu sisältö vastasi tools/
 ## Ajantasainen aineisto ja testiajan varaus
 
 Päähaaran yön aikana hyväksytyt aineisto- ja kalenteripäivitykset (#45, #46 ja #47, pääversio f0241a73) yhdistettiin normaalilla merge-commitilla a01f54cb. Hyväksyttyjä aineistomuutoksia ei korvattu vanhalla kopiolla. Pakollisen GitHub-kokotestityön enimmäisaika nostettiin 30 minuutista 45 minuuttiin, jotta kasvaneen 441 selaintestin kokonaisuus ja virheraporttien tallennus ehtivät valmistua hitaammassakin ajossa. Testien väitteet, testikohtaiset rajat, epäluotettavan läpäisyn esto, haarasuojaus ja julkaisun riippuvuus testituloksesta säilyvät.
+
+
+## Kielentarkistus ja päähaaran suojaus
+
+Uuden selaintallennusta ja tiedotteita koskevan tietosuojakappaleen englannin- ja ruotsinkieliset käännökset lisättiin. Kaikki kolme ulkoasu-/näyttökoko-/kieliregressiota läpäistiin tämän jälkeen.
+
+Muutospyynnön #40 koko GitHub-ajo 47631659717 onnistui. Sen yhdistäminen pysähtyi silti suojauksen ajantasaisuusvaatimukseen: päähaaralla oli jo uudempi hyväksytty aineisto. Suojaus luettiin ja todettiin `strict: true`, pakollinen mobile-tarkistus GitHub Actionsilta (app 15368). Suojausta tai tarkistusten alkuperää ei muutettu eikä onnistumismerkintää luotu käsin. Lopullinen julkaisu jatkuu muutospyynnössä #48, joka sisältää #40:n ja #44:n historian sekä uusimman aineiston.
