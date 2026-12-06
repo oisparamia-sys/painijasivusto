@@ -216,6 +216,22 @@
       "blob": "tietovarasto/versiot/ffe5ce1e5d58fc96ced02b6d194499926ad28637ff0a9044ae34f984641f5685.gz",
       "createdAt": "2026-12-04T22:48:29.873Z",
       "bytes": 36724301
+    },
+    {
+      "file": "data.js",
+      "semanticHash": "a42e19ad5af3cad7dab36b42e99233dd28d9ea51da859d330c13b04fd01ec4c7",
+      "sha256": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+      "blob": "tietovarasto/versiot/f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599.gz",
+      "createdAt": "2026-12-05T23:14:56.042Z",
+      "bytes": 51832997
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "35941aa590106b3ac6a4b45fed808702e377a149910dce6ecf09a90881676f61",
+      "sha256": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf",
+      "blob": "tietovarasto/versiot/3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf.gz",
+      "createdAt": "2026-12-05T23:14:57.430Z",
+      "bytes": 36783397
     }
   ],
   "runs": [
@@ -838,6 +854,42 @@
       "refs": {
         "data.js": "5743c927e0a72fdf275b3949dc7e831115dae153053a49cb9c8f1b6f05394370",
         "ottelut-data.js": "ffe5ce1e5d58fc96ced02b6d194499926ad28637ff0a9044ae34f984641f5685"
+      }
+    },
+    {
+      "at": "2026-12-05T22:24:32.162Z",
+      "label": "before",
+      "run": "47576678189",
+      "refs": {
+        "data.js": "5743c927e0a72fdf275b3949dc7e831115dae153053a49cb9c8f1b6f05394370",
+        "ottelut-data.js": "ffe5ce1e5d58fc96ced02b6d194499926ad28637ff0a9044ae34f984641f5685"
+      }
+    },
+    {
+      "at": "2026-12-05T23:14:57.430Z",
+      "label": "after",
+      "run": "47576678189",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
+      }
+    },
+    {
+      "at": "2026-12-06T04:05:43.447Z",
+      "label": "before",
+      "run": "47606444232",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
+      }
+    },
+    {
+      "at": "2026-12-06T04:40:31.094Z",
+      "label": "after",
+      "run": "47606444232",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
       }
     }
   ]
