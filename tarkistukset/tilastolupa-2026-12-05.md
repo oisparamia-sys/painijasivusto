@@ -57,3 +57,8 @@ Päähaaran kriittinen aineiston palautumiskorjaus 4351ad3f yhdistettiin tähän
 Yhdistetty versio läpäisi kaikki 212 JavaScript-testiä, kaikki 411 selaintestiä ilman uusintoja (6,1 minuuttia) ja kaikki kolme paikallisen palvelimen suojaustestiä. Lisäksi suostumuskortin erillinen yhteensopivuuskierros läpäisi 108 PWA-, kalenteri- ja mobiilitestiä. Suostumuskortin 27 kohdistettua regressiota ja 15 kuvakaappausta kattavat kaikki viisi ulkoasua. Koekäyttö ei lähettänyt tuotantoon tilastorivejä.
 
 GitHubin tämän yhdistetyn version pakolliset tarkistukset ja julkaisu varmistetaan ennen muutospyynnön yhdistämistä. Aineiston korjaus julkaistaan ja tarkistetaan ensin erikseen. Tämän toteutusvaiheen commitit: c5a0fd5e, 272c88a6, fa1ae1e2 ja b858738e. Aiemmat keskeneräiset käyttäjän tiedostot eivät kuulu näihin muutoksiin.
+
+
+## Viivästetyn suostumuskortin sijoittelu 6.12.2026
+
+GitHub-ajossa 47510192191 kaksi mobiiliasettelun testiä osoitti, että 2,5 sekunnin jälkeen ilmestyvä kortti työnsi otteluhaun tärkeimmän kentän ruudun alle. Kortti sijoitetaan nyt näkyvän näkymän päähaun tai rajauksen jälkeen. Se pysyy tavallisessa sivuvirrassa eikä peitä alavalikon painikkeita. Uusi regressio tarkistaa kentän muuttumattoman sijainnin myös kortin viivästetyn avautumisen jälkeen. Kaikki 54 suostumus- ja mobiiliasettelun testiä läpäistiin paikallisesti.
