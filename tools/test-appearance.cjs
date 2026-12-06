@@ -37,3 +37,8 @@ test('a visible settings menu closes and returns focus when a visual design is c
  vm.runInNewContext(fs.readFileSync('appearance.js','utf8'),{URL,URLSearchParams,Event:class{},location:{href:'https://test/',search:''},history:{replaceState(){}},document:{documentElement:root,readyState:'complete',getElementById:id=>id==='site-settings'?panel:id==='appearance'?{addEventListener:(_,fn)=>change=fn}:null},localStorage:{getItem(){},setItem(){}},window:{dispatchEvent(){}},getComputedStyle:()=>({display:'block'})});
  change({target:{value:'clarity'}});assert.equal(panel.open,false);assert.equal(focused,true);
 });
+
+test('champions preview is opt-in, persists independently, and respects explicit legacy links',()=>{
+ const p=page();assert.equal(p.root.dataset.appearance,'current');p.choose('champions');assert.equal(p.root.dataset.appearance,'champions');assert.equal(p.theme.disabled,true);assert.match(p.location.href,/ilme=mestarit/);assert.equal(p.store.get('paini-home-v1'),'favorites-preserved');
+ assert.equal(page('current','https://test/?ilme=mestarit').root.dataset.appearance,'champions');assert.equal(page('champions').root.dataset.appearance,'champions');assert.equal(page('champions','https://test/?ilme=nykyinen').root.dataset.appearance,'current');p.choose('current');assert.equal(p.theme.disabled,false);
+});

@@ -354,7 +354,7 @@ function renderProfile() {
   $("#wrestler-id").textContent = athlete.id + " · " + (athlete.status === "reviewed" ? "Ylläpito tarkistanut yhdistämisen" : "Tarkistamaton tulosryhmä");
   $("#wrestler-aliases").textContent = "Nimet lähdetuloksissa: " + [...originalNames].join(", ");
   $("#wrestler-club").textContent = "Seurat tuloksissa: " + [...new Set(entries.map(e => e.result.club))].sort((a,b) => a.localeCompare(b,"fi")).join(", ");
-  $("#wrestler-scope").textContent = (profileState.year ? (profileState.year === "Ei päivämäärää" ? "Tulokset ilman tunnistettua päivämäärää." : "Vuoden " + profileState.year + " tulokset.") : "Kaikkien vuosien tulokset.") + " Yhteenveto, sijoitusten jakauma ja tuloslista koskevat valittua vuotta. Päähaun rajaukset eivät vaikuta tähän näkymään.";
+  $("#wrestler-scope").textContent = (profileState.year ? (profileState.year === "Ei päivämäärää" ? "Tulokset ilman tunnistettua päivämäärää." : "Vuoden " + profileState.year + " tulokset.") : "Kaikkien vuosien tulokset.");
   const summary = $("#wrestler-summary");
   summary.replaceChildren();
   const stats = [
@@ -370,6 +370,7 @@ function renderProfile() {
     term.textContent = label; value.textContent = String(number);
     card.append(term, value); summary.append(card);
   });
+  window.PAINI_CHAMPIONS?.profile(athlete.id);
   renderPlacementChart(entries);
   renderYearlyPlacements(allEntries);
   window.PAINI_FEATURES?.profile(allEntries,athlete.id);
@@ -787,7 +788,7 @@ window.PAINI_PAGE_STATE = Object.freeze({
   },
   capture() {
     const view = featureViewNames.find(name=>document.getElementById(name+"-view")&&!document.getElementById(name+"-view").hidden)||(!$("#bouts-view").hidden ? "bouts" : "results");
-    return {focusId:document.activeElement?.id||null,focusResultId:document.activeElement?.closest('[data-result-id]')?.dataset.resultId||null,view:profileState?"profile":view,profile:profileState?{...profileState}:null,returnView:profileReturnView,returnScroll:resultsScroll,details:[...document.querySelectorAll("details")].map(el=>el.open),calendar:window.PAINI_CALENDAR?.capture(),features:window.PAINI_FEATURES?.capture(),bouts:pendingBoutsState || window.PAINI_BOUTS?.getState(), results:Object.fromEntries(refreshResultFields.map(id=>[id,document.getElementById(id).value])), page:resultsPage,
+    return {focusId:document.activeElement?.id||null,focusResultId:document.activeElement?.closest('[data-result-id]')?.dataset.resultId||null,view:profileState?"profile":view,profile:profileState?{...profileState}:null,returnView:profileReturnView,returnScroll:resultsScroll,champions:window.PAINI_CHAMPIONS?.capture(),details:[...document.querySelectorAll("details")].map(el=>el.open),calendar:window.PAINI_CALENDAR?.capture(),features:window.PAINI_FEATURES?.capture(),bouts:pendingBoutsState || window.PAINI_BOUTS?.getState(), results:Object.fromEntries(refreshResultFields.map(id=>[id,document.getElementById(id).value])), page:resultsPage,
       competitionSource:competitions.find(item=>identity(item)===$("#competition").value)?.source};
   },
   async restore(state) {
@@ -815,6 +816,7 @@ window.PAINI_PAGE_STATE = Object.freeze({
     if(competitionGone&&state.view==='results')missingCompetition();
     resetRestoreScroll=state.view==='club'&&clubFound===false||competitionGone&&state.view==='results';
     const ready=state.view === "bouts" ? await loadBouts() : true;
+    window.PAINI_CHAMPIONS?.restore(state.champions);
     const focus=(state.focusId&&document.getElementById(state.focusId))||(state.focusResultId&&document.querySelector('[data-result-id="'+CSS.escape(state.focusResultId)+'"] .name-button'));if(resetRestoreScroll){const notice=state.view==='club'?$('#club-unavailable'):$('#status');notice.tabIndex=-1;notice.focus({preventScroll:true});}else if(focus&&!focus.closest('[hidden]'))focus.focus({preventScroll:true});
     if(Array.isArray(state.details))document.querySelectorAll("details").forEach((el,i)=>{if(typeof state.details[i]==='boolean')el.open=state.details[i];});
     return ready;

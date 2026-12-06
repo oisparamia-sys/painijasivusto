@@ -1,0 +1,14 @@
+/* An in-flow, non-modal card: navigation and page controls are never covered. */
+.public-site .stats-consent-panel{position:relative;width:min(100%,480px);box-sizing:border-box;margin:18px 0 24px auto;padding:20px;border:1px solid var(--line,#b9c9df);border-radius:20px;background:linear-gradient(145deg,var(--surface,#fff),var(--surface-soft,#edf2fa));color:var(--ink,#122442);box-shadow:inset 0 1px 0 #ffffff35,0 5px 0 #04162b12,0 12px 30px #04162b16;animation:stats-consent-enter .2s ease-out}
+.public-site .stats-consent-heading{display:flex;align-items:center;gap:12px;padding-right:32px}.public-site .stats-consent-icon{width:52px;height:52px;flex-shrink:0;filter:drop-shadow(0 3px 1px #0003)}
+.public-site .stats-consent-panel h2{margin:0;font-size:21px;line-height:1.2;font-weight:850;letter-spacing:-.025em;color:var(--ink,#122442)}
+.public-site .stats-consent-panel p{font-size:14px;line-height:1.5;margin:12px 0;color:var(--ink,#122442)}
+html[data-theme] .public-site .stats-consent-panel .stats-consent-close{position:absolute;right:9px;top:9px;width:44px;min-width:44px;height:44px;min-height:44px;padding:0;border:0;box-shadow:none;background:transparent;color:var(--ink,#122442);font-size:26px;line-height:1}
+.public-site .stats-consent-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 12px}
+html[data-theme] .public-site .stats-consent-panel .stats-consent-actions button{background:var(--surface-soft,#e9f0fa);color:var(--ink,#122442);border:1px solid var(--line,#aac0dc);border-bottom-width:3px;border-radius:12px;box-shadow:inset 0 1px 0 #fff2,0 2px 0 #0010260d;padding:11px 8px;min-height:46px;font-size:15px;font-weight:750;line-height:1.3}
+.public-site .stats-consent-panel .stats-consent-footer{font-size:12px;line-height:1.5;color:var(--muted,#455775);margin-bottom:0}.public-site .stats-consent-footer a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.public-site .stats-consent-settings{min-width:0}.public-site .stats-consent-settings .hint{font-size:12px;line-height:1.5;max-width:320px}
+.public-site .stats-consent-panel :is(button,a):focus-visible{outline:3px solid var(--accent,#2357bf);outline-offset:3px}
+@keyframes stats-consent-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:700px){.public-site .stats-consent-panel{width:100%;margin:16px 0 20px;padding:16px;border-radius:18px}.public-site .stats-consent-heading{gap:10px}.public-site .stats-consent-icon{width:44px;height:44px}.public-site .stats-consent-panel h2{font-size:20px}.public-site .stats-consent-panel p{font-size:14px}.public-site .stats-consent-panel .stats-consent-footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.public-site .stats-consent-panel{animation:none}}
