@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "release": "ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359",
-  "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
+  "release": "35707ae56377c4ddd2d5c8a35bc783a5704e78b34647ba43d8a8b6ab777943f0",
+  "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
       "file": "alternatives.css",
@@ -9,11 +9,11 @@
     },
     {
       "file": "anonymous-stats.js",
-      "sha256": "2fe8fbe1ba777c9c73e8096a1dad708760796c0e928191053a16d5eefc24b59e"
+      "sha256": "1bb64a324585bf963ec33a1432624d77d2984b11a625278e844a412e3ed6e895"
     },
     {
       "file": "appearance.js",
-      "sha256": "0d278f7e2c3dbe826c815008ed28bf98fc84f275e43c610c4de80667d44744f7"
+      "sha256": "6b5cedec6c2fab188a5e2d0122d466f1c98e3dd65c0a4114dbf1fd9e80b6f910"
     },
     {
       "file": "arena.css",
@@ -104,6 +104,22 @@
       "sha256": "c450c05bffed618b2f18e174d06e4d7ca307175a1842dd7a0c75e971a608fb20"
     },
     {
+      "file": "assets/champions/arena-1536.jpg",
+      "sha256": "5f5d884ea368764787a581fa5c3dafce56e33fb939b10dce8dad84d1d9fdf7b5"
+    },
+    {
+      "file": "assets/champions/arena-800.jpg",
+      "sha256": "7b39eca78babddd99a39c23cf7ecf3e4ae9c80f4cdf71dd3946be472e8a947d6"
+    },
+    {
+      "file": "assets/champions/wrestler-1536.jpg",
+      "sha256": "40576b416529ea96c81ad70d325943f02e899ed41f6cca9e352f72b5b7433cef"
+    },
+    {
+      "file": "assets/champions/wrestler-800.jpg",
+      "sha256": "03f10b0034f5247477a35825a62c18f00aea40584d23ebe94981454f12d96445"
+    },
+    {
       "file": "assets/wrestling-1600.jpg",
       "sha256": "e2461ea3f0f65a4bce16254524c7f6a9d0489a427b9f3feb0172001b3a1b1984"
     },
@@ -126,6 +142,14 @@
     {
       "file": "calendar.js",
       "sha256": "45aa4ab6a9df20256ee72797dac6faf9d2cc1a92c3809c88a30a0ad5bec32f1f"
+    },
+    {
+      "file": "champions.css",
+      "sha256": "adb9be90823711215a53dd8323a3d0956f8e74a5f980cb302ad27161866bf889"
+    },
+    {
+      "file": "champions.js",
+      "sha256": "a2af1f9a869fc658e1c5beddcbed56dcc474b1ce57901617430457c640ff1995"
     },
     {
       "file": "data-access.js",
@@ -157,7 +181,7 @@
     },
     {
       "file": "home-settings.js",
-      "sha256": "4d4885890f3829c4e66ccc54387b8d01dcce7837e28271b528535ef0cbba1461"
+      "sha256": "b34b34f765bb4b2ac3306ecc4471126ff002cc1fac56a1c0cc49db1d711e0381"
     },
     {
       "file": "i18n.js",
@@ -165,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "8bee34509c77cb0437e55dfea342548988cd7beba1b8188897feae55974a38ba"
+      "sha256": "d4b62850d749c97f46b93678468f731b7ba0672fd0631fc1e88465eaf838f976"
     },
     {
       "file": "kisat-data.js",
@@ -190,6 +214,14 @@
     {
       "file": "mobile.css",
       "sha256": "e695e5148b44309d8ddf9e543f7ef51b41772ef2f21b9147f839471ebdc196a2"
+    },
+    {
+      "file": "notices.css",
+      "sha256": "8d3135e478375653eeff31a0acf5775d37f35b2b387be1548a200265c2a37a0a"
+    },
+    {
+      "file": "notices.js",
+      "sha256": "484f5f669ee52f077a7f8baa1d146150e76d9a7e3fdc0149001f3b4182f7760f"
     },
     {
       "file": "notifications.js",
@@ -221,7 +253,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "d74fcd8e1cd69238fe9113bf28536ae55303fb76a2abfb46da091e5210ee8537"
+      "sha256": "6039194c9dfce6ae1ac649f4bf77571d2373236de694bce270f4947b8154757e"
     },
     {
       "file": "responsive-tables.js",
@@ -233,7 +265,7 @@
     },
     {
       "file": "script.js",
-      "sha256": "d632168ae5758a5300ccd26390740a594066b3279b5bb33eb40b630d942ad1bc"
+      "sha256": "843b95ec79b2a1eee823a68271c39b5ff309df5f04e552d6fcb0c8103144f034"
     },
     {
       "file": "search-assist.js",
@@ -245,7 +277,7 @@
     },
     {
       "file": "site-extras.js",
-      "sha256": "c159eae9d44667df845d60a5d3c9c9ad782c79f524cbd58521290542328d6cef"
+      "sha256": "f2ccaf685e39faa6bcbfec3cec0c63a2b03ff1275860fd00863f7db2080bcaee"
     },
     {
       "file": "site-features.js",
@@ -260,8 +292,12 @@
       "sha256": "3918a3aec9a8aaefb84d83eadc28bfcdfd21abea051426bcea84af7373880aa7"
     },
     {
+      "file": "stats-consent.css",
+      "sha256": "57cc0c2d2b3cc407eba6d5cf9cbe7df9f85f700d82de5f799fe5204f16fe6833"
+    },
+    {
       "file": "storage-settings.js",
-      "sha256": "97eb877c99d9fa785fa0ac454f4242df2e11f5d04f398c4d41bce2036789e375"
+      "sha256": "7a9073803c4d2c4ba84043272913592ac2b2aa0fd59f3e55db7fcf00602476b6"
     },
     {
       "file": "style.css",
@@ -273,11 +309,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "3b72c8dc7aef7da4b096133329d11660d4741ed46648650cb0f5f779bb8a0e28"
+      "sha256": "8ebba32abefe002fd726ab6ccb4f553b13f5a8c307934884ca618112904b27c4"
     },
     {
       "file": "translations.js",
-      "sha256": "79e0a9bc48f3fe4ff6abf07c13effae17039646d540fac7ef690996db6fc6c6f"
+      "sha256": "c375f21cc8d3749674475a2fe666e19d4bcc7f1d19e47a88268d2a1154d70b04"
     }
   ]
 }

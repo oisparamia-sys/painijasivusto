@@ -1,0 +1,163 @@
+{
+  "database": {
+    "integrity": "ok",
+    "foreignKeyErrors": 0,
+    "versionsMatch": true,
+    "sourcesMatch": true,
+    "counts": {
+      "competitions": 349,
+      "placements": 40561,
+      "matches": 57201
+    }
+  },
+  "publishedCommit": "4351ad3fc9113c60124029c80637b23e042d2afd",
+  "pagesRun": 47509510220,
+  "publicSections": [
+    {
+      "name": "chromium",
+      "views": [
+        {
+          "view": "home",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "results",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "bouts",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "kisat",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "calendar",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "clubs",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        }
+      ],
+      "cache": "ready",
+      "programFix": true,
+      "errors": []
+    },
+    {
+      "name": "webkit",
+      "views": [
+        {
+          "view": "home",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "results",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "bouts",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "kisat",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "calendar",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        },
+        {
+          "view": "clubs",
+          "notice": "Tiedot päivittyvät automaattisesti."
+        }
+      ],
+      "cache": "ready",
+      "programFix": true,
+      "errors": []
+    }
+  ],
+  "existingPublicTabs": [
+    {
+      "name": "chromium",
+      "phase": "old-public-tabs-ready",
+      "tabs": 2,
+      "target": "ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359"
+    },
+    {
+      "name": "webkit",
+      "phase": "old-public-tabs-ready",
+      "tabs": 2,
+      "target": "ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359"
+    },
+    {
+      "phase": "target-published",
+      "target": "ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359"
+    },
+    {
+      "name": "chromium",
+      "ok": true,
+      "tabs": 2,
+      "queryRetained": true,
+      "cacheReady": true,
+      "newProgram": true,
+      "allTabsStillOpen": true
+    },
+    {
+      "name": "webkit",
+      "ok": true,
+      "tabs": 2,
+      "queryRetained": true,
+      "cacheReady": true,
+      "newProgram": true,
+      "allTabsStillOpen": true
+    }
+  ],
+  "oldPublishedDataUpgrade": [
+    {
+      "name": "chromium",
+      "phase": "old-ready",
+      "requests": {
+        "old": 47,
+        "offline": 0,
+        "live": 0
+      }
+    },
+    {
+      "name": "chromium",
+      "ok": true,
+      "before": "Tiedot päivittyvät automaattisesti.",
+      "after": "Tiedot päivittyvät automaattisesti.",
+      "oldRevision": "9f6aa1f367aa1cb9dc77d815d3dc5a2edad4be2b08b745296ce02a3da1278fe7",
+      "newRevision": "6f7f9f8314aa1fc761458af417d1ace9f5230e630856e85161fece4871c281d2",
+      "requests": {
+        "old": 47,
+        "offline": 0,
+        "live": 5
+      }
+    },
+    {
+      "name": "webkit",
+      "phase": "old-ready",
+      "requests": {
+        "old": 47,
+        "offline": 0,
+        "live": 0
+      }
+    },
+    {
+      "name": "webkit",
+      "ok": true,
+      "before": "Tiedot päivittyvät automaattisesti.",
+      "after": "Tiedot päivittyvät automaattisesti.",
+      "oldRevision": "9f6aa1f367aa1cb9dc77d815d3dc5a2edad4be2b08b745296ce02a3da1278fe7",
+      "newRevision": "6f7f9f8314aa1fc761458af417d1ace9f5230e630856e85161fece4871c281d2",
+      "requests": {
+        "old": 47,
+        "offline": 0,
+        "live": 0
+      }
+    }
+  ]
+}

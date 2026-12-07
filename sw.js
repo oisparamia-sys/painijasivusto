@@ -1,6 +1,6 @@
 'use strict';
-const VERSION='ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
-let assets,upgrading;const pins=new Map();
+const VERSION='35707ae56377c4ddd2d5c8a35bc783a5704e78b34647ba43d8a8b6ab777943f0',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
+let assets,upgrading;const pins=new Map(),legacyNavigations=new Map();
 const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
 async function validManifest(value){
  if(!Array.isArray(value?.files)||!/^[a-f0-9]{64}$/.test(value.workerSha256||'')||await hash(new TextEncoder().encode(JSON.stringify(value.files)+'\n'+value.workerSha256))!==VERSION)throw Error('shell version');
@@ -41,10 +41,22 @@ function prepare(client){return new Promise(resolve=>{
  const channel=new MessageChannel(),finish=value=>{clearTimeout(timer);channel.port1.close();resolve(value);},timer=setTimeout(()=>finish(false),2500);
  channel.port1.onmessage=e=>finish(e.data?.prepared===VERSION);try{client.postMessage({type:'PAINI_PREPARE_UPDATE',version:VERSION},[channel.port2]);}catch{finish(false);}
 });}
+function navigateLegacy(client){
+ let navigation=legacyNavigations.get(client.id);if(navigation)return navigation;
+ navigation=Promise.resolve().then(()=>client.navigate(client.url)).catch(()=>{}).finally(()=>{if(legacyNavigations.get(client.id)===navigation)legacyNavigations.delete(client.id);});
+ legacyNavigations.set(client.id,navigation);return navigation;
+}
+async function migrateLegacyClients(){
+ const pending=await metadata('pending:'+VERSION);if(!pending)return;
+ await Promise.all((await appWindows()).map(async client=>{
+  const p=await pinned(client.id);if(!p||p.version===VERSION||p.protocol===2||pending.prepared.includes(client.id))return;
+  await navigateLegacy(client);
+ }));
+}
 self.addEventListener('message',event=>{
  const message=event.data,source=event.source;if(!source?.url?.startsWith(BASE.href))return;
  if(message?.type==='PAINI_GET_RELEASE'||message?.type==='PAINI_CLIENT_HELLO'){
-  event.waitUntil((async()=>{let p=await pinned(source.id);if(message.type==='PAINI_CLIENT_HELLO'){p={version:p?.version||VERSION,protocol:2};await pin(source.id,p);}event.ports?.[0]?.postMessage({version:VERSION,documentVersion:p?.version||VERSION});})());return;
+  event.waitUntil((async()=>{let p=await pinned(source.id);if(message.type==='PAINI_CLIENT_HELLO'){p={version:p?.version||VERSION,protocol:2};await pin(source.id,p);}event.ports?.[0]?.postMessage({version:VERSION,documentVersion:p?.version||VERSION});if(message.type==='PAINI_CLIENT_HELLO')await migrateLegacyClients();})());return;
  }
  if(message?.type!=='PAINI_ACTIVATE_UPDATE')return;
  try{event.ports?.[0]?.postMessage({type:'PAINI_ACTIVATION_ACK',version:VERSION});}catch{}
@@ -56,11 +68,13 @@ self.addEventListener('message',event=>{
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  await pinExisting();const pending=await metadata('pending:'+VERSION);await self.clients.claim();
  if(pending)for(const client of await appWindows()){
-  const p=await pinned(client.id);client.postMessage({type:'PAINI_APPLY_UPDATE',version:VERSION});
-  // Older published pages have no state-saving message handler. Their initiating
-  // tab reloads itself on controllerchange; other legacy pages navigate once.
-  if(p?.version!==VERSION&&p?.protocol!==2&&!pending.prepared.includes(client.id)&&client.id!==pending.source)try{client.navigate(client.url).catch(()=>{});}catch{}
+  client.postMessage({type:'PAINI_APPLY_UPDATE',version:VERSION});const p=await pinned(client.id);
+  // Bootstrap a new document even if the initiating legacy page misses its
+  // controllerchange reload. Its hello owns and retries the remaining work.
+  if(p?.version!==VERSION&&p?.protocol!==2&&!pending.prepared.includes(client.id)&&client.id!==pending.source)navigateLegacy(client);
  }
+ // New documents finish legacy migration in a message event that awaits it.
+ // Awaiting navigation here could deadlock its fetch on activation itself.
  await prune();
 })()));
 self.addEventListener('fetch',event=>{

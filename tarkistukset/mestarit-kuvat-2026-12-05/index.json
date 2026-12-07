@@ -1,0 +1,236 @@
+[
+  {
+    "file": "puhelin-etusivu.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "etusivu"
+  },
+  {
+    "file": "puhelin-etusivu-kokonaan.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "etusivu-kokonaan"
+  },
+  {
+    "file": "puhelin-tuloshaku.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "tuloshaku"
+  },
+  {
+    "file": "puhelin-painijaprofiili.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijaprofiili"
+  },
+  {
+    "file": "puhelin-painijatulokset.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijatulokset"
+  },
+  {
+    "file": "puhelin-painijahistoria.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijahistoria"
+  },
+  {
+    "file": "puhelin-painijavalikko.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijavalikko"
+  },
+  {
+    "file": "puhelin-ottelut.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "ottelut"
+  },
+  {
+    "file": "puhelin-seurat.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "seurat"
+  },
+  {
+    "file": "puhelin-seuraprofiili.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "seuraprofiili"
+  },
+  {
+    "file": "puhelin-kalenteri.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "kalenteri"
+  },
+  {
+    "file": "puhelin-tapahtuma.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "tapahtuma"
+  },
+  {
+    "file": "puhelin-kisat.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "kisat"
+  },
+  {
+    "file": "puhelin-kilpailuprofiili.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "kilpailuprofiili"
+  },
+  {
+    "file": "puhelin-suosikit.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "suosikit"
+  },
+  {
+    "file": "puhelin-ilmoitukset.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "ilmoitukset"
+  },
+  {
+    "file": "puhelin-asetukset.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "asetukset"
+  },
+  {
+    "file": "puhelin-tietosuoja.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "tietosuoja"
+  },
+  {
+    "file": "iphone-etusivu.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "etusivu"
+  },
+  {
+    "file": "iphone-tuloshaku.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "tuloshaku"
+  },
+  {
+    "file": "iphone-painijaprofiili.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijaprofiili"
+  },
+  {
+    "file": "iphone-painijatulokset.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijatulokset"
+  },
+  {
+    "file": "iphone-painijahistoria.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijahistoria"
+  },
+  {
+    "file": "iphone-painijavalikko.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "painijavalikko"
+  },
+  {
+    "file": "iphone-ottelut.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "ottelut"
+  },
+  {
+    "file": "iphone-seurat.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "seurat"
+  },
+  {
+    "file": "iphone-seuraprofiili.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "seuraprofiili"
+  },
+  {
+    "file": "iphone-kalenteri.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "kalenteri"
+  },
+  {
+    "file": "iphone-tapahtuma.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "tapahtuma"
+  },
+  {
+    "file": "iphone-kisat.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "kisat"
+  },
+  {
+    "file": "iphone-kilpailuprofiili.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "kilpailuprofiili"
+  },
+  {
+    "file": "iphone-suosikit.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "suosikit"
+  },
+  {
+    "file": "iphone-ilmoitukset.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "ilmoitukset"
+  },
+  {
+    "file": "iphone-asetukset.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "asetukset"
+  },
+  {
+    "file": "iphone-tietosuoja.jpg",
+    "width": 390,
+    "height": 844,
+    "view": "tietosuoja"
+  },
+  {
+    "file": "pieni-puhelin-etusivu.jpg",
+    "width": 320,
+    "height": 740,
+    "view": "etusivu"
+  },
+  {
+    "file": "tabletti-etusivu.jpg",
+    "width": 768,
+    "height": 1024,
+    "view": "etusivu"
+  },
+  {
+    "file": "tietokone-etusivu.jpg",
+    "width": 1280,
+    "height": 900,
+    "view": "etusivu"
+  },
+  {
+    "file": "tietokone-asetukset.jpg",
+    "width": 1280,
+    "height": 900,
+    "view": "asetukset"
+  }
+]

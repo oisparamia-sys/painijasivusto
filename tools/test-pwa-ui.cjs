@@ -3,12 +3,13 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 function page(saved=new Map(),options={}){
  const nodes=new Map(),swEvents={},winEvents={},fields=[{id:'feedback-message',type:'textarea',value:'Unsent feedback',closest:()=>null},{id:'login-password',type:'password',value:'never save this',closest:()=>null},{id:'language',type:'select-one',value:'fi',closest:()=>null}],session={getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)};let reloads=0;
  const node=id=>{if(!nodes.has(id))nodes.set(id,{id,hidden:false,textContent:'',attributes:{},setAttribute(name,value){this.attributes[name]=value;},removeAttribute(name){delete this.attributes[name];},open:id==='feedback-dialog',listeners:{},addEventListener(name,fn){this.listeners[name]=fn;}});return nodes.get(id);};
- const window={localStorage:session,sessionStorage:session,isSecureContext:true,matchMedia:()=>({matches:false}),addEventListener:(name,fn)=>winEvents[name]=fn,PAINI_PAGE_STATE:{capture:()=>({view:'results',results:{search:'Paini'}})}};window.self=window;window.top=options.embedded?{}:window;
+ const window={localStorage:session,sessionStorage:session,isSecureContext:true,matchMedia:()=>({matches:!!options.installed}),addEventListener:(name,fn)=>winEvents[name]=fn,PAINI_PAGE_STATE:{capture:()=>({view:'results',results:{search:'Paini'}})}};window.self=window;window.top=options.embedded?{}:window;
  const document={currentScript:{src:'https://example.test/paini/pwa.js'},getElementById:node,querySelectorAll:()=>fields,activeElement:fields[0],hidden:false,addEventListener(){}};
  const navigator={serviceWorker:{addEventListener:(name,fn)=>swEvents[name]=event=>fn({...event,source:event.source||{scriptURL:'https://example.test/paini/sw.js'}}),getRegistration:()=>new Promise(()=>{}),...options.serviceWorker},onLine:true},location={reload:()=>reloads++};
  if(options.storageDisabled)Object.defineProperty(window,'localStorage',{get(){throw Error('Storage blocked');}});
  if(options.unsupported)delete navigator.serviceWorker;
- vm.runInNewContext(fs.readFileSync('pwa.js','utf8'),{window,document,navigator,location,URL,MessageChannel,localStorage:session,sessionStorage:session,scrollX:0,scrollY:640,setTimeout,clearTimeout,setInterval:()=>0,requestAnimationFrame:fn=>fn(),Event,Date});
+ const schedule=(fn,ms)=>{if(options.checkTimers&&ms===20000){const timer={fn,ms,cancelled:false,unref(){}};options.checkTimers.push(timer);return timer;}return setTimeout(fn,ms);},cancel=timer=>{if(options.checkTimers?.includes(timer))timer.cancelled=true;else clearTimeout(timer);};
+ vm.runInNewContext(fs.readFileSync('pwa.js','utf8'),{window,document,navigator,location,URL,MessageChannel,localStorage:session,sessionStorage:session,scrollX:0,scrollY:640,setTimeout:schedule,clearTimeout:cancel,setInterval:()=>0,requestAnimationFrame:fn=>fn(),Event,Date});
  return{saved,nodes,swEvents,fields,window,document,get reloads(){return reloads;}};
 }
 test('multiple activation notifications cause exactly one reload and retain the draft and view',()=>{
@@ -48,4 +49,12 @@ test('a fast failed installation removed from registration is not reported as th
  const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker}),button=p.nodes.get('pwa-check-updates');await until(()=>!button.disabled);
  const time=p.saved.get('paini-pwa-last-check:/paini/');f.failedInstall();await button.listeners.click();
  assert.match(p.nodes.get('pwa-settings-status').textContent,/ei voitu tarkistaa/);assert.equal(p.saved.get('paini-pwa-last-check:/paini/'),time);assert.equal(button.disabled,false);assert.equal(p.reloads,0);
+});
+
+test('a timed-out native update remains one operation and a late success repairs its status',async()=>{
+ const timers=[],f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker,checkTimers:timers,installed:true}),button=p.nodes.get('pwa-check-updates');await until(()=>!button.disabled);const previous=p.saved.get('paini-pwa-last-check:/paini/');
+ f.hold();let pending=button.listeners.click();await until(()=>f.updates===2);timers.filter(t=>!t.cancelled).at(-1).fn();await pending;assert.equal(button.disabled,false);assert.equal(p.saved.get('paini-pwa-last-check:/paini/'),previous);
+ for(let n=0;n<3;n++){pending=button.listeners.click();await new Promise(r=>setTimeout(r,5));assert.equal(f.updates,2,'a UI timeout must not create another real browser update job');timers.filter(t=>!t.cancelled).at(-1).fn();await pending;}
+ assert.match(p.nodes.get('pwa-settings-status').textContent,/sovellus uudelleen/);f.release();await until(()=>p.nodes.get('pwa-settings-status').textContent==='Käytössäsi on uusin versio');assert.equal(button.disabled,false);assert.notEqual(p.saved.get('paini-pwa-last-check:/paini/'),previous);assert.equal(p.reloads,0);
+ await button.listeners.click();assert.equal(f.updates,3,'a completed browser operation allows a genuinely new check');
 });

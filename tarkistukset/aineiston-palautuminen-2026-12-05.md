@@ -28,9 +28,13 @@ Kaksi uutta yksikköregressiota epäonnistuivat ennen korjausta: katkon jälkeen
 
 33 kohdistettua selaintestiä hyväksyttiin kolmella profiililla, mukaan lukien suosikkitestin koko toiminnallinen ketju. Uusi pysyvä testi käyttää oikeaa erillistä loopback-palvelinta: pysäytys, uusi tarkistettu aineisto, palvelimen palauttaminen samaan porttiin ilman uutta focus/online-tapahtumaa, välimuistikäynnistys toisen katkon aikana, tarkoituksella väärä tarkistussumma ja automaattinen palautuminen vasta tiedoston korjaamisen jälkeen. Hakuteksti ja jokaisen vanhan tulostunnisteen yhteinen SHA-256 säilyvät. Tämä onnistui Android-Chromiumissa, iPhone-WebKitissä ja 320 pikselin Chromiumissa noin 17 sekunnissa tapausta kohti. Koeaineisto luodaan vain tilapäiseen testihakemistoon eikä sitä julkaista.
 
-Julkisella sivulla Chromium päivitti oikeasta aiemmasta julkaisuversiosta 31eba463 (aineistorevisio 9f6aa1f367aa1cb9dc77d815d3dc5a2edad4be2b08b745296ce02a3da1278fe7) nykyiseen aineistoon 6f7f9f83. WebKitin verkkokatkon simulointi reitityksellä ei säilyttänyt CacheStoragea odotetusti; kyseistä koetta ei merkitä hyväksytyksi. Oikean palvelimen pysäyttämiseen perustuva pysyvä WebKit-regressio onnistui. Muut julkisen sivun aiemman aineiston siirtymäkokeet kirjataan toteutuneen mukaan myöhemmin.
+Julkisella sivulla sekä Chromium että WebKit päivittivät oikeasta aiemmasta julkaisuversiosta 31eba463 (aineistorevisio 9f6aa1f367aa1cb9dc77d815d3dc5a2edad4be2b08b745296ce02a3da1278fe7) nykyiseen aineistoon 6f7f9f83. Alkuvaiheen JSON-vastaukset toimitettiin täsmälleen vanhan Git-julkaisun tiedostoista, minkä jälkeen selain käytti oikeaa julkista palvelinta. Kummankin offline-tallennus valmistui. Erillistä WebKitin reititys-/offline-simulointia, jossa CacheStorage ei säilynyt odotetusti, ei merkitä hyväksytyksi. Oikean palvelimen pysäyttämiseen perustuva pysyvä WebKit-regressio onnistui.
 
-Koko 366 selaintestin paikallinen kierros sekä GitHubin pakolliset tarkistukset ja julkisen sivun lopputarkistus kirjataan alle valmistumisen jälkeen. Fyysisiä puhelimia ei käytetty. Minin yksityisen haaran kohdistetut 24 lataajan/PWA:n yksikkötestiä hyväksyttiin myös.
+Koko 366 selaintestin paikallinen kierros onnistui ilman uusintoja (5,6 minuuttia). GitHubin pakollinen PR-tarkistus 47507506753 onnistui täsmälleen commitille 056545bef9ce1f5b9da5cf40007bbf2ddcf717f5. Muutospyyntö #41 yhdistettiin normaalisti päähaaraan commitiksi 4351ad3fc9113c60124029c80637b23e042d2afd. Päähaaran lopullisen ajon 47509510220 ja julkisen sivun lopputarkistuksen tulokset täydennetään toteutumisen jälkeen.
+
+SQLite-tietokannan tarkistus tehtiin vain luku -tilassa: integrity_check = ok, foreign_key_check = 0 virhettä. Tietokannan results_revision vastasi manifestia sekä database-public-index.json-, database-live.json- ja kisat-public.json-vientien tulosrevisiota. Lähdeaineistojen SHA-256:t vastasivat tietokannan metatietoja. Todetut nykyiset määrät: 349 kilpailua, 40 561 sijoitusta ja 57 201 ottelua. Näitä tiedostoja ei muutettu.
+
+Fyysisiä puhelimia ei käytetty. Minin yksityisen haaran kohdistetut 24 lataajan/PWA:n yksikkötestiä hyväksyttiin myös. Sen paikallinen commit on 3a85bf41; yksityistä haaraa ei pushattu.
 
 ## Commitin tiedostot
 
@@ -47,3 +51,15 @@ Viesti: **Palauta aineiston automaattinen päivitys yhteyskatkon jälkeen**.
 - tarkistukset/aineiston-palautuminen-2026-12-05.md
 
 Minin yksityiseen kehityshaaraan sovellettiin sama lataajan korjaus ja sen käännökset sekä muodostettiin yksityinen PWA-kuori uudelleen. Sen yksityisiä tiedostoja tai haaraa ei pushata julkiseen repositorioon. Käyttäjän muut keskeneräiset muutokset säilytetään.
+
+## Toteutunut julkaisu ja julkisen sivun lopputarkistus
+
+Päähaaran ajo 47509510220 onnistui kokonaan: mobile = success ja publish = success. Julkaistu ohjelmiston PWA-revisio on ce38949240bafdc04a152b0d1eca92282add974b3cff4ac1e40fe532cb70e359. Julkaisucommit on 4351ad3fc9113c60124029c80637b23e042d2afd.
+
+Oikean julkisen GitHub Pages -sivun puhtaissa Chromium- ja WebKit-istunnoissa avattiin erikseen etusivu, tulokset, ottelut, Kisat, kalenteri ja seurat. Kaikissa näkyi normaali automaattipäivityksen tila, offline-välimuisti oli valmis, uusi retry-koodi oli oikeasti julkaistu eikä JavaScript-virheitä tullut. Ottelun esimerkkihaku ja seuralista latautuivat.
+
+Lisäksi kummassakin selaimessa pidettiin kaksi oikean julkisen sivun vanhaa välilehteä avoinna jo ennen julkaisua. Julkaistun version havaittuaan vanha ohjelma tarkisti päivityksen ja päivitti kaikki välilehdet olemassa olevalla normaalilla PWA-päivityksellä. Molemmat Tahir-haut säilyivät, jokainen välilehti oli edelleen auki ja offline-tallennus valmistui. Välimuistia ei tyhjennetty eikä Service Workeria poistettu. Tämä täydentää pysyviä yhden, kahden ja viiden välilehden regressioita oikealla julkisella alkuperällä.
+
+Myös vanhan 31eba463-julkaisun oikeista JSON-tiedostoista aloittava aineistosiirtymä suoritettiin uudelleen korjatulta julkiselta sivulta: molemmat selaimet päivittivät 9f6aa1f3-aineistosta 6f7f9f83-aineistoon onnistuneesti. Testissä ei julkaistu koetuloksia.
+
+Projektin varsinaisen paikallisen Git-kansion päivityksessä kaikki kahdeksan ennestään keskeneräistä tiedostoa säilyivät samoilla tiloilla ja SHA-256-arvoilla. Commit-viesti on **Palauta aineiston automaattinen päivitys yhteyskatkon jälkeen**; käyttäjältä ei tarvita paikallista commitia tai julkaisukomentoa.
