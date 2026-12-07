@@ -1,9 +1,9 @@
 const {test,expect}=require('@playwright/test');
 async function admin(page,{forbidden=false}={}){
- const writes=[],rows=[],history=[];let conflict=false,delay=false,release;
+ const writes=[],rows=[],history=[];let conflict=false,delay=false,release,revoked=forbidden;
  await page.route('**/auth/v1/**',r=>r.fulfill({json:{access_token:'test-session-token',expires_in:3600}}));
  await page.route('**/rest/v1/rpc/paini_notice_*',async r=>{
-  if(forbidden)return r.fulfill({status:403,json:{message:'PAINI_FORBIDDEN'}});
+  if(revoked)return r.fulfill({status:403,json:{message:'PAINI_FORBIDDEN'}});
   const name=new URL(r.request().url()).pathname.split('/').pop(),body=r.request().postDataJSON();expect(r.request().headers().authorization).toBe('Bearer test-session-token');
   if(name==='paini_notice_list')return r.fulfill({json:rows.slice(body.p_offset,body.p_offset+26)});
   if(name==='paini_notice_history')return r.fulfill({json:history.filter(h=>h.notice_id===body.p_id).slice(body.p_offset,body.p_offset+26).reverse()});
@@ -14,7 +14,7 @@ async function admin(page,{forbidden=false}={}){
   const i=rows.findIndex(n=>n.id===row.id);if(i<0)rows.unshift(row);else rows[i]=row;history.push({notice_id:row.id,revision:row.revision,action:body.p_action,previous,current:row,happened_at:new Date().toISOString()});await r.fulfill({json:row});
  });
  await page.goto('/toimintakunto.html');await page.locator('#notice-email').fill('admin@example.test');await page.locator('#notice-password').fill('test-password');await page.locator('#notice-login button').click();
- return {writes,rows,setConflict:v=>conflict=v,setDelay:v=>delay=v,release:()=>release?.()};
+ return {writes,rows,setForbidden:v=>revoked=v,setConflict:v=>conflict=v,setDelay:v=>delay=v,release:()=>release?.()};
 }
 async function fill(page){for(const [lang,title,body] of [['fi','Huolto','Sisältö <script>alert(1)</script>'],['en','Maintenance','English body'],['sv','Underhåll','Svensk text']]){await page.locator('#notice-title-'+lang).fill(title);await page.locator('#notice-body-'+lang).fill(body);}}
 test('administrator previews, drafts, publishes, edits, schedules, withdraws and reads history without downloads',async({page})=>{
@@ -39,3 +39,9 @@ test('notice cards fit every design, enlarged text, landscape and tablets',async
  await page.goto('/tietosuoja.html');await page.locator('#language').selectOption('en');await expect(page.locator('main')).toContainText('Notices are fetched from Supabase without a user identifier.');await page.locator('#language').selectOption('sv');await expect(page.locator('main')).toContainText('Meddelanden hämtas från Supabase utan användaridentifierare.');
 });
 test('embedded administrator tools cannot start a login or expose the editor',async({page})=>{const auth=[];await page.route('**/toimintakunto.html',async route=>{const response=await route.fetch(),headers=response.headers();delete headers['x-frame-options'];delete headers['content-security-policy'];await route.fulfill({response,headers});});await page.route('**/auth/v1/**',r=>{auth.push(r.request().url());return r.abort();});await page.goto('/');await page.evaluate(()=>{const frame=document.createElement('iframe');frame.id='notice-admin-frame';frame.src='toimintakunto.html';document.body.append(frame);});const frame=page.frameLocator('#notice-admin-frame');await expect(frame.locator('#notice-admin')).toBeEmpty();await expect(frame.locator('#notice-login')).toHaveCount(0);expect(auth).toEqual([]);});
+test('revoked administrator access clears previously loaded drafts and the editing session',async({page})=>{
+ const state=await admin(page);state.rows.push({id:'10000000-0000-4000-8000-000000000001',revision:1,state:'draft',kind:'info',priority:'normal',targets:['all'],translations:{fi:{title:'Yksityinen luonnos',body:'Vain ylläpidolle'}},publish_at:new Date().toISOString(),expires_at:null});await page.locator('#notice-refresh').click();await page.locator('#notice-list button').first().click();await expect(page.locator('#notice-body-fi')).toHaveValue('Vain ylläpidolle');state.setForbidden(true);await page.locator('#notice-refresh').click();await expect(page.locator('#notice-status')).toContainText('ylläpito-oikeutta');expect(await page.locator('#notice-workspace').isHidden()).toBe(true);await expect(page.locator('#notice-body-fi')).toHaveValue('');await expect(page.locator('#notice-list')).toBeEmpty();
+});
+test('a stale login failure cannot clear a newer successful administrator session',async({page})=>{
+ await page.addInitScript(()=>{const original=fetch;let first=true;window.fetch=(input,init)=>{if(String(input).includes('/auth/v1/token')&&first){first=false;return new Promise((resolve,reject)=>window.rejectOldNoticeLogin=()=>reject(Error('Late failed login')));}return original(input,init);};});await admin(page);await page.waitForFunction(()=>typeof window.rejectOldNoticeLogin==='function');await page.evaluate(()=>window.dispatchEvent(new Event('pagehide')));await expect(page.locator('#notice-login button')).toBeEnabled();await page.locator('#notice-password').fill('new-login');await page.locator('#notice-login button').click();await expect(page.locator('#notice-workspace')).toBeVisible();await page.evaluate(()=>window.rejectOldNoticeLogin());await expect(page.locator('#notice-status')).toHaveText('Kirjautuminen onnistui.');await expect(page.locator('#notice-workspace')).toBeVisible();
+});

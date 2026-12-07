@@ -34,3 +34,5 @@ Aiempi tiedotteet.json säilyy muuttamattomana yhteensopivana varalähteenä, ku
 Avaa ylläpidosta Toimintakunto ja tiedotteiden julkaiseminen, kirjaudu nykyisellä ylläpitotunnuksella ja valitse Uusi tiedote. Täytä suomen otsikko ja sisältö, tarvittavat käännökset sekä tyyppi, kiireellisyys ja kohdistus. Esikatsele haluamallasi kielellä. Valitse Tallenna luonnos, Julkaise nyt tai anna tuleva julkaisuajankohta ja valitse Ajasta julkaisu. Vanhenemisajan voi jättää tyhjäksi. Avaa vanha tiedote luettelosta muokkaamista varten. Poista näkyvistä lopettaa julkisen näyttämisen, mutta säilyttää historian. Tiedostoja ei tarvitse ladata tai lähettää GitHubiin.
 
 Testit ja julkaisutulos: tarkistukset/tiedotteet-yllapidosta-2026-12-06.md.
+
+Viimeistely 7.12.2026: palvelimen ilmoittama oikeuden päättyminen tyhjentää myös aiemmin ladatut ylläpidon luonnokset ja istunnon. Vanhan kirjautumisen myöhäinen vastaus ei muuta uudempaa istuntoa. Suostumusasetuksen voi perua myös palveluyhteyden puuttuessa. Koetulokset: tarkistukset/julkaisun-viimeistely-2026-12-07.md.

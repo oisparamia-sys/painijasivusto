@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "623a43d15c30f825d99757c700f5b38576c7996007761e2974e1692868047d1a",
+  "release": "1799f1423924790b868824188fcc267d3bd0ed39202938ed0e3b291e58bb909b",
   "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
   "files": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "file": "anonymous-stats.js",
-      "sha256": "73d04ea126435f5fc0c02e95d4057729b94f5719c3155efb0f1f6181bcb9cca2"
+      "sha256": "1bb64a324585bf963ec33a1432624d77d2984b11a625278e844a412e3ed6e895"
     },
     {
       "file": "appearance.js",
@@ -313,7 +313,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "24f967c26750358ce0c250de814cb21984f35aa6a7debd5490676f69fb09560c"
+      "sha256": "c375f21cc8d3749674475a2fe666e19d4bcc7f1d19e47a88268d2a1154d70b04"
     }
   ]
 }
