@@ -1,0 +1,1114 @@
+{
+  "mergeCommit": "a295ec74910bae44c2890f339b544c5615099a5f",
+  "head": "b95c9c5f122b1118d5d3c2d619bdf817be693006",
+  "expectedRelease": "35707ae56377c4ddd2d5c8a35bc783a5704e78b34647ba43d8a8b6ab777943f0",
+  "ci": 47842370686,
+  "ciJob": 146709092142,
+  "mainCi": 47848572788,
+  "mainJob": 146730907860,
+  "passed": {
+    "unit": 215,
+    "targetedPointerCalendarPwa": 126,
+    "targetedAuthConsent": 69,
+    "fullLocalBrowser": 453,
+    "pwaFinal": 48,
+    "legacyInstrumentedRepeat": 30,
+    "legacyUninstrumentedRepeat": 20,
+    "legacyPlaywrightRepeat": 20,
+    "pwaFinalDuration": "3.4m",
+    "legacyPlaywrightRepeatDuration": "1.9m",
+    "privatePwa": 26,
+    "privateAccess": 14,
+    "githubPrBrowser": 453,
+    "githubPrBrowserDuration": "28.3m",
+    "githubMainBrowser": 453,
+    "githubMainBrowserDuration": "23.2m"
+  },
+  "localPublicSync": {
+    "head": "a295ec74910bae44c2890f339b544c5615099a5f",
+    "pendingCount": 8,
+    "pendingUnchanged": true,
+    "fastForwardOnly": true
+  },
+  "privateLocalCommit": "a3f69031",
+  "treeSameBeforeAndAfterMerge": true,
+  "status": "published-and-verified",
+  "publicVerified": true,
+  "changedFiles": [
+    ".github/workflows/mobile-tests.yml",
+    "anonymous-stats.js",
+    "appearance.js",
+    "assets/champions/ALKUPERA.txt",
+    "assets/champions/arena-1536.jpg",
+    "assets/champions/arena-800.jpg",
+    "assets/champions/wrestler-1536.jpg",
+    "assets/champions/wrestler-800.jpg",
+    "champions.css",
+    "champions.js",
+    "home-settings.js",
+    "index.html",
+    "notices-admin.js",
+    "notices.css",
+    "notices.js",
+    "operations.js",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pwa-assets.json",
+    "pwa.js",
+    "script.js",
+    "site-extras.js",
+    "stats-consent.css",
+    "storage-settings.js",
+    "suunnitelmat/mestarit-ulkoasu-2026-12-05.md",
+    "suunnitelmat/pwa-paivitysjono-2026-12-05.md",
+    "suunnitelmat/tiedotteet-yllapidosta-2026-12-06.md",
+    "suunnitelmat/tilastolupa-2026-12-05.md",
+    "sw.js",
+    "tarkistukset/aineiston-palautuminen-2026-12-05-tulokset.json",
+    "tarkistukset/aineiston-palautuminen-2026-12-05.md",
+    "tarkistukset/julkaisun-viimeistely-2026-12-07.md",
+    "tarkistukset/mestarit-kuvat-2026-12-05/index.json",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-asetukset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-etusivu.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-ilmoitukset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-kalenteri.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-kilpailuprofiili.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-kisat.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-ottelut.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-painijahistoria.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-painijaprofiili.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-painijatulokset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-painijavalikko.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-seuraprofiili.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-seurat.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-suosikit.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-tapahtuma.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-tietosuoja.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/iphone-tuloshaku.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/pieni-puhelin-etusivu.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-asetukset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-etusivu-kokonaan.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-etusivu.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-ilmoitukset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-kalenteri.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-kilpailuprofiili.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-kisat.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-ottelut.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-painijahistoria.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-painijaprofiili.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-painijatulokset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-painijavalikko.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-seuraprofiili.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-seurat.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-suosikit.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-tapahtuma.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-tietosuoja.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/puhelin-tuloshaku.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/tabletti-etusivu.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/tietokone-asetukset.jpg",
+    "tarkistukset/mestarit-kuvat-2026-12-05/tietokone-etusivu.jpg",
+    "tarkistukset/mestarit-ulkoasu-2026-12-05.md",
+    "tarkistukset/pwa-paivitysjono-2026-12-05.md",
+    "tarkistukset/tiedotteet-kuvat-2026-12-06/iphone-yllapito.jpg",
+    "tarkistukset/tiedotteet-kuvat-2026-12-06/puhelin-yllapito.jpg",
+    "tarkistukset/tiedotteet-kuvat-2026-12-06/tabletti-yllapito.jpg",
+    "tarkistukset/tiedotteet-kuvat-2026-12-06/tietokone-yllapito.jpg",
+    "tarkistukset/tiedotteet-yllapidosta-2026-12-06-tulokset.json",
+    "tarkistukset/tiedotteet-yllapidosta-2026-12-06.md",
+    "tarkistukset/tilastolupa-2026-12-05.md",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/iphone-kupari.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/iphone-kuulas.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/iphone-mestarit.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/iphone-nykyinen.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/iphone-sinikulta.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/puhelin-kupari.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/puhelin-kuulas.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/puhelin-mestarit.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/puhelin-nykyinen.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/puhelin-sinikulta.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/tietokone-kupari.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/tietokone-kuulas.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/tietokone-mestarit.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/tietokone-nykyinen.jpg",
+    "tarkistukset/tilastolupa-kuvat-2026-12-05/tietokone-sinikulta.jpg",
+    "tietosuoja.html",
+    "toimintakunto.html",
+    "tools/browser-tests/champions.spec.cjs",
+    "tools/browser-tests/notices.spec.cjs",
+    "tools/browser-tests/operations.spec.cjs",
+    "tools/browser-tests/personal-tools.spec.cjs",
+    "tools/browser-tests/pwa-check.spec.cjs",
+    "tools/browser-tests/pwa-update.spec.cjs",
+    "tools/browser-tests/pwa.spec.cjs",
+    "tools/browser-tests/stats-consent.spec.cjs",
+    "tools/capture-champions.cjs",
+    "tools/capture-stats-consent.cjs",
+    "tools/dev-server.py",
+    "tools/export-pwa.cjs",
+    "tools/local-http.py",
+    "tools/notices.sql",
+    "tools/service-worker-template.js",
+    "tools/test-appearance.cjs",
+    "tools/test-notices.cjs",
+    "tools/test-pwa-ui.cjs",
+    "tools/test-pwa.cjs",
+    "translations.js",
+    "yllapito.html"
+  ],
+  "verifiedAtUtc": "2026-12-07T19:31:58.974730+00:00",
+  "publicUrl": "https://oisparamia-sys.github.io/painijasivusto/",
+  "mainCiConclusion": "success",
+  "pagesConclusion": "success",
+  "publishedCommit": "a295ec74910bae44c2890f339b544c5615099a5f",
+  "publishedBytes": {
+    "revision": "a295ec74910bae44c2890f339b544c5615099a5f",
+    "ok": true,
+    "files": [
+      {
+        "file": "index.html",
+        "sameAsCommit": true,
+        "sha256": "d4b62850d749c97f46b93678468f731b7ba0672fd0631fc1e88465eaf838f976"
+      },
+      {
+        "file": "pwa-assets.json",
+        "sameAsCommit": true,
+        "sha256": "ec842c4bc9ff86ac98dabd08d166c0da4962445f95965f268b0b27d4635be889"
+      },
+      {
+        "file": "pwa.js",
+        "sameAsCommit": true,
+        "sha256": "6039194c9dfce6ae1ac649f4bf77571d2373236de694bce270f4947b8154757e"
+      },
+      {
+        "file": "sw.js",
+        "sameAsCommit": true,
+        "sha256": "e3898077e60f30b9146c16edd4faf70ae4e74ce2b2dad54d06fc7193ef407cc8"
+      },
+      {
+        "file": "site-extras.js",
+        "sameAsCommit": true,
+        "sha256": "f2ccaf685e39faa6bcbfec3cec0c63a2b03ff1275860fd00863f7db2080bcaee"
+      },
+      {
+        "file": "database-public-index.json",
+        "sameAsCommit": true,
+        "sha256": "b9a29d6a9b1de6cc5af0c11d01d1260ac0e93a2579b7c423610400e4823bac6e"
+      },
+      {
+        "file": "database-live.json",
+        "sameAsCommit": true,
+        "sha256": "7c96625b98e56157ccfceec887c0f6b8a786c4284f6235830ffacc5304315caf"
+      },
+      {
+        "file": "kisat-public.json",
+        "sameAsCommit": true,
+        "sha256": "92bcb3c7be728b83789b68800e95faff078bd32c8c10be76fcefb94c5492afc3"
+      },
+      {
+        "file": "404.html",
+        "sameAsCommit": true,
+        "sha256": "7382abc77a93c7c4db1e037238d31d2d3faa0b385c06131e24d1b9506861309b"
+      },
+      {
+        "file": "anonymous-stats.js",
+        "sameAsCommit": true,
+        "sha256": "1bb64a324585bf963ec33a1432624d77d2984b11a625278e844a412e3ed6e895"
+      },
+      {
+        "file": "notices.js",
+        "sameAsCommit": true,
+        "sha256": "484f5f669ee52f077a7f8baa1d146150e76d9a7e3fdc0149001f3b4182f7760f"
+      },
+      {
+        "file": "notices.css",
+        "sameAsCommit": true,
+        "sha256": "8d3135e478375653eeff31a0acf5775d37f35b2b387be1548a200265c2a37a0a"
+      },
+      {
+        "file": "notices-admin.js",
+        "sameAsCommit": true,
+        "sha256": "b82297ac1309392aba5dfcd112cb7c9a1c565f7ce5ace3c05c893b5ab778b9ce"
+      },
+      {
+        "file": "toimintakunto.html",
+        "sameAsCommit": true,
+        "sha256": "132f413fd304991c29d9f0ee660bc53300082f4a2a3b99bb66399b00cc67e1f0"
+      },
+      {
+        "file": "translations.js",
+        "sameAsCommit": true,
+        "sha256": "c375f21cc8d3749674475a2fe666e19d4bcc7f1d19e47a88268d2a1154d70b04"
+      },
+      {
+        "file": "champions.js",
+        "sameAsCommit": true,
+        "sha256": "a2af1f9a869fc658e1c5beddcbed56dcc474b1ce57901617430457c640ff1995"
+      },
+      {
+        "file": "champions.css",
+        "sameAsCommit": true,
+        "sha256": "adb9be90823711215a53dd8323a3d0956f8e74a5f980cb302ad27161866bf889"
+      },
+      {
+        "file": "aineisto-manifest.json",
+        "sameAsCommit": true,
+        "sha256": "939f824f7106469b6f932735c59aefe09f7730e16c2f768a4282415ea2677a1d"
+      },
+      {
+        "file": "tietokanta-tila.json",
+        "sameAsCommit": true,
+        "sha256": "126a98f98ac48593249bc10fa234ec39338dbe3fcb2a1e6da984b07ee25721c9"
+      }
+    ]
+  },
+  "publicHashes": {
+    "revision": "a295ec74910bae44c2890f339b544c5615099a5f",
+    "release": "35707ae56377c4ddd2d5c8a35bc783a5704e78b34647ba43d8a8b6ab777943f0",
+    "checkedFiles": 124,
+    "databaseRevisionMatches": true,
+    "resultsRevisionMatches": true,
+    "checks": [
+      {
+        "file": "alternatives.css",
+        "ok": true,
+        "sha256": "2b99c89f8c43a740bc7cce4fa15da6663f2b40da06016504f38181661d7628ae",
+        "bytes": 12544
+      },
+      {
+        "file": "anonymous-stats.js",
+        "ok": true,
+        "sha256": "1bb64a324585bf963ec33a1432624d77d2984b11a625278e844a412e3ed6e895",
+        "bytes": 8323
+      },
+      {
+        "file": "appearance.js",
+        "ok": true,
+        "sha256": "6b5cedec6c2fab188a5e2d0122d466f1c98e3dd65c0a4114dbf1fd9e80b6f910",
+        "bytes": 2492
+      },
+      {
+        "file": "arena.css",
+        "ok": true,
+        "sha256": "25cce280a869314c5c710ec16b8e8da051e13fb6b5a9ca9c78b2c447920cda7b",
+        "bytes": 8751
+      },
+      {
+        "file": "assets/app/icon-192.png",
+        "ok": true,
+        "sha256": "355df458d7296f5fdadea1ca6c7eab0dd201e9c53d9d106aa77ee93d6efac5d9",
+        "bytes": 13951
+      },
+      {
+        "file": "assets/app/icon-512.png",
+        "ok": true,
+        "sha256": "1db688b184a44f0a3457469d4198203535539ef35cea061b4188c2ab57e07057",
+        "bytes": 40387
+      },
+      {
+        "file": "assets/app/maskable-512.png",
+        "ok": true,
+        "sha256": "42dfe2cabe2e3edee931943d3342f7887bfb2eb8d6603a0b06ed967b3abaa018",
+        "bytes": 26247
+      },
+      {
+        "file": "assets/calendar/boys-camp.webp",
+        "ok": true,
+        "sha256": "cdeef959ca6a0c161660b763c4aacd22a3aeab239d2fd67c5c5982c5c104d770",
+        "bytes": 16676
+      },
+      {
+        "file": "assets/calendar/camp.webp",
+        "ok": true,
+        "sha256": "7709d381f48f380ebad0d87d87da1465d474347fbb27243d61b1976294fbe02d",
+        "bytes": 17326
+      },
+      {
+        "file": "assets/calendar/competition.webp",
+        "ok": true,
+        "sha256": "c7e46a2c54c1b92a36fbd6b6ad12498bd707b60714852edbee7b802645475d57",
+        "bytes": 15318
+      },
+      {
+        "file": "assets/calendar/course.webp",
+        "ok": true,
+        "sha256": "835bc00ed5a7d7a3070e1b10a54115c0adc78bbfe81ca17740f85412877b6b61",
+        "bytes": 17258
+      },
+      {
+        "file": "assets/calendar/cup.webp",
+        "ok": true,
+        "sha256": "8b854695f4c03554f25600480cb7c357194f8dd6112abf63c3a3a4c298ee3234",
+        "bytes": 20844
+      },
+      {
+        "file": "assets/calendar/em.webp",
+        "ok": true,
+        "sha256": "5f0704a4b8f63ed3af8d94d81fdd5ffcccc500552056a3eeaad65448927d55fe",
+        "bytes": 22502
+      },
+      {
+        "file": "assets/calendar/girls-camp.webp",
+        "ok": true,
+        "sha256": "161adabbfc2335f7e27d4aa3aa5434acdc22ab5ed378fd9e8e28997ea8440f20",
+        "bytes": 16662
+      },
+      {
+        "file": "assets/calendar/international.webp",
+        "ok": true,
+        "sha256": "98ce83acc4f198f331464fae381d97755ee518e4506ee239517a2fbf29ea1524",
+        "bytes": 16122
+      },
+      {
+        "file": "assets/calendar/kll.webp",
+        "ok": true,
+        "sha256": "4c80517102bd137977e1ce11cc0faa372d4f03b4dc5d617330c0e2430548c0f6",
+        "bytes": 18440
+      },
+      {
+        "file": "assets/calendar/meeting.webp",
+        "ok": true,
+        "sha256": "38b0ccdcf1cc6b63248d624c9a5c67d19b413c8f89f2a71ce54c1b735a85a0d6",
+        "bytes": 18430
+      },
+      {
+        "file": "assets/calendar/mm.webp",
+        "ok": true,
+        "sha256": "7710bd4f7378fe43ebbc87995ca1c3a9063145104f4d2ea6bb84931b5aa8be2e",
+        "bytes": 22030
+      },
+      {
+        "file": "assets/calendar/other.webp",
+        "ok": true,
+        "sha256": "a1fa65072335cdaef7ba5a8c90cb8b383fff95e1de49ccf62fdcebbbc089a156",
+        "bytes": 16896
+      },
+      {
+        "file": "assets/calendar/pm.webp",
+        "ok": true,
+        "sha256": "d555dd26421327320e3ca3d92474562472932b561b3ee1bd3169ab2c66b2b1f5",
+        "bytes": 15882
+      },
+      {
+        "file": "assets/calendar/regional.webp",
+        "ok": true,
+        "sha256": "ccfd90d795eb0d2471c592b1d5942ef1bbdcd8412918797de9cdc61eee4b2b07",
+        "bytes": 15754
+      },
+      {
+        "file": "assets/calendar/sm.webp",
+        "ok": true,
+        "sha256": "ca35c69bef082e78cd7dccd39462c1b9410662159fb29ba8a2893344555715e8",
+        "bytes": 22600
+      },
+      {
+        "file": "assets/calendar/women-camp.webp",
+        "ok": true,
+        "sha256": "1252a89a5126474072aa5d15e5717785a7f30145ceda160e66919a76c615f592",
+        "bytes": 17520
+      },
+      {
+        "file": "assets/calendar/women-competition.webp",
+        "ok": true,
+        "sha256": "37744fbdb76b2d7be52b5f80548ed81e76831a6455f2f5be77d0dae3fa0802e7",
+        "bytes": 19324
+      },
+      {
+        "file": "assets/calendar/youth-camp.webp",
+        "ok": true,
+        "sha256": "c450c05bffed618b2f18e174d06e4d7ca307175a1842dd7a0c75e971a608fb20",
+        "bytes": 17834
+      },
+      {
+        "file": "assets/champions/arena-1536.jpg",
+        "ok": true,
+        "sha256": "5f5d884ea368764787a581fa5c3dafce56e33fb939b10dce8dad84d1d9fdf7b5",
+        "bytes": 340693
+      },
+      {
+        "file": "assets/champions/arena-800.jpg",
+        "ok": true,
+        "sha256": "7b39eca78babddd99a39c23cf7ecf3e4ae9c80f4cdf71dd3946be472e8a947d6",
+        "bytes": 91085
+      },
+      {
+        "file": "assets/champions/wrestler-1536.jpg",
+        "ok": true,
+        "sha256": "40576b416529ea96c81ad70d325943f02e899ed41f6cca9e352f72b5b7433cef",
+        "bytes": 248844
+      },
+      {
+        "file": "assets/champions/wrestler-800.jpg",
+        "ok": true,
+        "sha256": "03f10b0034f5247477a35825a62c18f00aea40584d23ebe94981454f12d96445",
+        "bytes": 74202
+      },
+      {
+        "file": "assets/wrestling-1600.jpg",
+        "ok": true,
+        "sha256": "e2461ea3f0f65a4bce16254524c7f6a9d0489a427b9f3feb0172001b3a1b1984",
+        "bytes": 289552
+      },
+      {
+        "file": "assets/wrestling-800.jpg",
+        "ok": true,
+        "sha256": "d6ee2f49cf8e818166c97e0b7a5ff5e7aefda7f0ef807637ae35ea81dfc5042b",
+        "bytes": 95932
+      },
+      {
+        "file": "athlete-registry.js",
+        "ok": true,
+        "sha256": "c5e3ab411c84e41f3e8178994bf1acca3636074b0d47129fad7512d4942d5a31",
+        "bytes": 24230
+      },
+      {
+        "file": "calendar-core.js",
+        "ok": true,
+        "sha256": "05e2dc28b114e7eae49b3337a175557a2a80ee6821f7176218d5f5005bec12f0",
+        "bytes": 6437
+      },
+      {
+        "file": "calendar.css",
+        "ok": true,
+        "sha256": "d03a5e51a35f0bc68bf911dcd51833b12b6d16a4f5091dfcd936ab28ca1244b3",
+        "bytes": 11229
+      },
+      {
+        "file": "calendar.js",
+        "ok": true,
+        "sha256": "45aa4ab6a9df20256ee72797dac6faf9d2cc1a92c3809c88a30a0ad5bec32f1f",
+        "bytes": 21824
+      },
+      {
+        "file": "champions.css",
+        "ok": true,
+        "sha256": "adb9be90823711215a53dd8323a3d0956f8e74a5f980cb302ad27161866bf889",
+        "bytes": 28561
+      },
+      {
+        "file": "champions.js",
+        "ok": true,
+        "sha256": "a2af1f9a869fc658e1c5beddcbed56dcc474b1ce57901617430457c640ff1995",
+        "bytes": 8872
+      },
+      {
+        "file": "data-access.js",
+        "ok": true,
+        "sha256": "291ee00bec5a49158dce95d64453e478b94e25f23104dd01c710ecd2ab546677",
+        "bytes": 7828
+      },
+      {
+        "file": "design.css",
+        "ok": true,
+        "sha256": "0635ba5e53eed8192de74325a57bc5dc83a07cb8d5a3a7c7d349b33a85a47191",
+        "bytes": 24647
+      },
+      {
+        "file": "design.js",
+        "ok": true,
+        "sha256": "99f33dcce3b43bfa68bd45573a8b8bcf09dc355cf539f39a84eef2f5d16c449f",
+        "bytes": 364
+      },
+      {
+        "file": "early-navigation.js",
+        "ok": true,
+        "sha256": "6a37fa34cdb0ab55f94330e9c29df2dfc90730b20446223e6ddbda02a294fc5c",
+        "bytes": 5415
+      },
+      {
+        "file": "features.css",
+        "ok": true,
+        "sha256": "c03ac379640365fed0860c692cfd845c53166c64e0460c944da8e78068ebb97f",
+        "bytes": 7970
+      },
+      {
+        "file": "fresh-data.js",
+        "ok": true,
+        "sha256": "c96bacf51cd2c80dacd32610cde483cea9dd21e449c015c847195de64d5fdbe2",
+        "bytes": 9441
+      },
+      {
+        "file": "home-preview.js",
+        "ok": true,
+        "sha256": "913df97e23446f5a67ab8bc4e4a33ee8126e91d36e87e995c8985c71dc929580",
+        "bytes": 1798
+      },
+      {
+        "file": "home-settings.js",
+        "ok": true,
+        "sha256": "b34b34f765bb4b2ac3306ecc4471126ff002cc1fac56a1c0cc49db1d711e0381",
+        "bytes": 13799
+      },
+      {
+        "file": "i18n.js",
+        "ok": true,
+        "sha256": "92fcc5efc712a95c5a64219683f6453b15e1a12b59c1fcd970f7b85b623b0647",
+        "bytes": 11529
+      },
+      {
+        "file": "index.html",
+        "ok": true,
+        "sha256": "d4b62850d749c97f46b93678468f731b7ba0672fd0631fc1e88465eaf838f976",
+        "bytes": 46474
+      },
+      {
+        "file": "kisat-data.js",
+        "ok": true,
+        "sha256": "9942ea7a35defe5e5cdf0d56251e116da4399c8f5eb50031dee83ad70d919da8",
+        "bytes": 7062
+      },
+      {
+        "file": "kisat.css",
+        "ok": true,
+        "sha256": "929a170d14e2fe07d8563554d6b369aa286f9dc560089b34f1e12d93052d02c5",
+        "bytes": 4652
+      },
+      {
+        "file": "kisat.js",
+        "ok": true,
+        "sha256": "54a89bf7fb2ff4af800fe155fc4937a0c273c18e6aa133a43d48b128865815fb",
+        "bytes": 22337
+      },
+      {
+        "file": "manifest.webmanifest",
+        "ok": true,
+        "sha256": "284277b80791e110cda6ec1650cd7c7e47f927acb90949d92fd3f9b9867d3661",
+        "bytes": 644
+      },
+      {
+        "file": "mobile-ui.js",
+        "ok": true,
+        "sha256": "8249a877b0888d0bb35f042c96505f8706c504d75d6e2282b0652d9a58f2c06f",
+        "bytes": 2221
+      },
+      {
+        "file": "mobile.css",
+        "ok": true,
+        "sha256": "e695e5148b44309d8ddf9e543f7ef51b41772ef2f21b9147f839471ebdc196a2",
+        "bytes": 17194
+      },
+      {
+        "file": "notices.css",
+        "ok": true,
+        "sha256": "8d3135e478375653eeff31a0acf5775d37f35b2b387be1548a200265c2a37a0a",
+        "bytes": 1356
+      },
+      {
+        "file": "notices.js",
+        "ok": true,
+        "sha256": "484f5f669ee52f077a7f8baa1d146150e76d9a7e3fdc0149001f3b4182f7760f",
+        "bytes": 4973
+      },
+      {
+        "file": "notifications.js",
+        "ok": true,
+        "sha256": "6c46d02ed84637c6fd0ef1f502470143434725775042970676a26c67a9203cae",
+        "bytes": 5483
+      },
+      {
+        "file": "offline.html",
+        "ok": true,
+        "sha256": "329c56d135bf766df2e9ffa8348e11106f6a94001d2a64c602eaa28a49f6d893",
+        "bytes": 741
+      },
+      {
+        "file": "ottelut.js",
+        "ok": true,
+        "sha256": "8d34529c807b4c6c0e4eb54bde8ddc229abaeb29195afa653a9ee12a98db2b05",
+        "bytes": 31428
+      },
+      {
+        "file": "palaute.css",
+        "ok": true,
+        "sha256": "2a76f0acded8594ba066a9be69cf3e8061c273fa45caec7c18fc9df3765da71d",
+        "bytes": 1194
+      },
+      {
+        "file": "palaute.js",
+        "ok": true,
+        "sha256": "9211c4c83298200da35ac4e83e17187c5148f75699ec3df27e78ffd4832e6312",
+        "bytes": 14890
+      },
+      {
+        "file": "personal-tools.js",
+        "ok": true,
+        "sha256": "10f29d0eb1b4c4656ecadd71442764844a2172742d5aa4f10c1b29e2ec668fb4",
+        "bytes": 2409
+      },
+      {
+        "file": "pwa.css",
+        "ok": true,
+        "sha256": "1ae91c32b1f6ccc2fd8afc8b1ab5bc8e5c7f6cd27e592083900f5f5f6823b089",
+        "bytes": 1119
+      },
+      {
+        "file": "pwa.js",
+        "ok": true,
+        "sha256": "6039194c9dfce6ae1ac649f4bf77571d2373236de694bce270f4947b8154757e",
+        "bytes": 15219
+      },
+      {
+        "file": "responsive-tables.js",
+        "ok": true,
+        "sha256": "e518f437a3e0fb9f879a949ff2ebc7da449a425aa31ee2abcf369cce2fde0e2f",
+        "bytes": 1904
+      },
+      {
+        "file": "responsive.css",
+        "ok": true,
+        "sha256": "1253701c397f92921d182d87277182dad8498a7d015ba589b83e1c23a999f380",
+        "bytes": 7403
+      },
+      {
+        "file": "script.js",
+        "ok": true,
+        "sha256": "843b95ec79b2a1eee823a68271c39b5ff309df5f04e552d6fcb0c8103144f034",
+        "bytes": 51850
+      },
+      {
+        "file": "search-assist.js",
+        "ok": true,
+        "sha256": "1cc329198b34e68ac7ae8c1799e690c2a86684493e756809f06a78cae475367d",
+        "bytes": 4291
+      },
+      {
+        "file": "security.js",
+        "ok": true,
+        "sha256": "46dd702854a1a2e45676b9de224044f474f65634160385198b04989600fb8393",
+        "bytes": 676
+      },
+      {
+        "file": "site-extras.js",
+        "ok": true,
+        "sha256": "f2ccaf685e39faa6bcbfec3cec0c63a2b03ff1275860fd00863f7db2080bcaee",
+        "bytes": 10527
+      },
+      {
+        "file": "site-features.js",
+        "ok": true,
+        "sha256": "0f9047ee24a6dbc85cb96783cec1f676e55c43800824cb5bcc01077c27dc9cfa",
+        "bytes": 17717
+      },
+      {
+        "file": "site-metrics.js",
+        "ok": true,
+        "sha256": "9a20f860b393ee90b70fc56d93ca6a23731116f0820ae0cea9e9331b0a68cf4d",
+        "bytes": 4198
+      },
+      {
+        "file": "site-utils.js",
+        "ok": true,
+        "sha256": "3918a3aec9a8aaefb84d83eadc28bfcdfd21abea051426bcea84af7373880aa7",
+        "bytes": 5060
+      },
+      {
+        "file": "stats-consent.css",
+        "ok": true,
+        "sha256": "57cc0c2d2b3cc407eba6d5cf9cbe7df9f85f700d82de5f799fe5204f16fe6833",
+        "bytes": 2807
+      },
+      {
+        "file": "storage-settings.js",
+        "ok": true,
+        "sha256": "7a9073803c4d2c4ba84043272913592ac2b2aa0fd59f3e55db7fcf00602476b6",
+        "bytes": 1990
+      },
+      {
+        "file": "style.css",
+        "ok": true,
+        "sha256": "94ad3e54a4e6af7f7a944bdb6c1c2146f9acd711def9a57be7685b8f55cf39bc",
+        "bytes": 11687
+      },
+      {
+        "file": "theme.js",
+        "ok": true,
+        "sha256": "37f9416b53c2dd603e7c2f79264efaf74661aacd3effc3c5f274e68488032f23",
+        "bytes": 1127
+      },
+      {
+        "file": "tietosuoja.html",
+        "ok": true,
+        "sha256": "8ebba32abefe002fd726ab6ccb4f553b13f5a8c307934884ca618112904b27c4",
+        "bytes": 8113
+      },
+      {
+        "file": "translations.js",
+        "ok": true,
+        "sha256": "c375f21cc8d3749674475a2fe666e19d4bcc7f1d19e47a88268d2a1154d70b04",
+        "bytes": 99302
+      },
+      {
+        "file": "tulokset/index.json",
+        "ok": true,
+        "sha256": "d26beb16402a29d972d0f99fd784541b27cd4cb6ae9d7088e80fc313b3b00d65",
+        "bytes": 8302
+      },
+      {
+        "file": "ottelut-public.json",
+        "ok": true,
+        "sha256": "76a4bcd8d65f58935c2346f47b4a53e205dae51318c1e4088292908e250299c8",
+        "bytes": 9315556
+      },
+      {
+        "file": "kattavuus.json",
+        "ok": true,
+        "sha256": "a6839d59dd1cb2eed54388fb1a7fe19003d28295f5bfb34438ac97722d4f6535",
+        "bytes": 1224757
+      },
+      {
+        "file": "etusivu-aineisto.json",
+        "ok": true,
+        "sha256": "da240384df700609141060fc2224f8503c6f1b37d13e8c68151f1f3386172042",
+        "bytes": 1345
+      },
+      {
+        "file": "kattavuushistoria.json",
+        "ok": true,
+        "sha256": "37b49ff89f421d58e7c223bce86c23ab81ec4f59f7cf8b46af292a6c4b140fbf",
+        "bytes": 6610
+      },
+      {
+        "file": "tulokset/competitions-c5021b8085e65b0b8e1fae1bbcce4be8542826e62b02da798ab3745a673f4326.json",
+        "ok": true,
+        "sha256": "c5021b8085e65b0b8e1fae1bbcce4be8542826e62b02da798ab3745a673f4326",
+        "bytes": 308428
+      },
+      {
+        "file": "tulokset/competitions-b79205e7be109a65d10b9ac0d2ac3adfebe895046b65fc8f2bdc37b2f258f28b.json",
+        "ok": true,
+        "sha256": "b79205e7be109a65d10b9ac0d2ac3adfebe895046b65fc8f2bdc37b2f258f28b",
+        "bytes": 303279
+      },
+      {
+        "file": "tulokset/competitions-530e3e606763ec6a43e052adac619cb363197835b97923bfc25df5d527a0ab56.json",
+        "ok": true,
+        "sha256": "530e3e606763ec6a43e052adac619cb363197835b97923bfc25df5d527a0ab56",
+        "bytes": 298072
+      },
+      {
+        "file": "tulokset/competitions-09048ae06bcca0b4c412c2bc0becae0fb580f9b91d2192aaecb04b94dc98a643.json",
+        "ok": true,
+        "sha256": "09048ae06bcca0b4c412c2bc0becae0fb580f9b91d2192aaecb04b94dc98a643",
+        "bytes": 312842
+      },
+      {
+        "file": "tulokset/competitions-cc2d4ebbeb6949e3468e85a5424139fe520bc0fffee26f0e7f91c0e0e8ee6bb9.json",
+        "ok": true,
+        "sha256": "cc2d4ebbeb6949e3468e85a5424139fe520bc0fffee26f0e7f91c0e0e8ee6bb9",
+        "bytes": 308089
+      },
+      {
+        "file": "tulokset/competitions-559497482a71ed7af7c8d4a574b976bb18bf39357497b017559ee70bb639ed50.json",
+        "ok": true,
+        "sha256": "559497482a71ed7af7c8d4a574b976bb18bf39357497b017559ee70bb639ed50",
+        "bytes": 306204
+      },
+      {
+        "file": "tulokset/competitions-8eb4275fa91f669d69b9c01604eed514b85fc48644a08660b6dd8de49cb8b366.json",
+        "ok": true,
+        "sha256": "8eb4275fa91f669d69b9c01604eed514b85fc48644a08660b6dd8de49cb8b366",
+        "bytes": 313765
+      },
+      {
+        "file": "tulokset/competitions-5a9f91a5a2a9d2ad87a573bc17cc0ff9511e6e79d8ae99e9c6e315630bacb9e4.json",
+        "ok": true,
+        "sha256": "5a9f91a5a2a9d2ad87a573bc17cc0ff9511e6e79d8ae99e9c6e315630bacb9e4",
+        "bytes": 300378
+      },
+      {
+        "file": "tulokset/competitions-491ab817997655d2069be64714d4412e72690cda9b27f1361b928116e9e3aad2.json",
+        "ok": true,
+        "sha256": "491ab817997655d2069be64714d4412e72690cda9b27f1361b928116e9e3aad2",
+        "bytes": 317392
+      },
+      {
+        "file": "tulokset/competitions-21c6ab5f1943aeebd4a168843d286db4c21e904bb90042e7e0a2fa4a8689d0f7.json",
+        "ok": true,
+        "sha256": "21c6ab5f1943aeebd4a168843d286db4c21e904bb90042e7e0a2fa4a8689d0f7",
+        "bytes": 313151
+      },
+      {
+        "file": "tulokset/competitions-e64eb8088e99d01b1c58ff60205e70bc20df0d5fcb233432601670053134194c.json",
+        "ok": true,
+        "sha256": "e64eb8088e99d01b1c58ff60205e70bc20df0d5fcb233432601670053134194c",
+        "bytes": 304615
+      },
+      {
+        "file": "tulokset/competitions-f38d4077e6934f11a4306bef7da55d134c5bc5d915bf219ba4db3cc3296ba4f9.json",
+        "ok": true,
+        "sha256": "f38d4077e6934f11a4306bef7da55d134c5bc5d915bf219ba4db3cc3296ba4f9",
+        "bytes": 316654
+      },
+      {
+        "file": "tulokset/competitions-8f0bf4fefbcc5b0fc478683d3893a1c248a7c9d0c9b7606010bf5a1080fd2417.json",
+        "ok": true,
+        "sha256": "8f0bf4fefbcc5b0fc478683d3893a1c248a7c9d0c9b7606010bf5a1080fd2417",
+        "bytes": 312200
+      },
+      {
+        "file": "tulokset/competitions-b2d5fe39d04758b3cc2896390469ffe0effb21394e58e7e557e1386fbf348566.json",
+        "ok": true,
+        "sha256": "b2d5fe39d04758b3cc2896390469ffe0effb21394e58e7e557e1386fbf348566",
+        "bytes": 174432
+      },
+      {
+        "file": "tulokset/athletes-5d4fe6fe0011a5ef37f2ddc43835f5b5fe5c6d9307bc4580d7acd1435561632b.json",
+        "ok": true,
+        "sha256": "5d4fe6fe0011a5ef37f2ddc43835f5b5fe5c6d9307bc4580d7acd1435561632b",
+        "bytes": 129054
+      },
+      {
+        "file": "tulokset/athletes-292b3672f9bbd45fec12c92dcc58566b437d9609fe395d968edbc3b389ff2ea7.json",
+        "ok": true,
+        "sha256": "292b3672f9bbd45fec12c92dcc58566b437d9609fe395d968edbc3b389ff2ea7",
+        "bytes": 130425
+      },
+      {
+        "file": "tulokset/athletes-89fc9fcad6ba9365318755dde866689bbf945ae9afc2d78f1a4213e56277fd5a.json",
+        "ok": true,
+        "sha256": "89fc9fcad6ba9365318755dde866689bbf945ae9afc2d78f1a4213e56277fd5a",
+        "bytes": 136359
+      },
+      {
+        "file": "tulokset/athletes-2cbd427652c8b60fc3c619e302b49a82abd1d420abe1580f389d4efd324517b4.json",
+        "ok": true,
+        "sha256": "2cbd427652c8b60fc3c619e302b49a82abd1d420abe1580f389d4efd324517b4",
+        "bytes": 142992
+      },
+      {
+        "file": "tulokset/athletes-9aadfcfe871c9958aef1e9f2ba4bf55a5147e7b042084a3256c15e21c7da7881.json",
+        "ok": true,
+        "sha256": "9aadfcfe871c9958aef1e9f2ba4bf55a5147e7b042084a3256c15e21c7da7881",
+        "bytes": 145156
+      },
+      {
+        "file": "tulokset/athletes-23ca241affd2848ffa028fb2f4600ac920ecf1a8cf4ad6c814b8576b39635e59.json",
+        "ok": true,
+        "sha256": "23ca241affd2848ffa028fb2f4600ac920ecf1a8cf4ad6c814b8576b39635e59",
+        "bytes": 147545
+      },
+      {
+        "file": "tulokset/athletes-4c31633be5f8087c30c06a8e490daccff327cba52f1da7f8bfe7fdd0d7da1289.json",
+        "ok": true,
+        "sha256": "4c31633be5f8087c30c06a8e490daccff327cba52f1da7f8bfe7fdd0d7da1289",
+        "bytes": 145744
+      },
+      {
+        "file": "tulokset/athletes-9271a269d45b618dce4d80f66e561fadc743a95af51a42faffb1a92d46d7475f.json",
+        "ok": true,
+        "sha256": "9271a269d45b618dce4d80f66e561fadc743a95af51a42faffb1a92d46d7475f",
+        "bytes": 140392
+      },
+      {
+        "file": "tulokset/athletes-dea8cc8e1eaa9bbf67c8a8545510fa42b59aa11a348dc9f6b2dfdf26a889a0cf.json",
+        "ok": true,
+        "sha256": "dea8cc8e1eaa9bbf67c8a8545510fa42b59aa11a348dc9f6b2dfdf26a889a0cf",
+        "bytes": 145335
+      },
+      {
+        "file": "tulokset/athletes-48dc69444f1ece054b05471a329023d9614c343784c6149af935d38c7164f196.json",
+        "ok": true,
+        "sha256": "48dc69444f1ece054b05471a329023d9614c343784c6149af935d38c7164f196",
+        "bytes": 142070
+      },
+      {
+        "file": "tulokset/athletes-3eb1fdd1213bba0ab98ee005d1ae4ac31c409d42a75f6174a62deaa41f0a6e9e.json",
+        "ok": true,
+        "sha256": "3eb1fdd1213bba0ab98ee005d1ae4ac31c409d42a75f6174a62deaa41f0a6e9e",
+        "bytes": 140276
+      },
+      {
+        "file": "tulokset/athletes-6726aa285c51e3c6993f0ee3b96e77e0882bc051256789206a30689816edad55.json",
+        "ok": true,
+        "sha256": "6726aa285c51e3c6993f0ee3b96e77e0882bc051256789206a30689816edad55",
+        "bytes": 144525
+      },
+      {
+        "file": "tulokset/athletes-4d22ae0707190ec726c95dad2aa8851258ecf9fceb4f38dd6f503ebe6298cd9b.json",
+        "ok": true,
+        "sha256": "4d22ae0707190ec726c95dad2aa8851258ecf9fceb4f38dd6f503ebe6298cd9b",
+        "bytes": 141623
+      },
+      {
+        "file": "tulokset/athletes-54b25af4718901854b0f1064cb8ab2ff1acfa1947f4faa3ee5d041fe623b2d9d.json",
+        "ok": true,
+        "sha256": "54b25af4718901854b0f1064cb8ab2ff1acfa1947f4faa3ee5d041fe623b2d9d",
+        "bytes": 143708
+      },
+      {
+        "file": "tulokset/athletes-13ecbcca7b3eb7202510bb66d5594047533551f44f62ce06c030e0c96fba2cf7.json",
+        "ok": true,
+        "sha256": "13ecbcca7b3eb7202510bb66d5594047533551f44f62ce06c030e0c96fba2cf7",
+        "bytes": 140053
+      },
+      {
+        "file": "tulokset/athletes-5b2ef027b6ef73895869943a0d75e9d26c819fe6fee07af90265c1c4d3ad8244.json",
+        "ok": true,
+        "sha256": "5b2ef027b6ef73895869943a0d75e9d26c819fe6fee07af90265c1c4d3ad8244",
+        "bytes": 138765
+      },
+      {
+        "file": "tulokset/athletes-e412d67f8c1d74fbe6e363c260e77c34179b7b62c7cadb9aac50ebee60b9488e.json",
+        "ok": true,
+        "sha256": "e412d67f8c1d74fbe6e363c260e77c34179b7b62c7cadb9aac50ebee60b9488e",
+        "bytes": 147293
+      },
+      {
+        "file": "tulokset/athletes-a1ce711471b83996be01869bbfd12635b9e9576d94eeaeabba0a3e1c4fa0db4e.json",
+        "ok": true,
+        "sha256": "a1ce711471b83996be01869bbfd12635b9e9576d94eeaeabba0a3e1c4fa0db4e",
+        "bytes": 147375
+      },
+      {
+        "file": "tulokset/athletes-f37f58b5d29bf0b3139331d3f5041f881cc5aa53b46bcd3a8d0d553c84c880e3.json",
+        "ok": true,
+        "sha256": "f37f58b5d29bf0b3139331d3f5041f881cc5aa53b46bcd3a8d0d553c84c880e3",
+        "bytes": 146201
+      },
+      {
+        "file": "tulokset/athletes-cea07be72a4023ee4181ed26aabbe6c1aa66a475376a4014c37a14bf778e7703.json",
+        "ok": true,
+        "sha256": "cea07be72a4023ee4181ed26aabbe6c1aa66a475376a4014c37a14bf778e7703",
+        "bytes": 147974
+      },
+      {
+        "file": "tulokset/athletes-935e53228cd7f81dd64be469c092f61e59bf1b6a1008e108d6b9a9f5695a96eb.json",
+        "ok": true,
+        "sha256": "935e53228cd7f81dd64be469c092f61e59bf1b6a1008e108d6b9a9f5695a96eb",
+        "bytes": 146498
+      },
+      {
+        "file": "tulokset/athletes-361e5ae1d8b2892ae547ae7b0d7ca8d896afda2bbb0bb1f1dd125aa1acd3c3a6.json",
+        "ok": true,
+        "sha256": "361e5ae1d8b2892ae547ae7b0d7ca8d896afda2bbb0bb1f1dd125aa1acd3c3a6",
+        "bytes": 139407
+      },
+      {
+        "file": "tulokset/athletes-1ca7591b2b8506d3c15eb76b55392217c4d201ec56f89eec9bff1249962d6a76.json",
+        "ok": true,
+        "sha256": "1ca7591b2b8506d3c15eb76b55392217c4d201ec56f89eec9bff1249962d6a76",
+        "bytes": 143896
+      },
+      {
+        "file": "tulokset/athletes-0a4a9aac7ce2840c10321791c5b60659188b00f68cd4f63b3a3744b30f44de4c.json",
+        "ok": true,
+        "sha256": "0a4a9aac7ce2840c10321791c5b60659188b00f68cd4f63b3a3744b30f44de4c",
+        "bytes": 143930
+      },
+      {
+        "file": "tulokset/athletes-b3791e45a2a514382bffb6a0c62a0cd237a4d496563ae9d2798d15827a1805a4.json",
+        "ok": true,
+        "sha256": "b3791e45a2a514382bffb6a0c62a0cd237a4d496563ae9d2798d15827a1805a4",
+        "bytes": 139372
+      },
+      {
+        "file": "tulokset/athletes-52bb77330ab1a47cbe01a800e826037be2ea56ff44491ac0e35121f915c0e1b5.json",
+        "ok": true,
+        "sha256": "52bb77330ab1a47cbe01a800e826037be2ea56ff44491ac0e35121f915c0e1b5",
+        "bytes": 144219
+      },
+      {
+        "file": "tulokset/athletes-7f8d195c3676de68c1cabfae108918b198081068737448a6a9c3a5b7135b4545.json",
+        "ok": true,
+        "sha256": "7f8d195c3676de68c1cabfae108918b198081068737448a6a9c3a5b7135b4545",
+        "bytes": 119629
+      }
+    ],
+    "ok": true
+  },
+  "publicBrowserChecks": [
+    {
+      "profile": "android",
+      "phase": "live-public-pwa",
+      "ok": true,
+      "release": "35707ae56377",
+      "dataRevision": "da37efca20a45f8dd073266418c1a2afa534ba3bbc9d0b2aca62e0d56481ed87",
+      "realPublicNoticeRead": true,
+      "publicNoticeCount": 0,
+      "noStaleDataWarning": true,
+      "homeLeft": true,
+      "animatedDesign": true,
+      "boutSearch": true,
+      "calendar": true,
+      "clubs": true,
+      "offlineReload": true,
+      "cachedDataRecoversOnline": true,
+      "manualUpdateCheck": true,
+      "updateTimestamp": true,
+      "offlineTestUsesTransportDisconnection": true,
+      "expectedOfflineNetworkErrors": 0,
+      "errors": [],
+      "counterRequests": 0
+    },
+    {
+      "profile": "android",
+      "phase": "isolated-published-frontend",
+      "ok": true,
+      "serviceWorkersBlockedOnlyForNetworkMocks": true,
+      "dynamicNoticeWithoutReload": true,
+      "scopeAndWithdrawal": true,
+      "adminFrontendWithMockedAuthentication": true,
+      "noticeMockRequests": 3,
+      "authMockRequests": 2,
+      "serverWrites": 0,
+      "errors": [],
+      "counterRequests": 0
+    },
+    {
+      "profile": "iphone",
+      "phase": "live-public-pwa",
+      "ok": true,
+      "release": "35707ae56377",
+      "dataRevision": "da37efca20a45f8dd073266418c1a2afa534ba3bbc9d0b2aca62e0d56481ed87",
+      "realPublicNoticeRead": true,
+      "publicNoticeCount": 0,
+      "noStaleDataWarning": true,
+      "homeLeft": true,
+      "animatedDesign": true,
+      "boutSearch": true,
+      "calendar": true,
+      "clubs": true,
+      "offlineReload": true,
+      "cachedDataRecoversOnline": true,
+      "manualUpdateCheck": true,
+      "updateTimestamp": true,
+      "offlineTestUsesTransportDisconnection": true,
+      "expectedOfflineNetworkErrors": 0,
+      "errors": [],
+      "counterRequests": 0
+    },
+    {
+      "profile": "iphone",
+      "phase": "isolated-published-frontend",
+      "ok": true,
+      "serviceWorkersBlockedOnlyForNetworkMocks": true,
+      "dynamicNoticeWithoutReload": true,
+      "scopeAndWithdrawal": true,
+      "adminFrontendWithMockedAuthentication": true,
+      "noticeMockRequests": 3,
+      "authMockRequests": 2,
+      "serverWrites": 0,
+      "errors": [],
+      "counterRequests": 0
+    }
+  ],
+  "liveOldTabUpgrade": {
+    "verified": false,
+    "reason": "The waiting test browser closed before the update interaction. This is not recorded as a successful live upgrade."
+  },
+  "nativeMacWindow": {
+    "verified": false,
+    "reason": "No readable installed-app window was exposed to automation."
+  },
+  "testHarnessCorrections": {
+    "webkitMockRequestCountBeforeIsolation": 0,
+    "networkMocksUseSeparateServiceWorkerBlockedContext": true,
+    "offlineUsesRealPerBrowserTransportDisconnection": true,
+    "tlsUnchanged": true,
+    "systemNetworkSettingsUnchanged": true
+  },
+  "privateEndpoints": {
+    "8876": 403,
+    "8877": 403
+  },
+  "documentationBranch": "dokumentointi/julkaisuraportti-20261207"
+}
