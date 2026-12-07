@@ -232,6 +232,14 @@
       "blob": "tietovarasto/versiot/3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf.gz",
       "createdAt": "2026-12-05T23:14:57.430Z",
       "bytes": 36783397
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "38bc39a794fd953a9eb321bc098c38285ecfe452a47bb239aaea08d891a60b25",
+      "sha256": "be2f7e96f358510816631036f1d1456bd953a028147e4a11dbfcd4efbc7aa8d8",
+      "blob": "tietovarasto/versiot/be2f7e96f358510816631036f1d1456bd953a028147e4a11dbfcd4efbc7aa8d8.gz",
+      "createdAt": "2026-12-07T03:50:15.169Z",
+      "bytes": 36782473
     }
   ],
   "runs": [
@@ -890,6 +898,42 @@
       "refs": {
         "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
         "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
+      }
+    },
+    {
+      "at": "2026-12-06T13:46:07.467Z",
+      "label": "before",
+      "run": "47656835880",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
+      }
+    },
+    {
+      "at": "2026-12-06T14:17:57.844Z",
+      "label": "after",
+      "run": "47656835880",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
+      }
+    },
+    {
+      "at": "2026-12-07T03:40:03.036Z",
+      "label": "before",
+      "run": "47743868095",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "3bfdef938d4370be0a591563b50055b746488920906020265b6a2a0e4fea4dcf"
+      }
+    },
+    {
+      "at": "2026-12-07T03:50:15.169Z",
+      "label": "after",
+      "run": "47743868095",
+      "refs": {
+        "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+        "ottelut-data.js": "be2f7e96f358510816631036f1d1456bd953a028147e4a11dbfcd4efbc7aa8d8"
       }
     }
   ]
