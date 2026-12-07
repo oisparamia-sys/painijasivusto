@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "release": "1799f1423924790b868824188fcc267d3bd0ed39202938ed0e3b291e58bb909b",
-  "workerSha256": "3340d9051f0280b22d62a1b1b330067a104f114feebacfe13ba82d1a32774010",
+  "release": "35707ae56377c4ddd2d5c8a35bc783a5704e78b34647ba43d8a8b6ab777943f0",
+  "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
       "file": "alternatives.css",

@@ -9,7 +9,7 @@ function worker({broken=false}={}){
  const restart=()=>vm.runInNewContext(fs.readFileSync('tools/service-worker-template.js','utf8').replace('__PAINI_SHELL_VERSION__',version),{self,caches,crypto:crypto.webcrypto,URL,TextEncoder,Response,fetch,MessageChannel,setTimeout,clearTimeout});restart();
  const setWindows=(count,legacy=false)=>{windows=Array.from({length:count},(_,i)=>({id:'tab'+i,url:base,postMessage(m,ports){messages.push({id:this.id,...m});if(m.type==='PAINI_PREPARE_UPDATE'&&!legacy)ports[0].postMessage({prepared:m.version});},async navigate(url){messages.push({id:this.id,navigated:url});}}));};setWindows(1);
  const run=async(type,extra={})=>{let work;events[type]({...extra,waitUntil:p=>work=p,respondWith:p=>work=p});return await work;};
- return{run,stores,cacheName,calls,messages,setWindows,setAdmin:index=>windows[index].url=base+'yllapito.html',restart,version,base,prefix,previous,get source(){return windows[0]},setOffline:()=>offline=true,setBroken:value=>broken=value,get activated(){return activated;}};
+ return{run,stores,cacheName,calls,messages,setWindows,setNavigate:(index,fn)=>windows[index].navigate=fn,setAdmin:index=>windows[index].url=base+'yllapito.html',restart,version,base,prefix,previous,get source(){return windows[0]},setOffline:()=>offline=true,setBroken:value=>broken=value,get activated(){return activated;}};
 }
 test('manifest scope, icon dimensions and generated release match the public app',()=>{
  const m=JSON.parse(fs.readFileSync('manifest.webmanifest'));assert.equal(m.scope,'./');assert.equal(m.start_url,'./index.html');assert.equal(m.display,'standalone');assert.ok(m.icons.some(i=>i.purpose==='maskable'));
@@ -46,3 +46,14 @@ test('an out-of-scope page cannot activate this service worker',async()=>{const 
 test('an open administration page is pinned but never force-reloaded over unsaved work',async()=>{const w=worker();await w.run('install');w.setWindows(2);w.setAdmin(1);await w.run('message',{data:{type:'PAINI_ACTIVATE_UPDATE'},source:w.source});await w.run('activate');assert.equal(w.activated,true);assert.equal(w.messages.some(m=>m.id==='tab1'),false);assert.ok(w.stores.has(w.prefix+w.previous));});
 
 test('an activation request is acknowledged with its verified worker version',async()=>{const w=worker();await w.run('install');const replies=[];await w.run('message',{data:{type:'PAINI_ACTIVATE_UPDATE'},source:w.source,ports:[{postMessage:value=>replies.push(value)}]});assert.equal(replies.length,1);assert.equal(replies[0].type,'PAINI_ACTIVATION_ACK');assert.match(replies[0].version,/^[a-f0-9]{64}$/);assert.equal(w.activated,true);});
+
+test('legacy navigation finishes after activation and is owned by a live message event',async()=>{
+ const w=worker();await w.run('install');w.setWindows(2,true);let active=false,attempts=0,finish;
+ w.setNavigate(1,async()=>{if(!active)throw Error('navigation is not available during activation');attempts++;await new Promise(resolve=>finish=resolve);});
+ await w.run('message',{data:{type:'PAINI_ACTIVATE_UPDATE'},source:w.source});await w.run('activate');active=true;
+ let completed=false;const hello=()=>w.run('message',{data:{type:'PAINI_CLIENT_HELLO'},source:w.source});
+ const first=hello().then(()=>completed=true);for(let n=0;n<100&&!attempts;n++)await new Promise(resolve=>setTimeout(resolve,1));
+ assert.equal(attempts,1,'an old background page is migrated when the first new document is ready');assert.equal(completed,false,'the event must keep navigation alive until it settles');
+ const second=hello();await new Promise(resolve=>setTimeout(resolve,10));assert.equal(attempts,1,'concurrent hellos must not reload the same old page repeatedly');finish();await Promise.all([first,second]);
+ await w.run('fetch',{resultingClientId:'tab1',request:{url:w.base,method:'GET',mode:'navigate'}});await hello();assert.equal(attempts,1,'an upgraded document is not migrated again');
+});
