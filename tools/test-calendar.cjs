@@ -68,4 +68,8 @@ test('automatic JSON receiver executes protected-main code and accepts only its 
  for(const file of ['data.js','script.js','calendar-import.json','ottelut-data.js','.github/workflows/mobile-tests.yml','tulokset/index.json','aineisto-manifest.json'])assert.equal(D.allowed(file,'calendar'),false,file);
 });
 
-test('legacy scheduled collection stops only after readiness is explicitly proven, while manual scans remain available',()=>{const old=fs.readFileSync('.github/workflows/calendar-scan.yml','utf8');assert.match(old,/if: github.event_name != 'schedule' \|\| vars.PAINI_CHATGPT_CALENDAR_READY != 'true'/);assert.match(old,/workflow_dispatch:/);const current=fs.readFileSync('.github/workflows/calendar-import.yml','utf8');assert.match(current,/calendar-import.json/);assert.ok(!current.includes('PAINI_CHATGPT_CALENDAR_READY'));});
+test('verified ChatGPT calendar cutover keeps legacy scans manual and the shared competition schedule active',()=>{
+ const old=fs.readFileSync('.github/workflows/calendar-scan.yml','utf8'),current=fs.readFileSync('.github/workflows/calendar-import.yml','utf8'),shared=fs.readFileSync('.github/workflows/kilpailuhaku.yml','utf8');
+ assert.match(old,/if: github.event_name != 'schedule' \|\| vars.PAINI_CHATGPT_CALENDAR_READY != 'true'/);assert.match(old,/workflow_dispatch:/);assert.doesNotMatch(old,/^  schedule:/m);
+ assert.match(current,/calendar-import.json/);assert.ok(!current.includes('PAINI_CHATGPT_CALENDAR_READY'));assert.match(shared,/^  schedule:/m);assert.match(shared,/name: Kilpailujen automaattihaku/);
+});

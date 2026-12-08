@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08",
+  "sourceBase": "40d592c48f12bd26fd67ad5b863d12579d4143c6",
+  "items": [
+    {
+      "file": "suunnitelmat/aineiston-palautuminen-2026-12-05.md",
+      "status": "verified-completed",
+      "sha256": "1c3f88ee4367aa828fffa7714cabef3807aae9b0d63268273222d59801519d77",
+      "bytes": 1169,
+      "evidence": [
+        "fresh-data.js",
+        "data-access.js",
+        "tools/browser-tests/data-recovery.spec.cjs",
+        "tools/test-data-access.cjs"
+      ],
+      "verification": "Varmennetun välimuistin säilyminen, rajatut automaattiset uusintayritykset ja alustuksen valmistumisen tarkistus ovat toteutettuja. Julkinen ohjelmistoversio tarkistettiin 7.12. kahdella selaimella."
+    },
+    {
+      "file": "suunnitelmat/chatgpt-kalenterituonti-P1.md",
+      "status": "verified-completed",
+      "sha256": "867a2750edb37586d3cb1f6bc3913de69aedf0cd5d07695b7b7c21ce3960fc84",
+      "bytes": 1494,
+      "evidence": [
+        "tools/import-calendar.cjs",
+        "tools/calendar-import.schema.json",
+        ".github/workflows/calendar-import.yml",
+        ".github/workflows/calendar-scan.yml"
+      ],
+      "verification": "Tämän aamun oikea JSON-vastaanotto 47971986626, PR55, päähaaran julkaisu 47998310180 ja julkisen kalenterin tavut sekä SHA vahvistettiin. Kaikki 173 tapahtumaa säilyivät; haku on rehellisesti osittainen. Vanha kalenteriajastus poistetaan työnkulusta, manuaalihaku säilyy."
+    },
+    {
+      "file": "suunnitelmat/jatkotarkistus-2026-12-03.md",
+      "status": "verified-completed",
+      "sha256": "75c827691e15a5eaa416add59c79ad8a247c598d4d691594b60546c0874d61aa",
+      "bytes": 3083,
+      "evidence": [
+        "site-extras.js",
+        "personal-tools.js",
+        "operations.js",
+        "notices.js",
+        "notices-admin.js",
+        "tools/ops-health.py",
+        "tools/ops-alert.cjs",
+        "tools/restore-data.cjs",
+        ".github/workflows/palauta-sivusto.yml"
+      ],
+      "verification": "Palaute, ajantasaisuus, tiedotteet, ICS ja jakolinkit, viimeksi katsotut, suosikkien siirto, uudet tulokset, laskurit, häiriöilmoitukset, kuntoraportit ja palautus ovat toteutettuja. Uusi tiedotetyökalu korvaa aiemman tiedostoviennin. Käytettävyyden regressiot ja palautuksen tunnistesuojaukset säilyvät."
+    },
+    {
+      "file": "suunnitelmat/julkaisuvalmius-2026-12-02.md",
+      "status": "verified-completed",
+      "sha256": "d0784b2ce2fba2cd2d7266a3590c2e45f57e2b799a9a1c406bc04f0dbe66d555",
+      "bytes": 1805,
+      "evidence": [
+        ".github/workflows/kilpailuhaku.yml",
+        ".github/workflows/mobile-tests.yml",
+        "tools/merge-data-pr.cjs",
+        "athlete-registry.js",
+        "responsive.css",
+        "script.js",
+        "ottelut.js"
+      ],
+      "verification": "Yhteinen haku ja tunnittainen Kisat-kierros, pysyvät tunnisteet, mobiili, hakutilat, kieliversiot, offline, suojattu ylläpito ja suojatut testit ennen julkaisua tarkistettiin. Automaattinen kilpailu- ja ottelupäivitys julkaistiin tänään PR56:ssa. Yksityiset tiedostot pysyvät julkisen viennin ulkopuolella."
+    },
+    {
+      "file": "suunnitelmat/kirjauskaytanto.md",
+      "status": "retained-continuous-instruction",
+      "sha256": "9b1b07b6f1441bdd03bbf3bf9be28282bb4c77698573f9295ae5a8df9b0ccb26"
+    },
+    {
+      "file": "suunnitelmat/kisat-julkinen-2026-12-03.md",
+      "status": "verified-completed",
+      "sha256": "682e0d20a076ab32e2877841af699c314308a047df9b689d45f0e765c5b12141",
+      "bytes": 1075,
+      "evidence": [
+        "kisat.js",
+        "kisat-data.js",
+        "kisat.css",
+        "tools/competition-feed.py",
+        "tools/competition-index.py",
+        ".github/workflows/kilpailuhaku.yml"
+      ],
+      "verification": "Tulevat, käynnissä olevat ja päättyneet kilpailut sekä aineistoon perustuvat profiilit, osallistujat, ottelut, sijoitukset ja lähdelinkit ovat julkisessa versiossa. Yhteinen kerääjä ja SQLite säilyvät. Tässä suunnitelmassa ulkopuolelle rajatut minuuttilive ja interaktiiviset kaaviot eivät ole tämän siivouksen tehtäviä."
+    },
+    {
+      "file": "suunnitelmat/kisat-lahdehistoria-2026-12-04.md",
+      "status": "verified-completed",
+      "sha256": "12e12e3b11d96cb53549e8acd818e5aa3f9bf8d8348eed5258304eeb5af318c6",
+      "bytes": 1029,
+      "evidence": [
+        "tools/competition-feed.py",
+        "tools/shared-database.py",
+        "tools/test-competition-feed.py"
+      ],
+      "verification": "Kerääjä muodostaa ytimen version haun jälkeen ennen vientiä. Kahden peräkkäisen lähdehistoriamuutoksen regressio hyväksyttiin. Tämän aamun yhteinen kilpailuhaku, PR56 ja päähaaran julkaisu todistavat oikean ketjun toiminnan."
+    },
+    {
+      "file": "suunnitelmat/mestarit-ulkoasu-2026-12-05.md",
+      "status": "verified-completed",
+      "sha256": "2984f71690d890b4e92f8fa770e4497fbc3e6519133ea7e4ade6de02145c27f5",
+      "bytes": 2045,
+      "evidence": [
+        "champions.js",
+        "champions.css",
+        "appearance.js",
+        "assets/champions/ALKUPERA.txt",
+        "tools/browser-tests/champions.spec.cjs"
+      ],
+      "verification": "Viides valinnainen ilme omalla animaatiokuvituksella, yhteinen Painija-kortti ja saman aineiston profiilit ovat julkaistu. Oletusulkoasua ei vaihdettu. Vertailukuvat ja julkisen sivun selainvarmistukset ovat 5.–7.12. raporteissa."
+    },
+    {
+      "file": "suunnitelmat/pwa-aktivointi-2026-12-04.md",
+      "status": "verified-completed",
+      "sha256": "90a872b958543f5710057ae6898fa1784a60eaa34cd8f757205f90888e820419",
+      "bytes": 1077,
+      "evidence": [
+        "pwa.js",
+        "tools/service-worker-template.js",
+        "tools/browser-tests/pwa-update.spec.cjs",
+        "tools/browser-tests/calendar.spec.cjs"
+      ],
+      "verification": "Version sisältävä aktivointikuittaus ja enintään kolme yritystä ovat toteutettuja. Kadonneen yhden ja kaikkien pyyntöjen sekä offline-käytön regressiot säilyvät. Puuttunut kaikkien päivityskokeiden yhtenäinen JSON-diagnostiikka lisättiin ja sen oikea virhepolku varmennettiin kahdella ikkunalla."
+    },
+    {
+      "file": "suunnitelmat/pwa-paivitys-P1-2026-12-01.md",
+      "status": "verified-completed",
+      "sha256": "0cce80d040458853d424ee28a050dc28aea75081365f5fc0d0854fb12d63ac16",
+      "bytes": 2128,
+      "evidence": [
+        "pwa.js",
+        "tools/service-worker-template.js",
+        "tools/browser-tests/pwa-update.spec.cjs",
+        "tools/browser-tests/pwa.spec.cjs"
+      ],
+      "verification": "Yhden, kahden ja viiden välilehden atominen päivitys, lykkäys ja asetusten painike, tilan palautus, version eheys, offline ja epäonnistumisesta palautuminen ovat toteutettuja ja testattuja. Ohjelmisto-, tulos- ja kalenteripäivitykset säilyvät erillisinä."
+    },
+    {
+      "file": "suunnitelmat/pwa-paivitysjono-2026-12-05.md",
+      "status": "verified-completed",
+      "sha256": "3e8153cd4774b724599b5684645e74e175ad831c72e6e70b9bb9bcd5f3e38a8b",
+      "bytes": 1963,
+      "evidence": [
+        "pwa.js",
+        "tools/test-pwa-ui.cjs",
+        "tools/browser-tests/pwa-check.spec.cjs"
+      ],
+      "verification": "Todellisen selaintyön omistajuus säilyy käyttöliittymän aikakatkaisun yli; myöhäinen onnistuminen korjaa tilan. Yksikkö- ja selaintestit toistuville painalluksille säilyvät. Sama pwa.js on paikallisessa yksityisessä haarassa; työntekijän yksityinen ero on avainlinkin käsittely."
+    },
+    {
+      "file": "suunnitelmat/tiedotteet-yllapidosta-2026-12-06.md",
+      "status": "verified-completed",
+      "sha256": "ca46133db05350e67976f0f3e9ab2f6f63b8b656b58021b5388d05fb58321236",
+      "bytes": 4963,
+      "evidence": [
+        "notices.js",
+        "notices-admin.js",
+        "toimintakunto.html",
+        "tools/notices.sql",
+        "tools/test-notices.cjs",
+        "tools/browser-tests/notices.spec.cjs"
+      ],
+      "verification": "Suora ylläpitojulkaisu, luonnokset, ajastus, vanheneminen, kohdistus, kieliversiot ja historia ovat käytössä. Aiemmat tiedot ja varalähde säilyvät. Kaksi migraatiota ja RLS/oikeudet tarkistettiin 6.12.; ohjelmiston SQL ei ole muuttunut sen jälkeen."
+    },
+    {
+      "file": "suunnitelmat/tilastolupa-2026-12-05.md",
+      "status": "verified-completed",
+      "sha256": "79d8d39018d9b78ae4cd6dceea55ede2af4e2561dee5aa7f60f94456092354f7",
+      "bytes": 1725,
+      "evidence": [
+        "anonymous-stats.js",
+        "stats-consent.css",
+        "translations.js",
+        "tietosuoja.html",
+        "tools/browser-tests/stats-consent.spec.cjs"
+      ],
+      "verification": "Viivästetty ei-estävä kysely, yhtä näkyvät valinnat, seitsemän päivän lykkäys, asetuksista peruuttaminen, DNT/GPC, viisi ulkoasua sekä puuttuvan tallennuksen käsittely ovat toteutettuja. Mitään keruuta ei sallita vanhan PWA-lomaketilan perusteella."
+    }
+  ],
+  "tests": {
+    "node": 215,
+    "python": 102,
+    "pythonSuites": 13,
+    "calendarNode": 14,
+    "diagnosticProof": {
+      "intentionalFailureExit": 1,
+      "diagnosticVerified": true,
+      "windows": 2,
+      "activeAndWaitingWorkersCaptured": true
+    },
+    "pythonResults": [
+      {
+        "file": "test-bout-sources.py",
+        "ok": true,
+        "tests": 14
+      },
+      {
+        "file": "test-calendar.py",
+        "ok": true,
+        "tests": 10
+      },
+      {
+        "file": "test-collect-bouts.py",
+        "ok": true,
+        "tests": 14
+      },
+      {
+        "file": "test-competition-feed.py",
+        "ok": true,
+        "tests": 4
+      },
+      {
+        "file": "test-competition-index.py",
+        "ok": true,
+        "tests": 11
+      },
+      {
+        "file": "test-fetch-cache.py",
+        "ok": true,
+        "tests": 2
+      },
+      {
+        "file": "test-live-bouts.py",
+        "ok": true,
+        "tests": 10
+      },
+      {
+        "file": "test-local-security.py",
+        "ok": true,
+        "tests": 3
+      },
+      {
+        "file": "test-ops-health.py",
+        "ok": true,
+        "tests": 3
+      },
+      {
+        "file": "test-partial-results.py",
+        "ok": true,
+        "tests": 16
+      },
+      {
+        "file": "test-scan-pipeline.py",
+        "ok": true,
+        "tests": 3
+      },
+      {
+        "file": "test-shared-database.py",
+        "ok": true,
+        "tests": 9
+      },
+      {
+        "file": "test-years.py",
+        "ok": true,
+        "tests": 3
+      }
+    ],
+    "pwaCalendarBrowser": 75,
+    "browserProjects": [
+      "android-chromium",
+      "iphone-webkit",
+      "small-chromium"
+    ]
+  },
+  "calendar": {
+    "importCommit": "70136ac4f8be681680e7e88e67141ef127ce2f66",
+    "receiveRun": 47971986626,
+    "mergedPr": 55,
+    "successfulMainPublicationRun": 47998310180,
+    "retainedEvents": 173,
+    "verifiedEventsInPartialImport": 1,
+    "method": "verified-calendar-import",
+    "publicManifestMatchesData": true,
+    "publicMatchesMain": true,
+    "readinessAlreadyTrue": true,
+    "scheduledLocalTime": "06:00",
+    "timezone": "Europe/Helsinki",
+    "frequency": "daily",
+    "effectiveFrom": "2026-12-09",
+    "sameAutomationPreserved": true,
+    "fullCalendarFeedConfirmed": false,
+    "sourceCalendarShowsCurrentDecember": true,
+    "eventIcsFetchUnavailableInWebTool": true,
+    "replayProof": {
+      "baseMatchesPayload": true,
+      "replayMatchesPublishedSource": true,
+      "oldEventCount": 173,
+      "newEventCount": 173,
+      "allOldIdsRetained": true,
+      "unchangedUnimportedEvents": 172,
+      "verifiedImportedEvents": 1
+    }
+  },
+  "preservedDecisions": [
+    "Rekisterinpitäjän tiedot ja verkkotunnuksen hankinta jäivät käyttäjän päätöksellä myöhemmäksi.",
+    "Kisat-minuuttilive ja interaktiiviset kaaviot on alkuperäisessä suunnitelmassa rajattu tämän julkaisun ulkopuolelle.",
+    "Macin asennetun PWA:n näkyvän ikkunan aiempi käsitestausrajoitus säilyy dokumentoituna; sitä ei väitetä tehdyksi.",
+    "Yksityisen sinisen näkymän tutkiminen on käyttäjän pyynnöstä rajattu pois."
+  ],
+  "privatePwaMatchesPublic": true,
+  "privateWorkerSharedLogicMatchesPublic": true,
+  "deletedPlans": [
+    "suunnitelmat/aineiston-palautuminen-2026-12-05.md",
+    "suunnitelmat/chatgpt-kalenterituonti-P1.md",
+    "suunnitelmat/jatkotarkistus-2026-12-03.md",
+    "suunnitelmat/julkaisuvalmius-2026-12-02.md",
+    "suunnitelmat/kisat-julkinen-2026-12-03.md",
+    "suunnitelmat/kisat-lahdehistoria-2026-12-04.md",
+    "suunnitelmat/mestarit-ulkoasu-2026-12-05.md",
+    "suunnitelmat/pwa-aktivointi-2026-12-04.md",
+    "suunnitelmat/pwa-paivitys-P1-2026-12-01.md",
+    "suunnitelmat/pwa-paivitysjono-2026-12-05.md",
+    "suunnitelmat/tiedotteet-yllapidosta-2026-12-06.md",
+    "suunnitelmat/tilastolupa-2026-12-05.md"
+  ],
+  "status": "implemented-and-locally-verified",
+  "remainingPlanFiles": [
+    "suunnitelmat/kirjauskaytanto.md"
+  ],
+  "runtimeFilesChanged": false
+}

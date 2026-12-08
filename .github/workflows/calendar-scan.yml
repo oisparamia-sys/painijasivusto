@@ -1,8 +1,5 @@
 name: Kisakalenterin automaattihaku
 on:
-  schedule:
-    - cron: '47 */6 * * *'
-      timezone: Europe/Helsinki
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,8 +8,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
-    # Set only after a verified ChatGPT JSON -> GitHub -> Pages import.
-    # Manual source scans and the shared validation/publishing code remain available.
+    # ChatGPT JSON -> GitHub -> Pages was verified on 2026-12-08 (PR #55).
+    # Only manual legacy scans remain; keep the existing readiness guard too.
     if: github.event_name != 'schedule' || vars.PAINI_CHATGPT_CALENDAR_READY != 'true'
     permissions:
       contents: read
