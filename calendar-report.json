@@ -8,7 +8,7 @@
     {
       "eventId": "painiliitto-19067-0r",
       "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-06T02:28:04Z",
+      "checkedAt": "2026-12-08T02:34:41Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -68,7 +68,7 @@
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-05T03:57:13Z"
+        "verifiedAt": "2026-12-06T02:28:04Z"
       },
       "after": {
         "id": "painiliitto-19067-0r",
@@ -103,12 +103,12 @@
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-06T02:28:04Z"
+        "verifiedAt": "2026-12-08T02:34:41Z"
       }
     }
   ],
-  "checkedAt": "2026-12-06T02:28:04Z",
+  "checkedAt": "2026-12-08T02:34:41Z",
   "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "0264ecf70dbbab60b8092fd86cfbd8cdc84987c84e5d46d5627779fe0d2dfc55"
+  "baseSha256": "9ee0f089a5329c958697074fe6b32875a3af5e4e379435281f7b207d98ecf67c"
 }
