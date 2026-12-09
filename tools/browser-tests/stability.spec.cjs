@@ -25,6 +25,18 @@ test('result text, year, style, club and category filters reopen from the addres
 test('the club directory renders bounded pages while searches still find entries beyond those pages',async({page})=>{
  await ready(page);const name=await page.evaluate(()=>window.PAINI_METRICS.clubs(window.PAINI_SHARED_DATA).slice(100).filter(c=>/^\p{L}/u.test(c.name)&&c.name.length>12).at(-1).name);await clubsView(page);await expect(page.locator('#club-list article')).toHaveCount(40);await page.locator('#club-list-more').click();await expect(page.locator('#club-list article')).toHaveCount(80);await page.locator('#club-search').fill(name);await page.locator('#club-search').blur();await expect(page.locator('#club-list').getByRole('heading',{name,exact:true})).toBeVisible();expect(await page.locator('#club-list article').count()).toBeLessThanOrEqual(40);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
+test('club pagination remains tappable after its list leaves the viewport',async({page})=>{
+ await ready(page);await clubsView(page);
+ const list=page.locator('#club-list article'),more=page.locator('#club-list-more');
+ for(const count of [80,120,160]){
+  await page.evaluate(()=>scrollTo({top:0,left:0,behavior:'instant'}));
+  await page.locator('#clubs-heading').scrollIntoViewIfNeeded();
+  await more.scrollIntoViewIfNeeded();
+  const box=await more.boundingBox();expect(box).not.toBeNull();
+  await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2);
+  await expect(list).toHaveCount(count);
+ }
+});
 test('the home event refreshes on return and reconnection and expires when the Helsinki date changes',async({page})=>{
  await page.clock.install({time:new Date('2026-11-29T21:59:30Z')});let requests=0;const event=(id,title,date)=>({id,title,start:date,end:date,category:'camp',location:'Kuortane',tags:[],description:'Virallinen leiri',sourceUrl:'https://www.painiliitto.fi/events/'+id+'/',links:[],status:'scheduled'}),payload={version:1,updatedAt:'2026-11-29T12:00:00Z',coverage:{complete:true,start:'2026-01-01',end:'2027-12-31'},events:[event('today','Tämän päivän leiri','2026-11-29'),event('tomorrow','Huomisen leiri','2026-11-30')]};
  await page.route('**/calendar-manifest.json',route=>{requests++;const raw=JSON.stringify(payload);return route.fulfill({json:{version:1,file:'calendar-data.json',sha256:crypto.createHash('sha256').update(raw).digest('hex')}})});await page.route('**/calendar-data.json*',route=>route.fulfill({json:payload}));await ready(page);await expect(page.locator('#calendar-home-next-title')).toHaveText('Tämän päivän leiri');await page.evaluate(()=>window.PAINI_CALENDAR.check());

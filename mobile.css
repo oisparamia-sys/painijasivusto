@@ -145,7 +145,8 @@ html[data-theme=dark] .favorite-star{color:#ffda70;background:#172337}html[data-
  .home-hero input{color:#17253c!important;background:#fff!important;-webkit-text-fill-color:#17253c!important}
  .home-hero .search-options button{font-size:16px;color:inherit!important}
  .search-options{max-height:240px}.view-nav .nav-icon{stroke-width:1.8}
- #club-list{content-visibility:auto;contain-intrinsic-size:auto 800px}
+ /* Pagination bounds this list. Keep its actual height available while WebKit
+    scrolls to the following button, so a first tap cannot hit a stale position. */
  .home-search-row{min-width:0}.home-search-row>input{min-width:0}
  .profile-year-filter{flex-wrap:wrap}.table-wrap{max-width:100%;overflow-x:auto}
 }
