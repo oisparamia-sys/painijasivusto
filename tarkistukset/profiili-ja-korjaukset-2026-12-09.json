@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "baseCommit": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
   "status": "implemented-and-locally-verified",
-  "appRelease": "6b6ed438bafee67bdcb5afcfaec85064c28ba4616f360eadb2e025f19f301189",
+  "appRelease": "dcb73aa5e7d338253c5567a3e7feaef4ee776f826bf20360ccb80a54fda8b5dd",
   "tests": {
     "javascript": {
       "passed": 218
@@ -21,6 +21,10 @@
     },
     "afterCacheVersioning": {
       "passed": 72
+    },
+    "afterTimezoneScope": {
+      "passed": 42,
+      "javascriptPassed": 218
     }
   },
   "dataProof": {

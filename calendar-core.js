@@ -13,6 +13,9 @@
  function url(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:null;}catch{return null;}}
  function withTiming(event){
   if(event.startTime||!event.verifiedAt||event.start!==event.end)return event;
+  // Only the Finnish association's own online meetings supply a known local zone.
+  // Foreign/onsite events need explicitly verified startTime and timeZone fields.
+  if(event.category!=='meeting'||!/^teams(?:\b|$)/i.test(event.location||''))return event;
   const found=[...event.description.matchAll(/(\d{1,2})\.(\d{1,2})\.(20\d{2})\s+klo\s+([01]?\d|2[0-3])[:.]([0-5]\d)(?!\d)/g)].filter(m=>m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0')===event.start);
   if(found.length!==1)return event;const m=found[0];return {...event,startTime:m[4].padStart(2,'0')+':'+m[5],timeZone:'Europe/Helsinki',timeEvidence:{field:'description',text:m[0],sourceUrl:event.sourceUrl}};
  }
