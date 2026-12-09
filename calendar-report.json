@@ -8,7 +8,7 @@
     {
       "eventId": "painiliitto-19067-0r",
       "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-08T02:34:41Z",
+      "checkedAt": "2026-12-09T06:02:14Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -68,7 +68,7 @@
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-06T02:28:04Z"
+        "verifiedAt": "2026-12-08T02:34:41Z"
       },
       "after": {
         "id": "painiliitto-19067-0r",
@@ -86,7 +86,7 @@
           "U15",
           "U17"
         ],
-        "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
+        "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. Kisakanslia Urheassa to 10.12. klo 16–21. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
         "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
         "links": [
           {
@@ -103,12 +103,12 @@
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-08T02:34:41Z"
+        "verifiedAt": "2026-12-09T06:02:14Z"
       }
     }
   ],
-  "checkedAt": "2026-12-08T02:34:41Z",
+  "checkedAt": "2026-12-09T06:02:14Z",
   "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "9ee0f089a5329c958697074fe6b32875a3af5e4e379435281f7b207d98ecf67c"
+  "baseSha256": "9a26c3fffe51c607dd476b5ab745bf3bfc2bbabf60007aa286be748950d0b5a1"
 }
