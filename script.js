@@ -50,7 +50,7 @@ let profileState = null;
 let profileOpener = null;
 let resultsScroll = null;
 let profileReturnView = "results";
-const featureViewNames=["home","clubs","club","calendar","kisat"];
+const featureViewNames=["home","clubs","club","calendar","kisat","account"];
 let restoreGeneration = 0;
 let restoringResults = false;
 let resetRestoreScroll = false;
@@ -238,14 +238,14 @@ function render(keepPage = false) {
       [result.club, result.category, result.weight + " kg", item.title, item.details || "–", styleLabel(item, result)]
         .forEach((value,index) => {
           const td = document.createElement("td");
-          td.textContent = value; if(index < 5){const original=document.createElement("span");original.translate="no";original.textContent=value;td.replaceChildren(original);} if(index === 3 && partialNotes(item).length)td.append(partialBadge(item)); row.append(td);
+          td.textContent = value; if(index < 5){const original=document.createElement("span");original.translate="no";original.textContent=value;td.replaceChildren(original);} if(index===0&&value.trim())td.replaceChildren(clubLink(value)); if(index === 3 && partialNotes(item).length)td.append(partialBadge(item)); row.append(td);
         });
       labelResultRow(row, "results");
       fragment.append(row);
   });
   $("#results").replaceChildren(fragment);$("#results").setAttribute("aria-busy","false");
   $("#count").textContent = count === 1 ? "1 kilpailusijoitus" : count.toLocaleString("fi-FI") + " kilpailusijoitusta";
-  $("#empty").hidden = count > 0;
+  $("#empty").hidden = count > 0;window.dispatchEvent(new Event("paini-results-rendered"));
   window.PAINI_MOBILE?.update();
   if (profileState) renderProfile();
   saveResultRoute();
@@ -270,8 +270,12 @@ function competitionDate(item) {
   competitionDates.set(item, result);
   return result;
 }
+function clubLink(name){
+ const a=document.createElement('a');a.textContent=name;a.translate='no';a.className='club-link';a.href='#'+new URLSearchParams({seura:window.PAINI_METRICS.norm(name)});return a;
+}
+document.addEventListener('click',event=>{const a=event.target.closest('a.club-link');if(!a||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;saveResultRoute();try{history.replaceState({...history.state,painiClubReturn:{hash:location.hash,x:scrollX,y:scrollY}},'',location.href);}catch{}});
 function setProfileBackLabel(){
-  $("#back-to-results").textContent={club:"Takaisin seuran profiiliin",clubs:"Takaisin seuroihin",home:"Takaisin etusivulle",competitions:"Takaisin kilpailuihin",bouts:"Takaisin otteluihin"}[profileReturnView]||"← Takaisin hakutuloksiin";
+  $("#back-to-results").textContent={account:"Takaisin omaan profiiliin",club:"Takaisin seuran profiiliin",clubs:"Takaisin seuroihin",home:"Takaisin etusivulle",competitions:"Takaisin kilpailuihin",bouts:"Takaisin otteluihin"}[profileReturnView]||"← Takaisin hakutuloksiin";
 }
 function openProfile(athleteId, opener = null, updateUrl = true, focus = true) {
   if (!registryReady) return;
@@ -287,7 +291,7 @@ function openProfile(athleteId, opener = null, updateUrl = true, focus = true) {
   $("#wrestler-report-error").hidden = typeof window.PAINI_OPEN_FEEDBACK !== "function";
   if (updateUrl) writeProfileRoute(athleteId);
   featureViewNames.forEach(view=>{const el=document.getElementById(view+"-view");if(el)el.hidden=true;});
-  ["home","clubs","calendar","compare","kisat"].forEach(view=>document.getElementById("nav-"+view)?.setAttribute("aria-pressed","false"));
+  ["home","clubs","calendar","compare","kisat","account"].forEach(view=>document.getElementById("nav-"+view)?.setAttribute("aria-pressed","false"));
   $("#search-view").hidden = true;
   if ($("#bouts-view")) $("#bouts-view").hidden = true;
   $("#nav-bouts")?.setAttribute("aria-pressed", "false");
@@ -302,7 +306,7 @@ function closeProfile(updateUrl = true) {
   if (updateUrl) writeSectionRoute(profileReturnView);
   const opener = profileOpener;
   showView(profileReturnView,false,false);
-  const fallback = profileReturnView === "club" ? $("#club-title") : profileReturnView === "clubs" ? $("#clubs-heading") : profileReturnView === "home" ? $("#home-heading") : profileReturnView === "bouts" ? $("#bouts-heading") : profileReturnView === "calendar" ? $("#calendar-heading") : $("#results-heading");
+  const fallback = profileReturnView === "account" ? $("#account-heading") : profileReturnView === "club" ? $("#club-title") : profileReturnView === "clubs" ? $("#clubs-heading") : profileReturnView === "home" ? $("#home-heading") : profileReturnView === "bouts" ? $("#bouts-heading") : profileReturnView === "calendar" ? $("#calendar-heading") : $("#results-heading");
   const target = opener?.isConnected && !opener.closest("[hidden]") ? opener : fallback;
   target.focus({preventScroll: true});
   const saved = resultsScroll;
@@ -353,7 +357,7 @@ function renderProfile() {
   $("#share-status").textContent = "";
   $("#wrestler-id").textContent = athlete.id + " · " + (athlete.status === "reviewed" ? "Ylläpito tarkistanut yhdistämisen" : "Tarkistamaton tulosryhmä");
   $("#wrestler-aliases").textContent = "Nimet lähdetuloksissa: " + [...originalNames].join(", ");
-  $("#wrestler-club").textContent = "Seurat tuloksissa: " + [...new Set(entries.map(e => e.result.club))].sort((a,b) => a.localeCompare(b,"fi")).join(", ");
+  const clubNames=[...new Set(entries.map(e=>e.result.club))].sort((a,b)=>a.localeCompare(b,'fi'));$('#wrestler-club').replaceChildren(document.createTextNode('Seurat tuloksissa: '));clubNames.forEach((name,index)=>{if(index)$('#wrestler-club').append(document.createTextNode(', '));$('#wrestler-club').append(clubLink(name));});
   $("#wrestler-scope").textContent = (profileState.year ? (profileState.year === "Ei päivämäärää" ? "Tulokset ilman tunnistettua päivämäärää." : "Vuoden " + profileState.year + " tulokset.") : "Kaikkien vuosien tulokset.");
   const summary = $("#wrestler-summary");
   summary.replaceChildren();
@@ -422,7 +426,7 @@ function showView(view, focus = true, updateUrl = true) {
   if(view!=="results")clearMissingCompetition();
   if(featureViewNames.includes(view)&&!document.getElementById(view+"-view"))view="results";
   if (updateUrl) {saveResultRoute();writeSectionRoute(view);}
-  document.title = ({home:defaultPageTitle,results:"Kilpailutulokset – Painija.fi",clubs:"Seurat – Painija.fi",calendar:"Kisakalenteri – Painija.fi",kisat:"Kisat – Painija.fi",bouts:"Ottelut – Painija.fi"})[view] || defaultPageTitle;
+  document.title = ({account:"Profiili – Painija.fi",home:defaultPageTitle,results:"Kilpailutulokset – Painija.fi",clubs:"Seurat – Painija.fi",calendar:"Kisakalenteri – Painija.fi",kisat:"Kisat – Painija.fi",bouts:"Ottelut – Painija.fi"})[view] || defaultPageTitle;
   profileState = null;
   profileOpener = null;
   $("#wrestler-view").hidden = true;
@@ -430,11 +434,11 @@ function showView(view, focus = true, updateUrl = true) {
   if ($("#bouts-view")) $("#bouts-view").hidden = view !== "bouts";
   $("#nav-bouts")?.setAttribute("aria-pressed", String(view === "bouts"));
   $("#nav-results").setAttribute("aria-pressed", String(view === "results"));
-  if(document.getElementById("site-title"))$("#site-title").hidden=view==="home"||view==="calendar"||view==="kisat";
+  if(document.getElementById("site-title"))$("#site-title").hidden=view==="home"||view==="calendar"||view==="kisat"||view==="account";
   if(document.getElementById("search-intro"))$("#search-intro").hidden=view!=="results";
   featureViewNames.forEach(name=>{const el=document.getElementById(name+"-view");if(el)el.hidden=view!==name;});
-  ["home","clubs","calendar","compare","kisat"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club")));
-  window.PAINI_FEATURES?.onView(view);
+  ["home","clubs","calendar","compare","kisat","account"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club"||name==="account"&&["clubs","club"].includes(view))));
+  window.PAINI_FEATURES?.onView(view);window.PAINI_ACCOUNT?.onView(view);
   if (view === "bouts") loadBouts();
   if(view==="calendar")window.PAINI_CALENDAR?.open();else window.PAINI_CALENDAR?.close();
   if (focus) {window.scrollTo({top:0,left:0,behavior:"instant"});$(featureViewNames.includes(view)?(view==="club"?"#club-title":"#"+view+"-heading"):view === "bouts" ? "#bouts-heading" : view === "results" ? "#results-heading" : "#competition-heading").focus({preventScroll:true});}
@@ -446,7 +450,7 @@ function openCompetition(item) {
   $("#club").value = "";
   $("#category").value = "";
   refreshFilters();
-  showView("results");
+  showView("results");window.dispatchEvent(new CustomEvent("paini-competition-open",{detail:{title:item.title,source:item.source}}));
 }
 const {searchWords, matchesSearchWords, matchesCompetitionQuery, competitionTier, yearlyPlacements} = window.PAINI_UTILS;
 // Searchable competition chooser. Filtering never changes identities or source data.
@@ -544,7 +548,7 @@ let searchTimer;
 $("#search").addEventListener("input",()=>{clearTimeout(searchTimer);$("#results").setAttribute("aria-busy","true");$("#results").querySelectorAll("button").forEach(button=>button.disabled=true);searchTimer=setTimeout(render,120);});
 $("#club").addEventListener("change", render);
 $("#category").addEventListener("change", render);
-["home","clubs","calendar","compare","kisat"].forEach(view=>document.getElementById("nav-"+view)?.addEventListener("click",()=>showView(view)));
+["home","clubs","calendar","compare","kisat","account"].forEach(view=>document.getElementById("nav-"+view)?.addEventListener("click",()=>showView(view)));
 $("#nav-results").addEventListener("click", () => showView("results"));
 $('#nav-bouts')?.addEventListener('click',()=>showView('bouts'));
 $('#bouts-view')?.addEventListener('click',event=>{if(event.target.closest('#bouts-retry'))loadBouts();});
@@ -618,7 +622,8 @@ function clearProfileLinkError() {
 function routeProfileFromUrl() {
   const params = new URLSearchParams(location.hash.slice(1));
   if (!params.has("painija") && params.has("kilpailu")) {
-    const item = competitions.find(c => identity(c) === params.get("kilpailu"));
+    const key=params.get("kilpailu"),canonical=value=>String(value||"").replace(/index(?:FIN|ENG)?\.htm$/,"index.htm").replace(/\/$/,"");
+    const item = competitions.find(c => identity(c)===key||c.source===key||canonical(c.source)===canonical(key));
     // Open a link from an error report, then remove the route so later filter
     // changes do not leave a misleading competition link in the address bar.
     history.replaceState(history.state, "", location.pathname + location.search);
@@ -663,8 +668,9 @@ $("#copy-wrestler-link").addEventListener("click",async () => {
     $("#share-status").textContent = "Kopioi valittu osoite käsin ja liitä se viestiin.";
   }
 });
-window.addEventListener("popstate",()=>{
+window.addEventListener("popstate",event=>{
  const leaving=!!profileState;routeProfileFromUrl();
+ const fromClub=event.state?.painiClubReturn;if(fromClub?.hash===location.hash&&Number.isFinite(fromClub.y)&&Number.isFinite(fromClub.x))requestAnimationFrame(()=>scrollTo({left:fromClub.x,top:fromClub.y,behavior:'instant'}));
  if(leaving&&!profileState&&resultsScroll){const saved=resultsScroll;window.scrollTo({left:saved.x,top:saved.y,behavior:'instant'});requestAnimationFrame(()=>{if(!profileState)window.scrollTo({left:saved.x,top:saved.y,behavior:'instant'});});}
 });
 window.addEventListener("hashchange",routeProfileFromUrl);

@@ -1,4 +1,4 @@
-const {athleteView}=require('./_navigation.cjs');
+const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 test('home overview and navigation work while full results are still loading',async({page})=>{
@@ -24,18 +24,18 @@ test('browser Back restores result scroll and data refresh keeps focus visible',
  await ready(page);await athleteView(page,'results');await page.evaluate(()=>scrollTo(0,1000));
  const before=await page.evaluate(()=>scrollY);await page.locator('#results .name-button').nth(15).evaluate(el=>el.click());await expect(page.locator('#wrestler-view')).toBeVisible();
  await page.goBack();await expect(page.locator('#search-view')).toBeVisible();await expect.poll(()=>page.evaluate(()=>scrollY)).toBeGreaterThan(before-10);
- await page.locator('#nav-clubs').click();await page.locator('#club-list button').first().click();await athleteView(page,'results');await page.locator('#search').focus();
+ await clubsView(page);await page.locator('#club-list button').first().click();await athleteView(page,'results');await page.locator('#search').focus();
  expect(await page.evaluate(async()=>{const api=window.PAINI_PAGE_STATE,state=api.capture();api.update(api.snapshot());await api.restore(state);return document.activeElement.id==='search'&&!document.activeElement.closest('[hidden]');})).toBe(true);
 });
 test('club details keep the selected wrestling style',async({page})=>{
- await ready(page);await page.locator('#nav-clubs').click();await page.locator('#club-filters summary').click();await page.selectOption('#club-list-style','freestyle');await page.locator('#club-search').fill('Helsingin Paini-Miehet');await page.locator('#club-search').blur();
+ await ready(page);await clubsView(page);await page.locator('#club-filters summary').click();await page.selectOption('#club-list-style','freestyle');await page.locator('#club-search').fill('Helsingin Paini-Miehet');await page.locator('#club-search').blur();
  const card=page.locator('#club-list article').filter({has:page.getByRole('heading',{name:'Helsingin Paini-Miehet',exact:true})}).first();
  const summary=await card.locator('p').first().textContent(),count=Number(summary.match(/(\d+) kilpailua/)[1]);await card.locator('button').click();
  await expect(page.locator('#club-competitions > li')).toHaveCount(count);
 });
 test('resetting the home layout preserves favorite athletes',async({page})=>{
  await ready(page);await athleteView(page,'results');await page.locator('#results .name-button').first().click();await page.locator('#favorite-athlete').click();
- const before=await page.evaluate(()=>localStorage.getItem('paini-home-v1'));await page.locator('#nav-home').click();await page.locator('#home-customize summary').first().click();await page.locator('#home-reset').click();
+ const before=await page.evaluate(()=>localStorage.getItem('paini-home-v1'));await page.locator('#nav-home').click();await accountView(page);await page.locator('#home-customize summary').first().click();await page.locator('#home-reset').click();
  const after=await page.evaluate(()=>localStorage.getItem('paini-home-v1'));expect(before).not.toBeNull();expect(JSON.parse(after).athletes).toEqual(JSON.parse(before).athletes);
 });
 test('search suggestion ArrowUp starts at the last option',async({page})=>{

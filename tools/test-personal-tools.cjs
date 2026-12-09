@@ -12,3 +12,10 @@ test('favorite transfer merges without replacing layout, losing choices or accep
 test('result addition history does not invent old addition dates and records new or changed results exactly once',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'paini-additions-'));try{const data={competitions:[{source:'old',title:'Old',rows:[{place:1}]}]};const first=U.build(data,root,'2026-12-03T00:00:00Z');assert.equal(first.competitions[0].addedAt,null);data.competitions.push({source:'new',title:'New',rows:[]});const next=U.build(data,root,'2026-12-04T00:00:00Z');assert.equal(next.competitions[1].addedAt,'2026-12-04T00:00:00Z');data.competitions[0].rows[0].place=2;const changed=U.build(data,root,'2026-12-05T00:00:00Z');assert.equal(changed.competitions[0].changedAt,'2026-12-05T00:00:00Z');assert.deepEqual(U.build(data,root,'2026-12-06T00:00:00Z'),changed);}finally{fs.rmSync(root,{recursive:true});}
 });
+test('timed Helsinki exports preserve the verified start and never invent an end',()=>{
+ const event={id:'timed',title:'Seurainfo',start:'2026-12-09',end:'2026-12-09',startTime:'19:30',timeZone:'Europe/Helsinki'};
+ const winter=P.ics(event);assert.match(winter,/DTSTART:20261209T173000Z\r\n/);assert.doesNotMatch(winter,/DTEND[:;]/);
+ assert.match(P.ics({...event,start:'2026-07-09',end:'2026-07-09'}),/DTSTART:20260709T163000Z/);
+ assert.match(P.ics({...event,endTime:'21:00'}),/DTEND:20261209T190000Z/);
+ assert.throws(()=>P.ics({...event,endTime:'18:00'}));assert.throws(()=>P.ics({...event,startTime:'99:30'}));assert.throws(()=>P.ics({...event,start:'2026-03-29',end:'2026-03-29',startTime:'03:30'}));assert.throws(()=>P.ics({...event,start:'2026-10-25',end:'2026-10-25',startTime:'03:30'}));
+});

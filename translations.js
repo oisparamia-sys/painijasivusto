@@ -1560,6 +1560,25 @@ const PAINI_TRANSLATIONS = [
   ["Verkkoyhteyttä ei ole, eikä tätä aineistoa ole vielä tallennettu. Yhdistä internetiin ja avaa sivu uudelleen.", "There is no connection and this data has not been saved yet. Connect to the internet and reopen the site.", "Nätanslutning saknas och uppgifterna har ännu inte sparats. Anslut till internet och öppna sidan igen."],
   ["Kaikkea aineistoa ei voitu tallentaa tähän selaimeen. Aiempi kokonainen offline-aineisto säilytettiin, jos sellainen oli ladattu.", "Some data could not be saved in this browser. The previous complete offline data was kept, if available.", "Alla uppgifter kunde inte sparas i webbläsaren. Tidigare fullständiga offline-uppgifter behölls om sådana fanns."],
   ["Avaa asennettu sovellus ensimmäisen kerran verkkoyhteydellä, jotta aineisto tallentuu myös sovellukseen.", "Open the installed app online once so that the data can also be saved in the app.", "Öppna den installerade appen med nätanslutning första gången så att uppgifterna sparas även i appen."],
+  ["Profiili", "Profile", "Profil"],
+  ["Vierailija", "Guest", "Gäst"],
+  ["Suosikkipainijat", "Favourite wrestlers", "Favoritbrottare"],
+  ["Suosikkiseurat", "Favourite clubs", "Favoritklubbar"],
+  ["Lukemattomat ilmoitukset", "Unread notifications", "Olästa aviseringar"],
+  ["Selaa seuroja", "Browse clubs", "Bläddra bland klubbar"],
+  ["Ulkoasu ja kieli", "Appearance and language", "Utseende och språk"],
+  ["Suosikit", "Favourites", "Favoriter"],
+  ["Omat kiinnostavat kilpailut", "My competitions", "Mina tävlingar"],
+  ["Suosikkien varmuuskopiointi ja palauttaminen", "Back up and restore favourites", "Säkerhetskopiera och återställ favoriter"],
+  ["Tietoa palvelusta", "About the service", "Om tjänsten"],
+  ["Painija.fi kokoaa painijoiden kilpailutulokset, ottelut, seurat ja kisakalenterin.", "Painija.fi brings together wrestling results, bouts, clubs and the event calendar.", "Painija.fi samlar brottningsresultat, matcher, klubbar och tävlingskalendern."],
+  ["Suosikit ja omat valinnat tallennetaan tälle laitteelle.", "Favourites and personal choices are saved on this device.", "Favoriter och egna val sparas på den här enheten."],
+  ["Etusivun valinnat", "Home preferences", "Val för startsidan"],
+  ["Takaisin omaan profiiliin", "Back to my profile", "Tillbaka till min profil"],
+  ["Valitse suosikkipainijat ja -seurat Profiili-kohdasta.", "Choose favourite wrestlers and clubs in Profile.", "Välj favoritbrottare och klubbar under Profil."],
+  ["Ladataan suosikkeja…", "Loading favourites…", "Laddar favoriter…"],
+  ["Ei viimeksi katsottuja.", "Nothing viewed recently.", "Inga senast visade."],
+
 ];
 if(typeof module!=="undefined"&&module.exports)module.exports=PAINI_TRANSLATIONS;
 else window.PAINI_TRANSLATIONS=PAINI_TRANSLATIONS;

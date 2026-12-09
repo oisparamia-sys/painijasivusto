@@ -44,21 +44,38 @@ def core(service):
  for match in bouts.get('matches',[]):docs['matches'].setdefault(canonical(match['competition']),[]).append(match)
  service._core_revision=revision;service._core=docs
  return docs
+def accepted_events(competitions):
+ events={}
+ for c in competitions:
+  source=canonical(c.get('source'))
+  span=dates(c.get('details',''))
+  if not source or not span:continue
+  events[source]={'id':ident(source),'title':c['title'],'date':span[0],'end':span[1],'location':c['details'].split(',')[0],'sourceUrl':c['source'],'resultSource':source,'origin':'accepted','links':[],'hasResults':True}
+ return events
+def matched_calendar_source(event,accepted,known=None):
+ known=set(accepted if known is None else known)
+ sources={canonical(link['href']) for link in event.get('links',[]) if urllib.parse.urlsplit(link['href']).hostname=='turniereklassisch.ringerdb.de' and re.search(r'/index(?:FIN|ENG)?\.htm$',link['href'])}
+ direct={canonical(link['href']) for link in event.get('links',[]) if canonical(link['href']) in known}
+ if len(direct)==1 and (not sources or sources==direct):return next(iter(direct))
+ if direct or sources or event.get('category') not in COMPETITIONS:return None
+ normalize=lambda value:re.sub(r'[^\w]+',' ',value.casefold()).strip()
+ city=lambda value:normalize(re.split(r'[(,]',value)[0])
+ candidates=[key for key,item in accepted.items() if item.get('resultSource') and normalize(item['title'])==normalize(event['title']) and item['date']==event['start'] and item['end']==event['end'] and city(item['location']) and city(item['location'])==city(event['location'])]
+ return candidates[0] if len(candidates)==1 else None
 def catalog(service,remote,resolve_sources=True):
  docs=core(service)
  if docs is None:return remote
  day=today(service);events={};saved=service.stored('catalog') or {};aliases=dict(saved.get('aliases',{}))
- for source,c in docs['bySource'].items():
-  span=dates(c.get('details',''))
-  if not span:continue
-  event={'id':ident(source),'title':c['title'],'date':span[0],'end':span[1],'location':c['details'].split(',')[0],'sourceUrl':c['source'],'resultSource':source,'origin':'accepted','links':[],'hasResults':True}
-  events[source]=event
+ events=accepted_events(docs['bySource'].values())
  for event in docs.get('calendar',{}).get('events',[]):
   if event['category'] not in COMPETITIONS or event['status']=='removed':continue
   sources={canonical(link['href']) for link in event.get('links',[]) if urllib.parse.urlsplit(link['href']).hostname=='turniereklassisch.ringerdb.de' and re.search(r'/index(?:FIN|ENG)?\.htm$',link['href'])}
   # Conflicting references are never guessed into one competition.
   source=next(iter(sources)) if len(sources)==1 else canonical(event['sourceUrl'])
+  matched=matched_calendar_source(event,events)
+  if matched:aliases[ident(source)]=ident(matched);source=matched
   prior=events.get(source,{})
+  if prior.get('resultSource'):aliases[ident(event['sourceUrl'])]=ident(source)
   events[source]={**prior,'id':ident(source),'title':event['title'],'date':event['start'],'end':event['end'],'location':event['location'],'sourceUrl':prior.get('sourceUrl',next(iter(sources)) if len(sources)==1 else event['sourceUrl']),'hasLiveSource':len(sources)==1,'calendarSource':event['sourceUrl'],'calendarId':event['id'],'calendarStatus':event['status'],'description':event.get('description',''),'links':event['links'],'origin':prior.get('origin','calendar'),'verifiedAt':event.get('verifiedAt')}
  # A partial catalog or a network failure must retain previously resolved sources.
  for prior in saved.get('competitions',[]):

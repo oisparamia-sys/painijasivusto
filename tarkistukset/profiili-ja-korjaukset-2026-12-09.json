@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-09",
+  "baseCommit": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
+  "status": "implemented-and-locally-verified",
+  "appRelease": "6b6ed438bafee67bdcb5afcfaec85064c28ba4616f360eadb2e025f19f301189",
+  "tests": {
+    "javascript": {
+      "passed": 218
+    },
+    "python": {
+      "passed": 106,
+      "files": 13
+    },
+    "browser": {
+      "passed": 495,
+      "profiles": [
+        "android-chromium",
+        "iphone-webkit",
+        "small-chromium"
+      ]
+    },
+    "afterCacheVersioning": {
+      "passed": 72
+    }
+  },
+  "dataProof": {
+    "sourceResultsUnchanged": true,
+    "sourceBoutsUnchanged": true,
+    "allCalendarIdsRetained": true,
+    "calendarEvents": 173,
+    "timingOnlyChanges": [
+      "painiliitto-21523-0r"
+    ],
+    "joulumaaCanonical": "abb0f2ce4a428bfbca21d18f",
+    "oldCalendarIdResolves": true,
+    "databaseDocumentsMatchSources": true,
+    "databaseIntegrity": true,
+    "allCalendarRelationshipsVerified": true
+  },
+  "sourceChecksums": {
+    "data.js": {
+      "before": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+      "after": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599"
+    },
+    "ottelut-data.js": {
+      "before": "c816211fa5213765047c1f0f7111664e1d7f55485d1287d7d36fe6e9f321bfbc",
+      "after": "c816211fa5213765047c1f0f7111664e1d7f55485d1287d7d36fe6e9f321bfbc"
+    }
+  },
+  "calendarTime": {
+    "id": "painiliitto-21523-0r",
+    "startTime": "19:30",
+    "timeZone": "Europe/Helsinki",
+    "icsStart": "20261209T173000Z",
+    "endNotInvented": true
+  },
+  "planArchive": {
+    "file": "suunnitelmat/profiili-alapalkki-P1-2026-12-09.md",
+    "sha256": "75945504e5f437ea975c739d9626882be751863b1528405497ef339f7aaa84b7",
+    "originalTextIn": "tarkistukset/profiili-ja-korjaukset-2026-12-09.md"
+  },
+  "files": [
+    "anonymous-stats.js",
+    "calendar-core.js",
+    "calendar-data.json",
+    "calendar-manifest.json",
+    "champions.js",
+    "database-live.json",
+    "database-public-index.json",
+    "early-navigation.js",
+    "fresh-data.js",
+    "home-settings.js",
+    "index.html",
+    "kisat-data.js",
+    "kisat-public.json",
+    "mobile-ui.js",
+    "notifications.js",
+    "personal-tools.js",
+    "profile-hub.css",
+    "profile-hub.js",
+    "pwa-assets.json",
+    "script.js",
+    "site-extras.js",
+    "site-features.js",
+    "storage-settings.js",
+    "sw.js",
+    "tarkistukset/profiili-ja-korjaukset-2026-12-09.json",
+    "tarkistukset/profiili-ja-korjaukset-2026-12-09.md",
+    "tietokanta-tila.json",
+    "tietokanta.sqlite.gz",
+    "tietosuoja.html",
+    "tools/browser-tests/_navigation.cjs",
+    "tools/browser-tests/account.spec.cjs",
+    "tools/browser-tests/athlete-navigation.spec.cjs",
+    "tools/browser-tests/audit-fixes.spec.cjs",
+    "tools/browser-tests/champions.spec.cjs",
+    "tools/browser-tests/mobile-layout.spec.cjs",
+    "tools/browser-tests/mobile.spec.cjs",
+    "tools/browser-tests/notices.spec.cjs",
+    "tools/browser-tests/personal-tools.spec.cjs",
+    "tools/browser-tests/pwa-update.spec.cjs",
+    "tools/browser-tests/pwa.spec.cjs",
+    "tools/browser-tests/regressions-20261209.spec.cjs",
+    "tools/browser-tests/release-readiness.spec.cjs",
+    "tools/browser-tests/stability.spec.cjs",
+    "tools/browser-tests/stats-consent.spec.cjs",
+    "tools/calendar-import.schema.json",
+    "tools/competition-feed.py",
+    "tools/competition-index.py",
+    "tools/enrich-calendar-times.cjs",
+    "tools/export-pwa.cjs",
+    "tools/import-calendar.cjs",
+    "tools/local-http.py",
+    "tools/shared-database.py",
+    "tools/test-calendar.cjs",
+    "tools/test-competition-index.py",
+    "tools/test-mobile-ui.cjs",
+    "tools/test-personal-tools.cjs",
+    "tools/test-profile-hub.cjs",
+    "translations.js"
+  ],
+  "deferred": [
+    "Käyttäjätilien toteutus ja oikeuksien muutokset",
+    "Rekisterinpitäjän yhteystiedot",
+    "Verkkotunnuksen hankinta"
+  ]
+}

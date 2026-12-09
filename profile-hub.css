@@ -1,0 +1,44 @@
+.account-view{max-width:980px;margin:0 auto;padding-bottom:24px;min-width:0}
+.account-hero{position:relative;display:grid;grid-template-columns:124px minmax(0,1fr);gap:22px;align-items:center;padding:clamp(20px,4vw,36px);border:1px solid #3764a0;border-radius:28px;background:radial-gradient(ellipse at 90% 0,#276fbd80,transparent 65%),linear-gradient(145deg,#172e59,#09162f);color:#fff7e6;box-shadow:0 10px 24px #020d2530;isolation:isolate}
+.account-avatar{width:124px;height:124px;object-fit:cover;object-position:72% 24%;border:4px solid #ffd66b;border-radius:30px;box-shadow:0 5px 0 #020d2550;max-width:100%}
+.account-hero .account-eyebrow{font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px;color:#ffe1a0;font-size:13px}
+.public-site .account-hero h1{margin:0;color:#fff7e6;font-size:clamp(30px,5vw,46px);overflow-wrap:anywhere;line-height:1.15}
+.account-totals{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.public-site .account-totals button{min-width:0;display:grid;gap:6px;justify-items:center;align-content:start;background:#ffffff0b;border:1px solid #779ed061;color:#fff7e6;border-radius:18px;padding:18px 8px;white-space:normal}
+.account-totals strong{font-size:clamp(28px,5vw,42px);line-height:1;font-weight:900;color:#ffdc76;text-shadow:0 3px 0 #020d2570}
+.account-totals span{font-size:13px;font-weight:700;overflow-wrap:anywhere;line-height:1.35}
+.account-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.account-shortcuts button{display:flex;align-items:center;text-align:left;gap:12px;min-height:76px;font-weight:800;border-radius:18px;background:var(--surface,#fff);color:var(--ink,#17253c);border:1px solid var(--line,#cbd5e1)}
+.account-shortcuts svg{width:32px;height:32px;flex-shrink:0;filter:drop-shadow(0 2px 1px #0003)}
+.account-shortcuts button>span:last-child{margin-left:auto}
+.account-panel,.account-view #home-notifications,.account-view #recent-views{border-radius:20px;scroll-margin-top:100px;margin:18px 0;min-width:0;overflow-wrap:anywhere}
+.account-panel>summary{font-size:18px;font-weight:850;cursor:pointer;min-height:44px;align-content:center}
+.account-panel>summary:focus-visible{outline:3px solid var(--accent,#2357bf);outline-offset:5px;border-radius:5px}
+.account-view #home-customize{margin:16px 0;padding:16px;box-shadow:none}
+.account-view #site-settings{position:static;width:100%;margin:0;color:var(--ink,#17253c);font-size:16px}
+.public-site .account-view #site-settings>summary{display:flex!important;align-items:center;gap:10px;font-size:16px}
+.public-site .account-view #site-settings .header-preferences{position:static;inset:auto;width:auto;max-height:none;box-shadow:none;display:flex;flex-direction:column;align-items:stretch;gap:14px;margin:14px 0 0;padding:0;border:0;background:transparent;color:inherit}
+.public-site .account-view #site-settings:not([open]) .header-preferences{display:none}
+.account-view .header-preferences>*,.account-view select,.account-view input{max-width:100%;min-width:0}
+.account-view .header-preferences select{width:100%}
+.account-list,.account-view #recent-views ul{padding:0;list-style:none;display:grid;gap:12px}
+.account-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.account-list a{overflow-wrap:anywhere;min-width:0}
+.account-list button{flex-shrink:0}
+.account-view #home-selected-favorites li{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.account-view #home-selected-favorites li>button:first-child{flex:1 1 180px;text-align:left;font-weight:750}
+.account-view #home-selected-favorites small{color:var(--muted,#58677c)}
+.account-view .pwa-settings>div{display:flex;gap:10px;flex-wrap:wrap}
+.account-view #home-notifications{scroll-margin-top:100px}
+@media(max-width:500px){.account-hero{grid-template-columns:90px minmax(0,1fr);gap:14px;border-radius:22px;padding:20px 14px}.account-avatar{width:90px;height:100px;border-radius:23px}.account-totals{gap:7px}.account-totals span{font-size:12px}.account-shortcuts{grid-template-columns:1fr}.account-panel{padding:18px}.account-list li{align-items:flex-start}.account-view .header-preferences button{white-space:normal}}
+@media(prefers-reduced-motion:no-preference){.account-view:not([hidden]) .account-hero{animation:account-enter .22s ease-out}@keyframes account-enter{from{transform:translateY(8px);opacity:.5}to{transform:none;opacity:1}}}
+/* Header controls keep their quick-access owner; use surface colours inside Profile. */
+html[data-appearance][data-theme] .public-site .account-totals button{background:#ffffff0b;color:#fff7e6;border-color:#779ed061}
+html[data-appearance][data-theme] .public-site .account-totals button span{color:#fff7e6;overflow-wrap:normal;word-break:normal}
+html[data-appearance][data-theme] .public-site .account-view .header-preferences :is(label,span){color:var(--ink,#17253c)}
+html[data-appearance][data-theme] .public-site .account-view .header-preferences :is(select,input,button){background:var(--surface,#fff);color:var(--ink,#17253c);border-color:var(--line,#cbd5e1)}
+.public-site .account-view #site-settings .settings-label{display:inline!important}
+@media(max-width:550px){.account-totals{grid-template-columns:repeat(2,minmax(0,1fr))}.public-site .account-totals button:last-child{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:14px;padding:12px}.account-totals span{font-size:13px}}
+.club-link{color:var(--accent,#2357bf);text-decoration:underline;text-underline-offset:.2em;white-space:normal;overflow-wrap:anywhere}
+html[data-appearance][data-theme] .public-site .account-view #site-settings>summary{width:auto;height:auto;min-width:0;justify-content:flex-start;background:var(--surface-soft,#edf2fa);color:var(--ink,#17253c);font-size:16px;margin:0;padding:12px}
+.public-site .account-view #site-settings .settings-label{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}

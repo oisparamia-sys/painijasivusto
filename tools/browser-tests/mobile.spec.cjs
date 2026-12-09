@@ -1,7 +1,7 @@
-const {athleteView}=require('./_navigation.cjs');
+const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
-async function tab(page,name){if(['results','bouts'].includes(name))await athleteView(page,name);else await page.locator('#nav-'+name).click();await expect(page.locator('#'+({results:'search',competitions:'competition'}[name]||name)+'-view')).toBeVisible();}
+async function tab(page,name){if(name==='clubs')await clubsView(page);else if(['results','bouts'].includes(name))await athleteView(page,name);else await page.locator('#nav-'+name).click();await expect(page.locator('#'+({results:'search',competitions:'competition'}[name]||name)+'-view')).toBeVisible();}
 async function brandReload(page){await Promise.all([page.waitForEvent('load'),page.locator('#brand-home').click()]);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function noOverflow(page){expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();}
 test('navigation starts each section at the top and fits a narrow phone',async({page})=>{
@@ -27,7 +27,7 @@ test('previously verified data and favorites remain usable offline',async({page,
 test('profile leads with year and summary and new favorite notifications appear only once',async({page})=>{
  await ready(page);await tab(page,'results');await page.locator('#results .name-button').first().click();await expect(page.locator('#profile-information')).not.toHaveAttribute('open','');
  expect((await page.locator('#wrestler-year').boundingBox()).height).toBeGreaterThanOrEqual(44);
- const summary=await page.locator('#wrestler-summary').boundingBox(),info=await page.locator('#profile-information').boundingBox();expect(summary.y).toBeLessThan(info.y);await page.locator('#favorite-athlete').click();await tab(page,'home');await page.locator('#notifications-details summary').click();await expect(page.locator('#notifications-list li')).toHaveCount(0);
+ const summary=await page.locator('#wrestler-summary').boundingBox(),info=await page.locator('#profile-information').boundingBox();expect(summary.y).toBeLessThan(info.y);await page.locator('#favorite-athlete').click();await accountView(page);await page.locator('#notifications-details summary').click();await expect(page.locator('#notifications-list li')).toHaveCount(0);
  await page.evaluate(()=>{const selected=JSON.parse(localStorage.getItem('paini-home-v1')).athletes,data=structuredClone(window.PAINI_SHARED_DATA),id=selected[0].id;const existing=data.competitions.flatMap(c=>c.rows).find(r=>r.athleteId===id);const row={...existing,resultId:'tulos-'+String(data.athleteRegistry.nextResult++).padStart(6,'0')};data.competitions[0].rows.push(row);window.PAINI_NOTIFICATIONS.update(data,selected);window.PAINI_NOTIFICATIONS.update(data,selected);});
  await expect(page.locator('#notifications-list li')).toHaveCount(1);await expect(page.locator('#notifications-count')).toHaveText('1');await page.locator('#notifications-read').click();await expect(page.locator('#notifications-count')).toBeHidden();await page.locator('#notifications-clear').click();await expect(page.locator('#notifications-list li')).toHaveCount(0);await noOverflow(page);
 });
@@ -54,10 +54,10 @@ test('an archived source opens as verified text without executing its HTML',asyn
 
 test('tapping Home again closes its panels and suggestions while preserving selections',async({page})=>{
  await ready(page);
- for(const id of ['home-customize','home-filters','notifications-details'])await page.locator('#'+id+' > summary').click();
+ for(const id of ['home-filters'])await page.locator('#'+id+' > summary').click();
  await page.selectOption('#home-year','2020');await page.locator('#home-search').fill('Tahir');await expect(page.locator('#home-search-suggestions')).toBeVisible();
  await page.locator('#nav-home').click();await expect(page.locator('#home-search-suggestions')).toBeHidden();await expect(page.locator('#home-view details[open]')).toHaveCount(0);
- for(const id of ['home-customize','home-filters','notifications-details'])await page.locator('#'+id+' > summary').click();await page.locator('#site-settings > summary').click();await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));await page.locator('#nav-home').click();
+ for(const id of ['home-filters'])await page.locator('#'+id+' > summary').click();await page.locator('#site-settings > summary').click();await page.evaluate(()=>scrollTo(0,document.body.scrollHeight));await page.locator('#nav-home').click();
  await expect(page.locator('#site-settings[open], #home-view details[open]')).toHaveCount(0);await expect(page.locator('#home-search-suggestions')).toBeHidden();expect(await page.evaluate(()=>scrollY)).toBeLessThan(5);
  await expect(page.locator('#home-search')).toHaveValue('Tahir');await expect(page.locator('#home-year')).toHaveValue('2020');
  await page.locator('#site-settings > summary').click();await expect(page.locator('#theme')).toBeVisible();
@@ -82,12 +82,12 @@ test('redesigned hero preserves typed search, contrast, shortcuts and the brand 
   expect(colors).toEqual(['rgb(25, 28, 36)','rgb(255, 255, 255)','rgb(25, 28, 36)']);await page.locator('#home-search').press('Escape');await expect(page.locator('#home-search')).toHaveValue('Tahir');await noOverflow(page);
  }
  await page.locator('#home-search-form button[type=submit]').click();await expect(page.locator('#search')).toHaveValue('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();
- await brandReload(page);await expect(page.locator('#home-view')).toBeVisible();await page.locator('#home-customize>summary').click();await brandReload(page);await expect(page.locator('#home-customize')).not.toHaveAttribute('open','');
+ await brandReload(page);await expect(page.locator('#home-view')).toBeVisible();await accountView(page);await page.locator('#home-customize>summary').click();await brandReload(page);await expect(page.locator('#home-customize')).not.toHaveAttribute('open','');
  await page.locator('.hero-shortcuts [data-open-view="bouts"]').click();await expect(page.locator('#bouts-view')).toBeVisible();await noOverflow(page);
 });
 
-test('home coverage is a compact text summary without charts or a measurement table',async({page,context})=>{
- await ready(page);const box=page.locator('#home-coverage');await expect(box).toContainText('Tuonnin kattavuusvaroituksia sisältäviä kilpailuja:');await expect(box.locator('svg,meter,table')).toHaveCount(0);await noOverflow(page);
+test('home omits the coverage card online and offline while profiles remain available',async({page,context})=>{
+ await ready(page);const box=page.locator('#home-coverage');await expect(box).toHaveCount(0);await expect(box.locator('svg,meter,table')).toHaveCount(0);await noOverflow(page);
  await page.locator('#site-settings summary').click();await page.selectOption('#theme','dark');await expect(page.locator('#site-settings')).not.toHaveAttribute('open');await noOverflow(page);
  await context.setOffline(true);await tab(page,'results');await tab(page,'home');await expect(box.locator('svg,meter,table')).toHaveCount(0);await context.setOffline(false);
 });
@@ -127,7 +127,7 @@ test('Kuulas and Kupari keep queries and original theme while selection closes m
   await athleteView(page,'results');await page.locator('#search').fill('Tahir');await expect(page.locator('#search-suggestions')).toBeVisible();await page.locator('#search').press('Escape');
   await page.locator('#site-settings summary').click();await expect(page.locator('#appearance-note')).toHaveText(note);await expect(page.locator('#theme')).toBeDisabled();await page.selectOption('#appearance','current');await expect(page.locator('#site-settings')).not.toHaveAttribute('open','');await expect(page.locator('#search')).toHaveValue('Tahir');
   await page.locator('#site-settings summary').click();await expect(page.locator('#theme')).toHaveValue('dark');await page.selectOption('#appearance',appearance);await expect(page.locator('#site-settings')).not.toHaveAttribute('open','');await expect(page.locator('#search')).toHaveValue('Tahir');await expect(page.locator('#search-view')).toBeVisible();await noOverflow(page);
-  await page.locator('#results .name-button').first().click();await expect(page.locator('#wrestler-title')).toBeVisible();await page.locator('#nav-clubs').click();await page.locator('#club-search').fill('helsngin');await expect(page.locator('#club-list')).toContainText('Helsingin');await noOverflow(page);
+  await page.locator('#results .name-button').first().click();await expect(page.locator('#wrestler-title')).toBeVisible();await clubsView(page);await page.locator('#club-search').fill('helsngin');await expect(page.locator('#club-list')).toContainText('Helsingin');await noOverflow(page);
   await athleteView(page,'bouts');await page.locator('#bouts-example').click();await expect(page.locator('#bouts-results tr').first()).toBeVisible();await noOverflow(page);
  }
 });

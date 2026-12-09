@@ -11,10 +11,16 @@
  function shift(value,amount){if(!month(value)||!Number.isInteger(amount))throw Error('Kuukausi ei kelpaa');const d=new Date(value+'-15T12:00:00Z');d.setUTCMonth(d.getUTCMonth()+amount);return d.toISOString().slice(0,7);}
  function bounds(value){if(!month(value))throw Error('Kuukausi ei kelpaa');return [value+'-01',new Date(new Date(shift(value,1)+'-01T12:00:00Z').getTime()-86400000).toISOString().slice(0,10)];}
  function url(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:null;}catch{return null;}}
+ function withTiming(event){
+  if(event.startTime||!event.verifiedAt||event.start!==event.end)return event;
+  const found=[...event.description.matchAll(/(\d{1,2})\.(\d{1,2})\.(20\d{2})\s+klo\s+([01]?\d|2[0-3])[:.]([0-5]\d)(?!\d)/g)].filter(m=>m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0')===event.start);
+  if(found.length!==1)return event;const m=found[0];return {...event,startTime:m[4].padStart(2,'0')+':'+m[5],timeZone:'Europe/Helsinki',timeEvidence:{field:'description',text:m[0],sourceUrl:event.sourceUrl}};
+ }
  function validate(data){
   if(data?.version!==1||!Array.isArray(data.events)||data.events.length>10000||!date(data.coverage?.start)||!date(data.coverage?.end)||data.coverage.start>data.coverage.end)throw Error('Kalenteriaineisto ei kelpaa');
   const ids=new Set();for(const e of data.events){
    if(typeof e.id!=='string'||!e.id||e.id.length>150||ids.has(e.id)||typeof e.title!=='string'||!e.title.trim()||e.title.length>1000||!date(e.start)||!date(e.end)||e.end<e.start||!Object.hasOwn(categories,e.category)||!['scheduled','cancelled','postponed','removed'].includes(e.status)||typeof e.location!=='string'||typeof e.description!=='string'||e.description.length>30000||!Array.isArray(e.tags)||!e.tags.every(t=>typeof t==='string')||!Array.isArray(e.links))throw Error('Tapahtuman tiedot eivät kelpaa');
+   if(e.startTime!==undefined||e.endTime!==undefined||e.timeZone!==undefined){if(!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(e.startTime||'')||e.timeZone!=='Europe/Helsinki'||e.endTime!==undefined&&!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(e.endTime))throw Error('Tapahtuman kellonaika ei kelpaa');}
    const source=url(e.sourceUrl);if(!source||!['painiliitto.fi','www.painiliitto.fi'].includes(new URL(source).hostname)||e.links.some(link=>typeof link.label!=='string'||!url(link.href)))throw Error('Tapahtuman linkki ei kelpaa');ids.add(e.id);
   }return data;
  }
@@ -27,5 +33,5 @@
  function months(data){let first=data.coverage.start.slice(0,7),last=data.coverage.end.slice(0,7);for(const e of data.events){if(e.start.slice(0,7)<first)first=e.start.slice(0,7);if(e.end.slice(0,7)>last)last=e.end.slice(0,7);}const out=[];for(let m=first;m<=last&&out.length<240;m=shift(m,1))out.push(m);return out;}
  function upcoming(data,from=today()){if(!date(from))throw Error('Päivämäärä ei kelpaa');return data.events.filter(e=>e.status==='scheduled'&&e.end>=from).sort((a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title,'fi')||a.id.localeCompare(b.id));}
 
- const api={categories,groups,label,belongs,upcoming,date,month,today,shift,bounds,url,validate,inMonth,covered,searchable,events,months};if(typeof module==='object'&&module.exports)module.exports=api;else root.PAINI_CALENDAR_CORE=api;
+ const api={withTiming,categories,groups,label,belongs,upcoming,date,month,today,shift,bounds,url,validate,inMonth,covered,searchable,events,months};if(typeof module==='object'&&module.exports)module.exports=api;else root.PAINI_CALENDAR_CORE=api;
 })(typeof window==='undefined'?globalThis:window);

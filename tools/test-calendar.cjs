@@ -73,3 +73,7 @@ test('verified ChatGPT calendar cutover keeps legacy scans manual and the shared
  assert.match(old,/if: github.event_name != 'schedule' \|\| vars.PAINI_CHATGPT_CALENDAR_READY != 'true'/);assert.match(old,/workflow_dispatch:/);assert.doesNotMatch(old,/^  schedule:/m);
  assert.match(current,/calendar-import.json/);assert.ok(!current.includes('PAINI_CHATGPT_CALENDAR_READY'));assert.match(shared,/^  schedule:/m);assert.match(shared,/name: Kilpailujen automaattihaku/);
 });
+test('calendar timing is derived only from a verified exact event date, without guessing other clocks',()=>{
+ const event={id:'e',start:'2026-12-09',end:'2026-12-09',description:'Seurainfo 9.12.2026 klo 19:30. Ilmoittaudu klo 14.',sourceUrl:'https://www.painiliitto.fi/events/seurainfo/',verifiedAt:'2026-12-03T06:00:00Z'};
+ const timed=C.withTiming(event);assert.equal(timed.startTime,'19:30');assert.equal(timed.timeZone,'Europe/Helsinki');assert.equal(timed.timeEvidence.sourceUrl,event.sourceUrl);assert.equal(C.withTiming(timed),timed);assert.equal(C.withTiming({...event,verifiedAt:null}).startTime,undefined);assert.equal(C.withTiming({...event,description:'Ilmoittaudu 8.12.2026 klo 14:00'}).startTime,undefined);assert.equal(C.withTiming({...event,description:event.description+' Toinen tilaisuus 9.12.2026 klo 20:30'}).startTime,undefined);
+});

@@ -1,5 +1,7 @@
 """One atomic SQLite store for verified standings, bouts and archived source evidence."""
+import importlib.util
 import argparse,contextlib,gzip,hashlib,json,pathlib,sqlite3,tempfile,os,unicodedata,fcntl,re,stat,time
+_spec=importlib.util.spec_from_file_location('shared_competition_index',pathlib.Path(__file__).with_name('competition-index.py'));INDEX=importlib.util.module_from_spec(_spec);_spec.loader.exec_module(INDEX)
 NAME='tietokanta.sqlite.gz'
 TABLES={'calendar_events':('id','title','start_date','end_date','location','category','status','source','competition_id','verified_at'),'athlete_stats':('id','name','competitions','matches','wins','losses'),'competitions':('id','title','details'),'athletes':('id','name'),'placements':('id','athlete_id','competition_id','name','club','category','weight','place'),'matches':('id','competition_id','red','blue','winner','code','points','round'),'participants':('id','athlete_id','competition_id'),'issues':('id','source','reason'),'excluded':('id','competition_id','reason'),'source_versions':('id','source','sha256','fetched_at')}
 def js(path,marker):return json.JSONDecoder().raw_decode(path.read_text().split(marker,1)[1])[0]
@@ -132,9 +134,9 @@ def build(root='.'):
   if calendar is not None:
    if calendar.get('version')!=1 or not isinstance(calendar.get('events'),list):raise ValueError('Kalenteriaineisto ei kelpaa tietokantaan')
    db.execute('insert into documents values (?,?)',('calendar',gzip.compress(encode(calendar).encode(),mtime=0)))
-   known={c.get('source'):'competition-'+str(i) if not c.get('source') else c['source'] for i,c in enumerate(data['competitions'])}
+   known={INDEX.canonical(c.get('source')):c['source'] for c in data['competitions'] if c.get('source')};accepted=INDEX.accepted_events(data['competitions'])
    for e in calendar['events']:
-    matched={known[link['href']] for link in e.get('links',[]) if link.get('href') in known}
+    source=INDEX.matched_calendar_source(e,accepted,known);matched={known[source]} if source in known else set()
     db.execute('insert into calendar_events values (?,?,?,?,?,?,?,?,?,?,?)',(e['id'],e['title'],e['start'],e['end'],e['location'],e['category'],e['status'],e['sourceUrl'],next(iter(matched)) if len(matched)==1 else None,e.get('verifiedAt'),encode(e)))
   db.executemany('insert into participants values (?,?,?)',[(p['resultId'],p['athleteId'],p['competition']) for p in bouts['participants']])
   db.executemany('insert into matches values (?,?,?,?,?,?,?,?)',[(m['id'],m['competition'],m['red'],m['blue'],m['winner'],m['code'],encode(m.get('points')),m['round']) for m in bouts['matches']])

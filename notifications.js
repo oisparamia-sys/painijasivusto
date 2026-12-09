@@ -28,11 +28,11 @@
  function render(){
   const list=$('notifications-list');if(!list||!data)return;const items=visible(state,data,favorites),unread=items.filter(i=>!i.read).length;
   $('notifications-enabled').checked=state.enabled;$('notifications-count').textContent=String(unread);$('notifications-count').hidden=!unread;$('notifications-read').disabled=!unread;$('notifications-clear').disabled=!state.items.length;list.replaceChildren();
-  $('notifications-empty').hidden=!!items.length;
+  $('notifications-empty').hidden=!!items.length;window.dispatchEvent(new Event('paini-personal-change'));
   for(const e of items){const li=node('li');li.className=e.read?'notification-read':'notification-unread';const title=node('button',e.result.name);title.type='button';title.translate='no';title.addEventListener('click',()=>{const saved=state.items.find(i=>i.resultId===e.resultId);if(saved)saved.read=true;save();render();openProfile(e.result.athleteId);});const detail=node('p',e.item.title+' · '+e.item.details+' · '+e.result.category+' '+e.result.weight+' kg · '+e.result.place+'.');detail.translate='no';li.append(title,detail);if(!e.read)li.append(node('span','Uusi tulos'));list.append(li);}
  }
  function update(next,nextFavorites){data=next;favorites=nextFavorites||favorites;const before=JSON.stringify(state);state=advance(state,data,favorites);if(JSON.stringify(state)!==before)save();render();}
- root.PAINI_NOTIFICATIONS={mount(next,selected,open){if(!state){try{storage=localStorage;}catch{}state=read(storage);openProfile=open;
+ root.PAINI_NOTIFICATIONS={unread:()=>data&&state?visible(state,data,favorites).filter(i=>!i.read).length:0,mount(next,selected,open){if(!state){try{storage=localStorage;}catch{}state=read(storage);openProfile=open;
    $('notifications-enabled')?.addEventListener('change',()=>{state.enabled=$('notifications-enabled').checked;state=advance(state,data,favorites);save();render();});
    $('notifications-read')?.addEventListener('click',()=>{state.items.forEach(i=>i.read=true);save();render();});$('notifications-clear')?.addEventListener('click',()=>{state.items=[];save();render();});
    window.addEventListener('paini-data-ready',()=>update(window.PAINI_SHARED_DATA,window.PAINI_HOME?.favoriteAthletes()||favorites));
