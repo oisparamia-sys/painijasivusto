@@ -123,5 +123,12 @@
     "Käyttäjätilien toteutus ja oikeuksien muutokset",
     "Rekisterinpitäjän yhteystiedot",
     "Verkkotunnuksen hankinta"
-  ]
+  ],
+  "ciFirstRun": {
+    "id": 48258582028,
+    "passed": 494,
+    "failure": "Mac-specific screenshot path absent on Linux",
+    "fix": "Playwright test.info().outputPath",
+    "runtimeUnchanged": true
+  }
 }

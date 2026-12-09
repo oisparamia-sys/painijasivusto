@@ -62,6 +62,8 @@ Laitteiden hallinta ja tilin poistaminen edellyttävät palvelimen istuntojen pe
 - Kehityskierroksella löytynyt uuden seuralinkin paluuvirhe korjattiin ennen hyväksyttyä 495 testin kierrosta. Vanhat testit muutettiin kulkemaan oikean uuden Profiili → Selaa seuroja -reitin kautta; niiden toimintavarmistus säilyi. Testien määräaikoja, uudelleenyrityksiä tai failOnFlaky-vaatimusta ei lievennetty.
 - Kyse on automaattisista selainten laiteprofiileista ja todellisista Service Worker -kokeista. Erillistä fyysistä iPhonea tai Android-laitetta ei kytketty minille tämän työn aikana.
 
+Ensimmäisessä GitHub-ajossa 48258582028 hyväksyttiin 494 testiä. Yksi kuvavarmistus pysähtyi testiin jääneeseen Macin `/private/tmp`-polkuun, jota Linuxissa ei ole. Kuvien polku vaihdettiin Playwrightin `test.info().outputPath`-tuloshakemistoon. Tuotanto-ohjelmiston tiedostot ja ohjelmistoversion tarkistussumma eivät muuttuneet tässä korjauksessa. Pakollinen koko tarkistus ajetaan uudelleen.
+
 Pakollinen GitHubin koko `mobile`-tarkistus ja päähaaran testit sekä Pages-julkaisu suoritetaan suojatulla muutospyynnöllä. Lopulliset ajot ja julkaisutila kirjataan sen kuvaukseen, jotta raportin jälkeinen julkaisu on todennettavissa ilman uutta pelkkien raporttien julkaisukierrosta.
 
 ## Commit-tiedostot ja viesti
