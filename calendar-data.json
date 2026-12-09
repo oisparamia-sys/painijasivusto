@@ -2134,7 +2134,14 @@
       "sourceUrl": "https://www.painiliitto.fi/events/seurainfo-ke-9-12-klo-1930/",
       "links": [],
       "status": "scheduled",
-      "verifiedAt": "2026-12-03T06:00:19Z"
+      "verifiedAt": "2026-12-03T06:00:19Z",
+      "startTime": "19:30",
+      "timeZone": "Europe/Helsinki",
+      "timeEvidence": {
+        "field": "description",
+        "text": "9.12.2026 klo 19:30",
+        "sourceUrl": "https://www.painiliitto.fi/events/seurainfo-ke-9-12-klo-1930/"
+      }
     },
     {
       "id": "painiliitto-19067-0r",

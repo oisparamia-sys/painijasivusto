@@ -113,4 +113,26 @@ class Index(unittest.TestCase):
     def read(self,*args):raise AssertionError('Hyväksyntävienti ei saa hakea lähteitä')
    F.export_only(F.Collector(root,NoSources()));public=json.loads((root/'kisat-public.json').read_text());self.assertIsNone(public['snapshots'][key]['participants'][0]['athleteId']);self.assertEqual(public['snapshots'][key]['registrationCount'],1)
    with sqlite3.connect(F.S.cached_database(root,prefer_active=False))as db:self.assertIsNone(db.execute("select athlete_id from live_participants where id='p'").fetchone()[0]);self.assertEqual(json.loads(db.execute('select payload from live_documents where id=?',(key,)).fetchone()[0])['coreRevision'],public['coreRevision'])
+ def test_unique_calendar_and_accepted_competition_merge_and_both_old_ids_resolve(self):
+  with tempfile.TemporaryDirectory()as tmp:
+   root=pathlib.Path(tmp);data,_=self.seed(root);item=data['competitions'][0];item.update(title='Joulumaapainit',details='Rovaniemi, 21.11.2026');(root/'data.js').write_text('window.PAINI_SHARED_DATA = '+json.dumps(data)+';')
+   calendar=json.loads((root/'calendar-data.json').read_text());event=calendar['events'][0];event.update(title='Joulumaapainit',start='2026-11-21',end='2026-11-21',location='Rovaniemi (LaLu)',links=[{'label':'Kilpailukutsu','href':'https://www.painiliitto.fi/kutsu.pdf'}]);(root/'calendar-data.json').write_text(json.dumps(calendar));F.S.build(root)
+   service=F.Collector(root,EmptyReader());catalog=service.catalog();matches=[e for e in catalog['competitions']if e['title']=='Joulumaapainit'];self.assertEqual(len(matches),1);accepted=matches[0];self.assertTrue(accepted['hasResults']);self.assertEqual(accepted['calendarSource'],event['sourceUrl']);self.assertEqual(catalog['aliases'][F.INDEX.ident(event['sourceUrl'])],accepted['id']);self.assertEqual(service.snapshot(F.INDEX.ident(event['sourceUrl']))['placements'][0]['resultId'],'tulos-1');self.assertEqual(F.S.read(root)['data'],data)
+   with service.database()as db:self.assertEqual(db.execute('select competition_id from calendar_events where id=?',(event['id'],)).fetchone()[0],PAST)
+ def test_calendar_name_date_city_match_must_be_unique(self):
+  with tempfile.TemporaryDirectory()as tmp:
+   root=pathlib.Path(tmp);data,_=self.seed(root);item=data['competitions'][0];item.update(title='Joulumaapainit',details='Rovaniemi, 21.11.2026');data['competitions'].append({**item,'source':'https://turniereklassisch.ringerdb.de/FT/2026/FI/other/indexFIN.htm','rows':[]});(root/'data.js').write_text('window.PAINI_SHARED_DATA = '+json.dumps(data)+';')
+   calendar=json.loads((root/'calendar-data.json').read_text());calendar['events'][0].update(title='Joulumaapainit',start='2026-11-21',end='2026-11-21',location='Rovaniemi (LaLu)',links=[]);(root/'calendar-data.json').write_text(json.dumps(calendar));F.S.build(root);catalog=F.Collector(root,EmptyReader()).catalog();self.assertEqual(len([e for e in catalog['competitions']if e['title']=='Joulumaapainit']),3)
+ def test_conflicting_explicit_links_never_fall_back_to_a_name_match(self):
+  with tempfile.TemporaryDirectory()as tmp:
+   root=pathlib.Path(tmp);data,_=self.seed(root);calendar=json.loads((root/'calendar-data.json').read_text());event=calendar['events'][0];event['links']=[{'label':'A','href':PAST},{'label':'B','href':FUTURE}];(root/'calendar-data.json').write_text(json.dumps(calendar));F.S.build(root)
+   accepted=F.INDEX.accepted_events(data['competitions']);self.assertIsNone(F.INDEX.matched_calendar_source(event,accepted))
+   with F.S.connection(root)as db:self.assertIsNone(db.execute('select competition_id from calendar_events where id=?',(event['id'],)).fetchone()[0])
+ def test_successful_old_catalog_and_snapshot_are_not_failures_but_real_stale_flags_survive(self):
+  with tempfile.TemporaryDirectory()as tmp:
+   root=pathlib.Path(tmp);self.seed(root);service=F.Collector(root,EmptyReader());catalog=service.catalog();event=next(e for e in catalog['competitions']if e['date']=='2026-12-05');value={'version':1,'competition':event,'coreRevision':service._core_revision,'checkedAt':'2026-12-02T10:00:00Z','stale':False,'matches':[],'clubs':[]}
+   with service.database()as db:db.execute('insert or replace into live_documents values (?,?)',(event['id'],json.dumps(value)))
+   self.assertFalse(service.view()['stale']);self.assertFalse(service.view(event['id'])['stale']);self.assertEqual(service.view(event['id'])['checkedAt'],value['checkedAt']);value['stale']=True
+   with service.database()as db:db.execute('insert or replace into live_documents values (?,?)',(event['id'],json.dumps(value)))
+   self.assertTrue(service.view(event['id'])['stale'])
 if __name__=='__main__':unittest.main()

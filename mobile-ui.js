@@ -2,8 +2,8 @@
 (() => {
  const media=window.matchMedia('(max-width: 700px)');
  const panels=['kisat-filters','calendar-filter-panel','site-settings','result-filters','profile-share-details','result-help','bouts-help','profile-information','profile-charts','profile-coverage-details'];
- const navigation=['home','athlete','kisat','calendar','clubs'];
- const labels={fi:['Etusivu','Painija','Kisat','Kalenteri','Seurat'],en:['Home','Wrestler','Meets','Calendar','Clubs'],sv:['Hem','Brottare','Tävlingar','Kalender','Klubbar']};
+ const navigation=['home','athlete','kisat','calendar','account'];
+ const labels={fi:['Etusivu','Painija','Kisat','Kalenteri','Profiili'],en:['Home','Wrestler','Meets','Calendar','Profile'],sv:['Hem','Brottare','Tävlingar','Kalender','Profil']};
  function language(){const values=labels[window.PAINI_I18N?.language||'fi']||labels.fi;navigation.forEach((id,i)=>{const label=document.getElementById('nav-'+id)?.querySelector('.nav-mobile-label');if(label)label.textContent=values[i];});}
  function layout(){for(const id of panels){const el=document.getElementById(id);if(el){const focused=el.contains(document.activeElement);el.open=!media.matches;if(media.matches&&focused)el.querySelector('summary')?.focus({preventScroll:true});}}}
  function update(){

@@ -105,8 +105,6 @@ class Collector:
      day=INDEX.today(self)
      for event in catalog['competitions']:
       event['group'],event['stateLabel']=INDEX.state(event,day)
-     checked=catalog.get('checkedAt')
-     if checked and (datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(checked.replace('Z','+00:00'))).total_seconds()>3660:catalog['stale']=True
      return catalog
     key=catalog.get('aliases',{}).get(key,key);event=next((e for e in catalog['competitions']if e['id']==key),None)
     if not event:raise ValueError('Kilpailua ei löytynyt')
@@ -115,8 +113,6 @@ class Collector:
     row=db.execute('select payload from live_documents where id=?',(key,)).fetchone();value=json.loads(row[0]) if row else None
     if value and value.get('coreRevision')==revision and value.get('competition',{}).get('id')==key:
      value={**value,'competition':{**value['competition'],**event},'resultsRevision':results_version}
-     checked=value.get('checkedAt')
-     if checked and (datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(checked.replace('Z','+00:00'))).total_seconds()>(3660 if event.get('group')=='finished' else 660):value['stale']=True
      return value
   except (sqlite3.Error,ValueError,TypeError,KeyError):pass
   return self.snapshot(key)if key else self.catalog()

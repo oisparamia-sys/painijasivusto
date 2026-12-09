@@ -9,6 +9,7 @@ ROOT_FILES={
 }
 # Public app resources and exact data families; source tools/backups/configs are excluded.
 ROOT_RESOURCES={
+ 'profile-hub.js','profile-hub.css',
  'stats-consent.css',
  'champions.js','champions.css',
  'database-live.json',

@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const {athleteView}=require('./_navigation.cjs');
 async function ready(page,url='/'){await page.goto(url);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
-async function homeFirst(page){const buttons=await page.locator('.view-nav>button').evaluateAll(nodes=>nodes.map(el=>({id:el.id,left:el.getBoundingClientRect().left})));expect(buttons.map(b=>b.id)).toEqual(['nav-home','nav-athlete','nav-kisat','nav-calendar','nav-clubs']);expect(buttons[0].left).toBe(Math.min(...buttons.map(b=>b.left)));}
+async function homeFirst(page){const buttons=await page.locator('.view-nav>button').evaluateAll(nodes=>nodes.map(el=>({id:el.id,left:el.getBoundingClientRect().left})));expect(buttons.map(b=>b.id)).toEqual(['nav-home','nav-athlete','nav-kisat','nav-calendar','nav-account']);expect(buttons[0].left).toBe(Math.min(...buttons.map(b=>b.left)));}
 const fits=async page=>{expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);};
 test('Home is the leftmost navigation entry and Painija opens both existing searches',async({page})=>{
  await ready(page);await expect(page.locator('.view-nav>button')).toHaveCount(5);await homeFirst(page);await expect(page.locator('#nav-athlete .nav-mobile-label')).toHaveText('Painija');await expect(page.locator('.view-nav #nav-results,.view-nav #nav-bouts')).toHaveCount(0);

@@ -20,7 +20,7 @@
  }
  function renderCoverages(){
   if(!H)return;
-  coverageBox($('#home-coverage'),coverage?.total,coverage?coverage.total.competitions-coverage.total.withoutNotes:undefined);
+  // Home coverage was removed; profile and administration coverage remain.
   if(profileId){coverageBox($('#profile-coverage'),coverage?.athletes[profileId]);}
   if(currentClub)renderClubCoverage();
   $('#home-bout-count').textContent=coverage?String(coverage.total.matches):'…';

@@ -1,4 +1,4 @@
-const {athleteView}=require('./_navigation.cjs');
+const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
 const {test,expect}=require('@playwright/test'),crypto=require('node:crypto');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function fits(page){
@@ -8,7 +8,7 @@ async function fits(page){
 }
 test('club records fit the phone and tabs keep competitions accessible above a paged searchable roster',async({page})=>{
  await ready(page);const club=await page.evaluate(()=>window.PAINI_METRICS.clubs(window.PAINI_SHARED_DATA).sort((a,b)=>new Set(b.entries.map(e=>e.result.athleteId)).size-new Set(a.entries.map(e=>e.result.athleteId)).size)[0].name);
- await page.locator('#nav-clubs').click();await page.locator('#club-search').fill(club);await page.locator('#club-search').press('Escape');await page.getByRole('heading',{name:club,exact:true}).locator('..').getByRole('button',{name:'Avaa seuran profiili'}).click();
+ await clubsView(page);await page.locator('#club-search').fill(club);await page.locator('#club-search').press('Escape');await page.getByRole('heading',{name:club,exact:true}).locator('..').getByRole('button',{name:'Avaa seuran profiili'}).click();
  await expect(page.locator('#club-view')).toBeVisible();await expect(page.locator('#club-panel-overview')).toBeVisible();await fits(page);
  for(const language of ['fi','en','sv']){await page.evaluate(value=>window.PAINI_I18N.setLanguage(value),language);const clipped=await page.locator('.club-profile-tabs button').evaluateAll(buttons=>buttons.some(button=>{const s=getComputedStyle(button),context=document.createElement('canvas').getContext('2d');context.font=s.font;return context.measureText(button.textContent).width>button.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight)+1}));expect(clipped).toBe(false);}await page.evaluate(()=>window.PAINI_I18N.setLanguage('fi'));
 
@@ -57,9 +57,9 @@ test('maintenance and identity tables expose all values without horizontal scrol
 });
 
 test('home ordering uses compact named arrows and retains the selected order',async({page})=>{
- await ready(page);await page.locator('#home-customize > summary').click();const controls=page.locator('#home-section-settings .home-move-button');await expect(controls).toHaveCount(8);
+ await ready(page);await accountView(page);await page.locator('#home-customize > summary').click();const controls=page.locator('#home-section-settings .home-move-button');await expect(controls).toHaveCount(6);
  const invalid=await controls.evaluateAll(buttons=>buttons.some(button=>{const r=button.getBoundingClientRect();return r.width<44||r.height<44||r.height>48||!button.getAttribute('aria-label')}));expect(invalid).toBe(false);
- const before=await page.locator('#home-section-settings input').evaluateAll(items=>items.map(e=>e.id));await page.locator('#home-move-latest-up').click();const after=await page.locator('#home-section-settings input').evaluateAll(items=>items.map(e=>e.id));expect(after).not.toEqual(before);await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.locator('#home-customize > summary').click();expect(await page.locator('#home-section-settings input').evaluateAll(items=>items.map(e=>e.id))).toEqual(after);await fits(page);
+ const before=await page.locator('#home-section-settings input').evaluateAll(items=>items.map(e=>e.id));await page.locator('#home-move-latest-up').click();const after=await page.locator('#home-section-settings input').evaluateAll(items=>items.map(e=>e.id));expect(after).not.toEqual(before);await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await accountView(page);await page.locator('#home-customize > summary').click();expect(await page.locator('#home-section-settings input').evaluateAll(items=>items.map(e=>e.id))).toEqual(after);await fits(page);
 });
 
 test('separate maintenance, source and comparison pages also fit long content on phones',async({page})=>{
