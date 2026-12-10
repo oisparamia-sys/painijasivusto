@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "baseSha256": "86338871a92619d0c69d0174533a49f32a891a91612ea423ee516931b1f44e84",
+  "checkedAt": "2026-12-10T06:03:16Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/",
+      "requestedMonth": "2026-12",
+      "observedMonth": "2026-12",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-19067-0r",
+      "title": "Helsinki Open",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "location": "Helsinki (HPM)",
+      "category": "international",
+      "tags": [
+        "Vapaapaini",
+        "U9",
+        "U11",
+        "U13",
+        "U14",
+        "U15",
+        "U17"
+      ],
+      "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. Kisakanslia Urheassa to 10.12. klo 16–21. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
+      "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
+        },
+        {
+          "label": "Invitation",
+          "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
+        },
+        {
+          "label": "Tulospalvelu",
+          "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-19067-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-10T06:03:16Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
