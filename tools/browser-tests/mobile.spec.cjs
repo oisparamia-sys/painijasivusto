@@ -1,5 +1,5 @@
 const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function tab(page,name){if(name==='clubs')await clubsView(page);else if(['results','bouts'].includes(name))await athleteView(page,name);else await page.locator('#nav-'+name).click();await expect(page.locator('#'+({results:'search',competitions:'competition'}[name]||name)+'-view')).toBeVisible();}
 async function brandReload(page){await Promise.all([page.waitForEvent('load'),page.locator('#brand-home').click()]);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}

@@ -1578,6 +1578,14 @@ const PAINI_TRANSLATIONS = [
   ["Valitse suosikkipainijat ja -seurat Profiili-kohdasta.", "Choose favourite wrestlers and clubs in Profile.", "Välj favoritbrottare och klubbar under Profil."],
   ["Ladataan suosikkeja…", "Loading favourites…", "Laddar favoriter…"],
   ["Ei viimeksi katsottuja.", "Nothing viewed recently.", "Inga senast visade."],
+  ["Painija.fi – painijoiden tulokset, ottelut ja kisakalenteri", "Painija.fi – wrestling results, bouts and calendar", "Painija.fi – brottningsresultat, matcher och kalender"],
+  ["Julkaistun aineiston tarkistusväli", "Published data check interval", "Kontrollintervall för publicerat material"],
+  ["5 minuuttia", "5 minutes", "5 minuter"],
+  ["15 minuuttia", "15 minutes", "15 minuter"],
+  ["Julkaistu aineisto tarkistettu. Lähteen tarkistusaika ei muuttunut.", "Published data checked. The source check time is unchanged.", "Publicerat material kontrollerat. Källans kontrolltid är oförändrad."],
+  ["Näytetään viimeksi julkaistu kilpailuaineisto.", "Showing the latest published competition data.", "Visar det senast publicerade tävlingsmaterialet."],
+  ["Kilpailuaineisto tarkistettu.", "Competition data checked.", "Tävlingsmaterialet kontrollerat."],
+  ["Selain muistaa, mitkä tiedoteversiot olet sulkenut. Sulkemisvalinta säilyy vain tällä laitteella, eikä sitä lähetetä ylläpitäjälle. Voimassa olevat tiedotteet voi avata uudelleen Profiilin ilmoituksista.", "Your browser remembers which notice versions you have closed. This choice stays on this device and is not sent to the administrator. Active notices can be reopened from Profile notifications.", "Webbläsaren kommer ihåg vilka meddelandeversioner du har stängt. Valet sparas bara på den här enheten och skickas inte till administratören. Aktiva meddelanden kan öppnas igen från Profilens aviseringar."]
 
 ];
 if(typeof module!=="undefined"&&module.exports)module.exports=PAINI_TRANSLATIONS;

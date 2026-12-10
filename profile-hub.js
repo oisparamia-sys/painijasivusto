@@ -28,7 +28,7 @@
   return event?{title:event.title.slice(0,300),hash:'#'+new URLSearchParams({nakyma:'calendar',kuukausi:event.start.slice(0,7),kalenteritapahtuma:event.id})}:null;
  }
  function render(){
-  const summary=root.PAINI_HOME?.summary?.();text('account-athlete-count',summary?.athletes||0);text('account-club-count',summary?.clubs||0);text('account-unread-count',root.PAINI_NOTIFICATIONS?.unread?.()||0);
+  const summary=root.PAINI_HOME?.summary?.();text('account-athlete-count',summary?.athletes||0);text('account-club-count',summary?.clubs||0);text('account-unread-count',(root.PAINI_NOTIFICATIONS?.unread?.()||0)+(root.PAINI_NOTICES?.unread?.()||0));
   const status=$('account-local-status');status.textContent=!storageAvailable?t('Selain ei salli omien valintojen tallentamista.','Your browser does not allow saving personal choices.','Webbläsaren tillåter inte att egna val sparas.'):!summary?t('Ladataan suosikkeja…','Loading favourites…','Laddar favoriter…'):'';status.hidden=!status.textContent;
   const list=$('account-interest-list');list.replaceChildren();
   for(const item of interests){const li=node('li'),a=node('a',item.title),remove=node('button',t('Poista','Remove','Ta bort'));a.href=item.hash;a.translate='no';remove.type='button';remove.setAttribute('aria-label',t('Poista kiinnostavista: ','Remove from interests: ','Ta bort från intressanta: ')+item.title);remove.addEventListener('click',()=>{interests=interests.filter(e=>e.hash!==item.hash);save();$('account-interests').querySelector('summary').focus({preventScroll:true});});li.append(a,remove);list.append(li);}
@@ -51,7 +51,7 @@
  window.addEventListener('scroll',()=>{if(!view.hidden)accountScroll=scrollY;},{passive:true});
  window.addEventListener('popstate',()=>{historyReturn=true;setTimeout(()=>historyReturn=false,0);},true);
  new MutationObserver(()=>{onView(view.hidden?'other':'account');if(!view.hidden&&historyReturn){const y=accountScroll;requestAnimationFrame(()=>scrollTo({top:y,left:0,behavior:'instant'}));}}).observe(view,{attributes:true,attributeFilter:['hidden']});
- for(const event of ['paini-personal-change','paini-data-ready','paini-language-change'])window.addEventListener(event,render);
+ for(const event of ['paini-personal-change','paini-data-ready','paini-language-change','paini-notices-change'])window.addEventListener(event,render);
  window.addEventListener('storage',event=>{if(event.key===KEY||event.key===null){read();render();}});
  window.addEventListener('hashchange',render);new MutationObserver(render).observe($('kisat-profile-title'),{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});new MutationObserver(render).observe($('calendar-event-dialog'),{attributes:true,attributeFilter:['open','data-event-id']});
  read();root.PAINI_ACCOUNT=Object.freeze({onView});onView(view.hidden?'other':'account');render();

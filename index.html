@@ -5,14 +5,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://wufqfkrcbduahtibktdi.supabase.co; worker-src 'self'; manifest-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
 <script src="security.js?v=20261129-stability1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Painija – tulokset ja tilastot</title>
+<title>Painija.fi – painijoiden tulokset, ottelut ja kisakalenteri</title>
 <meta name="description" content="Suomalaisten painijoiden kilpailutulokset, ottelut ja seurat yhdessä paikassa.">
 <link rel="canonical" href="https://oisparamia-sys.github.io/painijasivusto/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fi_FI">
 <meta property="og:site_name" content="Painija.fi">
-<meta property="og:title" content="Suomalaisten painijoiden tulokset ja ottelut">
+<meta property="og:title" content="Painija.fi – painijoiden tulokset ja ottelut">
 <meta property="og:description" content="Hae painijoita, seuroja ja kilpailutuloksia. Tarkastele otteluita ja kisakalenteria.">
 <meta property="og:url" content="https://oisparamia-sys.github.io/painijasivusto/">
 <link rel="stylesheet" href="style.css?v=20261129-stability1">
@@ -60,9 +60,9 @@
 <link rel="stylesheet" href="kisat.css?v=20261201-kisat1">
 <link rel="stylesheet" href="champions.css?v=20261205-1">
 <link rel="stylesheet" href="stats-consent.css?v=20261205-1">
-<link rel="stylesheet" href="notices.css"><link rel="stylesheet" href="profile-hub.css?v=20261209-1">
+<link rel="stylesheet" href="notices.css?v=20261210-launch1"><link rel="stylesheet" href="profile-hub.css?v=20261209-1">
 </head>
-<body class="public-site">
+<body class="public-site" itemscope itemtype="https://schema.org/WebSite"><meta itemprop="name" content="Painija.fi"><meta itemprop="url" content="https://oisparamia-sys.github.io/painijasivusto/"><meta itemprop="inLanguage" content="fi"><meta itemprop="inLanguage" content="en"><meta itemprop="inLanguage" content="sv">
 <aside id="pwa-update" class="pwa-update" role="status" hidden><p>Uusi sivustoversio on valmis. Päivitä, kun olet valmis jatkamaan.</p><button id="pwa-update-now" type="button">Päivitä nyt</button><button id="pwa-update-later" type="button">Myöhemmin</button><span id="pwa-update-status" class="pwa-update-status"></span></aside>
 <header><div class="header-content"><button type="button" class="brand" id="brand-home" aria-label="Painija – etusivu" translate="no"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="8" r="3"/><circle cx="29" cy="10" r="3"/><path d="m11 15 7 5 6-4 7 4-5 7 7 8M11 15l-7 9 8 4-5 8m11-16-3 10 8 6m3-19-7 11"/></svg><span class="brand-word">painija<span class="brand-dot">.fi</span></span></button><details id="site-settings" class="site-settings" open><summary><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="settings-label">Asetukset</span></summary><div class="header-preferences"><label class="language-picker appearance-picker" for="appearance"><span>Ulkoasuversio</span><select id="appearance"><option value="current">Nykyinen · punainen</option><option value="arena">Vertailu · sinikulta</option><option value="clarity">Kuulas · vaalea</option><option value="copper">Kupari · tumma</option><option value="champions">Mestarit · testi</option></select><span id="appearance-note" class="appearance-note" hidden>Sinikulta on tumma ulkoasu.</span></label><label class="language-picker" for="theme"><span>Ulkoasu</span><select id="theme"><option value="system">Järjestelmän mukaan</option><option value="light">Vaalea</option><option value="dark">Tumma</option></select></label><label class="language-picker" for="language"><span translate="no">Kieli / Language / Språk</span><select id="language"><option value="fi">Suomi</option><option value="en">English</option><option value="sv">Svenska</option></select></label><div class="pwa-settings" aria-label="Sivustopäivitykset"><p><span>Sivustoversio</span> <span id="pwa-current-version" translate="no">…</span></p><p id="pwa-settings-status" role="status">Tarkistetaan päivityksiä…</p><p id="pwa-last-check" hidden></p><div><button id="pwa-check-updates" type="button">Tarkista päivitykset</button><button id="pwa-settings-apply" type="button" hidden>Päivitä sovellus</button></div></div><button id="feedback-open" type="button" aria-haspopup="dialog" hidden>Anna palautetta</button></div></details></div></header>
 <main>
@@ -154,8 +154,8 @@
 <nav id="kisat-groups" class="kisat-groups" aria-label="Kilpailujen tila"><button type="button" data-group="upcoming" aria-pressed="true">Tulevat</button><button type="button" data-group="live" aria-pressed="false">Käynnissä</button><button type="button" data-group="finished" aria-pressed="false">Päättyneet</button></nav>
 <label for="kisat-event-query">Hae kilpailua tai paikkakuntaa</label><input id="kisat-event-query" type="search" placeholder="Kilpailun nimi tai paikkakunta…"><div id="kisat-competition-list" class="kisat-competition-list"></div><button id="kisat-more-competitions" type="button" hidden>Näytä lisää kilpailuja</button>
 <button id="kisat-back-list" type="button" hidden>Takaisin kilpailuluetteloon</button><h2 id="kisat-profile-title" tabindex="-1" hidden></h2><p id="kisat-profile-state" class="kisat-checked"></p><p id="kisat-registration" class="kisat-checked"></p>
-<nav id="kisat-panels" class="kisat-panels" aria-label="Kilpailun tiedot"></nav><details id="kisat-filters" class="extra-filters" open><summary>Rajaa hakua</summary><div class="kisat-controls"><div><label for="kisat-competition">Kilpailu</label><select id="kisat-competition"><option value="">Valitse kilpailu</option></select></div><div><label for="kisat-club">Näytä seuran ottelut</label><select id="kisat-club"><option value="">Kaikki seurat</option></select></div><div class="kisat-search"><label for="kisat-query">Hae painijaa, seuraa tai ottelunumeroa</label><input id="kisat-query" type="search" placeholder="Nimi, seura tai ottelunumero…"></div><div><label for="kisat-state">Ottelut</label><select id="kisat-state"><option value="">Kaikki julkaistut ottelut</option><option value="upcoming">Ilman tulosta</option><option value="finished">Päättyneet</option><option value="unrecognized">Tarkistettavat tulokset</option></select></div><div><label for="kisat-interval">Päivitysväli</label><select id="kisat-interval"><option value="60">1 minuutti</option><option value="30">30 sekuntia</option></select></div></div>
-</details><div class="kisat-actions"><button id="kisat-refresh" type="button">Tarkista nyt</button><button id="kisat-clear" type="button">Tyhjennä rajaukset</button></div><p id="kisat-status" class="kisat-status" role="status" aria-live="polite">Ottelulistat haetaan, kun avaat Kisat-näkymän.</p><p id="kisat-checked" class="kisat-checked"></p>
+<nav id="kisat-panels" class="kisat-panels" aria-label="Kilpailun tiedot"></nav><details id="kisat-filters" class="extra-filters" open><summary>Rajaa hakua</summary><div class="kisat-controls"><div><label for="kisat-competition">Kilpailu</label><select id="kisat-competition"><option value="">Valitse kilpailu</option></select></div><div><label for="kisat-club">Näytä seuran ottelut</label><select id="kisat-club"><option value="">Kaikki seurat</option></select></div><div class="kisat-search"><label for="kisat-query">Hae painijaa, seuraa tai ottelunumeroa</label><input id="kisat-query" type="search" placeholder="Nimi, seura tai ottelunumero…"></div><div><label for="kisat-state">Ottelut</label><select id="kisat-state"><option value="">Kaikki julkaistut ottelut</option><option value="upcoming">Ilman tulosta</option><option value="finished">Päättyneet</option><option value="unrecognized">Tarkistettavat tulokset</option></select></div><div><label for="kisat-interval">Julkaistun aineiston tarkistusväli</label><select id="kisat-interval"><option value="300">5 minuuttia</option><option value="900">15 minuuttia</option></select></div></div>
+</details><div class="kisat-actions"><button id="kisat-refresh" type="button">Tarkista nyt</button><button id="kisat-clear" type="button">Tyhjennä rajaukset</button></div><p id="kisat-status" class="kisat-status" role="status" aria-live="polite">Ottelulistat haetaan, kun avaat Kisat-näkymän.</p><p id="kisat-checked" class="kisat-checked"></p><p id="kisat-delivery" class="kisat-checked" hidden></p>
 <div id="kisat-links" class="kisat-source-links" hidden><a id="kisat-source" target="_blank" rel="noopener noreferrer">Kilpailun lähde</a></div><section id="kisat-detail" class="kisat-detail" hidden></section><h2 id="kisat-count" aria-live="polite"></h2><div id="kisat-matches" class="kisat-matches"></div></section>
 <section id="clubs-view" class="card app-feature-view" aria-labelledby="clubs-heading" hidden><h2 id="clubs-heading" tabindex="-1">Seurat</h2>
 <label for="club-search">Etsi seuraa tai lähdemerkintää</label><input id="club-search" type="search" placeholder="Kirjoita seuran nimi…"><details id="club-filters" class="extra-filters"><summary>Rajaa hakua</summary><div class="filters"><div class="field"><label for="club-list-year">Vuosi</label><select id="club-list-year"><option value="">Kaikki vuodet</option></select></div><div class="field"><label for="club-list-style">Painimuoto</label><select id="club-list-style"><option value="">Kaikki painimuodot</option><option value="greco">Kreikkalais-roomalainen</option><option value="freestyle">Vapaapaini</option><option value="women">Naispaini</option><option value="unknown">Ei vahvistettu</option></select></div><div class="field"><label for="club-list-kind">Lähdemerkinnän tyyppi</label><select id="club-list-kind"><option value="">Kaikki merkinnät</option><option value="club">Seuramerkinnät</option><option value="kll">Vain KLL-merkinnät</option></select></div></div></details><p id="club-unavailable" role="status" tabindex="-1" hidden></p><button id="club-unavailable-clear" type="button" hidden>Tyhjennä seurahaun rajaukset</button><p id="club-count" role="status"></p><div id="club-list" class="feature-grid"></div><button id="club-list-more" class="club-roster-more" type="button" hidden>Näytä lisää seuroja</button></section>
@@ -366,20 +366,20 @@
 </section><a href="tietosuoja.html">Tietosuoja ja selaimen tallennukset</a><br><span>Kilpailutulokset: RingerDB/LigaDB · Kisakalenteri: Suomen Painiliitto</span><p class="champion-only champion-credit">Animaatiokuvitus: Painija.fi</p><details class="photo-credit"><summary>Kuvan tiedot</summary><p><span>Kuva: © Marie-Lan Nguyen / Wikimedia Commons.</span> <a href="https://commons.wikimedia.org/wiki/File:Dukic_v_Tsirekidze_Tournoi_GPSO_2014_t143233.jpg" target="_blank" rel="noopener">Alkuperäinen kuva</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" translate="no">CC BY 3.0</a>. <span>Kuvaa on pienennetty ja sen päällä on tumma sävytys. Kuvituskuva kansainvälisestä painista.</span></p></details><details id="pwa-install-options" class="pwa-install-options"><summary>Asenna sovellus</summary><button id="pwa-install" type="button" hidden>Asenna Painija.fi</button><p id="pwa-install-status" role="status"></p><p id="pwa-offline-status" role="status"></p></details></footer>
 <noscript>Tämä sivu tarvitsee JavaScriptin.</noscript>
 </main>
-<script src="translations.js?v=20261209-profile1" defer></script>
+<script src="translations.js?v=20261210-launch1" defer></script>
 <script src="i18n.js?v=20261202-kisat1" defer></script>
 <script src="palaute.js?v=20261201-pwa1" defer></script>
-<script src="site-utils.js?v=20261129-stability1" defer></script>
+<script src="site-utils.js?v=20261210-launch1" defer></script>
 <script src="search-assist.js?v=20261130-release1" defer></script>
 <script src="calendar-core.js?v=20261209-profile1" defer></script>
 <script src="calendar.js?v=20261130-release1" defer></script>
 <script src="responsive-tables.js?v=20261129-stability1" defer></script>
-<script src="fresh-data.js?v=20261209-profile1" defer></script>
-<script src="kisat-data.js?v=20261209-profile1" defer></script><script src="kisat.js?v=20261201-kisat1" defer></script>
-<script src="personal-tools.js?v=20261209-profile1" defer></script><script src="site-extras.js?v=20261209-profile1" defer></script><script src="notices.js" defer></script>
-<script src="anonymous-stats.js?v=20261209-profile1" defer></script>
+<script src="fresh-data.js?v=20261210-launch1" defer></script>
+<script src="kisat-data.js?v=20261210-launch1" defer></script><script src="kisat.js?v=20261210-launch1" defer></script>
+<script src="personal-tools.js?v=20261209-profile1" defer></script><script src="site-extras.js?v=20261209-profile1" defer></script><script src="notices.js?v=20261210-launch1" defer></script>
+<script src="anonymous-stats.js?v=20261210-launch1" defer></script>
 <script src="champions.js?v=20261209-profile1" defer></script>
-<script src="profile-hub.js?v=20261209-1" defer></script>
+<script src="profile-hub.js?v=20261210-launch1" defer></script>
 </body>
 </html>
 

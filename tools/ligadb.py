@@ -207,11 +207,17 @@ def usable_tab(text):
   found=True
  return active and found
 
-def style_code(value):
- # Accept explicit source labels only; never infer style from event name or age.
+def style_code(value,category=''):
+ # Verified division labels, never an athlete's name or the event title.
  label=re.sub(r'[\s\-\u2010-\u2015]+',' ',value.casefold()).strip()
- return {'kr.room.':'greco','greco roman':'greco','greco roman style':'greco',
-         'vapaa':'freestyle','free style':'freestyle','freestyle':'freestyle'}.get(label)
+ base={'kr.room.':'greco','greco roman':'greco','greco roman style':'greco','vapaa':'freestyle','free style':'freestyle','freestyle':'freestyle','ww':'women','women wrestling':'women',"women's wrestling":'women','naispaini':'women'}.get(label)
+ import unicodedata
+ category=''.join(c for c in unicodedata.normalize('NFD',category.casefold()) if not unicodedata.combining(c))
+ if base=='greco' or re.search(r'\b(?:gr|kr)\b|greco|kreikkalais|kr\.room',category):return 'greco'
+ if base=='women':return base
+ if re.search(r'\b(?:pojat|poikien|miehet|miesten|boys|men|herrar|pojkar|mixed)\b',category):return base
+ if re.search(r'\bww(?=\d|\b)|\b(?:naiset|naisten|naispaini|women|woman|female|damer|kvinnor)\b',category):return 'women'
+ return 'women' if base=='freestyle' and re.search(r'tytot|tyttojen|\b(?:girls|flickor)\b',category) else base
 
 def empty_result_category(page, category_link):
  # LigaDB also publishes empty category templates without a participant count.
@@ -257,7 +263,7 @@ def competition(url):
    if empty:
     empty_categories.add(empty.casefold());continue
    raise ValueError('Sarjaluettelo on tyhjä tai sen rakenne ei kelpaa')
-  code=style_code(style)
+  code=style_code(style,category)
   if not code:raise ValueError('Painimuotoa ei ole ilmoitettu lähteessä: '+category)
   if any(g['category'].casefold()!=category.casefold() for g in groups):raise ValueError('Sarjan otsikko ja painoluokat eroavat')
   observed=sum(len(g['rows'])+g['unranked']+g['placeholders'] for g in groups)
@@ -322,7 +328,7 @@ def competition(url):
     matches=[p for p in pages if p['category'].casefold()==g['category'].casefold()]
     if len(matches)>1:raise ValueError('Tekstisarjan lähdevastaavuus ei ole yksikäsitteinen')
     if matches:matches[0]['count']+=len(g['rows'])
-    else:pages.append(dict(category=g['category'],style='unknown',count=len(g['rows']),url=rawurl,verification='official-txt'))
+    else:pages.append(dict(category=g['category'],style=style_code('',g['category'])or'unknown',count=len(g['rows']),url=rawurl,verification='official-txt'))
  if not pages:
   if incomplete_categories:raise ValueError('Sarjan ja painoluokkien osallistujamäärät eroavat; muita vahvistettuja sarjoja ei löytynyt')
   if warnings:raise ValueError('Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia')

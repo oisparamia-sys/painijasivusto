@@ -1,5 +1,5 @@
 const {clubsView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 async function setup(page){const calls=[];await page.route('**/rest/v1/rpc/paini_count_view',async route=>{calls.push({body:route.request().postDataJSON(),headers:await route.request().allHeaders()});await route.fulfill({status:204,body:''});});await page.clock.install({time:new Date('2026-12-05T07:59:00Z')});await page.clock.pauseAt(new Date('2026-12-05T08:00:00Z'));return calls;}
 async function ready(page,url='/?ilme=mestarit'){await page.goto(url);await page.waitForFunction(()=>window.PAINI_PAGE_STATE);await expect(page.locator('#stats-consent')).toBeEnabled();}
 async function prompt(page){await page.clock.fastForward(2500);await expect(page.locator('#stats-consent-panel')).toBeVisible();}

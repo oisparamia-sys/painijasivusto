@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test'),fs=require('node:fs');
+const {test,expect}=require('./_fixtures.cjs'),fs=require('node:fs');
 const {athleteView}=require('./_navigation.cjs');
 const ready=async page=>{await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);};
 test('new additions source links and historic identity links open the same competition in a new tab',async({page,context})=>{

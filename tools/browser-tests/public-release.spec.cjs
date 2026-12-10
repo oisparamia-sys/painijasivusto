@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 const {athleteView}=require('./_navigation.cjs');
 test('public navigation retains working searches and profiles without instructional disclosures',async({page})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);

@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 test('operations report retains validated run links and opens authenticated notice management',async({page})=>{
  await page.route('**/toimintakunto.json',r=>r.fulfill({json:{version:1,ok:true,checkedAt:'2026-12-04T06:00:00Z',checks:[{name:'sqlite-integrity',ok:true}],runs:[{name:'Kilpailujen automaattihaku',created_at:'2026-12-04T04:00:00Z',conclusion:'success',html_url:'https://github.com/oisparamia-sys/painijasivusto/actions/runs/123'},{name:'Unsafe',html_url:'https://attacker.example/test'}]}}));await page.goto('/toimintakunto.html');await expect(page.locator('#operations-status')).toContainText('Tarkistukset onnistuivat');await expect(page.locator('#operations-report')).toContainText('sqlite-integrity');await expect(page.locator('#operations-history a')).toHaveCount(1);await expect(page.locator('#notice-login')).toBeVisible();await expect(page.locator('#notice-workspace')).toBeHidden();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });

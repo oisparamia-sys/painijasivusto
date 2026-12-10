@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawn}=require('node:child_process'),{releases}=require('./_pwa-releases.cjs'),{athleteView}=require('./_navigation.cjs');
+const {test,expect}=require('./_fixtures.cjs'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawn}=require('node:child_process'),{releases}=require('./_pwa-releases.cjs'),{athleteView}=require('./_navigation.cjs');
 test.use({serviceWorkers:'allow'});
 const digest=text=>crypto.createHash('sha256').update(text).digest('hex');
 async function restart(root,address){

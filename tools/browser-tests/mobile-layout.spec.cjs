@@ -1,5 +1,5 @@
 const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test'),crypto=require('node:crypto');
+const {test,expect}=require('./_fixtures.cjs'),crypto=require('node:crypto');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function fits(page){
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

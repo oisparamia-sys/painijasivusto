@@ -1,5 +1,5 @@
 const {athleteView,accountView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test'),{spawn}=require('node:child_process'),path=require('node:path');
+const {test,expect}=require('./_fixtures.cjs'),{spawn}=require('node:child_process'),path=require('node:path');
 test.use({serviceWorkers:'allow'});
 async function installed(page,address='/'){await page.goto(address);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.waitForFunction(async()=>{await navigator.serviceWorker.ready;return !!navigator.serviceWorker.controller;});await page.waitForFunction(()=>window.PAINI_OFFLINE_CACHE?.state==='ready');}
 // WebKit also reports expected offline worker fetch failures as pageerror;

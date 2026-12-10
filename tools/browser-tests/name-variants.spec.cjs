@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 const {athleteView}=require('./_navigation.cjs');
 test('hyphen and numbered source aliases produce one canonical suggestion and open the same profile',async({page})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);

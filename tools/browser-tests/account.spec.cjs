@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 const {accountView,clubsView,athleteView}=require('./_navigation.cjs');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE&&!!window.PAINI_HOME?.summary?.());}
 test('account replaces only Clubs, keeps saved favourites and old club links, and returns from wrestlers',async({page})=>{

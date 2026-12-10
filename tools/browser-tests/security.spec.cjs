@@ -1,5 +1,5 @@
 const {athleteView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 test('CSP blocks inline scripts and local administration sends real frame restrictions',async({page,request})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
  await page.evaluate(()=>{const script=document.createElement('script');script.textContent='window.UNTRUSTED_INLINE_RAN=true';document.head.append(script);});expect(await page.evaluate(()=>window.UNTRUSTED_INLINE_RAN)).toBeUndefined();
