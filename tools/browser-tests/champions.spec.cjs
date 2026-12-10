@@ -1,5 +1,5 @@
 const {clubsView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 async function ready(page){await page.goto('/?ilme=mestarit');await page.waitForFunction(()=>window.PAINI_PAGE_STATE&&window.PAINI_CHAMPIONS);}
 async function fits(page){expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'page must fit viewport').toBe(true);}
 async function athlete(page){await page.locator('#champion-open-athlete').click();await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await page.locator('#search').press('Escape');await page.locator('#results .name-button').first().click();await expect(page.locator('#wrestler-title')).toContainText('Tahir');}

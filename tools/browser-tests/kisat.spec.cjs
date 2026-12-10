@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 const ids={upcoming:'1'.repeat(24),live:'2'.repeat(24),finished:'3'.repeat(24)};
 async function setup(page){
  const state={id:'painija-000067',name:'Oliver Iso-Korpi',fail:false,many:false};

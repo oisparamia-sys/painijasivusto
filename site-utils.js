@@ -65,6 +65,22 @@ function matchesSearchWords(words, tokens) {
 function searchScore(words,tokens){
  return tokens.reduce((score,token)=>score+Math.min(...words.map(word=>word===token?0:word.startsWith(token)?1:word.includes(token)?2:4)),0);
 }
+const categoryStyleCache=new Map();
+function categoryStyle(code,category=''){
+ const key=String(code)+'\0'+String(category);if(categoryStyleCache.has(key))return categoryStyleCache.get(key);
+ const value=deriveCategoryStyle(code,category);if(categoryStyleCache.size>=4096)categoryStyleCache.clear();categoryStyleCache.set(key,value);return value;
+}
+function deriveCategoryStyle(code,category='') {
+  const base=['greco','freestyle','women'].includes(code)?code:'unknown';
+  const label=String(category).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('fi');
+  if(base==='greco'||/\b(?:gr|kr)\b|greco|kreikkalais|kr\.room/u.test(label))return 'greco';
+  if(base==='women')return 'women';
+  // Mixed divisions remain mixed/freestyle; names of athletes are never used.
+  if(/\b(?:pojat|poikien|miehet|miesten|boys|men|herrar|pojkar|mixed)\b/u.test(label))return base;
+  if(/\bww(?=\d|\b)|\b(?:naiset|naisten|naispaini|women|woman|female|damer|kvinnor)\b/u.test(label))return 'women';
+  return base==='freestyle'&&/tytot|tyttojen|\b(?:girls|flickor)\b/u.test(label)?'women':base;
+}
+function resultStyle(item,row){return categoryStyle(item.categoryStyles?.[row.category],row.category);}
 function competitionTier(title) {
   const text = searchWords(title).join(' ');
   if (/(^| )kll( |$)/u.test(text) || text.includes('koululiikuntaliiton')) return 1;
@@ -83,7 +99,7 @@ function yearlyPlacements(entries, yearOf) {
   return [...years.values()].sort((a,b) => /^\d{4}$/.test(a.year) ? (/^\d{4}$/.test(b.year) ? Number(a.year)-Number(b.year) : -1) : 1);
 }
 
-const api={searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
+const api={categoryStyle,resultStyle,searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 else root.PAINI_UTILS=api;
 })(typeof window!=="undefined"?window:globalThis);

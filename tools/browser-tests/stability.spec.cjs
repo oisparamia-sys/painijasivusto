@@ -1,5 +1,5 @@
 const {athleteView,clubsView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test'),crypto=require('node:crypto');
+const {test,expect}=require('./_fixtures.cjs'),crypto=require('node:crypto');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function openClub(page){await clubsView(page);await page.locator('#club-search').fill('Helsingin Paini-Miehet');await page.locator('#club-search').blur();await page.locator('#club-list article').filter({has:page.getByRole('heading',{name:'Helsingin Paini-Miehet',exact:true})}).getByRole('button',{name:'Avaa seuran profiili'}).click();}
 test('club filters are visible, clearable and preserved in a shared URL while year changes retain keyboard focus',async({page,context})=>{

@@ -587,8 +587,7 @@ function compareResults(a, b, order) {
 }
 
 function resultStyle(item, row) {
-  const code = item.categoryStyles?.[row.category];
-  return ["greco", "freestyle", "women"].includes(code) ? code : "unknown";
+  return window.PAINI_UTILS.resultStyle(item,row);
 }
 function styleLabel(item, row) {
   return {greco:"Kreikkalais-roomalainen", freestyle:"Vapaapaini", women:"Naispaini", unknown:"Ei vahvistettu"}[resultStyle(item, row)];

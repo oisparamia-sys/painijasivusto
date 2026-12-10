@@ -2,6 +2,7 @@
 import datetime,gzip,hashlib,html.parser,io,re,threading,time,urllib.parse,urllib.request
 from zoneinfo import ZoneInfo
 from source_http import open_source
+from ligadb import style_code
 METHODS={'SV':'Selätys','PV':'Pistevoitto','YPV':'Ylivoimainen pistevoitto','VFA':'Selätys','VPO':'Pistevoitto','VPO1':'Pistevoitto','VSU':'Ylivoimainen pistevoitto','VSU1':'Ylivoimainen pistevoitto','VP':'Pistevoitto','VT':'Selätys','GS':'Ylivoimainen pistevoitto','FI':'Voitto vastustajan loukkaantumisen vuoksi','LOUK':'Voitto vastustajan loukkaantumisen vuoksi'}
 HOSTS={'brottlott.appspot.com','turniereklassisch.ringerdb.de'}
 CATALOG='https://brottlott.appspot.com/FI'
@@ -106,7 +107,7 @@ def parse_list(page,url,label):
   state='finished' if winner else 'unrecognized' if result or points else 'upcoming'
   if state=='unrecognized':issues.append('Ottelun '+number[1]+' tulosta ei voitu vahvistaa')
   row_text=clean(' '.join(c.text() for c in cells[6:]));mat=re.search(r'\b(?:Matto|Matta|Mat|Tapis)\s*[:#]?\s*(\d{1,2}|[A-Z])\b',row_text,re.I);start=re.search(r'\b(?:klo|start|begin|alkaa)\s*[:]?\s*(\d{1,2}[.:]\d{2})',row_text,re.I)
-  matches.append({'matLabel':mat[0] if mat else None,'startLabel':start[0] if start else None,'style':'greco' if re.search(r'\b(?:GR|KR)\b|greco|kreikkalais',category,re.I) else 'freestyle' if re.search(r'\b(?:FS|VP)\b|freestyle|vapaa',category,re.I) else None,'id':url+'#'+number[1],'number':int(number[1]),'list':label,'category':category,'weight':number[2]or'','round':clean(cells[1].text()),'red':sides[0],'blue':sides[1],'result':result,'points':points,'state':state,'winner':winner,'method':method,'classification':classification,'sourceUrl':url})
+  matches.append({'matLabel':mat[0] if mat else None,'startLabel':start[0] if start else None,'style':style_code('Vapaa' if re.search(r'\b(?:FS|VP)\b|freestyle|vapaa',category,re.I) else '',category),'id':url+'#'+number[1],'number':int(number[1]),'list':label,'category':category,'weight':number[2]or'','round':clean(cells[1].text()),'red':sides[0],'blue':sides[1],'result':result,'points':points,'state':state,'winner':winner,'method':method,'classification':classification,'sourceUrl':url})
  if not matches:raise ValueError('Ottelulistan rivejä ei tunnistettu')
  return matches,issues
 class Reader:

@@ -1,5 +1,5 @@
 const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 const ready=async(page,path='/')=>{await page.goto(path);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);};
 const openSettings=async page=>page.locator('#site-settings').evaluate(e=>e.open=true);
 test('U01 U17 U19 U20 reset focus, context titles and mobile settings recovery',async({page})=>{

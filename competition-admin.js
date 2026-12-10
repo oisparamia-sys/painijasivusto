@@ -3,7 +3,7 @@
  const $=id=>document.getElementById(id),U=window.PAINI_UTILS,hash=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))).map(n=>n.toString(16).padStart(2,'0')).join('');
  const year=c=>c.details.match(/\b20\d{2}\b/)?.[0]||'Ei päivämäärää';
  const date=c=>{const m=c.details.match(/\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b/);if(!m)return -Infinity;const value=Date.UTC(+m[3],+m[2]-1,+m[1]),d=new Date(value);return d.getUTCFullYear()===+m[3]&&d.getUTCMonth()===+m[2]-1&&d.getUTCDate()===+m[1]?value:-Infinity;};
- const style=(c,r)=>['greco','freestyle','women'].includes(c.categoryStyles?.[r.category])?c.categoryStyles[r.category]:'unknown';
+ const style=(c,r)=>U.resultStyle(c,r);
  const node=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;};
  try{
   const io=window.PAINI_DATA_IO.create({base:new URL('.',location.href),fetch,hash}),{data}=await io.bundle(await io.manifest());

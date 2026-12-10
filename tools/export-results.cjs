@@ -1,10 +1,12 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const digest=text=>crypto.createHash('sha256').update(text).digest('hex');
+const U=require('../site-utils.js');
 // Authoritative data.js keeps undo history. Public searches need only current identities.
 function project(data){
  const pick=(value,keys)=>Object.fromEntries(keys.filter(k=>value[k]!==undefined).map(k=>[k,value[k]]));
- return {...pick(data,['version','snapshotDate','exportedAt','updatedAt']),competitions:data.competitions,athleteRegistry:{...pick(data.athleteRegistry,['version','nextAthlete','nextResult']),history:[],athletes:data.athleteRegistry.athletes.map(a=>pick(a,['id','name','status','mergedInto','distinctFrom']))}};
+ const competitions=data.competitions.map(c=>{const categoryStyles={...c.categoryStyles};for(const category of new Set(c.rows.map(r=>r.category))){const code=U.categoryStyle(categoryStyles[category],category);if(code!=='unknown'||categoryStyles[category]!==undefined)categoryStyles[category]=code;}return Object.keys(categoryStyles).length?{...c,categoryStyles}:c;});
+ return {...pick(data,['version','snapshotDate','exportedAt','updatedAt']),competitions,athleteRegistry:{...pick(data.athleteRegistry,['version','nextAthlete','nextResult']),history:[],athletes:data.athleteRegistry.athletes.map(a=>pick(a,['id','name','status','mergedInto','distinctFrom']))}};
 }
 function packRows(rows){
  if(!rows.length)return rows;

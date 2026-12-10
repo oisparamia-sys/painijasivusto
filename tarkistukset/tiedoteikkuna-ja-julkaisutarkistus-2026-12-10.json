@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-10",
+  "branch": "kehitys/tiedoteikkuna-ja-julkaisutarkistus-20261210",
+  "base": "13ee56b80dd0aa4906e1564e52076ba1c4e00d1a",
+  "runtimeRelease": "4c647fb3d6464072fe3a71608c78a69ce42b5cb41b0cf1b904bf6de0ae66f523",
+  "commitMessage": "Uudista tiedoteikkuna ja korjaa Naispaini-rajauksen luokitus",
+  "checks": [
+    {
+      "check": "automaticPublication",
+      "status": "verified",
+      "evidence": "Existing protected pipeline and actual latest publication verified."
+    },
+    {
+      "check": "updatePreferences",
+      "status": "verified",
+      "evidence": "Existing stores retained; multi-tab/PWA/offline regressions passed."
+    },
+    {
+      "check": "healthMonitoring",
+      "status": "verified",
+      "evidence": "Existing daily checks, workflow failure alerts and recent successful runs checked."
+    },
+    {
+      "check": "pausedFeedback",
+      "status": "verified",
+      "evidence": "503 HTML preserves draft; explicit retry retains idempotency ID."
+    },
+    {
+      "check": "adminNotices",
+      "status": "verified",
+      "evidence": "Same authenticated RPCs and RLS; draft, schedule, edit, withdrawal and atomic history tested."
+    },
+    {
+      "check": "privacy",
+      "status": "awaitingOwner",
+      "evidence": "Controller name, published contact email and legal basis confirmation remain deferred."
+    },
+    {
+      "check": "kisatFreshness",
+      "status": "verified",
+      "evidence": "Published data explicitly distinguished from live; real timestamp/age and unchanged-check message."
+    },
+    {
+      "check": "profile",
+      "status": "verified",
+      "evidence": "Favourites, interests, notifications, recent views, shared controls, backups and return paths tested."
+    },
+    {
+      "check": "privateTest",
+      "status": "verified",
+      "evidence": "Authorized link, anonymous denial and sensitive-file denial tested; mini must stay on."
+    },
+    {
+      "check": "olderPhonePerformance",
+      "status": "measured",
+      "evidence": "Sixfold CPU simulation, not physical hardware; first search still a future optimization target."
+    },
+    {
+      "check": "appearances",
+      "status": "verified",
+      "evidence": "Five themes; widths 320/390/740/768/1280 and enlarged text."
+    },
+    {
+      "check": "languages",
+      "status": "verified",
+      "evidence": "Finnish, English and Swedish notices, targets, dates, preferences and key views tested."
+    },
+    {
+      "check": "seo",
+      "status": "verifiedWithLimits",
+      "evidence": "Metadata, canonical, robots, sitemap, 404 and admin noindex; hash routes are not separate server-rendered pages."
+    }
+  ],
+  "tests": {
+    "node": {
+      "passed": 224,
+      "failed": 0
+    },
+    "python": {
+      "passed": 106,
+      "failed": 0,
+      "suites": 13
+    },
+    "browser": {
+      "passed": 526,
+      "skipped": 5,
+      "failed": 0,
+      "flaky": 0,
+      "total": 531
+    },
+    "privateGateway": {
+      "passed": 14
+    },
+    "finalTargetLabels": {
+      "passed": 3,
+      "failed": 0
+    }
+  },
+  "data": {
+    "base": "13ee56b80dd0aa4906e1564e52076ba1c4e00d1a",
+    "sourceSha256": {
+      "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+      "ottelut-data.js": "732d9cc394f071be0b43e34b30cc625967d7be5b5bf3a7ecbaaf47e5887184b8"
+    },
+    "allSourceRowsUnchanged": true,
+    "competitions": 350,
+    "rows": 40636,
+    "athletes": 40247,
+    "styles": {
+      "women": 7749,
+      "greco": 22962,
+      "unknown": 140,
+      "freestyle": 9785
+    },
+    "currentParts": 41,
+    "retainedPreviousParts": 41,
+    "deletedUnreferencedChunks": [
+      "tulokset/athletes-8b11106a8721f1133bf9ea191eae6668150e13b59e72c4e150327545435ce2a7.json",
+      "tulokset/competitions-96ed2a24b385d72cf289b35010b9ef10aecb5a02e79cc791c6def559e9e7f53b.json"
+    ],
+    "pwaRelease": "4c647fb3d6464072fe3a71608c78a69ce42b5cb41b0cf1b904bf6de0ae66f523"
+  },
+  "pythonSuites": [
+    {
+      "file": "test-bout-sources.py",
+      "ok": true,
+      "tests": 14,
+      "log": "/private/tmp/paini-launch-test-bout-sources-20261210.log"
+    },
+    {
+      "file": "test-calendar.py",
+      "ok": true,
+      "tests": 10,
+      "log": "/private/tmp/paini-launch-test-calendar-20261210.log"
+    },
+    {
+      "file": "test-collect-bouts.py",
+      "ok": true,
+      "tests": 14,
+      "log": "/private/tmp/paini-launch-test-collect-bouts-20261210.log"
+    },
+    {
+      "file": "test-competition-feed.py",
+      "ok": true,
+      "tests": 4,
+      "log": "/private/tmp/paini-launch-test-competition-feed-20261210.log"
+    },
+    {
+      "file": "test-competition-index.py",
+      "ok": true,
+      "tests": 15,
+      "log": "/private/tmp/paini-launch-test-competition-index-20261210.log"
+    },
+    {
+      "file": "test-fetch-cache.py",
+      "ok": true,
+      "tests": 2,
+      "log": "/private/tmp/paini-launch-test-fetch-cache-20261210.log"
+    },
+    {
+      "file": "test-live-bouts.py",
+      "ok": true,
+      "tests": 10,
+      "log": "/private/tmp/paini-launch-test-live-bouts-20261210.log"
+    },
+    {
+      "file": "test-local-security.py",
+      "ok": true,
+      "tests": 3,
+      "log": "/private/tmp/paini-launch-test-local-security-20261210.log"
+    },
+    {
+      "file": "test-ops-health.py",
+      "ok": true,
+      "tests": 3,
+      "log": "/private/tmp/paini-launch-test-ops-health-20261210.log"
+    },
+    {
+      "file": "test-partial-results.py",
+      "ok": true,
+      "tests": 16,
+      "log": "/private/tmp/paini-launch-test-partial-results-20261210.log"
+    },
+    {
+      "file": "test-scan-pipeline.py",
+      "ok": true,
+      "tests": 3,
+      "log": "/private/tmp/paini-launch-test-scan-pipeline-20261210.log"
+    },
+    {
+      "file": "test-shared-database.py",
+      "ok": true,
+      "tests": 9,
+      "log": "/private/tmp/paini-launch-test-shared-database-20261210.log"
+    },
+    {
+      "file": "test-years.py",
+      "ok": true,
+      "tests": 3,
+      "log": "/private/tmp/paini-launch-test-years-20261210.log"
+    }
+  ],
+  "privateAccess": {
+    "anonymousBlocked": true,
+    "authorizedRoot": true,
+    "noindex": true,
+    "httpOnlyCookie": true,
+    "secureCookies": true,
+    "/.private-preview-access.json": true,
+    "/.git/config": true,
+    "/tools/private-share.py": true
+  },
+  "privateUI": {
+    "authenticatedUI": true,
+    "phoneWidth": 390,
+    "homeLeftmost": true,
+    "calendarAndHomeNavigation": true,
+    "testBannerRemainsVisible": true,
+    "noPageErrors": true
+  },
+  "publicSourceFilesUnchanged": [
+    "data.js",
+    "ottelut-data.js",
+    "calendar-data.json",
+    "tietokanta.sqlite.gz"
+  ],
+  "databasePermissionChanges": false,
+  "productionTestMessagesSent": false,
+  "privateLinkPublished": false,
+  "changedFiles": [
+    "aineisto-manifest.json",
+    "anonymous-stats.js",
+    "automaattihaku.html",
+    "competition-admin.js",
+    "fresh-data.js",
+    "index.html",
+    "kilpailut.html",
+    "kisat-data.js",
+    "kisat.js",
+    "lahde.html",
+    "notices.css",
+    "notices.js",
+    "painijat.html",
+    "profile-hub.js",
+    "pwa-assets.json",
+    "script.js",
+    "site-utils.js",
+    "storage-settings.js",
+    "suunnitelmat/tiedoteikkuna-ja-julkaisutarkistus-2026-12-10.md",
+    "sw.js",
+    "tarkistukset/tiedoteikkuna-ja-julkaisutarkistus-2026-12-10.json",
+    "tarkistukset/tiedoteikkuna-ja-julkaisutarkistus-2026-12-10.md",
+    "tietokanta.html",
+    "tietosuoja.html",
+    "toimintakunto.html",
+    "tools/browser-tests/_fixtures.cjs",
+    "tools/browser-tests/account.spec.cjs",
+    "tools/browser-tests/athlete-navigation.spec.cjs",
+    "tools/browser-tests/audit-fixes.spec.cjs",
+    "tools/browser-tests/calendar.spec.cjs",
+    "tools/browser-tests/champions.spec.cjs",
+    "tools/browser-tests/data-recovery.spec.cjs",
+    "tools/browser-tests/database-live.spec.cjs",
+    "tools/browser-tests/database.spec.cjs",
+    "tools/browser-tests/kisat-bouts.spec.cjs",
+    "tools/browser-tests/kisat.spec.cjs",
+    "tools/browser-tests/launch-audit.spec.cjs",
+    "tools/browser-tests/mobile-layout.spec.cjs",
+    "tools/browser-tests/mobile.spec.cjs",
+    "tools/browser-tests/name-variants.spec.cjs",
+    "tools/browser-tests/notice-dialog.spec.cjs",
+    "tools/browser-tests/notices.spec.cjs",
+    "tools/browser-tests/operations.spec.cjs",
+    "tools/browser-tests/personal-tools.spec.cjs",
+    "tools/browser-tests/public-release.spec.cjs",
+    "tools/browser-tests/pwa-check.spec.cjs",
+    "tools/browser-tests/pwa-update.spec.cjs",
+    "tools/browser-tests/pwa.spec.cjs",
+    "tools/browser-tests/regressions-20261209.spec.cjs",
+    "tools/browser-tests/release-readiness.spec.cjs",
+    "tools/browser-tests/security.spec.cjs",
+    "tools/browser-tests/stability.spec.cjs",
+    "tools/browser-tests/stats-consent.spec.cjs",
+    "tools/export-results.cjs",
+    "tools/ligadb.py",
+    "tools/live-bouts.py",
+    "tools/test-notice-display.cjs",
+    "tools/test-women-style.cjs",
+    "tools/update-data.cjs",
+    "translations.js",
+    "tulokset/athletes-8b11106a8721f1133bf9ea191eae6668150e13b59e72c4e150327545435ce2a7.json",
+    "tulokset/competitions-456df38d9e5ce7ba58753d7e5d7207de10293a9475d4d019a7a1732717c1d9c8.json",
+    "tulokset/competitions-4a9f14aa6a07db8925c8bf4a53f573679842293ebb435712937182468898c618.json",
+    "tulokset/competitions-540c3bfdb1f46e8b7d311171bcddd71f21db2e44480ea8feec8eedfbf4f9c050.json",
+    "tulokset/competitions-622ba2620317e4e9462cd0b8fdf8f73d31ad6bd0e287b301f95e33915a67f4c7.json",
+    "tulokset/competitions-7c910f3dfc66c390452391903dcd9d99c1b1888f3a7281dafc73761356a212e1.json",
+    "tulokset/competitions-81c1041a1e394643b2d8208a09776e5c92abe7f0c58c5f0318f1bfa057b1c87a.json",
+    "tulokset/competitions-86ec05ea4c35133f586876b4720da69a36eb3d432f29a6f7edf6c37a76c188fd.json",
+    "tulokset/competitions-96ed2a24b385d72cf289b35010b9ef10aecb5a02e79cc791c6def559e9e7f53b.json",
+    "tulokset/competitions-982b9d2387216b055268cc652c27ceb9ec1cb289355d516ac6fe64c09bc304f0.json",
+    "tulokset/competitions-9856956fe33434dd0466496542d8f126886d2205a253fbf515ce51963ecf9213.json",
+    "tulokset/competitions-a1ed6f7fcdaf365e5ab983c195ee80fc3f1787685c63506e48761ab63d689739.json",
+    "tulokset/competitions-ae492721a0e26fe78df79ee318f525aa7aa8e2bd8b093f945fe59c202a6c8300.json",
+    "tulokset/competitions-b40aafc55ce505a9289aca2452610014022e95c840c1a77a7f032f67ee7e7b75.json",
+    "tulokset/competitions-bbaba2c01cab0717d3d3cc2102eb97fb5efb905ac0b810b85c3c1f265a5087a4.json",
+    "tulokset/competitions-d0c978e026543817a76c59982e27fb164117b9dee55e93f5ba86e97c20c3df77.json",
+    "tulokset/index.json",
+    "tulokset/previous-index.json",
+    "yllapito.html"
+  ],
+  "publicationEvidence": "Final tested commit, protected checks, Pages and public browser verification are recorded in the pull request description.",
+  "sourceSha256": {
+    "data.js": "f3593c129930ebf4187dfc66bc65169201f0e99106edde7b7ecb6c6076ae1599",
+    "ottelut-data.js": "732d9cc394f071be0b43e34b30cc625967d7be5b5bf3a7ecbaaf47e5887184b8",
+    "calendar-data.json": "ae7ee77dbd9b3ba72556d3233c3f5d736f93e94be42c76afb9d2288dd5195d21",
+    "tietokanta.sqlite.gz": "366eb52b0d485fe803d7ff1e4680ad216908f47dc6975da1e665461f0e050711"
+  }
+}

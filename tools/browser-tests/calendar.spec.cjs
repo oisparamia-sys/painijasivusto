@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test'),crypto=require('node:crypto');
+const {test,expect}=require('./_fixtures.cjs'),crypto=require('node:crypto');
 const event=(id,title,start,end,category,links=[])=>({id,title,start,end,category,location:'Rauma',tags:['U17'],description:'Tapahtuman tiedot julkaistaan virallisessa kutsussa.',sourceUrl:'https://www.painiliitto.fi/events/'+id+'/',links,status:'scheduled'});
 const fixture={version:1,updatedAt:'2026-11-28T12:00:00Z',source:'https://www.painiliitto.fi/tapahtumia/',coverage:{complete:true,start:'2026-01-01',end:'2027-12-31'},events:[event('sm','Rauman SM-kilpailut','2026-11-28','2026-11-29','sm',[{label:'Kilpailukutsu',href:'https://www.painiliitto.fi/kutsu.pdf'}]),event('camp','Poikien painileiri','2026-11-30','2026-12-04','boys-camp',[{label:'Leirikutsu',href:'https://www.painiliitto.fi/leiri.pdf'}]),event('women','Naisten kilpailut','2026-12-12','2026-12-12','women-competition'),{...event('cancelled','Peruttu talvileiri','2026-12-30','2027-01-02','camp'),status:'cancelled'}]};
 async function source(page){

@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test'),{releases}=require('./_pwa-releases.cjs');
+const {test,expect}=require('./_fixtures.cjs'),{releases}=require('./_pwa-releases.cjs');
 test.use({serviceWorkers:'allow'});
 async function ready(page,address){await page.goto(address);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE&&window.PAINI_OFFLINE_CACHE?.state==='ready');await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await page.locator('#site-settings').evaluate(e=>e.open=true);await expect(page.locator('#pwa-check-updates')).toBeEnabled();}
 test('manual checks show progress, coalesce clicks, ignore cooldown, detect a release and retain success time after errors',async({page})=>{

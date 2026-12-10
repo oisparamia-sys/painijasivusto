@@ -1,5 +1,5 @@
 const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 async function ready(page){await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 test('home overview and navigation work while full results are still loading',async({page})=>{
  let release;const blocked=new Promise(resolve=>release=resolve);

@@ -1,4 +1,4 @@
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 const {athleteView}=require('./_navigation.cjs');
 async function ready(page,url='/'){await page.goto(url);await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);}
 async function homeFirst(page){const buttons=await page.locator('.view-nav>button').evaluateAll(nodes=>nodes.map(el=>({id:el.id,left:el.getBoundingClientRect().left})));expect(buttons.map(b=>b.id)).toEqual(['nav-home','nav-athlete','nav-kisat','nav-calendar','nav-account']);expect(buttons[0].left).toBe(Math.min(...buttons.map(b=>b.left)));}

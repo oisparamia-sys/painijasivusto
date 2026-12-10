@@ -1,5 +1,5 @@
 const {athleteView}=require('./_navigation.cjs');
-const {test,expect}=require('@playwright/test');
+const {test,expect}=require('./_fixtures.cjs');
 for(const mode of ['local','public'])test(`database ${mode} supports Unicode search, global sorting, paging and responsive records`,async({page})=>{
  if(mode==='public')await page.route('**/api/database*',route=>route.fulfill({status:404,body:'not local'}));
  await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');
