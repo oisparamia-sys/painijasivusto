@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T00:27:32.997Z",
+  "checkedAt": "2026-12-11T16:39:00.107Z",
   "updatedAt": "2026-12-05T22:33:27.307Z",
   "competitions": 350,
   "results": 40636,
@@ -97,7 +97,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
-      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+      "error": "Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia"
     }
   ]
 }

@@ -19,7 +19,7 @@ Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksi
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia
 
 ## Lähde ei lataudu (0)
 
