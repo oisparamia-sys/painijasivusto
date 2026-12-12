@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-12",
+  "base": "3ab31be7830c0402187c1067b8a70ba4d8065d0c",
+  "nodeTests": 230,
+  "boutSourceTests": 17,
+  "partialResultsTests": 16,
+  "reviewBrowserTests": 9,
+  "feedbackBrowserTests": 3,
+  "kisatCacheBrowserTests": 6,
+  "kisatPointerAndFocusTests": 3,
+  "pwaLaterRepeatedAndroid": 5,
+  "pendingRequiredChecks": true,
+  "fuzzyKernel": {
+    "uniqueNames": 7172,
+    "queries": [
+      "Aino Kuitunen",
+      "Arvi Savolainen",
+      "Tahir",
+      "savolainne",
+      "meikalainen",
+      "qzxqzxqzx"
+    ],
+    "allCountsIdentical": true,
+    "results": [
+      {
+        "round": 0,
+        "label": "baseline",
+        "milliseconds": 180.63329099999999,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 0,
+        "label": "current",
+        "milliseconds": 20.712125000000015,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 1,
+        "label": "current",
+        "milliseconds": 17.978624999999965,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 1,
+        "label": "baseline",
+        "milliseconds": 174.76700000000005,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "label": "baseline",
+        "milliseconds": 175.08729199999993,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "label": "current",
+        "milliseconds": 18.565582999999947,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 3,
+        "label": "current",
+        "milliseconds": 18.507000000000062,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "round": 3,
+        "label": "baseline",
+        "milliseconds": 173.50416700000005,
+        "counts": [
+          1,
+          1,
+          6,
+          9,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "browserCpuThrottling": {
+    "date": "2026-12-12",
+    "cpuThrottle": 6,
+    "scope": "Chromium emulation; not a physical old phone",
+    "runs": [
+      {
+        "mode": "old",
+        "query": "Tahri Albayrak",
+        "ms": 1863,
+        "result": "106 kilpailusijoitusta"
+      },
+      {
+        "mode": "old",
+        "query": "Arvi Savolaimen",
+        "ms": 579,
+        "result": "4 kilpailusijoitusta"
+      },
+      {
+        "mode": "old",
+        "query": "Oliver Iso Korpi",
+        "ms": 587,
+        "result": "46 kilpailusijoitusta"
+      },
+      {
+        "mode": "old",
+        "query": "Äänekoski",
+        "ms": 607,
+        "result": "12 kilpailusijoitusta"
+      },
+      {
+        "mode": "old",
+        "query": "Tahir qzxqzxqzx",
+        "ms": 693,
+        "result": "0 kilpailusijoitusta"
+      },
+      {
+        "mode": "old",
+        "query": "Aino Kuitunem",
+        "ms": 581,
+        "result": "39 kilpailusijoitusta"
+      },
+      {
+        "mode": "new",
+        "query": "Tahri Albayrak",
+        "ms": 1818,
+        "result": "106 kilpailusijoitusta"
+      },
+      {
+        "mode": "new",
+        "query": "Arvi Savolaimen",
+        "ms": 518,
+        "result": "4 kilpailusijoitusta"
+      },
+      {
+        "mode": "new",
+        "query": "Oliver Iso Korpi",
+        "ms": 560,
+        "result": "46 kilpailusijoitusta"
+      },
+      {
+        "mode": "new",
+        "query": "Äänekoski",
+        "ms": 642,
+        "result": "12 kilpailusijoitusta"
+      },
+      {
+        "mode": "new",
+        "query": "Tahir qzxqzxqzx",
+        "ms": 518,
+        "result": "0 kilpailusijoitusta"
+      },
+      {
+        "mode": "new",
+        "query": "Aino Kuitunem",
+        "ms": 541,
+        "result": "39 kilpailusijoitusta"
+      }
+    ]
+  }
+}

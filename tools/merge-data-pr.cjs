@@ -3,7 +3,7 @@ const {allowed}=require('./data-candidate.cjs'),P=require('./result-parts.cjs');
 async function merge({github,context,core,number,revision,pause=ms=>new Promise(resolve=>setTimeout(resolve,ms)),maxAttempts=40}){
  if(context.eventName!=='workflow_dispatch'||context.actor!=='github-actions[bot]'||!Number.isSafeInteger(number)||number<1||!/^[a-f0-9]{40}$/.test(revision))throw Error('Automaattisen yhdistämisen kutsu ei kelpaa');
  const {data:pr}=await github.rest.pulls.get({...context.repo,pull_number:number});
- const match=/^auto-(calendar|results)-\d+$/.exec(pr.head.ref);
+ const match=/^auto-(calendar|results)-\d+(?:-r[1-9]\d*)?$/.exec(pr.head.ref);
  if(pr.state!=='open'||pr.user.login!=='github-actions[bot]'||pr.base.ref!=='main'||pr.head.repo.full_name!==pr.base.repo.full_name||pr.head.sha!==revision||!match)throw Error('Aineistomuutospyyntö muuttui tai sen alkuperä ei kelpaa');
  const files=P.changes(await github.paginate(github.rest.pulls.listFiles,{...context.repo,pull_number:number,per_page:100}));
  if(!files.length||files.some(f=>!allowed(f.filename,match[1])||(f.status==='removed'&&!P.partPattern.test(f.filename))))throw Error('Aineistomuutospyyntö sisältää kiellettyjä tiedostoja');
@@ -27,8 +27,9 @@ async function merge({github,context,core,number,revision,pause=ms=>new Promise(
   catch(error){
    // Another legitimate PR-triggered check can still be running. GitHub keeps
    // enforcing its policy on every attempt; no check or approval is bypassed.
-   if(error.status!==405||!/Required status check .* is in progress\./.test(error.message)||attempt+1>=maxAttempts)throw error;
-   core.info?.('GitHub odottaa vielä toisen pakollisen testiajon valmistumista.');await pause(30000);
+   const waiting=/^Required status check .* is in progress\./.test(error.message)||/^Required status check "mobile" is expected\./.test(error.message);
+   if(error.status!==405||!waiting||attempt+1>=maxAttempts)throw error;
+   core.info?.('GitHub odottaa vielä pakollisen testituloksen valmistumista tai sen rekisteröitymistä.');await pause(30000);
   }
  }
  if(!result?.merged)throw Error('GitHub ei hyväksynyt aineistoehdotuksen yhdistämistä');

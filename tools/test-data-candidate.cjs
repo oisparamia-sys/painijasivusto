@@ -36,7 +36,7 @@ test('protected mode creates a data PR and dispatches its tests without pushing 
  const remote=fs.mkdtempSync(path.join(os.tmpdir(),'paini-candidate-pr-'));try{
   git(['init','--bare','-q',remote]);git(['remote','add','origin',remote]);git(['push','origin','HEAD:main']);const baseline=git(['rev-parse','HEAD']);fs.writeFileSync(path.join(root,'calendar-data.json'),'{"events":[]}');D.prepare(root,'candidate','calendar');git(['checkout','--','calendar-data.json']);const outputs={},calls=[];
   const github={rest:{pulls:{create:async args=>{calls.push(args);return {data:{number:7}};}},actions:{createWorkflowDispatch:async args=>calls.push(args)}}};
-  await D.publish({github,root,candidate:path.join(root,'candidate'),kind:'calendar',protectedMain:true,context:{runId:500,repo:{owner:'owner',repo:'repo'}},core:{setOutput:(k,v)=>outputs[k]=v}});
+  await D.publish({github,root,candidate:path.join(root,'candidate'),kind:'calendar',protectedMain:true,attempt:1,context:{runId:500,repo:{owner:'owner',repo:'repo'}},core:{setOutput:(k,v)=>outputs[k]=v}});
   assert.equal(git(['rev-parse','origin/main']),baseline);assert.equal(outputs.pull_request,'7');assert.equal(calls[0].head,'auto-calendar-500');assert.equal(calls[1].workflow_id,'mobile-tests.yml');assert.equal(calls[1].inputs.revision,outputs.revision);assert.equal(calls[1].inputs.auto_pr,'7');
  }finally{fs.rmSync(remote,{recursive:true,force:true});}
 }));
@@ -51,6 +51,17 @@ function mergeFixture(){
 test('automatic merging waits for a second pending required check without bypassing GitHub',async()=>{
  const f=mergeFixture();f.github.rest.pulls.merge=async args=>{assert.equal(args.sha,f.args.revision);f.calls.merge++;if(f.calls.merge<3)throw Object.assign(Error('Required status check "mobile" is in progress.'),{status:405});return{data:{merged:true,sha:'b'.repeat(40)}}};
  await M.merge(f.args);assert.equal(f.calls.wait,2);assert.equal(f.calls.merge,3);assert.equal(f.calls.dispatch,1);
+});
+test('a verified mobile result waits for GitHub required-status propagation',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;if(f.calls.merge<3)throw Object.assign(Error('Required status check "mobile" is expected.'),{status:405});return{data:{merged:true,sha:'b'.repeat(40)}}};
+ await M.merge(f.args);assert.equal(f.calls.status.length,1);assert.equal(f.calls.wait,2);assert.equal(f.calls.merge,3);assert.equal(f.calls.dispatch,1);
+});
+test('a missing required mobile result has a bounded wait and never deploys',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('Required status check "mobile" is expected.'),{status:405})};
+ await assert.rejects(M.merge(f.args),/is expected/);assert.equal(f.calls.merge,3);assert.equal(f.calls.wait,2);assert.equal(f.calls.dispatch,0);
+});
+test('rerun branch names undergo the same exact test validation',async()=>{
+ const f=mergeFixture();f.pr.head.ref='auto-results-123-r2';f.run.head_branch=f.pr.head.ref;await M.merge(f.args);assert.equal(f.calls.merge,1);assert.equal(f.calls.status.length,1);
 });
 test('a changed PR head stops a waiting automatic merge',async()=>{
  const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('Required status check "mobile" is in progress.'),{status:405})};f.args.pause=async()=>{f.calls.wait++;f.pr.head.sha='c'.repeat(40)};
@@ -101,3 +112,18 @@ test('data-only PR preview exclusions never include executable application or te
  for(const file of ['data.js','ottelut-data.js','aineisto-manifest.json','calendar-data.json'])assert.ok(ignored.includes(file));
  const publisher=fs.readFileSync('tools/data-candidate.cjs','utf8');assert.match(publisher,/createWorkflowDispatch/);assert.match(publisher,/auto_pr/);
 });
+
+test('rerunning a calendar import preserves the first branch and tests a distinct attempt without force pushing',async()=>fixture(async(root,git)=>{
+ const remote=fs.mkdtempSync(path.join(os.tmpdir(),'paini-candidate-rerun-'));
+ try{
+  git(['init','--bare','-q',remote]);git(['remote','add','origin',remote]);git(['push','origin','HEAD:main']);const baseline=git(['rev-parse','HEAD']),calls=[];
+  const github={rest:{pulls:{create:async args=>{calls.push(args);return {data:{number:calls.length}};}},actions:{createWorkflowDispatch:async args=>calls.push(args)}}};
+  const revisions=[];
+  for(const attempt of [1,2]){
+   git(['checkout','--detach',baseline]);fs.writeFileSync(path.join(root,'calendar-data.json'),JSON.stringify({events:[],updatedAt:attempt}));D.prepare(root,'candidate','calendar');git(['checkout','--','calendar-data.json']);const outputs={};
+   await D.publish({github,root,candidate:path.join(root,'candidate'),kind:'calendar',protectedMain:true,attempt,context:{runId:500,repo:{owner:'owner',repo:'repo'}},core:{setOutput:(k,v)=>outputs[k]=v}});revisions.push(outputs.revision);
+  }
+  assert.equal(git(['rev-parse','origin/main']),baseline);assert.equal(git(['rev-parse','origin/auto-calendar-500']),revisions[0]);assert.equal(git(['rev-parse','origin/auto-calendar-500-r2']),revisions[1]);assert.notEqual(revisions[0],revisions[1]);assert.deepEqual(calls.filter(c=>c.head).map(c=>c.head),['auto-calendar-500','auto-calendar-500-r2']);assert.equal(calls.filter(c=>c.workflow_id==='mobile-tests.yml').length,2);
+  await assert.rejects(D.publish({protectedMain:true,attempt:0}),/yritystunnus/);
+ }finally{fs.rmSync(remote,{recursive:true,force:true});}
+}));

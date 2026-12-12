@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "base": "c8a01a0331dcc919f04b55e971b8fa15f3f024b1",
+  "blockedRun": 48828608320,
+  "blockedJob": 150136563360,
+  "fixtureTests": {
+    "complete": 3,
+    "partial": 3,
+    "stale": 3,
+    "passed": 9
+  },
+  "nodeTests": {
+    "passed": 224,
+    "failed": 0
+  },
+  "helsinki": {
+    "matches": 378,
+    "checkedAt": "2026-12-12T08:35:43.204409+00:00",
+    "stale": true,
+    "issues": [
+      "Ottelun 308 tulosta ei voitu vahvistaa",
+      "Ottelun 196 tulosta ei voitu vahvistaa",
+      "Ottelun 176 tulosta ei voitu vahvistaa",
+      "Ottelun 187 tulosta ei voitu vahvistaa",
+      "Ottelun 144 tulosta ei voitu vahvistaa",
+      "Ottelun 154 tulosta ei voitu vahvistaa",
+      "Ottelun 114 tulosta ei voitu vahvistaa",
+      "Ottelun 63 tulosta ei voitu vahvistaa",
+      "Ottelun 42 tulosta ei voitu vahvistaa",
+      "Ottelun 2 tulosta ei voitu vahvistaa",
+      "Osa täydentävistä lähdesivuista jäi turvallisen hakurajan ulkopuolelle",
+      "Täydentävien lähdesivujen tarkistus ylitti aikarajan",
+      "Ilmoittautujien viimeisin onnistunut tarkistus säilytettiin"
+    ]
+  },
+  "unchanged": {
+    "data.js": true,
+    "ottelut-data.js": true,
+    "calendar-data.json": true
+  },
+  "sqliteIntegrity": "ok",
+  "publication": "Awaiting mandatory GitHub checks; no publication claim"
+}

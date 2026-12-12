@@ -33,7 +33,9 @@
 
  const section=document.querySelector('#review-queue');if(!section)return;
  const base=new URL('.',document.currentScript?.src||location.href),status=section.querySelector('[role=status]'),list=section.querySelector('#review-list'),exportButton=section.querySelector('#review-export');
- let queue=null,loading=false;const choices=new Map(),summaries=new WeakMap();
+ let queue=null,loading=false;const choices=new Map(),summaries=new WeakMap(),openLists=new Map();
+ function rememberOpenLists(){for(const box of list.querySelectorAll('details[data-review-disclosure]'))openLists.set(box.dataset.reviewDisclosure,box.open);}
+ function disclosure(box,key){box.dataset.reviewDisclosure=key;box.open=openLists.get(key)===true;box.addEventListener('toggle',()=>{if(box.isConnected)openLists.set(key,box.open);});}
  const summary=p=>{if(!summaries.has(p))summaries.set(p,proposalSummary(p));return summaries.get(p);};
  const names={competition:'Sijoitustulokset','bout-event':'Ottelut'};
  const addText=(parent,tag,text)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e;};
@@ -50,7 +52,7 @@
  }
  function updateCount(){const approved=[...choices.values()].filter(value=>value==='approve').length;exportButton.disabled=loading||!choices.size;section.querySelector('#review-selected').textContent=approved+' hyväksyntää · '+(choices.size-approved)+' hylkäystä valittu. Päätöksiä ei ole vielä julkaistu.';}
  function render(){
-  list.replaceChildren();const pending=queue.proposals.filter(p=>p.status==='pending');
+  rememberOpenLists();list.replaceChildren();const pending=queue.proposals.filter(p=>p.status==='pending');
   const rejected=queue.proposals.filter(p=>p.status==='rejected').length,approved=queue.proposals.filter(p=>p.status==='approved').length;
   status.textContent=pending.length+' muutosehdotusta odottaa päätöstä. Hyväksytty aiemmin '+approved+', hylätty '+rejected+'.';
   const query=(section.querySelector('#review-search')?.value||'').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('fi');
@@ -60,7 +62,7 @@
   for(const p of shown){
    const card=document.createElement('article');card.className='review-card';addText(card,'h3',names[p.kind]+' · '+title(p));
    const info=summary(p);addText(card,'p','Lisäyksiä '+info.added+' · korjauksia '+info.changed+' · poistoehdotuksia '+info.removed+' · tietomuutoksia '+info.metadata.length+'.');
-   const box=document.createElement('details');box.open=info.removed>0;addText(box,'summary','Näytä rivien ja tietojen muutokset');
+   const box=document.createElement('details');disclosure(box,p.id);addText(box,'summary','Näytä rivien ja tietojen muutokset');
    addText(box,'p',p.reason);addText(box,'p','Havaittu '+new Intl.DateTimeFormat('fi-FI',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Helsinki'}).format(new Date(p.createdAt)));
    const source=new URL(p.target);if(source.protocol==='https:'&&source.hostname==='turniereklassisch.ringerdb.de'){const link=addText(box,'a','Avaa kilpailun lähde ↗');link.href=source.href;link.target='_blank';link.rel='noopener noreferrer';}
    const changes=info.changes;addText(box,'p','Nykyisessä aineistossa '+sideRows(p,'before').length+' riviä, ehdotuksessa '+sideRows(p,'after').length+'. Muuttuneita rivejä '+changes.length+'.');
@@ -72,7 +74,7 @@
     addText(box,'h4','Kilpailun muiden tietojen muutokset');
     const values=document.createElement('div');
     const format=value=>value===undefined?'Ei tietoa':(typeof value==='string'?value:JSON.stringify(value,null,2));
-    for(const field of info.metadata){const details=document.createElement('details');addText(details,'summary',field.label);for(const [title,value] of [['Nykyinen',field.before],['Ehdotus',field.after]]){addText(details,'h5',title);const text=format(value);addText(details,'pre',text.slice(0,2000));if(text.length>2000)addText(details,'p','Näytetään ensimmäiset 2000 merkkiä. Täydellinen tieto on muutosjonotiedostossa.');}values.append(details);}box.append(values);
+    for(const field of info.metadata){const details=document.createElement('details');disclosure(details,p.id+'|'+field.field);addText(details,'summary',field.label);for(const [title,value] of [['Nykyinen',field.before],['Ehdotus',field.after]]){addText(details,'h5',title);const text=format(value);addText(details,'pre',text.slice(0,2000));if(text.length>2000)addText(details,'p','Näytetään ensimmäiset 2000 merkkiä. Täydellinen tieto on muutosjonotiedostossa.');}values.append(details);}box.append(values);
    }
    card.append(box);
    const actions=document.createElement('div');actions.className='actions review-actions';actions.setAttribute('aria-label','Päätös: '+title(p));

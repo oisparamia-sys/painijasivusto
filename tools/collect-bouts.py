@@ -139,7 +139,12 @@ def collect_event(competition,source):
  for pageurl,page,error in source.many(category_urls):
   if error:issues.append({'source':pageurl,'reason':error});continue
   try:
-   check_header(page,competition);groups=html_results(page)
+   check_header(page,competition);groups=html_results(page,participant_only=True)
+   uncertain=set()
+   for group in groups:
+    if group.get('unverified_places'):
+     issues.append({'source':pageurl,'reason':'Painoluokan '+group['category']+' '+group['weight']+' sijoituksia ei voitu vahvistaa. Otteluiden osallistujat tarkistetaan erikseen; sijoituksia ei muuteta.'})
+     for rank,name,club in group['unverified_places']:uncertain.add((norm(group['category']),group['weight'],norm(name),club_key(club)))
    persons=ranked_profiles(page,pageurl)
    identity_counts=collections.Counter((norm(p['category']),p['weight'],norm(p['name']),club_key(p['club'])) for p in persons)
    for person in persons:
@@ -150,7 +155,7 @@ def collect_event(competition,source):
      if person['profile'] is None:
       plain_roster[(norm(person['category']),person['weight'],norm(person['name']),club_key(person['club']))]={'result':found[0],'name':person['name'],'club':person['club']}
       continue
-     if not person['ranked']:unranked_profiles.add(person['profile'])
+     if not person['ranked'] or (norm(person['category']),person['weight'],norm(person['name']),club_key(person['club'])) in uncertain:unranked_profiles.add(person['profile'])
      key=(person['profile'],norm(person['category']),person['weight'])
      if key in roster:raise ValueError('Toistuva painijaviittaus sarjan tulosluettelossa')
      roster[key]={'result':found[0],'name':person['name'],'club':person['club']}

@@ -1,0 +1,57 @@
+{
+  "checked": "2026-12-12",
+  "competitions": 350,
+  "placements": 40636,
+  "acceptedMatches": 57286,
+  "competitionFields": [
+    "categoryStyles",
+    "details",
+    "fileInfo",
+    "importNotes",
+    "rows",
+    "skipped",
+    "source",
+    "styleSources",
+    "textSource",
+    "title"
+  ],
+  "placementFields": [
+    "athleteId",
+    "category",
+    "club",
+    "name",
+    "place",
+    "resultId",
+    "weight"
+  ],
+  "athleteFields": [
+    "distinctFrom",
+    "id",
+    "mergedInto",
+    "name",
+    "status"
+  ],
+  "matchFields": [
+    "blue",
+    "category",
+    "code",
+    "comparisonSource",
+    "competition",
+    "id",
+    "points",
+    "red",
+    "round",
+    "source",
+    "verificationSources",
+    "weight",
+    "winner"
+  ],
+  "injuryRelatedCodes": {
+    "LOUK": 329,
+    "FI": 62
+  },
+  "sourceArchiveFiles": 16854,
+  "backupFiles": 30,
+  "minorCategoriesPresent": true,
+  "dedicatedSensitiveFields": []
+}

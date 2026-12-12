@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T00:33:21.384Z",
+  "updatedAt": "2026-12-12T08:56:27.990Z",
   "proposals": [
     {
       "id": "2b6579e5dc506e8a45a72f470c91d726366bcc6d878933176be60907485f7518",
@@ -189559,7 +189559,7 @@
       "target": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
       "beforeHash": "a0f7661d4e44f4bcffd1eea3d52e9ccc7a2de8f1267c7db1d24a677685417b77",
       "afterHash": "47457006971cd85fe41dea73301db7a4d4dbeaf8ac15bb1e8909c25ba177a02d",
-      "status": "pending",
+      "status": "withdrawn",
       "createdAt": "2026-11-30T01:36:01.948Z",
       "lastSeen": "2026-12-11T00:33:21.384Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
@@ -195287,7 +195287,7 @@
       "target": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
       "beforeHash": "d0e1340b6245bedc1f6e0acc537835b2a4e4e04f141979629809ae05b2345a65",
       "afterHash": "9baec25d5bc8760a945c6df37ff66da05d4e208e24c877572792e13401947b65",
-      "status": "pending",
+      "status": "withdrawn",
       "createdAt": "2026-12-05T23:13:13.404Z",
       "lastSeen": "2026-12-06T14:16:49.589Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
@@ -206729,7 +206729,7 @@
       "target": "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm",
       "beforeHash": "696971334cb35d8475666c8021e53f27567049a17951c9aeeca977a4f5541214",
       "afterHash": "44998d87e45188f426d9d863a3bd045f929289c581a59d90a36fba6a4127a34a",
-      "status": "pending",
+      "status": "withdrawn",
       "createdAt": "2026-12-05T23:13:13.413Z",
       "lastSeen": "2026-12-06T14:16:49.598Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
@@ -223698,7 +223698,7 @@
       "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm",
       "beforeHash": "aa69051679cd365244dba0cdf6c87f28e4a86d8b3f543c452dbf13e0a2647215",
       "afterHash": "70c986886e484977e539b8f50ab61fb04fef7ae492f8f09a64602c0af7ebd51b",
-      "status": "pending",
+      "status": "withdrawn",
       "createdAt": "2026-12-05T23:13:13.422Z",
       "lastSeen": "2026-12-06T14:16:49.602Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",

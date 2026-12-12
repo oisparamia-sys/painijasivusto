@@ -8,17 +8,27 @@ function searchWords(value,includeJoined=true) {
   const joined=(text.match(/\p{L}+(?:[-\u2010\u2011\u2012\u2013\u2014\u2212]\p{L}+)+/gu)||[]).map(word=>word.replace(/[^\p{L}]/gu,''));
   return [...new Set([...words,...(includeJoined?joined:[])])];
 }
-function wordDistance(a, b) {
-  const rows = Array.from({length: a.length + 1}, () => Array(b.length + 1).fill(0));
-  for (let i = 0; i <= a.length; i++) rows[i][0] = i;
-  for (let j = 0; j <= b.length; j++) rows[0][j] = j;
-  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
-    rows[i][j] = Math.min(rows[i-1][j]+1, rows[i][j-1]+1, rows[i-1][j-1]+(a[i-1] === b[j-1] ? 0 : 1));
-    if (i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1])
-      rows[i][j] = Math.min(rows[i][j], rows[i-2][j-2]+1);
+function wordDistance(a,b,limit) {
+  const cap=limit+1;
+  if(a===b)return 0;
+  if(Math.abs(a.length-b.length)>limit)return cap;
+  // Only distances up to the accepted threshold matter. Three bounded rows
+  // retain adjacent transpositions without allocating a full edit matrix.
+  let older=new Uint8Array(b.length+1),previous=new Uint8Array(b.length+1),current=new Uint8Array(b.length+1);
+  older.fill(cap);previous.fill(cap);for(let j=0;j<=Math.min(b.length,limit);j++)previous[j]=j;
+  for(let i=1;i<=a.length;i++){
+    current.fill(cap);current[0]=i<=limit?i:cap;let minimum=current[0];
+    for(let j=Math.max(1,i-limit);j<=Math.min(b.length,i+limit);j++){
+      let cost=Math.min(cap,previous[j]+1,current[j-1]+1,previous[j-1]+(a[i-1]===b[j-1]?0:1));
+      if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])cost=Math.min(cost,older[j-2]+1);
+      current[j]=cost;minimum=Math.min(minimum,cost);
+    }
+    if(minimum>limit)return cap;
+    const reuse=older;older=previous;previous=current;current=reuse;
   }
-  return rows[a.length][b.length];
+  return previous[b.length];
 }
+
 function prepareCompetitionText(text){
  return {text,words:searchWords(text)};
 }
@@ -58,7 +68,7 @@ function matchesSearchWords(words, tokens) {
     const tolerance = token.length >= 7 ? 2 : 1;
     const phonetic = value => value.replace(/ee/g, 'ii').replace(/c(?=[aou])/g, 'k');
     if (token.length >= 4 && phonetic(token) === phonetic(word)) return true;
-    return Math.abs(word.length-token.length) <= tolerance && wordDistance(token,word) <= tolerance;
+    return Math.abs(word.length-token.length) <= tolerance && wordDistance(token,word,tolerance) <= tolerance;
   }));
 }
 
