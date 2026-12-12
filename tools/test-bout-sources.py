@@ -22,6 +22,17 @@ def fixture(numbered=False,plain=False,unranked=False):
    return pages[url]
  return comp,pages,Source()
 class VerifiedSources(unittest.TestCase):
+ def test_uncertain_place_does_not_discard_verified_bouts_or_relax_profile_identity(self):
+  c,p,s=fixture(numbered=True);url=URL.replace('indexFIN.htm','FIN1tlges.htm');p[url]=p[url].replace('<td>2.</td>','<td>99.</td>')
+  with self.assertRaisesRegex(ValueError,'sijoitus ylittää'):b.html_results(p[url])
+  result=b.collect_event(c,s);self.assertEqual(len(result[2]),1);self.assertTrue(any('sijoituksia ei voitu vahvistaa' in i['reason'] for i in result[4]))
+  profile=URL.replace('indexFIN.htm','FIN1NR2.htm');p[profile]=p[profile].replace('>B Testi</td>','>Eri henkilö</td>');self.assertFalse(b.collect_event(c,s)[2])
+ def test_invalid_standing_in_another_weight_does_not_hide_the_known_weight(self):
+  c,p,s=fixture(numbered=True);url=URL.replace('indexFIN.htm','FIN1tlges.htm');p[url]+='<tr><td>40 kg</td><td>Pojat</td><td>1 Osallistuja</td></tr><tr><td>99.</td><td><a href="FIN1NR3.htm">C Testi</a></td><td>Seura C</td></tr>'
+  self.assertEqual(len(b.collect_event(c,s)[2]),1)
+ def test_participant_count_conflict_still_rejects_the_roster_for_bouts(self):
+  c,p,s=fixture(numbered=True);url=URL.replace('indexFIN.htm','FIN1tlges.htm');p[url]=p[url].replace('2 Osallistujaa','3 Osallistujaa')
+  self.assertFalse(b.collect_event(c,s)[2])
  def test_targeted_retry_preserves_unselected_competition(self):
   c,p,s=fixture(numbered=True);meta,people,matches,excluded,issues=b.collect_event(c,s);previous={'competitions':[meta],'participants':people,'matches':matches,'excluded':excluded,'issues':issues};result,report=b.collect_auto({'competitions':[c]},s,previous,'all',set());self.assertEqual(report['summary']['attempted'],0);self.assertEqual(result['matches'],matches)
 

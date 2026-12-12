@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "4c647fb3d6464072fe3a71608c78a69ce42b5cb41b0cf1b904bf6de0ae66f523",
+  "release": "e81aff79883e4a3aba4060ee16da366cff34920e13c09214aa576dead2fca266",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "144cec48df62467a4c8f42848df05d4f9f4db6d80ccf6588bcf699dd1208810f"
+      "sha256": "bb316112731b9fe106f2245e4153c422d7e5be42baabb1d1b96b49493abc3962"
     },
     {
       "file": "home-preview.js",
@@ -189,11 +189,11 @@
     },
     {
       "file": "index.html",
-      "sha256": "4a7796ad95d1e831de63f27bdb7323c054152dc50b32f8e013c554642d7405c4"
+      "sha256": "4d3d4bd8b69061fc6ba8230b0fed29b317886e89be1ab0c4072c67351d044446"
     },
     {
       "file": "kisat-data.js",
-      "sha256": "55666218f8c75c8c4989d49009cfe48eca6a9e00e663a3c11c5f065106385c2a"
+      "sha256": "f42878ef8a3f280bbcfd03f66a5e25b20e2c2aa0d87eaff164f7cc590f592ffb"
     },
     {
       "file": "kisat.css",
@@ -201,7 +201,7 @@
     },
     {
       "file": "kisat.js",
-      "sha256": "797f820f665d1c308f714e560ee5b2207ae1049d743ad69580f5f4e02538103e"
+      "sha256": "606fd26038decbe6d48737740bb09065a06e1a91b7d8f2630ef90bb931f763f3"
     },
     {
       "file": "manifest.webmanifest",
@@ -237,7 +237,7 @@
     },
     {
       "file": "palaute.css",
-      "sha256": "2a76f0acded8594ba066a9be69cf3e8061c273fa45caec7c18fc9df3765da71d"
+      "sha256": "0d2d015471315bceebb71854277ba90b67350d9168589d520740021d522e79e1"
     },
     {
       "file": "palaute.js",
@@ -297,7 +297,7 @@
     },
     {
       "file": "site-utils.js",
-      "sha256": "9193415760ce03a93255ceeabaf4f9943fd6ddec9fe2078cb26f3cd5c889bbe0"
+      "sha256": "e4f2441dd706ff25eadd65b0bc2b29472ebebf1582eb734992d38267a3fbafa7"
     },
     {
       "file": "stats-consent.css",

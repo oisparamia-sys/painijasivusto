@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-12T08:50:11.845193+00:00",
+  "scope": "all",
+  "events": [
+    {
+      "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
+      "status": "updated",
+      "matches": 259,
+      "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm",
+      "status": "updated",
+      "matches": 415,
+      "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+      "status": "updated",
+      "matches": 131,
+      "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm",
+      "status": "updated",
+      "matches": 211,
+      "reason": null
+    }
+  ],
+  "summary": {
+    "updated": 4,
+    "preserved": 0,
+    "failed": 0,
+    "attempted": 4,
+    "competitions": 348,
+    "matches": 57286,
+    "excluded": 2552,
+    "sourceIssues": 349,
+    "coverageMissing": 2
+  },
+  "unchangedTargets": [
+    "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm"
+  ],
+  "acceptedMatchesPreserved": 57286,
+  "newMatches": 0,
+  "proposals": 0
+}

@@ -51,7 +51,8 @@ function inspect(root,candidate,kind){
  const readBase=baseline(root);let total=0;const files=[],removals=[],entries=[];for(const e of m.files){if(!allowed(e.file,kind)||!Number.isSafeInteger(e.bytes)||e.bytes<0||e.bytes>128*1024*1024)throw Error('Ehdotuksen tiedostoraja ei kelpaa');total+=e.bytes;if(total>512*1024*1024)throw Error('Aineistoehdotus on liian suuri');if(Object.hasOwn(e,'remove')){if(e.remove!==true||!P.partPattern.test(e.file))throw Error('Aineistopoisto ei kelpaa');const old=readBase(e.file);if(!old||old.length!==e.bytes||digest(old)!==e.sha256)throw Error('Poistettavan tiedoston tarkistussumma ei täsmää');removals.push(e.file);entries.push(e);continue;}const bytes=fs.readFileSync(safeFile(candidate,'payload/'+e.file));if(bytes.length!==e.bytes||digest(bytes)!==e.sha256)throw Error('Aineistoehdotuksen tarkistussumma ei täsmää');validateContent(e.file,bytes);files.push([e.file,bytes]);entries.push({...e,content:bytes});}
  checkRotation(entries,readBase);return{manifest:m,files,removals};
 }
-async function publish({github,context,core,root='.',candidate='candidate',kind,protectedMain=false}){
+async function publish({github,context,core,root='.',candidate='candidate',kind,protectedMain=false,attempt=Number(process.env.GITHUB_RUN_ATTEMPT||1)}){
+ if(protectedMain&&(!Number.isSafeInteger(attempt)||attempt<1||attempt>1000))throw Error('Aineistoajon yritystunnus ei kelpaa');
  const checked=inspect(root,candidate,kind);if(!checked.manifest.files.length){core.setOutput('revision',checked.manifest.base);core.setOutput('pull_request','');return;}
  for(const [file,bytes]of checked.files){const target=path.join(root,file);fs.mkdirSync(path.dirname(target),{recursive:true});if(fs.existsSync(target)&&fs.lstatSync(target).isSymbolicLink()||!fs.realpathSync(path.dirname(target)).startsWith(fs.realpathSync(root)+path.sep)&&fs.realpathSync(path.dirname(target))!==fs.realpathSync(root))throw Error('Tallennuksen kohde ei kelpaa');fs.writeFileSync(target,bytes);}
  for(const file of checked.removals){const target=safeFile(root,file),old=checked.manifest.files.find(entry=>entry.file===file);if(digest(fs.readFileSync(target))!==old.sha256)throw Error('Poistettava tiedosto muuttui tallennuksen aikana');fs.unlinkSync(target);}
@@ -60,7 +61,9 @@ async function publish({github,context,core,root='.',candidate='candidate',kind,
  git(root,['config','user.name','github-actions[bot]']);git(root,['config','user.email','41898282+github-actions[bot]@users.noreply.github.com']);
  const title=kind==='calendar'?'Päivitä Painiliiton kisakalenteri automaattihaulla':'Päivitä kilpailut ja ottelut automaattihaulla';git(root,['commit','-m',title]);const revision=git(root,['rev-parse','HEAD']);
  if(!protectedMain){git(root,['push','origin','HEAD:main']);core.setOutput('revision',revision);core.setOutput('pull_request','');return;}
- const branch='auto-'+kind+'-'+String(context.runId);git(root,['push','origin','HEAD:refs/heads/'+branch]);
+ // A rerun may regenerate timestamps or use a newer accepted base. Preserve
+ // the first attempt's branch instead of pushing a different commit over it.
+ const branch='auto-'+kind+'-'+String(context.runId)+(attempt>1?'-r'+attempt:'');git(root,['push','origin','HEAD:refs/heads/'+branch]);
  const {data:pr}=await github.rest.pulls.create({...context.repo,head:branch,base:'main',title,body:'Automaattinen aineistoehdotus. Sisältää vain sallittuja '+(kind==='calendar'?'kalenteri':'kilpailu- ja ottelu')+'tiedostoja. Pakolliset testit ajetaan ennen yhdistämistä. Ei muutoksia sivuston ohjelmakoodiin tai työnkulkuihin.'});
  await github.rest.actions.createWorkflowDispatch({...context.repo,workflow_id:'mobile-tests.yml',ref:branch,inputs:{revision,auto_pr:String(pr.number)}});
  core.setOutput('revision',revision);core.setOutput('pull_request',String(pr.number));

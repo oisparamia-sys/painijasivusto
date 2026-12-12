@@ -1,0 +1,9 @@
+const {test,expect}=require('./_fixtures.cjs'),{accountView}=require('./_navigation.cjs');
+test('feedback hints and entered text retain readable contrast in light and dark themes for every appearance',async({page})=>{
+ await page.goto('/');await page.waitForFunction(()=>window.PAINI_PAGE_STATE);await accountView(page);
+ for(const appearance of ['current','arena','clarity','copper','champions'])for(const theme of appearance==='current'?['light','dark']:[null]){
+  await page.locator('#site-settings').evaluate(e=>e.open=true);await page.selectOption('#appearance',appearance);await page.locator('#site-settings').evaluate(e=>e.open=true);if(theme)await page.selectOption('#theme',theme);await page.locator('#site-settings').evaluate(e=>e.open=true);await page.locator('#feedback-open').click();await expect(page.locator('#feedback-hint')).toBeVisible();await page.locator('#feedback-message').fill('Teksti erottuu lomakkeella.');
+  const ratios=await page.evaluate(()=>{const channels=v=>v.match(/[\d.]+/g).slice(0,3).map(Number),luminance=rgb=>rgb.map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0),contrast=(a,b)=>{const x=luminance(channels(a)),y=luminance(channels(b));return(Math.max(x,y)+.05)/(Math.min(x,y)+.05);};const dialog=getComputedStyle(document.getElementById('feedback-dialog')),hint=getComputedStyle(document.getElementById('feedback-hint')),input=getComputedStyle(document.getElementById('feedback-message'));return{hint:contrast(hint.color,dialog.backgroundColor),input:contrast(input.color,input.backgroundColor),hintColor:hint.color};});
+  expect(ratios.hint,appearance+' '+theme+' hint').toBeGreaterThanOrEqual(4.5);expect(ratios.input,appearance+' '+theme+' input').toBeGreaterThanOrEqual(4.5);await expect(page.locator('#feedback-message')).toHaveValue('Teksti erottuu lomakkeella.');await page.locator('#feedback-close').click();
+ }
+});

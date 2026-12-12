@@ -92,7 +92,7 @@ def catalog(year):
  return sorted(set(urls))
 def clean(value):
  return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',value))).strip()
-def html_results(page):
+def html_results(page,*,participant_only=False):
  groups=[];current=None
  for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>',page,re.I|re.S):
   cells=[clean(x) for x in re.findall(r'<td\b[^>]*>(.*?)</td>',tr,re.I|re.S)]
@@ -120,7 +120,12 @@ def html_results(page):
  for group in groups:
   if group['count'] is not None and len(group['rows'])+group['unranked']+group['placeholders']!=group['count']:raise ValueError('HTML-tulosmäärä ei täsmää painoluokassa '+group['weight'])
   if group['count'] is not None:
-   if any(int(row[0][:-1])>group['count'] for row in group['rows']):raise ValueError('HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän')
+   uncertain=[row for row in group['rows'] if int(row[0][:-1])>group['count']]
+   if uncertain:
+    if not participant_only:raise ValueError('HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän')
+    # A roster can identify already accepted participants without validating
+    # its standings. Never expose these ranks to the placement importer.
+    group['unverified_places']=uncertain
    group['count']-=group['placeholders']
  return groups
 

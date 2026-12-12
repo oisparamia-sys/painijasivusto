@@ -59,3 +59,11 @@ test('a different API result version cannot replace the last valid offline compe
 test('competition cache pruning always retains the catalog for offline navigation',async({page})=>{
  await setup(page);const result=await page.evaluate(async()=>{for(let i=100;i<126;i++)await window.PAINI_KISAT_DATA.rememberApi('api/kisat?competition='+i.toString(16).padStart(24,'0'),{version:1});const catalog=await window.PAINI_KISAT_DATA.cachedApi('api/kisat'),cache=await caches.open('paini-kisat-views-v1');return {hasCatalog:catalog?.competitions.length===3,entries:(await cache.keys()).length};});expect(result.hasCatalog).toBe(true);expect(result.entries).toBeLessThanOrEqual(20);
 });
+
+test('concurrent competition cache writes keep the catalog and enforce the offline cache limit',async({page})=>{
+ await setup(page);const result=await page.evaluate(async()=>{await Promise.all(Array.from({length:26},(_,i)=>window.PAINI_KISAT_DATA.rememberApi('api/kisat?competition='+(300+i).toString(16).padStart(24,'0'),{version:1})));const catalog=await window.PAINI_KISAT_DATA.cachedApi('api/kisat'),cache=await caches.open('paini-kisat-views-v1');return {hasCatalog:catalog?.competitions.length===3,entries:(await cache.keys()).length};});expect(result.hasCatalog).toBe(true);expect(result.entries).toBeLessThanOrEqual(20);
+});
+
+test('a refresh between pressing and releasing a competition tab preserves the click and keyboard focus',async({page})=>{
+ await setup(page);const tab=page.locator('#kisat-panels button[data-panel=participants]');await expect(tab).toBeVisible();await tab.focus();await tab.evaluate(button=>button.addEventListener('pointerdown',()=>{window.__kisatRefresh=window.PAINI_KISAT.refresh();},{once:true}));const box=await tab.boundingBox();await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await page.evaluate(()=>window.__kisatRefresh);await page.mouse.up();await expect(tab).toHaveAttribute('aria-pressed','true');await expect(page.locator('#kisat-detail .kisat-person').first()).toBeVisible();await expect(page.locator('#kisat-refresh')).toBeEnabled();await tab.focus();await page.evaluate(()=>window.PAINI_KISAT.refresh());await expect(tab).toBeFocused();
+});
