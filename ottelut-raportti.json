@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T00:27:37.026685+00:00",
+  "checkedAt": "2026-12-12T08:55:53.218399+00:00",
   "scope": "auto",
   "events": [
     {
@@ -410,17 +410,23 @@
       "status": "updated",
       "matches": 85,
       "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "status": "updated",
+      "matches": 202,
+      "reason": null
     }
   ],
   "summary": {
-    "updated": 66,
+    "updated": 67,
     "preserved": 2,
     "failed": 0,
-    "attempted": 68,
-    "competitions": 348,
-    "matches": 57286,
-    "excluded": 2495,
-    "sourceIssues": 366,
+    "attempted": 69,
+    "competitions": 349,
+    "matches": 57488,
+    "excluded": 2651,
+    "sourceIssues": 604,
     "coverageMissing": 2
   },
   "proposals": [
@@ -6211,7 +6217,8 @@
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Vaajakoski/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm"
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
   ],
   "excluded": [
     {
@@ -28002,6 +28009,1081 @@
       ],
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123122beg.htm",
       "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040639"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040642"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040641"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040640"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040638"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040639"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040642"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040641"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040640"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040638"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040644"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040643"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040646"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040645"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040644"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040643"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040646"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040645"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040648"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040647"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040648"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040647"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040650"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040649"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040650"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040649"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040652"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040653"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040651"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040652"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040653"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040651"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040656"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040654"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040655"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040657"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040656"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040654"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040655"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040657"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040658"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040659"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040658"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040659"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040663"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040661"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040662"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040664"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040665"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040660"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040663"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040662"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040661"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040664"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040660"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040665"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040691",
+        "tulos-040692"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433657beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040733",
+        "tulos-040732"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433751beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040733",
+        "tulos-040731"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433751beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040729",
+        "tulos-040733"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433751beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040730",
+        "tulos-040733"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433751beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040765",
+        "tulos-040756"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433765beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040761",
+        "tulos-040765"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433765beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040756",
+        "tulos-040754"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433765beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "people": [
+        "tulos-040752",
+        "tulos-040756"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433765beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
     }
   ],
   "sourceIssues": [
@@ -29795,6 +30877,1155 @@
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/FIN4580888323929beg.htm",
       "reason": "Ottelutulos puuttuu tai on epäselvä",
       "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 27"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 29"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 32"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 35"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 38"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 42"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 47"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 53"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U11 BOYS 54"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 32"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 36"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 41"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 46"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 52"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 58"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 65"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U14 GIRLS 66"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 40"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 44"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 48"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 52"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 57"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 62"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 68"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 75"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U15 BOYS 76"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 57"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 61"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 65"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 70"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 74"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 79"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 86"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 97"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: FS U17+ 98"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U17+ 49"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U17+ 53"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U17+ 57"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U17+ 62"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U17+ 68"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "reason": "Painoluokan ottelulinkki puuttuu: WW U17+ 69"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 28
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 29
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 30
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 18
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 24
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 25
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 27
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 28
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 16
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 17
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 18
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 18
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 23
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 24
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 25
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 26
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 27
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 16
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 17
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 18
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 23
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 24
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 25
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 4
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 5
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 12
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 13
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 18
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 23
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 26
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 27
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 28
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 29
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 3
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 4
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 5
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 6
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 9
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 16
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 17
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 23
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 24
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 25
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 26
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 27
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 28
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 29
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 7
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 10
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 14
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 16
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 17
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 18
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 20
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 21
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 22
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 23
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 24
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 25
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 26
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 27
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 28
     }
   ],
   "coverageMissing": [
@@ -29841,8 +32072,8 @@
       "matches": 11689
     },
     "2026": {
-      "competitions": 68,
-      "matches": 10343
+      "competitions": 69,
+      "matches": 10545
     }
   }
 }

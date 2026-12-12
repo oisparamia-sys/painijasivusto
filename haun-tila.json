@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T00:27:32.997Z",
-  "updatedAt": "2026-12-05T22:33:27.307Z",
-  "competitions": 350,
-  "results": 40636,
-  "added": 0,
+  "checkedAt": "2026-12-12T08:55:47.227Z",
+  "updatedAt": "2026-12-12T08:55:47.227Z",
+  "competitions": 351,
+  "results": 40798,
+  "added": 1,
   "changed": 0,
   "unchanged": 11,
   "pending": 51,
-  "changes": [],
+  "changes": [
+    {
+      "partial": true,
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "kind": "added",
+      "title": "Helsinki Open Wrestling Tournament 2026",
+      "details": "Helsinki, 11-13.12.2026",
+      "rows": 162
+    }
+  ],
   "partial": [
     {
       "title": "TaPs painit 12.5.2026",
@@ -36,6 +45,591 @@
         }
       ],
       "status": "unchanged"
+    },
+    {
+      "title": "Helsinki Open Wrestling Tournament 2026",
+      "details": "Helsinki, 11-13.12.2026",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "rows": 162,
+      "notes": [
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "23",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "25",
+          "included": 5,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "27",
+          "included": 4,
+          "excluded": 9,
+          "unranked": 9,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "29",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "32",
+          "included": 2,
+          "excluded": 16,
+          "unranked": 16,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "35",
+          "included": 0,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "37",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U9 BOYS AND GIRLS",
+          "weight": "41",
+          "included": 0,
+          "excluded": 4,
+          "unranked": 4,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "32",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "35",
+          "included": 2,
+          "excluded": 11,
+          "unranked": 11,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "38",
+          "included": 3,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "42",
+          "included": 4,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "46",
+          "included": 0,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "50",
+          "included": 2,
+          "excluded": 11,
+          "unranked": 11,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "56",
+          "included": 6,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "65",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U13 BOYS",
+          "weight": "66",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U11 GIRLS",
+          "weight": "28",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U11 GIRLS",
+          "weight": "32",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U11 GIRLS",
+          "weight": "36",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U11 GIRLS",
+          "weight": "41",
+          "included": 0,
+          "excluded": 4,
+          "unranked": 4,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U11 GIRLS",
+          "weight": "45",
+          "included": 0,
+          "excluded": 7,
+          "unranked": 7,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U11 GIRLS",
+          "weight": "46",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "27",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "29",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "32",
+          "included": 0,
+          "excluded": 18,
+          "unranked": 18,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "35",
+          "included": 0,
+          "excluded": 26,
+          "unranked": 26,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "38",
+          "included": 0,
+          "excluded": 22,
+          "unranked": 22,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "42",
+          "included": 0,
+          "excluded": 20,
+          "unranked": 20,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "47",
+          "included": 0,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "53",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U11 BOYS",
+          "weight": "54",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "32",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "36",
+          "included": 0,
+          "excluded": 3,
+          "unranked": 3,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "41",
+          "included": 0,
+          "excluded": 9,
+          "unranked": 9,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "46",
+          "included": 0,
+          "excluded": 21,
+          "unranked": 21,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "52",
+          "included": 0,
+          "excluded": 19,
+          "unranked": 19,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "58",
+          "included": 0,
+          "excluded": 16,
+          "unranked": 16,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "65",
+          "included": 0,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U14 GIRLS",
+          "weight": "66",
+          "included": 0,
+          "excluded": 4,
+          "unranked": 4,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "40",
+          "included": 0,
+          "excluded": 7,
+          "unranked": 7,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "44",
+          "included": 0,
+          "excluded": 14,
+          "unranked": 14,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "48",
+          "included": 0,
+          "excluded": 16,
+          "unranked": 16,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "52",
+          "included": 0,
+          "excluded": 14,
+          "unranked": 14,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "57",
+          "included": 0,
+          "excluded": 16,
+          "unranked": 16,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "62",
+          "included": 0,
+          "excluded": 14,
+          "unranked": 14,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "68",
+          "included": 0,
+          "excluded": 13,
+          "unranked": 13,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "75",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U15 BOYS",
+          "weight": "76",
+          "included": 0,
+          "excluded": 7,
+          "unranked": 7,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "57",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "61",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "65",
+          "included": 0,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "70",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "74",
+          "included": 0,
+          "excluded": 9,
+          "unranked": 9,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "79",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "86",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "97",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "FS U17+",
+          "weight": "98",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U17+",
+          "weight": "49",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U17+",
+          "weight": "53",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U17+",
+          "weight": "57",
+          "included": 0,
+          "excluded": 10,
+          "unranked": 10,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U17+",
+          "weight": "62",
+          "included": 0,
+          "excluded": 12,
+          "unranked": 12,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U17+",
+          "weight": "68",
+          "included": 0,
+          "excluded": 6,
+          "unranked": 6,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "WW U17+",
+          "weight": "69",
+          "included": 0,
+          "excluded": 8,
+          "unranked": 8,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "added"
     }
   ],
   "errors": [
@@ -94,10 +688,6 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm",
       "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
-    },
-    {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
-      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
     }
   ]
 }
