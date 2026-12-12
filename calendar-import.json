@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSha256": "ae7ee77dbd9b3ba72556d3233c3f5d736f93e94be42c76afb9d2288dd5195d21",
+  "checkedAt": "2026-12-12T06:06:04Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "requestedMonth": "2026-12",
+      "observedMonth": "2026-12",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-21472-0r",
+      "title": "Uudenmaan ja Itä-Suomen avoin alueleiri",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "location": "Liikuntakeskus Pajulahti",
+      "category": "camp",
+      "tags": [
+        "Pojat",
+        "Tytöt",
+        "Kreikkalais-roomalainen",
+        "Vapaapaini"
+      ],
+      "description": "Pajulahti, Pajulahdentie 167. Leiri 27.12. klo 15–30.12. noin klo 13; pojille kreikkalais-roomalainen ja tytöille vapaapaini. Ilmoittautuminen 13.12. mennessä.",
+      "sourceUrl": "https://www.painiliitto.fi/events/uudenmaan-ja-ita-suomen-avoin-alueleiri/",
+      "links": [
+        {
+          "label": "Leirikutsu ja ilmoittautuminen",
+          "href": "https://kolmekampusta.willba.store/event/pl651047?locationId=1"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-21472-0r",
+      "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "checkedAt": "2026-12-12T06:06:04Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
