@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T00:33:21.384Z",
+  "updatedAt": "2026-12-12T09:03:13.742Z",
   "proposals": [
     {
       "id": "2b6579e5dc506e8a45a72f470c91d726366bcc6d878933176be60907485f7518",
@@ -189561,7 +189561,7 @@
       "afterHash": "47457006971cd85fe41dea73301db7a4d4dbeaf8ac15bb1e8909c25ba177a02d",
       "status": "pending",
       "createdAt": "2026-11-30T01:36:01.948Z",
-      "lastSeen": "2026-12-11T00:33:21.384Z",
+      "lastSeen": "2026-12-12T09:03:13.741Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {
@@ -243320,7 +243320,7 @@
       "afterHash": "eb6dcae0dbc5f46dce94972f823e5013a3f9e7fba11bad203bebf604403dd5de",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.848Z",
-      "lastSeen": "2026-12-11T00:27:32.848Z",
+      "lastSeen": "2026-12-12T08:55:46.225Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Miesten ja naisten painin SM-kilpailut",
@@ -244455,7 +244455,7 @@
       "afterHash": "aff6f4ae2f31ccfe64af03cab91ef0023a0aabdd8fe4715806351c39d33be946",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.850Z",
-      "lastSeen": "2026-12-11T00:27:32.850Z",
+      "lastSeen": "2026-12-12T08:55:46.228Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "SM-kilpailut VP U20 miehet ja U15 tytöt ja pojat",
@@ -247130,7 +247130,7 @@
       "afterHash": "5d8fc8015f4e250af9e0ea971a9137348b00996aee82c222c2601031b8fbcada",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.853Z",
-      "lastSeen": "2026-12-11T00:27:32.853Z",
+      "lastSeen": "2026-12-12T08:55:46.231Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Loppiaispainit",
@@ -249381,7 +249381,7 @@
       "afterHash": "3501630ae4c0d2dd12a37308b9b734f9f748c303abf1e952b87f6bcb2a19c2e7",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.854Z",
-      "lastSeen": "2026-12-11T00:27:32.854Z",
+      "lastSeen": "2026-12-12T08:55:46.232Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Itä-Suomen aluemestaruuskilpailut, kr",
@@ -250752,7 +250752,7 @@
       "afterHash": "ef1f6946dafb0bff54673708f40c2a89e11f1672685ec123318de5bdf969d8e6",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.855Z",
-      "lastSeen": "2026-12-11T00:27:32.855Z",
+      "lastSeen": "2026-12-12T08:55:46.237Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "L-S Aluemestaruskilpailut, vp",
@@ -251967,7 +251967,7 @@
       "afterHash": "82f81f96f731cfe016419633c44eca5daa70ab42c1bd6bbb1088443b7f968249",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.857Z",
-      "lastSeen": "2026-12-11T00:27:32.857Z",
+      "lastSeen": "2026-12-12T08:55:46.240Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "KLL SM-kilpailut, vapaapaini",
@@ -256962,7 +256962,7 @@
       "afterHash": "b935b0aecb1704535d5973fce9c4fffaa83562272748fe474b191aa5dee090be",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.858Z",
-      "lastSeen": "2026-12-11T00:27:32.858Z",
+      "lastSeen": "2026-12-12T08:55:46.240Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppispainit",
@@ -257809,7 +257809,7 @@
       "afterHash": "05926bbc77fed0d4d1e5b8f673be72d3fd807bfe7317609bca5a2ae945cb9014",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.859Z",
-      "lastSeen": "2026-12-11T00:27:32.859Z",
+      "lastSeen": "2026-12-12T08:55:46.241Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2026",
@@ -258908,7 +258908,7 @@
       "afterHash": "2ff04d1d4781a804bf2e3cfe3d555cfbc49d1193c1c438a31c143ed1b2bf21f7",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.860Z",
-      "lastSeen": "2026-12-11T00:27:32.860Z",
+      "lastSeen": "2026-12-12T08:55:46.242Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Laihian Lujan 30v painit",
@@ -261535,7 +261535,7 @@
       "afterHash": "caff5e88c6c799136a679e8a8608d4b41e8e44e6bf4ec6c867503ef6e623b08a",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.862Z",
-      "lastSeen": "2026-12-11T00:27:32.862Z",
+      "lastSeen": "2026-12-12T08:55:46.244Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Raimo ja Esko Taskisen muistopainit",
@@ -264462,7 +264462,7 @@
       "afterHash": "5e806c91e870e9aa784d3a94de02384759af3089dd5c9450bacb4ddd536c806c",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.863Z",
-      "lastSeen": "2026-12-11T00:27:32.863Z",
+      "lastSeen": "2026-12-12T08:55:46.244Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Nokian Pyryn Sarjapainit 2.osakilpailu 2026",
@@ -265619,7 +265619,7 @@
       "afterHash": "1df00655a953faeaecbf014b974da8172db6ac314dd394061f18c5b8e0ba5f3b",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.863Z",
-      "lastSeen": "2026-12-11T00:27:32.863Z",
+      "lastSeen": "2026-12-12T08:55:46.245Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppispainit",
@@ -266562,7 +266562,7 @@
       "afterHash": "ea08e118bb6580de740d6d1e2de9c9b7c22ea12ff0ad49a9cdd4604af4c20fef",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.865Z",
-      "lastSeen": "2026-12-11T00:27:32.865Z",
+      "lastSeen": "2026-12-12T08:55:46.247Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Taisto Kangasniemen XXVI muistopainit",
@@ -269889,7 +269889,7 @@
       "afterHash": "0e453b14f2d5c1f1fdb4962ae9d40b42e75d8bb807940960dc99f318e2f302b2",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.866Z",
-      "lastSeen": "2026-12-11T00:27:32.866Z",
+      "lastSeen": "2026-12-12T08:55:46.247Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Revontulipainit 2026",
@@ -270968,7 +270968,7 @@
       "afterHash": "fd1f96e110b19d2c162972910e9355b179f8c5fc4d9ca372fe6a95723bb03e47",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.866Z",
-      "lastSeen": "2026-12-11T00:27:32.866Z",
+      "lastSeen": "2026-12-12T08:55:46.248Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Hyvinkää Open",
@@ -272523,7 +272523,7 @@
       "afterHash": "3fcd2c04911e1967b344c7a8b43d5673634da322669da4a0b70ad9c075bea38d",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.868Z",
-      "lastSeen": "2026-12-11T00:27:32.868Z",
+      "lastSeen": "2026-12-12T08:55:46.250Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "PowerPark Painit, U17 E-P:n pm",
@@ -274866,7 +274866,7 @@
       "afterHash": "ec5f5f3a7ffea423cbb32e70304d5b029e27e7b0a92beba156ff5e9c894d16f6",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.868Z",
-      "lastSeen": "2026-12-11T00:27:32.868Z",
+      "lastSeen": "2026-12-12T08:55:46.250Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppispainit (KarkU)",
@@ -276033,7 +276033,7 @@
       "afterHash": "5dad3358d545dd956fd1b74956815c8249279a734985c355290d9859a12605aa",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.869Z",
-      "lastSeen": "2026-12-11T00:27:32.869Z",
+      "lastSeen": "2026-12-12T08:55:46.251Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Eero Tapio Turnaus",
@@ -278336,7 +278336,7 @@
       "afterHash": "5e498ea1043d5796005e937e489e48e3f6b60f5f74a71e0157a8a030edb25f87",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.870Z",
-      "lastSeen": "2026-12-11T00:27:32.870Z",
+      "lastSeen": "2026-12-12T08:55:46.252Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Nokian Pyryn Sarjapainit 3.osakilpailu 2026",
@@ -279419,7 +279419,7 @@
       "afterHash": "b7970052d80c21f4aa5ab25a80117c961222914f7e7be9c401905eac135cbe33",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.871Z",
-      "lastSeen": "2026-12-11T00:27:32.871Z",
+      "lastSeen": "2026-12-12T08:55:46.253Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "OmaSportti -ikäkausikilpailut",
@@ -282314,7 +282314,7 @@
       "afterHash": "907d39f9d94b49d06db2422d71b2d4e84d906fe246962791bf410fbc664941a1",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.872Z",
-      "lastSeen": "2026-12-11T00:27:32.872Z",
+      "lastSeen": "2026-12-12T08:55:46.254Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Nääshallin mestaruuskilpailut",
@@ -283017,7 +283017,7 @@
       "afterHash": "9687dd28431f4a752f5679a9a112e21ac23c69f8146b6257ad9245f539bdb08a",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.873Z",
-      "lastSeen": "2026-12-11T00:27:32.873Z",
+      "lastSeen": "2026-12-12T08:55:46.255Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Olavi Niemen muistopainit ja Lo-Suomen av. AM kilp",
@@ -284886,7 +284886,7 @@
       "afterHash": "66f6a2322be78b1514e7a853154208697c4e25d2cedfb88fa83aa01882e37b2a",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.874Z",
-      "lastSeen": "2026-12-11T00:27:32.874Z",
+      "lastSeen": "2026-12-12T08:55:46.257Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Kokko Kalle Games 2026",
@@ -287965,7 +287965,7 @@
       "afterHash": "a41312863648a46991d6079a7931090305bff0803dddb2f2432306e2b6dda2ad",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.875Z",
-      "lastSeen": "2026-12-11T00:27:32.875Z",
+      "lastSeen": "2026-12-12T08:55:46.259Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Lahti Junior Open",
@@ -290672,7 +290672,7 @@
       "afterHash": "1777d58bca6846e5c84e44907655713ae894b172c9a8825abecc0410355c4ac4",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.876Z",
-      "lastSeen": "2026-12-11T00:27:32.876Z",
+      "lastSeen": "2026-12-12T08:55:46.260Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppis painit + piirinmestaruus",
@@ -292279,7 +292279,7 @@
       "afterHash": "23e698265b700341bf819ecd359a4bb2b31f9f0a5da4152ea32d478d41f8c4f0",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.877Z",
-      "lastSeen": "2026-12-11T00:27:32.877Z",
+      "lastSeen": "2026-12-12T08:55:46.261Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Pertti Ukkola Turnaus",
@@ -293428,7 +293428,7 @@
       "afterHash": "42558c0e698db78439c1454419eead584c53ec10843ba4bc3870d82c2e6d8b17",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.877Z",
-      "lastSeen": "2026-12-11T00:27:32.877Z",
+      "lastSeen": "2026-12-12T08:55:46.261Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Nokian Pyryn Sarjapainit 4.osakilpailu 2026",
@@ -294473,7 +294473,7 @@
       "afterHash": "b5829a29cbd6b591e5e47d8dfe346b584bf8da5449dd2a43d4aea492dc8f42aa",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.878Z",
-      "lastSeen": "2026-12-11T00:27:32.878Z",
+      "lastSeen": "2026-12-12T08:55:46.261Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Vivo Cup",
@@ -295200,7 +295200,7 @@
       "afterHash": "e33d5726d2b73595109c8cd84ae89cbed5c2a733e60f7c98e51d305b7ba668a2",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.881Z",
-      "lastSeen": "2026-12-11T00:27:32.881Z",
+      "lastSeen": "2026-12-12T08:55:46.264Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Aikuisharrastajien painikilpailut VII",
@@ -295907,7 +295907,7 @@
       "afterHash": "ffcbdc026c591327f014ebf9daa4e52ef8054f70c77af6d15542da4a2e9ba5bc",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.881Z",
-      "lastSeen": "2026-12-11T00:27:32.881Z",
+      "lastSeen": "2026-12-12T08:55:46.265Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "TWM Ikäkausipainit",
@@ -297522,7 +297522,7 @@
       "afterHash": "cb5b9fbb1b8daae8feb27ab084f23286612fc7b9a55a2cf504a8827e147e9a79",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.882Z",
-      "lastSeen": "2026-12-11T00:27:32.882Z",
+      "lastSeen": "2026-12-12T08:55:46.266Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "FFC & Champions Cup 7/7",
@@ -299081,7 +299081,7 @@
       "afterHash": "b32976ecdba0f25fe3bf0f44c96a8245ee811c35d5c3813a008124dd83bdede0",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.883Z",
-      "lastSeen": "2026-12-11T00:27:32.883Z",
+      "lastSeen": "2026-12-12T08:55:46.267Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Avoimet Rantapainin SM-kilpailut 2026",
@@ -300504,7 +300504,7 @@
       "afterHash": "ad15b497034adee01fc2da49e6f463b9d74d971a25f59dcc154db36297c7e194",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.884Z",
-      "lastSeen": "2026-12-11T00:27:32.884Z",
+      "lastSeen": "2026-12-12T08:55:46.268Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Kemi Cup",
@@ -302301,7 +302301,7 @@
       "afterHash": "75346e5a72e655faec845b14e9a7152c0ca671db9db590e2fce13b5800fab1d4",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.885Z",
-      "lastSeen": "2026-12-11T00:27:32.885Z",
+      "lastSeen": "2026-12-12T08:55:46.269Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Luoman Cup",
@@ -304636,7 +304636,7 @@
       "afterHash": "743d0169c97385595e706378f34d794ae6ead3dca1aa16e5332bd86cece82bd7",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.886Z",
-      "lastSeen": "2026-12-11T00:27:32.886Z",
+      "lastSeen": "2026-12-12T08:55:46.270Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Tapsan Painit",
@@ -306119,7 +306119,7 @@
       "afterHash": "4687807b50c31b2a3527312cba27b4318ce1f3195866b8cdf8ef009511e32040",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.887Z",
-      "lastSeen": "2026-12-11T00:27:32.887Z",
+      "lastSeen": "2026-12-12T08:55:46.271Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Nuoriso-turnaus",
@@ -308702,7 +308702,7 @@
       "afterHash": "edace40135e0dcff340397fbebc68ced13363a6bd4c1bb0d6c3dcc08090b277b",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.888Z",
-      "lastSeen": "2026-12-11T00:27:32.888Z",
+      "lastSeen": "2026-12-12T08:55:46.272Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Finlandia Freestyle Cup",
@@ -310769,7 +310769,7 @@
       "afterHash": "2445889b8cb6480be001365b0537f8db10491a861fe4feddcbe140a7ba80eb8a",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.889Z",
-      "lastSeen": "2026-12-11T00:27:32.889Z",
+      "lastSeen": "2026-12-12T08:55:46.274Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Tampere Cup",
@@ -312246,7 +312246,7 @@
       "afterHash": "34e2a09a09e7bb741a942d164b0490ea2cf3fd3fee565f18843e39454a997727",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.889Z",
-      "lastSeen": "2026-12-11T00:27:32.889Z",
+      "lastSeen": "2026-12-12T08:55:46.274Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Pertsan Painit 2026",
@@ -313173,7 +313173,7 @@
       "afterHash": "9813bc91ed983bf0e5ad066896096fd1db3e6f169b960243a78fe5440ea9bd37",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.890Z",
-      "lastSeen": "2026-12-11T00:27:32.890Z",
+      "lastSeen": "2026-12-12T08:55:46.275Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Kurun Ryhdin Marraspainit 2026",
@@ -313958,7 +313958,7 @@
       "afterHash": "158926c2db13f27b8cadef4d6a0080d5ecb3b559a0f2a4488b064fc464f5faf7",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.891Z",
-      "lastSeen": "2026-12-11T00:27:32.891Z",
+      "lastSeen": "2026-12-12T08:55:46.276Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Kamppailupäivät - SotUL 2026",
@@ -315767,7 +315767,7 @@
       "afterHash": "88152d32b446006854c349b06f08503fd00e8066e9c90aadbb6717209ea67990",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.892Z",
-      "lastSeen": "2026-12-11T00:27:32.892Z",
+      "lastSeen": "2026-12-12T08:55:46.277Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "AM-kilpailut (Lounais-Suomi, Uusimaa ja Häme) AuPs",
@@ -317774,7 +317774,7 @@
       "afterHash": "cf2d271027fe9f4d840c52eeabd916cda5388c21ede9c436d04cbe4159010635",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.892Z",
-      "lastSeen": "2026-12-11T00:27:32.892Z",
+      "lastSeen": "2026-12-12T08:55:46.278Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Limingan Aluemestaruuskilpailut",
@@ -319451,7 +319451,7 @@
       "afterHash": "0e68ffa84986e1b8b1aaaf6cad1cb9ee300acee8ab722593c84d85de50058d83",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.893Z",
-      "lastSeen": "2026-12-11T00:27:32.893Z",
+      "lastSeen": "2026-12-12T08:55:46.278Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppis painit (NuVo ja LoVo)",
@@ -320426,7 +320426,7 @@
       "afterHash": "273dd32b203636b56fc6a77614b8901e50d09a966793dc66e3244da8532be735",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.894Z",
-      "lastSeen": "2026-12-11T00:27:32.894Z",
+      "lastSeen": "2026-12-12T08:55:46.279Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Joulumaapainit",
@@ -322849,7 +322849,7 @@
       "afterHash": "dc99981e54846fed7f1ea0e0ca5539796ad9b7b2c7e22faad6158f2e3a742069",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.895Z",
-      "lastSeen": "2026-12-11T00:27:32.895Z",
+      "lastSeen": "2026-12-12T08:55:46.280Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "OP Keski-Suomi painiturnaus",
@@ -324240,7 +324240,7 @@
       "afterHash": "016e33d6fa3a8dfe7ba4c260792e3130fbc0860e36d167c8cfc5cba5c159f110",
       "status": "pending",
       "createdAt": "2026-12-11T00:27:32.896Z",
-      "lastSeen": "2026-12-11T00:27:32.896Z",
+      "lastSeen": "2026-12-12T08:55:46.281Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppis painit + piirinmestaruus (HyPk)",
