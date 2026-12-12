@@ -1,0 +1,11 @@
+# PWA-testien tiedote-eristyksen tarkistus
+
+12.12.2026. Epäonnistunut ajo 48971859869, työ 150624259645. Uusi 559 ottelurivin aineisto ei päässyt julkaisuun, koska kaksi iPhone-WebKitin offline-testiä jäivät odottamaan tuotantotiedotteen peittämiä painikkeita. Molemmat epäonnistuivat myös testijärjestelmän uusinnalla. 548 muuta selaintestiä läpäisi, viisi tarkoituksellista ohitusta. Tiedotteen näyttäminen oli tuotannossa tarkoitettua toimintaa; kyse oli riippuvaisen testipalvelimen puutteellisesta eristyksestä.
+
+[Playwrightin virallinen verkko-opas](https://playwright.dev/docs/network#missing-network-events-and-service-workers) kuvaa Service Workerin ja tavallisen verkkoreitityksen rajoituksen. Näissä PWA-testeissä Service Workeria tarvitaan, joten sitä ei estetä. Käytetään jo olemassa olevaa _pwa-releases.cjs-apuria: oma testialkuperä, alkuperäinen sovelluskoodi ja julkiset aineistot, vain omaan alkuperään sallittu connect-src, uudelleen muodostettu varmennettu PWA-paketti. Asetus koskee ainoastaan kopioitua testisivustoa.
+
+Kaikki kolme aiempaa PWA-koetta käyttävät nyt samaa eristettyä apuria, myös asennusvalinnat ja paikallisten tallennusten poistaminen. Palvelin pysäytetään oikean offline-uudelleenlatauksen ajaksi ja testikopio poistetaan lopuksi. Tuotannon tiedotepalvelu, automaattinen tiedotteiden päivittyminen ja tiedoteikkunan sulkemiskäytäntö säilyvät.
+
+Uusi regressio tarjoaa aktiivisen tiedotteen testivastauksena ulkoiseen osoitteeseen. Varmistetaan todellinen CSP:n yhteysesto, ettei ulkoinen vastaus pääse verkkoon, ettei tiedote tule näkyviin tai paikalliseen tiedotevarastoon ja että offline-tuloshaku toimii. Ensimmäinen kohdennettu neljän kokeen kierros läpäisi 12/12 kolmessa selaimessa (24,1 s). Lopullinen varaston tarkistus sidottiin lisäksi samaan paikalliseen avaimeen, jota oikea tiedotemoduuli käyttää; sen lopullinen kolmen selaimen regressio läpäisi 3/3 (5,1 s).
+
+Täydet pakolliset GitHub-testit ja Pages-julkaisu säilyvät. Aikarajoja ei pidennetty, flaky-virheitä ei sallittu eikä estävän ikkunan ohi napsauteta väkisin. Julkaistulla sivulla on toistaiseksi aiemmin varmennettu 378 ottelurivin aineisto; 559 riviä on yhdistetyssä päähaarassa ja odottaa tämän korjauksen tarkistettua julkaisua. Lopulliset julkaisutiedot sekä julkisen aineiston tarkistussummat kirjataan korjauksen muutospyyntöön.
