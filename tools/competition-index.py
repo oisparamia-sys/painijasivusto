@@ -1,7 +1,7 @@
 """Competition views over the accepted shared database and the existing source reader.
 No calendar scraping, new identity allocation or accepted-result writes.
 """
-import datetime,gzip,hashlib,json,re,time,urllib.parse
+import datetime,gzip,hashlib,io,json,re,time,urllib.parse
 from zoneinfo import ZoneInfo
 COMPETITIONS={'regional','kll','international','sm','pm','em','mm','cup','competition','women-competition'}
 def canonical(url):return re.sub(r'index(?:FIN|ENG)?\.htm$', 'index.htm',url or '').rstrip('/')
@@ -103,6 +103,48 @@ def catalog(service,remote,resolve_sources=True):
  result={**remote,'competitions':sorted(events.values(),key=lambda e:(e['date'],e['title'])),'aliases':aliases,'allDates':True,'today':day,'coreRevision':service._core_revision,'resultsRevision':docs['resultsRevision']}
  service._competition_catalog=result
  return result
+def numbered_metadata(service,matches,source_people):
+ """Recover display-only numbers from the exact archived comparison page.
+ Never fetch a new source here or modify an accepted winner/result/identifier.
+ Ambiguous pairs, reversed corners, changed scores or rounds have no number.
+ """
+ parser=getattr(service,'parse_numbered',None)
+ if not parser:return matches
+ revision=getattr(service,'_core_revision',None)
+ cache=getattr(service,'_numbered_cache',None) if getattr(service,'_numbered_revision',None)==revision else None
+ if cache is None:cache={};service._numbered_cache=cache;service._numbered_revision=revision
+ urls={m.get('comparisonSource') for m in matches if m.get('comparisonSource') and m.get('number') is None}
+ if not urls:return matches
+ evidence=getattr(service,'evidence_database',service.database)
+ with evidence()as db:
+  for url in urls:
+   token=(getattr(service,'_core_revision',None),url)
+   if token in cache:continue
+   row=db.execute('select b.content_gzip from source_versions v join source_blobs b on b.sha256=v.sha256 where v.source=? order by v.fetched_at desc,v.id desc limit 1',(url,)).fetchone()
+   candidates=[]
+   if row:
+    try:
+     with gzip.GzipFile(fileobj=io.BytesIO(row[0]))as stream:raw=stream.read(3_000_001)
+     if len(raw)<=3_000_000:
+      try:page=raw.decode('utf-8-sig')
+      except UnicodeError:page=raw.decode('cp1252')
+      candidates,_=parser(page,url,'')
+    except (ValueError,UnicodeError,OSError):pass
+   cache[token]=candidates
+ def fold(value):return ' '.join(str(value or '').casefold().split())
+ for match in matches:
+  if match.get('number') is not None or any(match[color].get('resultId') not in source_people for color in ['red','blue']):continue
+  rows=cache.get((getattr(service,'_core_revision',None),match.get('comparisonSource')),[])
+  found=[]
+  for row in rows:
+   if row.get('state')!='finished' or row.get('winner')!=match.get('winner') or row.get('result','').split(' ')[0]!=match.get('result') or re.sub(r'\s','',row.get('points',''))!=match.get('points'):continue
+   if fold(row.get('category'))!=fold(match.get('category')) or str(row.get('weight'))!=str(match.get('weight')):continue
+   if fold(match.get('round')) not in {fold(row.get('round')),fold(row.get('round','').split(' ',1)[-1])}:continue
+   if not all(all(fold(row[color].get(field))==fold(source_people[match[color]['resultId']].get(field)) for field in ['name','club']) for color in ['red','blue']):continue
+   found.append(row)
+  if len(found)==1:match.update(number=found[0]['number'],numberSource=match['comparisonSource'])
+ return matches
+
 def accepted(service,event,key,docs=None):
  docs=docs or core(service);source=event.get('resultSource');competition=docs['bySource'].get(source) if docs else None
  rows=competition.get('rows',[]) if competition else []
@@ -114,6 +156,7 @@ def accepted(service,event,key,docs=None):
  for match in docs.get('matches',{}).get(source,[]) if source else []:
   if match['red'] not in people or match['blue'] not in people:continue
   matches.append({**match,'number':None,'list':'','red':{**people[match['red']],'color':'red'},'blue':{**people[match['blue']],'color':'blue'},'winner':'red' if match['winner']==match['red'] else 'blue','state':'finished','result':match['code'],'points':':'.join(map(str,match.get('points') or [])),'method':docs.get('bouts',{}).get('methodLabels',{}).get(match['code'],match['code']),'sourceUrl':match.get('source'),'matLabel':None,'startLabel':None})
+ matches=numbered_metadata(service,matches,{row['resultId']:row for row in rows})
  calendar=docs.get('calendar',{});coverage=calendar.get('coverage',{})
  checked=docs.get('resultChecks',{}).get(source) if rows else event.get('verifiedAt') or coverage.get('lastCompleteAt') or (calendar.get('updatedAt') if coverage.get('complete') else None)
  return {'version':1,'resultsRevision':docs['resultsRevision'],'competition':{**event,'id':key},'matches':matches,'participants':list(people.values()),'participantsFromResults':bool(rows),'placements':list(people.values()),'registrationCount':None,'entriesCheckedAt':None,'sourceLinks':event.get('links',[]),'sourceDocuments':[],'clubs':sorted({p['club'] for p in people.values()}),'checkedAt':checked,'resultsCheckedAt':docs.get('resultChecks',{}).get(source),'stale':False,'issues':[],'weekend':getattr(service,'_competition_catalog',{}).get('weekend')}

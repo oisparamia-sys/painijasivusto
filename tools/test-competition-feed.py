@@ -52,4 +52,23 @@ class Feed(unittest.TestCase):
   rows=F.L.parse_entries(page,'https://turniereklassisch.ringerdb.de/FT/2026/FI/test/ENG1mld60.htm','60');self.assertEqual(len(rows),1);self.assertEqual(rows[0]['name'],'Aino')
   duplicated=page.replace('(1 Meld.)','(2 Meld.)').replace('</table>','<tr><td></td><td>Aino</td><td>Seura</td></tr></table>');dupes=F.L.parse_entries(duplicated,'https://test/entries','60');self.assertEqual(len({p['id'] for p in dupes}),2)
   with self.assertRaises(ValueError):F.L.parse_entries(page.replace('(1 Meld.)','(2 Meld.)'),'https://test/entries','60')
+ def test_numbered_metadata_uses_exact_archived_evidence_and_never_changes_outcomes(self):
+  import contextlib,copy,types
+  url='https://turniereklassisch.ringerdb.de/FT/2026/FI/test/FIN1KF0001.htm'
+  page=(HERE/'fixtures/live-bouts/completed-list.html').read_bytes().decode('cp1252');rows,_=F.L.parse_list(page,url,'')
+  row=next(r for r in rows if r['state']=='finished')
+  with sqlite3.connect(':memory:')as db:
+   db.executescript('create table source_versions(id text,source text,sha256 text,fetched_at text);create table source_blobs(sha256 text,content_gzip blob);')
+   db.execute('insert into source_versions values (?,?,?,?)',('source',url,'digest','2026-12-13T00:00:00Z'));db.execute('insert into source_blobs values (?,?)',('digest',gzip.compress(page.encode())))
+   service=types.SimpleNamespace(database=lambda:contextlib.nullcontext(db),parse_numbered=F.L.parse_list,_core_revision='test')
+   match={**copy.deepcopy(row),'id':'accepted','comparisonSource':url,'number':None,'result':row['result'].split(' ')[0],'round':row['round'].split(' ',1)[-1],'points':''.join(row['points'].split())}
+   for color,ident in [('red','r'),('blue','b')]:match[color]['resultId']=ident
+   people={match[color]['resultId']:row[color] for color in ['red','blue']};before=copy.deepcopy(match)
+   result=F.INDEX.numbered_metadata(service,[match],people)[0];self.assertEqual(result['number'],row['number']);self.assertEqual(result['numberSource'],url)
+   for field in before:
+    if field!='number':self.assertEqual(result[field],before[field],field)
+   for field,value in [('points','999:999'),('round','Different round'),('winner','blue' if row['winner']=='red'else'red')]:
+    bad=copy.deepcopy(before);bad[field]=value;self.assertIsNone(F.INDEX.numbered_metadata(service,[bad],people)[0]['number'])
+   service._numbered_cache={};service.parse_numbered=lambda *args:([row,row],[])
+   self.assertIsNone(F.INDEX.numbered_metadata(service,[copy.deepcopy(before)],people)[0]['number'])
 if __name__=='__main__':unittest.main()

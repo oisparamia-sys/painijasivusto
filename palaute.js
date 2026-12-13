@@ -46,13 +46,15 @@
     const send = $("feedback-send"), status = $("feedback-status");
     let pending = null, context = "", returnFocus = opener;
     const contextInfo = $("feedback-context");
+    function renderContext(){if(!contextInfo)return;contextInfo.translate=false;contextInfo.textContent=context.trim().split('\n').map(line=>{for(const prefix of ['Ilmoitus koskee:','Linkki:'])if(line.startsWith(prefix))return (window.PAINI_I18N?.translate(prefix)||prefix)+line.slice(prefix.length);return line;}).join('\n');contextInfo.hidden=!context;}
+    window.addEventListener('paini-language-change',renderContext);
     function openFeedback(details, trigger) {
       if (send.disabled) return;
       context = details ? "Ilmoitus koskee: " + details.label + "\nLinkki: " + details.url + "\n\n" : "";
       // Context and the visitor's text share the server's 2,000 character limit.
       if (context.length > 1500) context = "Ilmoitus koskee: " + details.label.slice(0,300) + "\n\n";
       if (contextInfo) {
-        contextInfo.textContent = context.trim();
+        renderContext();
         contextInfo.hidden = !context;
       }
       input.maxLength = 2000 - context.length;
@@ -67,7 +69,7 @@
       restore:saved=>{
         if(send.disabled||!saved||typeof saved.text!=="string"||saved.text.length>2000||typeof saved.context!=="string"||saved.context.length>1500||!["idea","error","other"].includes(saved.category))return false;
         context=saved.context;input.maxLength=2000-context.length;input.value=saved.text;category.value=saved.category;
-        if(contextInfo){contextInfo.textContent=context.trim();contextInfo.hidden=!context;}
+        if(contextInfo){renderContext();contextInfo.hidden=!context;}
         returnFocus=saved.returnFocusId?document.getElementById(saved.returnFocusId)||opener:opener;
         const old=saved.pending;pending=old&&/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(old.p_id||"")&&old.p_category===saved.category&&old.p_message===context+input.value.trim()?{p_id:old.p_id,p_category:old.p_category,p_message:old.p_message}:null;
         setStatus(status,pending?"Palautteen lähettämistä ei voitu vahvistaa. Teksti säilyi lomakkeessa, ja voit yrittää uudelleen.":saved.kind==="success"&&!input.value?"Kiitos! Palautteesi on lähetetty.":"",pending?"error":saved.kind==="success"&&!input.value?"success":"");return true;

@@ -12,6 +12,17 @@ class Handler(m.LocalBoundary,http.server.SimpleHTTPRequestHandler):
   if fault.exists()and urllib.parse.urlsplit(self.path).path=='/'+fault.read_text().strip():
    body=(root/fault.read_text().strip()).read_bytes();self.send_response(200);self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body[:len(body)//2]);self.wfile.flush();self.connection.shutdown(socket.SHUT_RDWR);self.close_connection=True;return
   super().do_GET()
+ def do_POST(self):
+  # This server binds loopback and inherits Host/Origin checks. The exact
+  # opt-in fixture is read-only and never forwards requests to production.
+  fixture=root/'.pwa-notices-fixture.json'
+  if urllib.parse.urlsplit(self.path).path!='/notice-fixture' or not fixture.is_file():self.send_error(404);return
+  try:length=int(self.headers.get('Content-Length','0'))
+  except ValueError:self.send_error(400);return
+  if length<0 or length>100 or self.rfile.read(length)!=b'{}':self.send_error(400);return
+  body=fixture.read_bytes()
+  if len(body)>8*1024*1024:self.send_error(413);return
+  self.send_response(200);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body)
  def log_message(self,*args):pass
  def end_headers(self):self.send_header('Cache-Control','no-store');super().end_headers()
 with Server(('127.0.0.1',a.port),functools.partial(Handler,directory=str(root)))as server:
