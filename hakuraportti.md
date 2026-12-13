@@ -1,6 +1,6 @@
 # Kilpailuhaku
 
-Lisätty 1, päivitetty 0, ennallaan 54. Osittaisia kilpailuja 7. Hyväksyntäjonossa 258 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 54. Osittaisia kilpailuja 6. Hyväksyntäjonossa 260 ehdotusta.
 
 Lähteestä puuttuvat vahvistetut tulokset: 5. Lähde ei lataudu: 2. Tiedot vaativat tarkistamista: 39.
 
@@ -16,7 +16,6 @@ Ei merkintöjä.
 - KLL:n mestaruuskilpailut, kr · Vaasa, 27/04/2024 · mukana 325 tulosta; osittaiset tai pois jätetyt painoluokat: Pojat 17-20 v 100 kg
 - Aikuisharrastajien painikilpailut VI · Helsinki, 22/11/2025 · mukana 21 tulosta; osittaiset tai pois jätetyt painoluokat: Ystävyysottelut 1 kg
 - TaPs painit 12.5.2026 · Tampere, 12.5.2026 · mukana 27 tulosta; osittaiset tai pois jätetyt painoluokat: Pojat U17 70 kg, Tytöt ja Pojat U15 47 kg
-- Helsinki Open Wrestling Tournament 2026 · Helsinki, 11-13.12.2026 · mukana 468 tulosta; osittaiset tai pois jätetyt painoluokat: FS U13 BOYS 56 kg, FS U11 BOYS 27 kg, FS U11 BOYS 29 kg, FS U11 BOYS 32 kg, FS U11 BOYS 35 kg, FS U11 BOYS 38 kg, FS U11 BOYS 42 kg, FS U11 BOYS 47 kg, FS U11 BOYS 53 kg, FS U11 BOYS 54 kg, WW U14 GIRLS 32 kg, WW U14 GIRLS 36 kg, WW U14 GIRLS 41 kg, WW U14 GIRLS 46 kg, WW U14 GIRLS 52 kg, WW U14 GIRLS 58 kg, WW U14 GIRLS 65 kg, WW U14 GIRLS 66 kg, FS U15 BOYS 40 kg, FS U15 BOYS 44 kg, FS U15 BOYS 48 kg, FS U15 BOYS 52 kg, FS U15 BOYS 57 kg, FS U15 BOYS 62 kg, FS U15 BOYS 68 kg, FS U15 BOYS 75 kg, FS U15 BOYS 76 kg, FS U17+ 57 kg
 
 ## Lähteestä puuttuvat vahvistetut tulokset (5)
 
