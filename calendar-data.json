@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:06:04Z",
+  "updatedAt": "2026-12-12T23:27:17Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2176,7 +2176,7 @@
         }
       ],
       "status": "scheduled",
-      "verifiedAt": "2026-12-10T06:03:16Z"
+      "verifiedAt": "2026-12-12T23:27:17Z"
     },
     {
       "id": "painiliitto-19481-0r",
