@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSha256": "ba763482b443648805d679e2bd1c074f14b23b3d363315edd166d159de6c7ca6",
+  "checkedAt": "2026-12-13T23:28:12Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/",
+      "requestedMonth": "2026-12",
+      "observedMonth": "2026-12",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-19481-0r",
+      "title": "Himberg-haastajaryhmän leiri",
+      "start": "2026-12-14",
+      "end": "2026-12-17",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Leirikutsu",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-19481-0r",
+      "sourceUrl": "https://www.painiliitto.fi/",
+      "checkedAt": "2026-12-13T23:28:12Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
