@@ -1,17 +1,17 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-11T00:27:37.026685+00:00
+Tarkistettu: 2026-12-13T01:28:04.718378+00:00
 
 ```json
 {
-  "updated": 66,
-  "preserved": 2,
-  "failed": 0,
-  "attempted": 68,
-  "competitions": 348,
-  "matches": 57286,
-  "excluded": 2495,
-  "sourceIssues": 366,
+  "updated": 349,
+  "preserved": 0,
+  "failed": 2,
+  "attempted": 351,
+  "competitions": 349,
+  "matches": 58014,
+  "excluded": 2582,
+  "sourceIssues": 626,
   "coverageMissing": 2
 }
 ```
@@ -26,12 +26,12 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 68 kilpailua, 10343 ottelua
+- 2026: 69 kilpailua, 11071 ottelua
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm — preserved: Yhtään ottelua ei voitu vahvistaa
+- https://turniereklassisch.ringerdb.de/VT/2020/FI/200229_Seinaejoki/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
+- https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
 
@@ -204,40 +204,40 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/FIN12524506884375beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/FIN12524506884375beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/FIN12524506884466beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962761beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962765beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962770beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962770beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962770beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962770beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962770beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962770beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962774beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962779beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962786beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962797beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627125beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627125beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627125beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627125beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627125beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN41870169627125beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962553beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962553beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962553beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962561beg.htm — Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962569beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/FIN4187016962569beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/FT/2020/FI/200111_Kouvola/ENG15896006391872beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2020/FI/200111_Kouvola/ENG15896006391877beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2021/FI/211204_Ilmajoki/ENG16212545282597beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/220115_Kouvola/ENG3078147841882beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/220514_Kouvola/FIN1357500162433beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/220514_Kouvola/FIN1357500162433beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/220514_Kouvola/FIN1357500162433beg.htm — Voittotavan lyhenne vaatii tarkistamista: KL
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/ENG5154656002560beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/ENG5154656002572beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/ENG5154656002582beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/ENG5154656002587beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562572beg.htm — Lähdeluetteloiden nimet tai ottelutulokset eroavat
-- https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562582beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562582beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562582beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/ENG441634562587beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/ENG20259065602567beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/ENG20259065602577beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
-- https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/ENG20259065602587beg.htm — Voittotavan lyhenne vaatii tarkistamista: RE
 Näytetään ensimmäiset 200 huomiota. Kaikki huomiot löytyvät JSON-raportista.
