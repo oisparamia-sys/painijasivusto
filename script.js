@@ -64,7 +64,7 @@ function restoreResultRoute(params){
  try{$('#competition-search').value='';for(const id of Object.values(resultUrlFields))document.getElementById(id).value=id==='result-sort'?'newest':'';const selected=params.get('kilpailuvalinta')||'';$('#competition').value=selected;$('#result-style').value=params.get('painimuoto')||'';refreshFilters();$('#result-year').value=params.get('vuosi')||'';refreshFilters();for(const key of ['haku','hakuseura','sarja','jarjestys'])if(params.has(key))document.getElementById(resultUrlFields[key]).value=params.get(key);if(!$('#result-sort').value)$('#result-sort').value='newest';resultsPage=/^[1-9]\d{0,5}$/.test(params.get('sivu')||'')?Number(params.get('sivu'))-1:0;render(true);if(selected&&!$('#competition').value){$('#competition-search').value='';missingCompetition();}}
  finally{restoringResults=previous;}
 }
-const defaultPageTitle = document.title;
+const defaultPageTitle = "Painija.fi – painijoiden tulokset, ottelut ja kisakalenteri";
 const resultsPerPage = 50;
 let resultsPage = 0;
 let lastResultsPage = 0;
@@ -352,7 +352,7 @@ function renderProfile() {
   $("#wrestler-sort").value = profileState.sort || "newest";
   entries.sort((a,b) => compareResults(a,b,profileState.sort || "newest") || a.item.title.localeCompare(b.item.title,"fi") || a.result.place-b.result.place);
   $("#wrestler-title").textContent = athlete.name;
-  document.title = athlete.name + " – Painijatulokset";
+  document.title = athlete.name + " – " + (window.PAINI_I18N?.translate("Painijatulokset")||"Painijatulokset");
   $("#wrestler-share-url").value = profileAddress(athlete.id);
   $("#share-status").textContent = "";
   $("#wrestler-id").textContent = athlete.id + " · " + (athlete.status === "reviewed" ? "Ylläpito tarkistanut yhdistämisen" : "Tarkistamaton tulosryhmä");
@@ -419,6 +419,14 @@ function renderProfile() {
   $("#same-name-clubs").hidden = alternativesById.size === 0;
 }
 
+function updatePageTitle(view) {
+  const tr=value=>window.PAINI_I18N?.translate(value)||value;
+  if(!$('#wrestler-view').hidden){document.title=$('#wrestler-title').textContent+' – '+tr('Painijatulokset');return;}
+  if(!document.getElementById('club-view')?.hidden){document.title=$('#club-title').textContent+' – Painija.fi';return;}
+  view=view||(['home','results','bouts','clubs','calendar','kisat','account'].find(name=>!document.getElementById(name==='results'?'search-view':name+'-view')?.hidden));
+  document.title=tr(({account:'Profiili',results:'Kilpailutulokset',clubs:'Seurat',calendar:'Kisakalenteri',kisat:'Kisat',bouts:'Ottelut'})[view]||'')+(view==='home'||!view?tr(defaultPageTitle):' – Painija.fi');
+}
+window.addEventListener('paini-language-change',()=>updatePageTitle());
 function showView(view, focus = true, updateUrl = true) {
   clearProfileLinkError();
   if(view === "compare") view = "home";
@@ -426,7 +434,7 @@ function showView(view, focus = true, updateUrl = true) {
   if(view!=="results")clearMissingCompetition();
   if(featureViewNames.includes(view)&&!document.getElementById(view+"-view"))view="results";
   if (updateUrl) {saveResultRoute();writeSectionRoute(view);}
-  document.title = ({account:"Profiili – Painija.fi",home:defaultPageTitle,results:"Kilpailutulokset – Painija.fi",clubs:"Seurat – Painija.fi",calendar:"Kisakalenteri – Painija.fi",kisat:"Kisat – Painija.fi",bouts:"Ottelut – Painija.fi"})[view] || defaultPageTitle;
+
   profileState = null;
   profileOpener = null;
   $("#wrestler-view").hidden = true;
@@ -438,6 +446,7 @@ function showView(view, focus = true, updateUrl = true) {
   if(document.getElementById("search-intro"))$("#search-intro").hidden=view!=="results";
   featureViewNames.forEach(name=>{const el=document.getElementById(name+"-view");if(el)el.hidden=view!==name;});
   ["home","clubs","calendar","compare","kisat","account"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club"||name==="account"&&["clubs","club"].includes(view))));
+  updatePageTitle(view);
   window.PAINI_FEATURES?.onView(view);window.PAINI_ACCOUNT?.onView(view);
   if (view === "bouts") loadBouts();
   if(view==="calendar")window.PAINI_CALENDAR?.open();else window.PAINI_CALENDAR?.close();

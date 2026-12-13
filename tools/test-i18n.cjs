@@ -18,3 +18,9 @@ test('dynamic result and bout counts translate without changing names or numbers
  assert.equal(t('Näytä tulokset: SM-kilpailut, Järvenpää','en'),'Show results: SM-kilpailut, Järvenpää');
  assert.equal(t('Urho Susi','sv'),'Urho Susi');assert.equal(t('Sivu 2 / 142','fi'),'Sivu 2 / 142');assert.equal(t('Sivu 2 / 142','de'),'Sivu 2 / 142');
 });
+test('current privacy keys, short state labels and club singular/plural forms translate completely',()=>{
+ const html=fs.readFileSync('tietosuoja.html','utf8'),paragraphs=[...html.matchAll(/<p>([^<]+)<\/p>/g)].map(m=>m[1]);
+ for(const prefix of ['Suosikkipainijat,','Selain muistaa myös']){const source=paragraphs.find(p=>p.startsWith(prefix)),row=rows.find(r=>r[0]===source);assert.ok(row,'Current whole paragraph: '+prefix);for(const lang of ['en','sv'])assert.equal(t(source,lang),row[lang==='en'?1:2]);}
+ for(const [fi,en,sv] of [['Siirretty','Postponed','Uppskjuten'],['Peruttu','Cancelled','Inställd'],['Näytä lisää','Show more','Visa fler'],['Linkki:','Link:','Länk:']]){assert.equal(t(fi,'en'),en);assert.equal(t(fi,'sv'),sv);}
+ assert.equal(t('1 painijatunnusta · 1 kilpailua','en'),'1 wrestler identifier · 1 competition');assert.equal(t('1 painijatunnusta · 2 kilpailua','en'),'1 wrestler identifier · 2 competitions');assert.equal(t('2 painijatunnusta · 1 kilpailua','sv'),'2 brottar-ID:n · 1 tävling');assert.equal(t('1 painijatunnusta · 2 kilpailua','sv'),'1 brottar-ID · 2 tävlingar');
+});

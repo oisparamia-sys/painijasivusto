@@ -47,6 +47,8 @@
   function translate(value,lang=language) {
     if(lang==='fi'||!languages.includes(lang)||typeof value!=='string')return value;
     const index=languages.indexOf(lang),trim=value.trim(),row=exact.get(trim);
+    const clubCounts=trim.match(/^(\d+) painijatunnusta · (\d+) kilpailua$/);
+    if(clubCounts){const [,athletes,competitions]=clubCounts;return value.replace(trim,lang==='en'?athletes+' wrestler identifier'+(athletes==='1'?'':'s')+' · '+competitions+' competition'+(competitions==='1'?'':'s'):athletes+' brottar-ID'+(athletes==='1'?'':':n')+' · '+competitions+(competitions==='1'?' tävling':' tävlingar'));}
     if(row)return value.replace(trim,row[index]);
     let result=value;
     result=result.replace(/(^|\s)([123])\. sija(?=:)/g,(_,space,n)=>space+(lang==='en'?['1st place','2nd place','3rd place'][n-1]:['1:a plats','2:a plats','3:e plats'][n-1]));

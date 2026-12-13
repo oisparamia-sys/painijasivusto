@@ -32,7 +32,7 @@
  scroller.tabIndex=0;scroller.setAttribute('role','region');scroller.setAttribute('aria-labelledby',title.id);
  const history=node('section',undefined,'service-notice-history');history.id='service-notice-history';history.translate=false;const historyTitle=node('h3'),historyEmpty=node('p'),historyList=node('ul');history.append(historyTitle,historyEmpty,historyList);document.getElementById('home-notifications')?.append(history);
  historyTitle.tabIndex=-1;
- let data=null,fingerprints=new Map(),busy=false,boundary,serverOffset=0,authoritative=false,acceptGeneration=0,selection=null,returnFocus=null,painted='',listSignature='',listLimit=30;
+ let data=null,fingerprints=new Map(),busy=false,boundary,serverOffset=0,authoritative=false,acceptGeneration=0,selection=null,returnFocus=null,painted='',listSignature='',listLimit=30,lastReceivedAt=0,latestCheckedAt=0;
  function readDismissals(){try{const saved=JSON.parse(localStorage.getItem(dismissKey)||'null');if(saved?.version===1&&Array.isArray(saved.items)&&saved.items.length<=2000)return new Map(saved.items.filter(n=>typeof n?.id==='string'&&n.id.length<=200&&/^[a-f0-9]{64}$/.test(n.fingerprint)).map(n=>[n.id,n.fingerprint]));}catch{}return new Map();}
  let dismissed=readDismissals();
  const current=()=>active(data?.notices||[],Date.now()+serverOffset),unread=()=>current().filter(n=>dismissed.get(n.id)!==fingerprints.get(n.id));
@@ -65,29 +65,34 @@
   const previous=listSignature;renderHistory();pump();if(Number.isFinite(next))boundary=setTimeout(render,Math.min(2147483647,Math.max(1,next-now+10)));if(previous!==listSignature)root.dispatchEvent(new Event('paini-notices-change'));
  }
  function dismiss(){
-  if(!selection)return;const latest=readDismissals();for(const [id,value]of dismissed)if(!latest.has(id))latest.set(id,value);latest.delete(selection.id);latest.set(selection.id,selection.key);const activeKeys=new Map(current().map(n=>[n.id,fingerprints.get(n.id)])),entries=[...latest];dismissed=new Map([...entries.filter(([id,value])=>activeKeys.get(id)===value),...entries.filter(([id,value])=>activeKeys.get(id)!==value).slice(-1000)]);try{localStorage.setItem(dismissKey,JSON.stringify({version:1,items:[...dismissed].map(([id,fingerprint])=>({id,fingerprint}))}));}catch{/* Explicit choices still apply to this page when storage is blocked. */}
+  if(!selection)return;const latest=readDismissals();for(const [id,value]of dismissed)if(!latest.has(id))latest.set(id,value);latest.delete(selection.id);latest.set(selection.id,selection.key);const activeKeys=new Map(current().map(n=>[n.id,fingerprints.get(n.id)])),entries=[...latest];dismissed=new Map([...entries.filter(([id,value])=>activeKeys.get(id)===value),...entries.filter(([id,value])=>activeKeys.get(id)!==value).slice(-1000)]);try{localStorage.setItem(dismissKey,JSON.stringify({version:1,changeId:root.crypto.randomUUID(),items:[...dismissed].map(([id,fingerprint])=>({id,fingerprint}))}));}catch{/* Explicit choices still apply to this page when storage is blocked. */}
   endDialog();render();
  }
  close.addEventListener('click',dismiss);dialog.addEventListener('cancel',e=>{e.preventDefault();dismiss();});
  // Outside clicks never close the native dialog. An unrelated app-level close
  // does not silently count as consent or dismissal.
  dialog.addEventListener('close',()=>{modalChanged();setTimeout(pump,0);});document.addEventListener('close',()=>setTimeout(pump,0),true);
- async function accept(value,isLegacy=false){
+ async function accept(value,isLegacy=false,persist=true){
+  if(!isLegacy){const stamp=Date.parse(value.checkedAt);if(stamp<latestCheckedAt)return;latestCheckedAt=stamp;}
   const mine=++acceptGeneration,entries=await Promise.all(value.notices.map(async n=>[n.id,await fingerprint(n)]));if(mine!==acceptGeneration||isLegacy&&authoritative)return;
-  data=value;fingerprints=new Map(entries);if(!isLegacy){authoritative=true;try{localStorage.setItem(cacheKey,JSON.stringify(value));}catch{}}render();
+  data=value;fingerprints=new Map(entries);if(!isLegacy){authoritative=true;lastReceivedAt=Date.now();if(persist)try{localStorage.setItem(cacheKey,JSON.stringify(value));}catch{}}render();
  }
- try{const saved=JSON.parse(localStorage.getItem(cacheKey)||'null');if(valid(saved)){authoritative=true;accept(saved);}}catch{}
+ try{const saved=JSON.parse(localStorage.getItem(cacheKey)||'null');if(valid(saved)){authoritative=true;accept(saved,false,false);}}catch{}
  async function fallback(signal){
   if(authoritative)return;try{const r=await fetch('tiedotteet.json',{cache:'no-store',signal});if(!r.ok)return;const value=await r.json();if(value.version!==1||!Array.isArray(value.notices)||value.notices.length>1000)return;
    const notices=value.notices.filter(n=>n&&typeof n.message==='string'&&n.message.length<=2000&&(!n.expiresAt||Number.isFinite(Date.parse(n.expiresAt)))).map((n,index)=>({id:'legacy-'+index,kind:'info',priority:'normal',targets:['all'],publishAt:null,expiresAt:n.expiresAt||null,translations:{fi:{title:'Palvelutiedote',body:n.message},en:{title:'Service notice',body:typeof n.en==='string'?n.en:n.message},sv:{title:'Servicemeddelande',body:typeof n.sv==='string'?n.sv:n.message}}}));await accept({notices},true);
   }catch{}
  }
- async function refresh(){
-  render();if(busy||document.hidden||navigator.onLine===false)return;busy=true;const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000),started=Date.now();
-  try{const r=await fetch(endpoint,{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:controller.signal});if(!r.ok)throw Error('notices');const value=await r.json();if(!valid(value))throw Error('shape');serverOffset=Date.parse(value.checkedAt)-(started+Date.now())/2;await accept(value);
+ async function refresh(force=true){
+  if(!force)try{const saved=JSON.parse(localStorage.getItem(cacheKey)||'null');if(valid(saved)&&Date.parse(saved.checkedAt)>latestCheckedAt)await accept(saved,false,false);}catch{}
+  render();if(busy||document.hidden||navigator.onLine===false||!force&&Date.now()-lastReceivedAt<30000)return;busy=true;const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000),started=Date.now();
+  try{const r=await fetch(endpoint,{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:'{}',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:controller.signal});if(!r.ok)throw Error('notices');const value=await r.json();if(!valid(value))throw Error('shape');if(Date.parse(value.checkedAt)>=latestCheckedAt)serverOffset=Date.parse(value.checkedAt)-(started+Date.now())/2;await accept(value);
   }catch{await fallback(controller.signal);}finally{clearTimeout(timeout);busy=false;}
  }
  root.PAINI_NOTICES=Object.freeze({refresh,unread:()=>unread().length,isOpen:()=>dialog.open});
- root.addEventListener('storage',e=>{if(e.key===dismissKey||e.key===null){dismissed=readDismissals();render();}});
- root.addEventListener('paini-language-change',()=>{painted='';render();});for(const event of ['online','focus'])root.addEventListener(event,refresh);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});setInterval(refresh,30000);refresh();
+ root.addEventListener('storage',e=>{
+  if(e.key===cacheKey&&e.newValue){try{const value=JSON.parse(e.newValue);if(valid(value))void accept(value,false,false);}catch{}return;}
+  if(e.key===dismissKey||e.key===null){dismissed=readDismissals();if(selection&&dismissed.get(selection.id)===selection.key)selection.manual=false;render();}
+ });
+ root.addEventListener('paini-language-change',()=>{painted='';render();});for(const event of ['online','focus'])root.addEventListener(event,()=>refresh(false));document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh(false);});setInterval(()=>refresh(false),30000);refresh();
 })(typeof window==='undefined'?globalThis:window);

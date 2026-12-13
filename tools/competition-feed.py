@@ -16,6 +16,8 @@ def person_fold(value):
  return re.sub(r'(?<=[^\W\d_])[-‐‑‒–—−](?=[^\W\d_])','',value)
 class Collector:
  reader_source_url=staticmethod(L.source_url)
+ parse_numbered=staticmethod(L.parse_list)
+ def evidence_database(self):return S.connection(self.root)
  def __init__(self,root,reader=None):self.root=pathlib.Path(root);self.reader=reader or L.Reader();self.lock=threading.RLock();self.scan_depth=0
  @contextlib.contextmanager
  def scan_guard(self):
@@ -309,6 +311,17 @@ def export_public(service,catalog=None):
   if value and value.get('coreRevision')!=metadata['revision'] and value.get('competition',{}).get('id')==event['id']:
    value=service.rebind(value,event)
   if not value or value.get('competition',{}).get('id')!=event['id']:value=INDEX.accepted(service,event,event['id'],docs)
+  if event.get('resultSource'):
+   people={row['resultId']:row for row in docs['bySource'].get(INDEX.canonical(event['resultSource']),{}).get('rows',[])}
+   before=json.dumps(value.get('matches',[]),sort_keys=True)
+   INDEX.numbered_metadata(service,value.get('matches',[]),people)
+   if json.dumps(value.get('matches',[]),sort_keys=True)!=before:
+    with service.database()as db:
+     db.execute('insert or replace into live_documents values (?,?)',(event['id'],json.dumps(value)))
+     for match in value.get('matches',[]):
+      if not match.get('numberSource'):continue
+      db.execute('update live_matches set number=? where id=? and competition_id=?',(match['number'],match['id'],event['id']))
+      db.execute('update live_match_details set payload=? where id=? and competition_id=?',(json.dumps(match),match['id'],event['id']))
   snapshots[event['id']]={**value,'competition':event,'sourceDocuments':[]}
  value={'version':1,'coreRevision':metadata['revision'],'resultsRevision':metadata['results_revision'],'generatedAt':L.stamp(),'catalog':catalog,'snapshots':snapshots};raw=(json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n').encode()
  if len(raw)>16*1024*1024:raise ValueError('Kisat-vienti ylittää kokorajan; aiempaa julkaisua ei korvattu')

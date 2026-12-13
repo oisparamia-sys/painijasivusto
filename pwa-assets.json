@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "e81aff79883e4a3aba4060ee16da366cff34920e13c09214aa576dead2fca266",
+  "release": "f45cc09764c05c53ad7acee190b6107839ea552a55d4fa980167d539760e5fd7",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "bb316112731b9fe106f2245e4153c422d7e5be42baabb1d1b96b49493abc3962"
+      "sha256": "e3f3583f4d7966bbf5bc699af1d8048a6d3b12f7006c5bab0c81a9f491ed50fa"
     },
     {
       "file": "home-preview.js",
@@ -185,11 +185,11 @@
     },
     {
       "file": "i18n.js",
-      "sha256": "92fcc5efc712a95c5a64219683f6453b15e1a12b59c1fcd970f7b85b623b0647"
+      "sha256": "4a66499faa2aa45cd39bf5da77cf9682b58504885cd609e1e0d6436c5e1876a4"
     },
     {
       "file": "index.html",
-      "sha256": "4d3d4bd8b69061fc6ba8230b0fed29b317886e89be1ab0c4072c67351d044446"
+      "sha256": "22fdeb58c5318edbfe99251202409180c169777d42b02357c59ebfd8cab52274"
     },
     {
       "file": "kisat-data.js",
@@ -201,7 +201,7 @@
     },
     {
       "file": "kisat.js",
-      "sha256": "606fd26038decbe6d48737740bb09065a06e1a91b7d8f2630ef90bb931f763f3"
+      "sha256": "c4a54317f27fbf3871caab555e28c9d2e82e5cdd643968240a31dcd710108796"
     },
     {
       "file": "manifest.webmanifest",
@@ -221,7 +221,7 @@
     },
     {
       "file": "notices.js",
-      "sha256": "21d0a704ba801a86eed58330f34720e0639651f0108926bfc96609cf7361900b"
+      "sha256": "7e6d30a05e5a399624b87641983a524003b185282afe90cf205355563bfbf3ed"
     },
     {
       "file": "notifications.js",
@@ -241,7 +241,7 @@
     },
     {
       "file": "palaute.js",
-      "sha256": "9211c4c83298200da35ac4e83e17187c5148f75699ec3df27e78ffd4832e6312"
+      "sha256": "ae76e967c3efb07b88447902c87b795f6bcaff6f6041f7246cb4cac88fa2ffeb"
     },
     {
       "file": "personal-tools.js",
@@ -273,7 +273,7 @@
     },
     {
       "file": "script.js",
-      "sha256": "72a9a12ec4d92f36f74b08f9a5419ade98d1ae2081d38baa9798108a9d4942ac"
+      "sha256": "25c7d644615cbd75d5c9ce79ad4a093ad9fc20b1faaa9b4c8e05cd2f6b6bdb07"
     },
     {
       "file": "search-assist.js",
@@ -285,7 +285,7 @@
     },
     {
       "file": "site-extras.js",
-      "sha256": "1b3cf26488bbb08e7b41f71d5077f61f99d6c55021ec67f72e3350ddaa8634b8"
+      "sha256": "9ce53c32c78a8297d26006dfc11a8d9e8302dce08b06c46d71c9af4d4c94b0c6"
     },
     {
       "file": "site-features.js",
@@ -321,11 +321,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "8fd269fea06ad55e7988d4433bba8d23b8b9b0f8a39144dcff4671f01f35b7a6"
+      "sha256": "d4b21b3a8b7bbbe4ff101cfd2ff7ddd189a4f730f9e105dbd19c01209986db7f"
     },
     {
       "file": "translations.js",
-      "sha256": "c25405ab68e1737feb26b335169db00695e247ace13ab3ac912ded9f6e948853"
+      "sha256": "2acf02484bfee6c7383e261d3ccfd4b38666f2449cf643850566c6277ef06ddf"
     }
   ]
 }

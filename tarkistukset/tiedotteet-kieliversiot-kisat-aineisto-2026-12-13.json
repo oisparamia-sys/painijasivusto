@@ -1,0 +1,34 @@
+{
+  "base": "1cfdd33f7690f6eb533ddb070a1ca91eaa1d805b",
+  "candidate": "0e36375af1eccdbd0a114e480dbd11f9b91146ba",
+  "oldPlacementsPreservedExactly": 40636,
+  "oldBoutsPreservedExactly": 57286,
+  "placements": 41104,
+  "acceptedBouts": 58014,
+  "competitions": 351,
+  "helsinki": {
+    "matches": 728,
+    "numberedFromExactArchivedEvidence": 575,
+    "checkedAt": "2026-12-13T01:52:58.871751+00:00",
+    "bout556": {
+      "number": 556,
+      "winner": "blue",
+      "points": "0:6",
+      "method": "Selätys",
+      "numberSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0027.htm"
+    },
+    "partialWarningsRetained": true
+  },
+  "namesRemainSeparate": [
+    {
+      "id": "painija-000067",
+      "name": "Oliver Isokorpi",
+      "status": "unreviewed"
+    },
+    {
+      "id": "painija-040410",
+      "name": "Olivers Isokorpi",
+      "status": "unreviewed"
+    }
+  ]
+}
