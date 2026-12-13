@@ -72,12 +72,12 @@
  // Outside clicks never close the native dialog. An unrelated app-level close
  // does not silently count as consent or dismissal.
  dialog.addEventListener('close',()=>{modalChanged();setTimeout(pump,0);});document.addEventListener('close',()=>setTimeout(pump,0),true);
- async function accept(value,isLegacy=false,persist=true){
+ async function accept(value,isLegacy=false,persist=true,received=true){
   if(!isLegacy){const stamp=Date.parse(value.checkedAt);if(stamp<latestCheckedAt)return;latestCheckedAt=stamp;}
   const mine=++acceptGeneration,entries=await Promise.all(value.notices.map(async n=>[n.id,await fingerprint(n)]));if(mine!==acceptGeneration||isLegacy&&authoritative)return;
-  data=value;fingerprints=new Map(entries);if(!isLegacy){authoritative=true;lastReceivedAt=Date.now();if(persist)try{localStorage.setItem(cacheKey,JSON.stringify(value));}catch{}}render();
+  data=value;fingerprints=new Map(entries);if(!isLegacy){authoritative=true;if(received)lastReceivedAt=Date.now();if(persist)try{localStorage.setItem(cacheKey,JSON.stringify(value));}catch{}}render();
  }
- try{const saved=JSON.parse(localStorage.getItem(cacheKey)||'null');if(valid(saved)){authoritative=true;accept(saved,false,false);}}catch{}
+ try{const saved=JSON.parse(localStorage.getItem(cacheKey)||'null');if(valid(saved)){authoritative=true;accept(saved,false,false,false);}}catch{}
  async function fallback(signal){
   if(authoritative)return;try{const r=await fetch('tiedotteet.json',{cache:'no-store',signal});if(!r.ok)return;const value=await r.json();if(value.version!==1||!Array.isArray(value.notices)||value.notices.length>1000)return;
    const notices=value.notices.filter(n=>n&&typeof n.message==='string'&&n.message.length<=2000&&(!n.expiresAt||Number.isFinite(Date.parse(n.expiresAt)))).map((n,index)=>({id:'legacy-'+index,kind:'info',priority:'normal',targets:['all'],publishAt:null,expiresAt:n.expiresAt||null,translations:{fi:{title:'Palvelutiedote',body:n.message},en:{title:'Service notice',body:typeof n.en==='string'?n.en:n.message},sv:{title:'Servicemeddelande',body:typeof n.sv==='string'?n.sv:n.message}}}));await accept({notices},true);

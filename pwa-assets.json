@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "f45cc09764c05c53ad7acee190b6107839ea552a55d4fa980167d539760e5fd7",
+  "release": "d042548dfa30fa70708851f1b3ede11bb3182315f7cb6ac4918999e846dd3c41",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -221,7 +221,7 @@
     },
     {
       "file": "notices.js",
-      "sha256": "7e6d30a05e5a399624b87641983a524003b185282afe90cf205355563bfbf3ed"
+      "sha256": "caf9c6ef0cd99b4d045eb595d5de4f8fb768a0a55c34f518928d8af9fee97463"
     },
     {
       "file": "notifications.js",

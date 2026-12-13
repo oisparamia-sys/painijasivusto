@@ -13,3 +13,5 @@ Helsinki Openin hyväksyttyyn tulokseen voidaan liittää puuttuva näyttönumer
 Tulokseton kortti kertoo jatkossa, että tulosta ei ole tässä tallennetussa aineistossa. Se ei väitä, ettei tulosta olisi lähteessä. Osittaisuuden ja epäonnistuneiden lähdeosien varoitukset säilyvät.
 
 Julkaisuvarmistus: kaikki pakolliset GitHub-testit, juuri testatun pääversion Pages-julkaisu, julkisen sivun ottelu 556 (Aleksius Lampila, selätys, 0–6), aineistoversiot ja alkuperäisten käyttäjämuutosten säilyminen. Tulokset kirjataan tarkistukset-kansioon sekä lopulliset julkaisutiedot muutospyyntöön.
+
+Taustalla avatun välilehden ensikäynnistys tarkistetaan erikseen: levyltä luettu vanha välimuisti ei ole juuri verkosta tai toisesta välilehdestä vastaanotettu tarkistus. Sen lukeminen ei saa aloittaa verkkotarkistuksen 30 sekunnin odotusaikaa.
