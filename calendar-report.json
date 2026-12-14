@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-19067-0r",
+      "eventId": "painiliitto-19481-0r",
       "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-12T23:27:17Z",
+      "checkedAt": "2026-12-13T23:28:12Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -34,81 +34,49 @@
   ],
   "changes": [
     {
-      "id": "painiliitto-19067-0r",
+      "id": "painiliitto-19481-0r",
       "before": {
-        "id": "painiliitto-19067-0r",
-        "title": "Helsinki Open",
-        "start": "2026-12-11",
-        "end": "2026-12-13",
-        "location": "Helsinki (HPM)",
-        "category": "international",
-        "tags": [
-          "Vapaapaini",
-          "U9",
-          "U11",
-          "U13",
-          "U14",
-          "U15",
-          "U17"
-        ],
-        "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. Kisakanslia Urheassa to 10.12. klo 16–21. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+        "id": "painiliitto-19481-0r",
+        "title": "Himberg-haastajaryhmän leiri",
+        "start": "2026-12-14",
+        "end": "2026-12-17",
+        "location": "Kuortane OTC",
+        "category": "camp",
+        "tags": [],
+        "description": "Leirikutsu",
+        "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
         "links": [
           {
-            "label": "Kilpailukutsu",
-            "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
-          },
-          {
-            "label": "Invitation",
-            "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
-          },
-          {
-            "label": "Tulospalvelu",
-            "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+            "label": "Leirikutsu",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-10T06:03:16Z"
+        "verifiedAt": "2026-12-03T06:00:19Z"
       },
       "after": {
-        "id": "painiliitto-19067-0r",
-        "title": "Helsinki Open",
-        "start": "2026-12-11",
-        "end": "2026-12-13",
-        "location": "Helsinki (HPM)",
-        "category": "international",
-        "tags": [
-          "Vapaapaini",
-          "U9",
-          "U11",
-          "U13",
-          "U14",
-          "U15",
-          "U17"
-        ],
-        "description": "Vapaapaini, Pasilan urheiluhalli, Radiokatu 22. Kisakanslia Urheassa to 10.12. klo 16–21. La 12.12. FS 17+ klo 16.30 ja WW 17+ klo 17.00; ilmoittautuminen 6.12. mennessä tai 900 painijan täyttyessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/helsinki-open-10/",
+        "id": "painiliitto-19481-0r",
+        "title": "Himberg-haastajaryhmän leiri",
+        "start": "2026-12-14",
+        "end": "2026-12-17",
+        "location": "Kuortane OTC",
+        "category": "camp",
+        "tags": [],
+        "description": "Leirikutsu",
+        "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
         "links": [
           {
-            "label": "Kilpailukutsu",
-            "href": "https://www.painimiehet.fi/kutsu-helsinki-open-turnaus-2026/"
-          },
-          {
-            "label": "Invitation",
-            "href": "https://www.painimiehet.fi/invitation-helsinki-open-wrestling-tournament-2026/"
-          },
-          {
-            "label": "Tulospalvelu",
-            "href": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+            "label": "Leirikutsu",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-12T23:27:17Z"
+        "verifiedAt": "2026-12-13T23:28:12Z"
       }
     }
   ],
-  "checkedAt": "2026-12-12T23:27:17Z",
+  "checkedAt": "2026-12-13T23:28:12Z",
   "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "a562bc41c3fff013e4126ce57134867d7b63e0b246ef5974b5dea956708846fe"
+  "baseSha256": "ba763482b443648805d679e2bd1c074f14b23b3d363315edd166d159de6c7ca6"
 }
