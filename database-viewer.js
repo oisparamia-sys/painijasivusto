@@ -3,6 +3,17 @@
  if(location.protocol==='file:'){document.getElementById('database-status').textContent='Avaa tietokanta minillä Avaa tietokanta.command -tiedostosta. Se käynnistää tietokantaikkunan.';return;}
  const $=id=>document.getElementById(id),hash=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))).map(n=>n.toString(16).padStart(2,'0')).join('');
  let bundle,status,extra={},page=0,local=false;
+ // A stalled loopback request must not leave the inspector loading forever.
+ // Only retry this read-only startup probe; publication integrity checks below
+ // still apply when the validated static data is used as the fallback.
+ async function localStatus(){
+  for(let attempt=0;attempt<2;attempt++){
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
+   try{const response=await fetch('api/database',{signal:controller.signal,cache:'no-store'});if(!response.ok)return null;return await response.json();}
+   catch(error){if(attempt===1)return null;}
+   finally{clearTimeout(timer);}
+  }
+ }
  const labels={registration_count:'Ilmoittautujia',checked_at:'Tarkistettu',state:'Tila',number:'Ottelunumero',created_at:'Luotu',kind:'Tietotyyppi',interval_seconds:'Tarkistusväli (s)',stale:'Vanhentunut',mat:'Matto',estimated_start:'Arvioitu aika',red_athlete_id:'Punaisen painijatunnus',blue_athlete_id:'Sinisen painijatunnus',result_state:'Tuloksen tila',start_date:'Alkaa',end_date:'Päättyy',location:'Paikka',verified_at:'Tarkistettu',status:'Tila',matches:'Otteluita',wins:'Voittoja',losses:'Tappioita',id:'Tunnus',name:'Nimi',title:'Kilpailu',details:'Paikka ja aika',points:'Pisteet',method:'Voittotapa',code:'Voittotapa',round:'Kierros',competitions:'Kilpailuja',placements:'Sijoituksia',source:'Lähde',sha256:'Tarkistussumma',fetchedAt:'Haettu',fetched_at:'Haettu',resultId:'Tulostunnus',athleteId:'Painijatunnus',athlete_id:'Painijatunnus',competition:'Kilpailu',competition_id:'Kilpailutunnus',place:'Sijoitus',club:'Seura',category:'Sarja',weight:'Paino',red:'Punaisen tulostunnus',blue:'Sinisen tulostunnus',winner:'Voittajan tulostunnus'};
  const row=(columns,values)=>Object.fromEntries(columns.map((c,i)=>[c,values[i]]));
  async function verified(entry){const res=await fetch(entry.file+'?v='+entry.sha256);if(!res.ok)throw Error();const text=await res.text();if(await hash(text)!==entry.sha256)throw Error('Aineistoversio muuttui');return text;}
@@ -61,7 +72,7 @@
   finally{if(token===request)scroll.setAttribute('aria-busy','false');}
  }
  try{
-  if(['127.0.0.1','localhost'].includes(location.hostname)){const response=await fetch('api/database');if(response.ok){status=await response.json();local=true;}}
+  if(['127.0.0.1','localhost'].includes(location.hostname)){status=await localStatus();local=!!status;}
   if(!local){const io=window.PAINI_DATA_IO.create({base:new URL('.',location.href),fetch,hash});status=await (await fetch('database-public-index.json',{cache:'no-store'})).json();const manifest=await io.manifest();if(manifest.databaseRevision!==(status.resultsRevision||status.revision))throw Error('Tietokannan julkaisuversiot eroavat');bundle=await io.bundle(manifest,true);}
   $('database-status').textContent='Tietokannassa '+status.tables.competitions+' kilpailua, '+status.tables.placements+' sijoitusta ja '+status.tables.matches+' ottelua. Vain luku.';
   function route(){const params=new URLSearchParams(location.hash.slice(1)),table=params.get('table');if([...$('database-table').options].some(o=>o.value===table))$('database-table').value=table;$('database-query').value=params.get('query')||'';sortOptions(params.get('sort'));page=/^[1-9]\d{0,5}$/.test(params.get('sivu')||'')?Number(params.get('sivu'))-1:0;render();}

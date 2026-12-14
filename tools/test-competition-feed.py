@@ -8,6 +8,28 @@ class Reader:
   if self.fail:raise OSError('offline')
   return {'version':1,'competition':{'id':key,'title':'Test','date':'2026-12-05','sourceUrl':'https://turniereklassisch.ringerdb.de/FT/2026/FI/test/indexFIN.htm'},'checkedAt':'2026-12-02T00:00:00Z','matches':[{'id':'one','number':1,'red':{'name':'A','club':'Seura A'},'blue':{'name':'B','club':'Seura B'},'state':'finished','winner':self.winner,'result':'PV','points':'2:0'}],'participants':[],'stale':False}
 class Feed(unittest.TestCase):
+ def test_saved_snapshot_survives_weekend_end_and_calendar_only_exports(self):
+  import contextlib,copy,types
+  from unittest.mock import patch
+  with tempfile.TemporaryDirectory()as tmp,sqlite3.connect(':memory:')as db:
+   db.executescript("create table metadata(key text,value text);insert into metadata values('revision','core');insert into metadata values('results_revision','results');create table live_documents(id text,payload text);")
+   key='a'*24;event={'id':key,'title':'Completed event','origin':'live','group':'ongoing','date':'2026-12-12'}
+   stored={'version':1,'coreRevision':'core','competition':event.copy(),'checkedAt':'2026-12-13T15:34:17Z','entriesCheckedAt':'2026-12-11T02:34:00Z','registrationCount':883,'stale':False,'issues':['Source remains partial'],'matches':[{'id':'accepted','number':556,'winner':'blue','points':'0:6','numberSource':'https://example.test/official'}],'participants':[{'id':'entry'}]}
+   db.execute('insert into live_documents values (?,?)',(key,json.dumps(stored)))
+   service=types.SimpleNamespace(root=pathlib.Path(tmp),database=lambda:contextlib.nullcontext(db))
+   historical={'id':'b'*24,'origin':'accepted','group':'finished'}
+   with patch.object(F.INDEX,'core',return_value={}):
+    # The same collector exports both Sunday live data and Monday's accepted
+    # results/calendar. A date/state transition must never drop saved details.
+    for group,origin in [('ongoing','live'),('finished','accepted'),('finished','accepted')]:
+     event.update(group=group,origin=origin)
+     catalog={'version':1,'competitions':[event,historical]}
+     F.export_public(service,catalog)
+     result=json.loads((service.root/'kisat-public.json').read_text())
+     expected=copy.deepcopy(stored);expected.update(competition=event,sourceDocuments=[])
+     self.assertEqual(result['snapshots'][key],expected)
+     self.assertNotIn(historical['id'],result['snapshots'])
+   self.assertEqual(json.loads(db.execute('select payload from live_documents').fetchone()[0]),stored)
  def test_common_database_preserves_accepted_tables_and_queues_changed_results(self):
   with tempfile.TemporaryDirectory()as tmp:
    root=pathlib.Path(tmp);file=root/'seed.sqlite';db=sqlite3.connect(file);db.executescript("create table metadata(key text,value text);insert into metadata values('revision','accepted');create table athletes(id text primary key,name text);create table placements(id text primary key,competition_id text,athlete_id text,name text,club text);create table matches(id text);insert into matches values('accepted-match');");db.commit();db.close();(root/'tietokanta.sqlite.gz').write_bytes(gzip.compress(file.read_bytes()))

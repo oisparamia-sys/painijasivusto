@@ -1,5 +1,15 @@
 const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('./_fixtures.cjs');
+test('a stalled local database startup retries its read-only request and renders the real database',async({page})=>{
+ let calls=0,release;const held=new Promise(resolve=>release=resolve);
+ await page.route('**/api/database',async route=>{calls++;if(calls===1){await held;return route.abort().catch(()=>{});}return route.continue();});
+ try{await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await expect(page.locator('#database-rows tr')).toHaveCount(50);expect(calls).toBe(2);}
+ finally{release();}
+});
+test('an unavailable local database uses the verified static dataset without an endless loading state',async({page})=>{
+ let calls=0;await page.route('**/api/database',route=>{calls++;return route.abort('connectionrefused');});
+ await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');await expect(page.locator('#database-rows tr')).toHaveCount(50);expect(calls).toBe(2);
+});
 for(const mode of ['local','public'])test(`database ${mode} supports Unicode search, global sorting, paging and responsive records`,async({page})=>{
  if(mode==='public')await page.route('**/api/database*',route=>route.fulfill({status:404,body:'not local'}));
  await page.goto('/tietokanta.html');await expect(page.locator('#database-status')).toContainText('Vain luku.');

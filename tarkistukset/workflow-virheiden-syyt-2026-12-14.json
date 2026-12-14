@@ -1,0 +1,1023 @@
+{
+  "checkedOn": "2026-12-14",
+  "repository": "oisparamia-sys/painijasivusto",
+  "sampleSize": 100,
+  "counts": {
+    "skipped": 31,
+    "failure": 16,
+    "success": 51,
+    "cancelled": 2
+  },
+  "runs": [
+    {
+      "id": 49223082926,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49223082926",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "300af2f7454a6ea3eda6a7650a441ac9ca91bcfb",
+      "createdAt": "2026-12-14T05:55:40Z",
+      "cause": null
+    },
+    {
+      "id": 49223071606,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49223071606",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "dc458cf86d13b9d2adac72ad725bf76e42e861dc",
+      "createdAt": "2026-12-14T05:55:34Z",
+      "cause": "finished-snapshot-omitted"
+    },
+    {
+      "id": 49221970338,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49221970338",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "300af2f7454a6ea3eda6a7650a441ac9ca91bcfb",
+      "createdAt": "2026-12-14T05:46:40Z",
+      "cause": null
+    },
+    {
+      "id": 49179020135,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49179020135",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "300af2f7454a6ea3eda6a7650a441ac9ca91bcfb",
+      "createdAt": "2026-12-13T23:29:32Z",
+      "cause": null
+    },
+    {
+      "id": 49179012760,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49179012760",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "03ca39c299d64d9b39ba78fc67e6bf35faa77dd1",
+      "createdAt": "2026-12-13T23:29:27Z",
+      "cause": "finished-snapshot-omitted"
+    },
+    {
+      "id": 49178918174,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49178918174",
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "event": "push",
+      "conclusion": "success",
+      "head": "e9cb138afabd781e708a1f9d75562aa3f7a51e1b",
+      "createdAt": "2026-12-13T23:28:28Z",
+      "cause": null
+    },
+    {
+      "id": 49160762729,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49160762729",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "300af2f7454a6ea3eda6a7650a441ac9ca91bcfb",
+      "createdAt": "2026-12-13T20:37:24Z",
+      "cause": null
+    },
+    {
+      "id": 49156308051,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49156308051",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "8f6bf12acd57a6d65d71d36a710e799c7e4b7b97",
+      "createdAt": "2026-12-13T19:55:54Z",
+      "cause": null
+    },
+    {
+      "id": 49156254647,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49156254647",
+      "name": "Sivuston toimintakunto",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "89628ce2a00c3d17e3abd7310a509ac6f936c50c",
+      "createdAt": "2026-12-13T19:55:23Z",
+      "cause": null
+    },
+    {
+      "id": 49131933405,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49131933405",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "89628ce2a00c3d17e3abd7310a509ac6f936c50c",
+      "createdAt": "2026-12-13T16:06:45Z",
+      "cause": null
+    },
+    {
+      "id": 49128715214,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49128715214",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "7929e854455a1ffca16e3a502918dff05ed57c95",
+      "createdAt": "2026-12-13T15:36:15Z",
+      "cause": null
+    },
+    {
+      "id": 49128706478,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49128706478",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "682e90d89e8d66d949ee875c7bc4891b82e3f8aa",
+      "createdAt": "2026-12-13T15:36:10Z",
+      "cause": null
+    },
+    {
+      "id": 49123409982,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49123409982",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "7929e854455a1ffca16e3a502918dff05ed57c95",
+      "createdAt": "2026-12-13T14:45:37Z",
+      "cause": null
+    },
+    {
+      "id": 49102718574,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49102718574",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "7929e854455a1ffca16e3a502918dff05ed57c95",
+      "createdAt": "2026-12-13T11:15:26Z",
+      "cause": null
+    },
+    {
+      "id": 49099357803,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49099357803",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "success",
+      "head": "7929e854455a1ffca16e3a502918dff05ed57c95",
+      "createdAt": "2026-12-13T10:38:48Z",
+      "cause": null
+    },
+    {
+      "id": 49099168874,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49099168874",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "1cfdd33f7690f6eb533ddb070a1ca91eaa1d805b",
+      "createdAt": "2026-12-13T10:36:44Z",
+      "cause": null
+    },
+    {
+      "id": 49095259670,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49095259670",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "1cfdd33f7690f6eb533ddb070a1ca91eaa1d805b",
+      "createdAt": "2026-12-13T09:54:49Z",
+      "cause": null
+    },
+    {
+      "id": 49095232150,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49095232150",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "2631a01f094b53cb90811cf94db0efb97b2acbaa",
+      "createdAt": "2026-12-13T09:54:30Z",
+      "cause": null
+    },
+    {
+      "id": 49093664815,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49093664815",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "cancelled",
+      "head": "cdd7d6f28eb1ada1a4ae10d11e6ee9c7f868888f",
+      "createdAt": "2026-12-13T09:37:28Z",
+      "cause": null
+    },
+    {
+      "id": 49053580611,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49053580611",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "1cfdd33f7690f6eb533ddb070a1ca91eaa1d805b",
+      "createdAt": "2026-12-13T01:54:51Z",
+      "cause": null
+    },
+    {
+      "id": 49053573895,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49053573895",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "0e36375af1eccdbd0a114e480dbd11f9b91146ba",
+      "createdAt": "2026-12-13T01:54:46Z",
+      "cause": "near-name-test-assumption-already-fixed"
+    },
+    {
+      "id": 49050683358,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49050683358",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "1cfdd33f7690f6eb533ddb070a1ca91eaa1d805b",
+      "createdAt": "2026-12-13T01:21:56Z",
+      "cause": null
+    },
+    {
+      "id": 49043318360,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49043318360",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "1cfdd33f7690f6eb533ddb070a1ca91eaa1d805b",
+      "createdAt": "2026-12-13T00:01:16Z",
+      "cause": "stalled-local-database"
+    },
+    {
+      "id": 49040325009,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49040325009",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "326a48e4cc01c1dddeff215b14dede0604a0ccf5",
+      "createdAt": "2026-12-12T23:28:36Z",
+      "cause": null
+    },
+    {
+      "id": 49040318737,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49040318737",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "bbbbb7c5ae63d4d7ce0a5ed01e3ee290495de199",
+      "createdAt": "2026-12-12T23:28:32Z",
+      "cause": null
+    },
+    {
+      "id": 49040237903,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49040237903",
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "event": "push",
+      "conclusion": "success",
+      "head": "c3fb7a96b7e0a866b0f73c2f819f225a4c9d6bc7",
+      "createdAt": "2026-12-12T23:27:39Z",
+      "cause": null
+    },
+    {
+      "id": 49027541390,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49027541390",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "326a48e4cc01c1dddeff215b14dede0604a0ccf5",
+      "createdAt": "2026-12-12T21:18:57Z",
+      "cause": null
+    },
+    {
+      "id": 49026615442,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49026615442",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "a85b0d4444567cdde1cf3b70114fac61b4cdf137",
+      "createdAt": "2026-12-12T21:09:47Z",
+      "cause": null
+    },
+    {
+      "id": 49024072511,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49024072511",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "f40f684f38b63beca5fc57d4c880d44dff4ad64d",
+      "createdAt": "2026-12-12T20:44:38Z",
+      "cause": null
+    },
+    {
+      "id": 49024005687,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49024005687",
+      "name": "Sivuston toimintakunto",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "a85b0d4444567cdde1cf3b70114fac61b4cdf137",
+      "createdAt": "2026-12-12T20:43:56Z",
+      "cause": null
+    },
+    {
+      "id": 49023749492,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49023749492",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "success",
+      "head": "a85b0d4444567cdde1cf3b70114fac61b4cdf137",
+      "createdAt": "2026-12-12T20:41:21Z",
+      "cause": null
+    },
+    {
+      "id": 48979605264,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48979605264",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "76b2e7aa558b2423d77f52be3fef06f791dcfcbd",
+      "createdAt": "2026-12-12T13:25:42Z",
+      "cause": null
+    },
+    {
+      "id": 48975981232,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48975981232",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "4e83ec4d04c4e45e211a9b208a8f8d40f71eae12",
+      "createdAt": "2026-12-12T12:47:03Z",
+      "cause": null
+    },
+    {
+      "id": 48971859869,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48971859869",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "76b2e7aa558b2423d77f52be3fef06f791dcfcbd",
+      "createdAt": "2026-12-12T12:02:30Z",
+      "cause": "production-notice-interference-already-fixed"
+    },
+    {
+      "id": 48968968743,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48968968743",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "07d203b92cb197e44d6d583cdbcfd2a572752574",
+      "createdAt": "2026-12-12T11:30:36Z",
+      "cause": null
+    },
+    {
+      "id": 48968960054,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48968960054",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "2519c3780a1d9ce5bdb4600be4b5001ff92cd940",
+      "createdAt": "2026-12-12T11:30:31Z",
+      "cause": null
+    },
+    {
+      "id": 48968932207,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48968932207",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "07d203b92cb197e44d6d583cdbcfd2a572752574",
+      "createdAt": "2026-12-12T11:30:16Z",
+      "cause": null
+    },
+    {
+      "id": 48968723702,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48968723702",
+      "name": "Kilpailujen automaattihaku",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "07d203b92cb197e44d6d583cdbcfd2a572752574",
+      "createdAt": "2026-12-12T11:27:55Z",
+      "cause": null
+    },
+    {
+      "id": 48966292509,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48966292509",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "success",
+      "head": "07d203b92cb197e44d6d583cdbcfd2a572752574",
+      "createdAt": "2026-12-12T11:01:27Z",
+      "cause": null
+    },
+    {
+      "id": 48958643706,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48958643706",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "c8a01a0331dcc919f04b55e971b8fa15f3f024b1",
+      "createdAt": "2026-12-12T09:36:58Z",
+      "cause": null
+    },
+    {
+      "id": 48956881459,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48956881459",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "c8a01a0331dcc919f04b55e971b8fa15f3f024b1",
+      "createdAt": "2026-12-12T09:17:48Z",
+      "cause": null
+    },
+    {
+      "id": 48955778734,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48955778734",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "c8a01a0331dcc919f04b55e971b8fa15f3f024b1",
+      "createdAt": "2026-12-12T09:05:39Z",
+      "cause": null
+    },
+    {
+      "id": 48955771951,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48955771951",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "b738a50fe8767fde86a222d34570e29196df6ea9",
+      "createdAt": "2026-12-12T09:05:35Z",
+      "cause": "partial-source-test-assumption-already-fixed"
+    },
+    {
+      "id": 48955331573,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48955331573",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "75175300e8618f0d5dbae75bb806569eb346093d",
+      "createdAt": "2026-12-12T09:00:50Z",
+      "cause": null
+    },
+    {
+      "id": 48954589928,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48954589928",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "c8a01a0331dcc919f04b55e971b8fa15f3f024b1",
+      "createdAt": "2026-12-12T08:52:25Z",
+      "cause": null
+    },
+    {
+      "id": 48954223644,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48954223644",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "failure",
+      "head": "3ab31be7830c0402187c1067b8a70ba4d8065d0c",
+      "createdAt": "2026-12-12T08:48:22Z",
+      "cause": "stalled-local-database"
+    },
+    {
+      "id": 48942257787,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48942257787",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "c8a01a0331dcc919f04b55e971b8fa15f3f024b1",
+      "createdAt": "2026-12-12T06:34:17Z",
+      "cause": "pwa-and-mobile-timing"
+    },
+    {
+      "id": 48939873573,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48939873573",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "4b95884f2e38753784516d8bd86023cba2fd0708",
+      "createdAt": "2026-12-12T06:07:34Z",
+      "cause": null
+    },
+    {
+      "id": 48939867238,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48939867238",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "391e203757ac7717c8d3813961f88a1c2accd6e4",
+      "createdAt": "2026-12-12T06:07:30Z",
+      "cause": null
+    },
+    {
+      "id": 48939767558,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48939767558",
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "event": "push",
+      "conclusion": "success",
+      "head": "bf7bc0d71299b2f715e6f42a96b7d5359e7d034d",
+      "createdAt": "2026-12-12T06:06:23Z",
+      "cause": null
+    },
+    {
+      "id": 48890465374,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48890465374",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "4b95884f2e38753784516d8bd86023cba2fd0708",
+      "createdAt": "2026-12-11T22:35:55Z",
+      "cause": null
+    },
+    {
+      "id": 48884391353,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48884391353",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "f7d1f7c06320c85372b2265cc70ddea9971b5e3b",
+      "createdAt": "2026-12-11T21:58:10Z",
+      "cause": null
+    },
+    {
+      "id": 48884283646,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48884283646",
+      "name": "Sivuston toimintakunto",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "5707ecc659d6fb46c3c45a7e7c2a0689ab06b1c8",
+      "createdAt": "2026-12-11T21:57:31Z",
+      "cause": null
+    },
+    {
+      "id": 48828628384,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48828628384",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "5707ecc659d6fb46c3c45a7e7c2a0689ab06b1c8",
+      "createdAt": "2026-12-11T16:45:49Z",
+      "cause": null
+    },
+    {
+      "id": 48828608320,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48828608320",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "d402b02165946717edb3ab00372833469030b81c",
+      "createdAt": "2026-12-11T16:45:43Z",
+      "cause": "partial-source-test-assumption-already-fixed"
+    },
+    {
+      "id": 48826867784,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48826867784",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "5707ecc659d6fb46c3c45a7e7c2a0689ab06b1c8",
+      "createdAt": "2026-12-11T16:36:31Z",
+      "cause": null
+    },
+    {
+      "id": 48688113377,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48688113377",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "5707ecc659d6fb46c3c45a7e7c2a0689ab06b1c8",
+      "createdAt": "2026-12-11T01:11:47Z",
+      "cause": "stalled-local-database"
+    },
+    {
+      "id": 48682957771,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48682957771",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "7287f0571726c69d5224da0969809c1a94b21394",
+      "createdAt": "2026-12-11T00:35:46Z",
+      "cause": null
+    },
+    {
+      "id": 48682947151,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48682947151",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "32a5b13eae0a8b2059c6bee8eb03b75f231bf91f",
+      "createdAt": "2026-12-11T00:35:42Z",
+      "cause": null
+    },
+    {
+      "id": 48681417543,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48681417543",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "7287f0571726c69d5224da0969809c1a94b21394",
+      "createdAt": "2026-12-11T00:25:23Z",
+      "cause": null
+    },
+    {
+      "id": 48651999832,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48651999832",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "7287f0571726c69d5224da0969809c1a94b21394",
+      "createdAt": "2026-12-10T21:29:57Z",
+      "cause": "stalled-local-database"
+    },
+    {
+      "id": 48645029599,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48645029599",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "29d035178da61f3797fea34ae55aa1cfc19ea25c",
+      "createdAt": "2026-12-10T20:53:07Z",
+      "cause": null
+    },
+    {
+      "id": 48644903439,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48644903439",
+      "name": "Sivuston toimintakunto",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "fe13bbafae24b3ed22e445f1d2de13cbcb6bfb1b",
+      "createdAt": "2026-12-10T20:52:27Z",
+      "cause": null
+    },
+    {
+      "id": 48597004970,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48597004970",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "fe13bbafae24b3ed22e445f1d2de13cbcb6bfb1b",
+      "createdAt": "2026-12-10T16:46:47Z",
+      "cause": null
+    },
+    {
+      "id": 48589683774,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48589683774",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "success",
+      "head": "fe13bbafae24b3ed22e445f1d2de13cbcb6bfb1b",
+      "createdAt": "2026-12-10T16:11:57Z",
+      "cause": null
+    },
+    {
+      "id": 48589444663,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48589444663",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "13ee56b80dd0aa4906e1564e52076ba1c4e00d1a",
+      "createdAt": "2026-12-10T16:10:49Z",
+      "cause": null
+    },
+    {
+      "id": 48581821624,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48581821624",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "b89510ff4691ded858f8b5a06293f02239439e63",
+      "createdAt": "2026-12-10T15:33:27Z",
+      "cause": null
+    },
+    {
+      "id": 48498483427,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48498483427",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "13ee56b80dd0aa4906e1564e52076ba1c4e00d1a",
+      "createdAt": "2026-12-10T07:46:05Z",
+      "cause": null
+    },
+    {
+      "id": 48493531712,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48493531712",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "191524757f841bb3cc5e056b04f87fc861c8d668",
+      "createdAt": "2026-12-10T07:11:31Z",
+      "cause": null
+    },
+    {
+      "id": 48493516823,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48493516823",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "582f1e7bc8d93943e31a87e3e9658760b78a9499",
+      "createdAt": "2026-12-10T07:11:25Z",
+      "cause": null
+    },
+    {
+      "id": 48491984350,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48491984350",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "191524757f841bb3cc5e056b04f87fc861c8d668",
+      "createdAt": "2026-12-10T07:00:33Z",
+      "cause": null
+    },
+    {
+      "id": 48487866249,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48487866249",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "191524757f841bb3cc5e056b04f87fc861c8d668",
+      "createdAt": "2026-12-10T06:30:14Z",
+      "cause": null
+    },
+    {
+      "id": 48484429438,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48484429438",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "672a12f6c365210e0f6843053bb59f7fb666a986",
+      "createdAt": "2026-12-10T06:04:39Z",
+      "cause": null
+    },
+    {
+      "id": 48484415598,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48484415598",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "c267917d950d1b1dd99b06801d13efd65855358f",
+      "createdAt": "2026-12-10T06:04:33Z",
+      "cause": null
+    },
+    {
+      "id": 48484282329,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48484282329",
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "event": "push",
+      "conclusion": "success",
+      "head": "d520069b1111c79b560b647bd77416e0c0f3f466",
+      "createdAt": "2026-12-10T06:03:32Z",
+      "cause": null
+    },
+    {
+      "id": 48385888729,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48385888729",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "672a12f6c365210e0f6843053bb59f7fb666a986",
+      "createdAt": "2026-12-09T19:26:21Z",
+      "cause": null
+    },
+    {
+      "id": 48380685921,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48380685921",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "success",
+      "head": "eabeca9fa7326779598244d5349fa278583991ec",
+      "createdAt": "2026-12-09T19:00:33Z",
+      "cause": null
+    },
+    {
+      "id": 48380074599,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48380074599",
+      "name": "Sivuston toimintakunto",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "508ef395b4c09871799704bab5b4872c4416f2ba",
+      "createdAt": "2026-12-09T18:57:27Z",
+      "cause": null
+    },
+    {
+      "id": 48364121132,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48364121132",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "508ef395b4c09871799704bab5b4872c4416f2ba",
+      "createdAt": "2026-12-09T17:38:33Z",
+      "cause": null
+    },
+    {
+      "id": 48357986869,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48357986869",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "success",
+      "head": "508ef395b4c09871799704bab5b4872c4416f2ba",
+      "createdAt": "2026-12-09T17:08:52Z",
+      "cause": null
+    },
+    {
+      "id": 48357836403,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48357836403",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "eea0d25d2c3e80b7cbe5fbf43b0453a8641d8f84",
+      "createdAt": "2026-12-09T17:08:11Z",
+      "cause": null
+    },
+    {
+      "id": 48357701011,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48357701011",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "eea0d25d2c3e80b7cbe5fbf43b0453a8641d8f84",
+      "createdAt": "2026-12-09T17:07:33Z",
+      "cause": null
+    },
+    {
+      "id": 48357674256,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48357674256",
+      "name": "Puhelinselainten testit",
+      "event": "workflow_dispatch",
+      "conclusion": "failure",
+      "head": "324ffbd5f85907c7814a3dbda6a62de094a08ad0",
+      "createdAt": "2026-12-09T17:07:25Z",
+      "cause": "required-check-context-already-fixed"
+    },
+    {
+      "id": 48357039639,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48357039639",
+      "name": "Kilpailujen automaattihaku",
+      "event": "schedule",
+      "conclusion": "success",
+      "head": "eea0d25d2c3e80b7cbe5fbf43b0453a8641d8f84",
+      "createdAt": "2026-12-09T17:04:27Z",
+      "cause": null
+    },
+    {
+      "id": 48351755041,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48351755041",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "80e42676055e6d625043e45f60231ac4ef57dfac",
+      "createdAt": "2026-12-09T16:39:13Z",
+      "cause": null
+    },
+    {
+      "id": 48350786502,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48350786502",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "success",
+      "head": "eea0d25d2c3e80b7cbe5fbf43b0453a8641d8f84",
+      "createdAt": "2026-12-09T16:34:40Z",
+      "cause": null
+    },
+    {
+      "id": 48345688533,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48345688533",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "failure",
+      "head": "eea0d25d2c3e80b7cbe5fbf43b0453a8641d8f84",
+      "createdAt": "2026-12-09T16:10:45Z",
+      "cause": "search-test-read-before-completion-already-fixed"
+    },
+    {
+      "id": 48345552015,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48345552015",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "60020da4c96058794184826d3deda18dcf554972",
+      "createdAt": "2026-12-09T16:10:07Z",
+      "cause": null
+    },
+    {
+      "id": 48337811469,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48337811469",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "2aff8a8ed997705f2181223fa0a7ba10c816971f",
+      "createdAt": "2026-12-09T15:33:27Z",
+      "cause": null
+    },
+    {
+      "id": 48336661758,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48336661758",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "success",
+      "head": "60020da4c96058794184826d3deda18dcf554972",
+      "createdAt": "2026-12-09T15:28:06Z",
+      "cause": null
+    },
+    {
+      "id": 48328871800,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48328871800",
+      "name": "Puhelinselainten testit",
+      "event": "push",
+      "conclusion": "failure",
+      "head": "60020da4c96058794184826d3deda18dcf554972",
+      "createdAt": "2026-12-09T14:50:52Z",
+      "cause": "club-pagination-mobile-timing-already-addressed"
+    },
+    {
+      "id": 48328426600,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48328426600",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
+      "createdAt": "2026-12-09T14:48:41Z",
+      "cause": null
+    },
+    {
+      "id": 48323259112,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48323259112",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
+      "createdAt": "2026-12-09T14:23:32Z",
+      "cause": null
+    },
+    {
+      "id": 48323191181,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48323191181",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": "fb67e7fc50ea35323bf5133d3ca9490647a0b886",
+      "createdAt": "2026-12-09T14:23:12Z",
+      "cause": null
+    },
+    {
+      "id": 48321816984,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48321816984",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "cancelled",
+      "head": "942e53611c751b32c17e5e1086cbf1edb1b7f97b",
+      "createdAt": "2026-12-09T14:16:20Z",
+      "cause": null
+    },
+    {
+      "id": 48263950047,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48263950047",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
+      "createdAt": "2026-12-09T08:45:43Z",
+      "cause": null
+    },
+    {
+      "id": 48258582028,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48258582028",
+      "name": "Puhelinselainten testit",
+      "event": "pull_request",
+      "conclusion": "failure",
+      "head": "150e6b8ed60c0d5da5c6d58e361891fdab0fec50",
+      "createdAt": "2026-12-09T08:11:45Z",
+      "cause": "mac-only-screenshot-path-already-fixed"
+    },
+    {
+      "id": 48240973497,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48240973497",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
+      "createdAt": "2026-12-09T06:05:28Z",
+      "cause": null
+    },
+    {
+      "id": 48240741333,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48240741333",
+      "name": "Sivuston toimintakunto",
+      "event": "workflow_run",
+      "conclusion": "skipped",
+      "head": "8cc30cdfea78871d2421f602d1b2ecb64c8850eb",
+      "createdAt": "2026-12-09T06:03:47Z",
+      "cause": null
+    },
+    {
+      "id": 48240591269,
+      "url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48240591269",
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "event": "push",
+      "conclusion": "failure",
+      "head": "b1bfcbd652b49b5988c810190105e0f573d2ee5d",
+      "createdAt": "2026-12-09T06:02:29Z",
+      "cause": "rerun-branch-conflict-already-fixed"
+    }
+  ],
+  "preservation": {
+    "athletes": 40715,
+    "competitions": 351,
+    "placements": 41104,
+    "participants": 40960,
+    "matches": 58014,
+    "documents": 3,
+    "metadata": 6,
+    "calendar_events": 173
+  }
+}
