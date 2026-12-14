@@ -46,3 +46,12 @@ Aiempi muutos sulki vain yksittäisen ehdotuksen rivimuutokset. Nyt myös yhdeks
 ## Tarkistus ja julkaisu
 
 Pysyvät Python-, Node- ja selaintestit, kolme kieliversiota, puhelinkoot, muuttumaton hyväksytty aineisto sekä normaali suojattu GitHub-julkaisu. Siirrä tämä valmis suunnitelma testiraporttiin paikallisen toteutuksen ja tarkistusten valmistuttua; julkaisutulos ja lopulliset ajojen tunnisteet kirjataan muutospyyntöön.
+
+
+## Pakollisen GitHub-kierroksen lisähavainto
+
+Ajo 49358158535: 600 läpäistyä, 5 tarkoituksella ohitettua, yksi WebKit-testi läpäisi vasta uusinnalla. Julkaisu estyi oikein. Testin `outer and metadata disclosure choices survive filtering and queue refresh but reset when the page reopens` tallenne osoitti, että toimintojen tarkistukset onnistuivat, mutta koko 90 sekunnin testiaika kului lähes loppuun ennen viimeistä tarkistusta. Jokainen toiminto ja DOM-tallenne vei useita sekunteja koko ylläpidon aineistolla. Varsinaista väärää avaustilaa tai hävinnyttä päätöstä tallenne ei osoittanut.
+
+Rajattiin muutosjonon vuorovaikutustestien muu tulosaineisto yhteen kelvolliseen rekisterikilpailuun. Kaksi muutosehdotusta, oikea käyttöliittymä, suodatus, lataus, päätösvalinnat ja samat väitteet säilyvät. Ensimmäinen pääosioiden testi käyttää edelleen oikeaa täyttä aineistoa. Aikarajaa, uusintakäytäntöä tai epäluotettavan testin hylkäämistä ei muutettu. Uusi koko kierros vaaditaan ennen yhdistämistä.
+
+Korjauksen toistokoe: `review-disclosures.spec.cjs --workers=2 --repeat-each=3`, 45/45 läpäisi (2,5 min), ei uusintoja. Samat viisi testiä kolmessa selainkokoonpanossa, jokainen kolme kertaa. Pitkän vuorovaikutustestin WebKit-suoritus noin sekunti; oikean täyden aineiston pääosiotesti säilyi mukana.
