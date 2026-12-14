@@ -306,7 +306,10 @@ def export_public(service,catalog=None):
   metadata=dict(db.execute('select key,value from metadata'))
   saved={key:json.loads(payload) for key,payload in db.execute('select id,payload from live_documents') if key not in {'catalog','scan-status'}}
  for event in catalog['competitions']:
-  if event.get('origin')=='accepted' and event['group']=='finished':continue
+  # A finished event can still have a collected snapshot (bout numbers,
+  # registrations and source warnings) that the accepted results alone cannot
+  # reconstruct. Keep it after the weekend as well as during the competition.
+  if event.get('origin')=='accepted' and event['group']=='finished' and event['id'] not in saved:continue
   value=saved.get(event['id'])
   if value and value.get('coreRevision')!=metadata['revision'] and value.get('competition',{}).get('id')==event['id']:
    value=service.rebind(value,event)
