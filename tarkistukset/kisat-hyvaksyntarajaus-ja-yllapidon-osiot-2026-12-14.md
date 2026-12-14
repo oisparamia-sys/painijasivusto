@@ -1,0 +1,48 @@
+# Kisat-listan hyväksyntärajaus ja ylläpidon tiivistäminen 14.12.2026
+
+## Vahvistettu syy
+
+Ottelu 1212 löytyy sekä 13.12. arkistoidulta viralliselta sivulta että 14.12. uudelleen tarkistetulta sivulta: WW U14 GIRLS, 52 kg, Enya Fieldhouse–Hilla Ruotanen, VT 5:0 ja ottelupisteet 6:0. Sama lähderivi on yhteisen tietokannan live_match_details-taulussa. U14-sarjan sijoitukset ovat Helsinki Openin hyväksymättömässä muutosehdotuksessa 32837484fcabb9409bab66be2ccf9452a2a7cc47e61f5ab80e7471711eca636d. Nykyinen hyväksytty Hilla Ruotaselle kuuluva tulosrivi tulos-040891 on U17 53 kg -sarjasta. U14-ottelua ei saa liittää tämän väärän sarjan tulostunnukseen.
+
+Virallinen lähde: https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0064.htm .
+
+## Toteutus
+
+- Hyväksytty otteluprojektio ilmoittaa tietomallissa matchesScope=accepted. Valmis historiallinen kilpailu käyttää hyväksyttyä otteluaineistoa; lähderivit säilyvät erillisessä lähdeaineistossa.
+- Kisat-listassa näkyy ”Vain historiatietoihin hyväksytyt ottelut” ja toimiva linkki virallisiin tuloksiin ja ottelulistoihin. Hakutulos kertoo hyväksyttyjen tallennettujen otteluiden puuttumisesta, eikä väitä ottelua julkaisemattomaksi lähteessä. Suomen-, englannin- ja ruotsinkieliset tekstit vaihtuvat ilman sivulatausta.
+- Ottelua 1212 tai U14-sijoituksia ei hyväksytty tämän käyttöliittymäkorjauksen yhteydessä. Helsingin muutosehdotus on edelleen pending. Ei uusia tunnisteita, muuttuneita historiatuloksia tai muutoksia hyväksyntäpäätöksiin.
+- Ylläpidon yhdeksän suurta pääosiota ovat nyt natiiveja, itsenäisiä, oletuksena suljettuja details-osioita. Aiempi korjaus sulki vain yksittäisen ehdotuksen rivimuutokset, joten pääosiot ja koko kilpailutaulukko tekivät sivusta edelleen pitkän.
+- Mahdollisen kaksoiskilpailun esikatselua ei avata väkisin. Varoitus on edelleen näkyvissä yhteenvedossa ja otsikossa. Virheellisen lähdeosoitteen korjaus avaa tarvittaessa vain kyseisen esikatselun. Hyväksyntä, hylkäys, päätösvienti ja palautteiden kirjautuminen säilyvät.
+- Ylläpidon kalenterilinkki ja kuvaus osoittavat nykyiseen calendar-import-vastaanottoon vanhan ajastetun calendar-scan-haun sijaan.
+
+## Paikallinen testaus
+
+- Node 232/232; Python competition-index 16/16, competition-feed 6/6 ja shared-database 9/9. PWA-manifesti ja Service Worker muodostettiin työkalulla ja eheys tarkistettiin.
+- Ylläpito-, turvallisuus- ja asettelutestit kolmella selainkokoonpanolla: 51/51. Avautuminen, sulkeminen, itsenäisyys, uudelleenavaamisen suljettu oletustila, päätösvienti, kirjautuminen, tuonnin kaksoiskilpailuvaroitus ja puhelinasettelu tarkistettiin.
+- Kohdennetun 60 selaintapauksen ensimmäinen kierros: 56 läpäisi, 1 tarkoituksellinen ohitus, 3 epäonnistui uuden testin virheelliseen oletukseen varoitustekstistä. Aineiston todellinen stale-varoitus säilytettiin. Korjattu uusi testi käyttää itse määrittelemäänsä osittaista aineistoa, jotta myöhempi oikea U14-hyväksyntä ei riko testiolettamaa.
+- Seuraava kahden tiedoston kierros: 21/21. Lopullinen eristetty hyväksyntäselitteen ja virallisen lähdelinkin koe: 6/6 kolmessa selaimessa; FI → EN → SV → FI, tyhjä haku ja lähteeseen avautuva uusi välilehti tarkistettiin. Muut ehjän/osittaisen/vanhentuneen aineiston testit säilyvät ennallaan.
+- Täydellinen hyväksyttyjen taulujen ennen/jälkeen-vertailu: painijatunnukset, kilpailut, 41 104 sijoitusta, osallistujaviittaukset, 58 014 ottelua, alkuperäiset dokumentit, metadata ja 173 kalenteritapahtumaa täsmälleen samat. SQLite integrity_check ja foreign_key_check kunnossa. Ottelun 1212 alkuperäinen lähdepayload säilyi täsmälleen.
+
+Toteutus on tarkistettu paikallisesti. Lopulliset pakolliset GitHub-testit, julkaisu ja julkisen sivun varmennus kirjataan muutospyynnön kuvaukseen. Tämä raportti ei yksin tarkoita, että uusi käyttöliittymä olisi jo julkaistu.
+
+## Arkistoitu toteutussuunnitelma
+
+Alkuperäinen suunnitelma siirrettiin tähän toteutuksen ja paikallisten tarkistusten valmistuttua; suunnitelmat-kansio säilytettiin.
+
+# Kisat-listan hyväksyntärajaus ja ylläpidon suljetut osiot
+
+Kirjattu 14.12.2026. Toteutustila: työn alla. Käyttäjä pyysi korjaamaan ottelun 1212 puuttumisen selityksen säilyttäen historiatulosten hyväksynnän sekä sulkemaan ylläpidon pitkät osiot oletuksena.
+
+## Kisat
+
+Ottelu 1212 on lähdehavainto sarjassa WW U14 GIRLS, 52 kg: Enya Fieldhouse–Hilla Ruotanen, selätys 6–0. Havainto on arkistossa ja yhteisen tietokannan lähderivissä. U14-sijoitukset ovat Helsingin muutosehdotuksessa `32837484fcabb9409bab66be2ccf9452a2a7cc47e61f5ab80e7471711eca636d` edelleen hyväksymättä. Nykyinen hyväksytty sijoitus on Hilla Ruotaselle eri sarjasta, U17 53 kg. Sitä ei saa käyttää U14-ottelun pysyvänä tulosviittauksena.
+
+Päättyneen kilpailun listassa kerrotaan, että se näyttää hyväksytyt historiatulokset. Tyhjä haku ei väitä ottelua julkaisemattomaksi lähteessä. Näytetään suora linkki viralliseen tulospalveluun. Lähdehavainnot säilyvät tietokannassa ja hyväksyntäjonossa; niitä ei hyväksytä automaattisesti eikä tunnisteita luoda uudelleen.
+
+## Ylläpito
+
+Aiempi muutos sulki vain yksittäisen ehdotuksen rivimuutokset. Nyt myös yhdeksän suurta pääosiota suljetaan oletuksena. Jokainen avautuu itsenäisesti, ja tila säilyy sivun normaalin käytön aikana. Uudelleen avattu sivu alkaa suljettuna. Mahdollisen kaksoiskilpailun esikatselua ei avata väkisin; varoitus säilyy näkyvissä yhteenvedossa. Hyväksyntä, hylkäys, palautteiden kirjautuminen ja tuonnin toiminta säilyvät.
+
+## Tarkistus ja julkaisu
+
+Pysyvät Python-, Node- ja selaintestit, kolme kieliversiota, puhelinkoot, muuttumaton hyväksytty aineisto sekä normaali suojattu GitHub-julkaisu. Siirrä tämä valmis suunnitelma testiraporttiin paikallisen toteutuksen ja tarkistusten valmistuttua; julkaisutulos ja lopulliset ajojen tunnisteet kirjataan muutospyyntöön.

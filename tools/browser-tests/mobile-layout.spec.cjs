@@ -52,7 +52,7 @@ test('privacy uses the saved language and visual design and can change language 
 });
 
 test('maintenance and identity tables expose all values without horizontal scrolling on phones',async({page})=>{
- await page.goto('/yllapito.html');await expect(page.locator('#dataset-rows tr').first()).toBeVisible();await fits(page);await expect(page.locator('#year-total-competitions')).toHaveAttribute('data-label','Kilpailuja');
+ await page.goto('/yllapito.html');await page.locator('#admin-panel-current-title > summary').click();await expect(page.locator('#dataset-rows tr').first()).toBeVisible();await fits(page);await expect(page.locator('#year-total-competitions')).toHaveAttribute('data-label','Kilpailuja');
  await page.goto('/painijat.html');await page.locator('#person-search').fill('Tahir');await page.locator('#person-cards button').first().click();await page.locator('#open-split').click();await expect(page.locator('#identity-rows tr').first()).toBeVisible();await fits(page);
 });
 

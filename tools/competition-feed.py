@@ -174,7 +174,7 @@ class Collector:
     for color in ['red','blue']:self.identity(db,match[color],event,match.get('category'),match.get('weight'))
     db.execute('update live_match_details set red_athlete_id=?,blue_athlete_id=?,payload=? where id=? and competition_id=?',(match['red'].get('athleteId'),match['blue'].get('athleteId'),json.dumps(match),match['id'],key))
   if event.get('resultSource'):
-   accepted=INDEX.accepted(self,event,key,self._core);value={**value,'placements':accepted['placements'],'matches':accepted['matches']}
+   accepted=INDEX.accepted(self,event,key,self._core);value={**value,'placements':accepted['placements'],'matches':accepted['matches'],'matchesScope':'accepted'}
   value={**value,'competition':event,'coreRevision':self._core_revision,'resultsRevision':self._core['resultsRevision']}
   with self.database()as db:db.execute('insert or replace into live_documents values (?,?)',(key,json.dumps(value)))
   return value
@@ -314,6 +314,14 @@ def export_public(service,catalog=None):
   if value and value.get('coreRevision')!=metadata['revision'] and value.get('competition',{}).get('id')==event['id']:
    value=service.rebind(value,event)
   if not value or value.get('competition',{}).get('id')!=event['id']:value=INDEX.accepted(service,event,event['id'],docs)
+  if event.get('resultSource') and event.get('group')=='finished':
+   # The final published list is the approved historical projection. Raw source
+   # observations remain in live_match_details and the archive, never silently
+   # becoming approved results just because they were collected successfully.
+   approved=INDEX.accepted(service,event,event['id'],docs)
+   value={**value,'matches':approved['matches'],'placements':approved['placements'],'matchesScope':'accepted'}
+  if value!=saved.get(event['id']):
+   with service.database()as db:db.execute('insert or replace into live_documents values (?,?)',(event['id'],json.dumps(value)))
   if event.get('resultSource'):
    people={row['resultId']:row for row in docs['bySource'].get(INDEX.canonical(event['resultSource']),{}).get('rows',[])}
    before=json.dumps(value.get('matches',[]),sort_keys=True)

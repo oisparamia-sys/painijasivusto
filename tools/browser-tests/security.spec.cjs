@@ -18,7 +18,7 @@ test('feedback logout revokes the server session and clears the UI even on netwo
   if(url.includes('/auth/v1/logout?scope=local')){revoke++;expect(req.headers().authorization).toBe('Bearer test-session');if(fail)return route.abort();return route.fulfill({status:204,headers:{'access-control-allow-origin':'*'}});}
   return route.fulfill({json:[],headers:{'access-control-allow-origin':'*'}});
  });
- await page.goto('/yllapito.html');await expect(page.locator('#feedback-login')).toBeVisible();
+ await page.goto('/yllapito.html');await page.locator('#admin-panel-palautteet > summary').click();await expect(page.locator('#feedback-login')).toBeVisible();
  async function login(){await page.locator('#feedback-email').fill('test@example.test');await page.locator('#feedback-password').fill('not-a-real-password');await page.locator('#feedback-login-submit').click();await expect(page.locator('#feedback-inbox')).toBeVisible();}
  await login();await page.locator('#feedback-logout').click();await expect(page.locator('#feedback-inbox')).toBeHidden();await expect.poll(()=>revoke).toBe(1);
  fail=true;await login();await page.locator('#feedback-logout').click();await expect(page.locator('#feedback-inbox')).toBeHidden();await expect(page.locator('#feedback-admin-status')).toContainText('palvelimen uloskirjautumista ei voitu vahvistaa');

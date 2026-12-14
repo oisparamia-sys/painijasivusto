@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "d042548dfa30fa70708851f1b3ede11bb3182315f7cb6ac4918999e846dd3c41",
+  "release": "8315b5509f81196207def63a5bad187debbbed51d1cc9f8da6ca1252f5de1258",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -189,11 +189,11 @@
     },
     {
       "file": "index.html",
-      "sha256": "22fdeb58c5318edbfe99251202409180c169777d42b02357c59ebfd8cab52274"
+      "sha256": "8090aacaa03ddb855ca9b3510cef1506a103035caf2eeeae5d53fedb59a05d5f"
     },
     {
       "file": "kisat-data.js",
-      "sha256": "f42878ef8a3f280bbcfd03f66a5e25b20e2c2aa0d87eaff164f7cc590f592ffb"
+      "sha256": "2b06b281315c093955586c8509c69a28b1c5f6773789d407dac8e77cdeb9af82"
     },
     {
       "file": "kisat.css",
@@ -201,7 +201,7 @@
     },
     {
       "file": "kisat.js",
-      "sha256": "c4a54317f27fbf3871caab555e28c9d2e82e5cdd643968240a31dcd710108796"
+      "sha256": "ad5470efedd2984e612c518fbca8e9619a69ef77cb07b964bef0e2ca46bde7b5"
     },
     {
       "file": "manifest.webmanifest",

@@ -151,7 +151,7 @@ function renderPreview(errors) {
     const possibleDuplicates = duplicateCompetitions(entry.item, [...work.values(), ...pending.map(e => e.item)]);
     if (possibleDuplicates.length) {
       warned++;
-      details.open = true;
+      summary.textContent += " · Mahdollisia kaksoiskilpailuja " + possibleDuplicates.length;
       const warning = document.createElement("div"); warning.className = "duplicate-warning";
       const note = document.createElement("p");
       note.textContent = "Mahdollinen kaksoiskilpailu: samalla paikkakunnalla ja päivämäärällä löytyi eri nimisiä kilpailuja:";
@@ -186,7 +186,7 @@ function renderPreview(errors) {
     ". Tuloksiltaan ennallaan: " + unchanged + ". Tuonnin ulkopuolelle jääviä tiedostoja: " + errors.length + ".";
   updateAutoPreview();
   $("#duplicate-summary").hidden = warned === 0;
-  $("#duplicate-summary").textContent = warned + " tuonnin kilpailussa on mahdollinen kaksoiskilpailu. Tarkista alla avatut kilpailut ennen hyväksymistä. Samana päivänä voidaan järjestää myös eri kilpailuja.";
+  $("#duplicate-summary").textContent = warned + " tuonnin kilpailussa on mahdollinen kaksoiskilpailu. Avaa merkityt kilpailut ja tarkista tiedot ennen hyväksymistä. Samana päivänä voidaan järjestää myös eri kilpailuja.";
   $("#error-list").replaceChildren();
   errors.forEach(message => { const li = document.createElement("li"); li.textContent = message; $("#error-list").append(li); });
   $("#preview-errors").hidden = !errors.length;

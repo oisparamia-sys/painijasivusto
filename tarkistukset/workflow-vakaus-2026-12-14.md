@@ -26,3 +26,31 @@ Lokien BrokenPipe/ConnectionReset-merkinnät liittyvät myös testien tarkoituks
 - Hyväksyttyjen tietokantataulujen täydellinen ennen/jälkeen-vertailu: painijatunnukset, kilpailut, 41 104 sijoitusta, osallistujaviittaukset, 58 014 ottelua, alkuperäiset dokumentit, metadata ja 173 kalenteritapahtumaa täsmälleen samat. SQLite integrity_check ja foreign_key_check kunnossa.
 
 Pakollisten GitHub-tarkistusten lopputulokset sekä julkaistun version varmennus täydennetään muutospyynnön kuvaukseen. Aikaisempia epäonnistumisia ei poisteta historiasta. Lähdepalveluiden ja GitHubin tulevien häiriöiden täydellistä estämistä ei luvata.
+
+
+## Julkaisu ja kalenterituonnin ketju
+
+Korjauscommit 5ec3435d70bef5127f11f340ac496a9a471dbc56, muutospyyntö #89. Pakollinen ajo 49323139623 läpäisi 589 selaintestiä ja ohitti viisi tarkoituksella; ei epäluotettavia läpäisyjä. Päähaaran 6e5c3cd822c76310aa3e935f94423c4c7a9617c5 lopulliset testit ja Pages onnistuivat ajossa 49332308702. Julkiselta palvelulta tarkistettiin 81 ohjelmistotiedostomerkintää, 42 tulososaa, manifestit, SQLite-tietokannan tarkistussumma ja eheys sekä puhtaat Chromium-, iPhone WebKit- ja 320 × 568 -näkymät.
+
+Kalenterituonnin uusi ajo 49342001212 onnistui nykyisellä hyväksytyllä tuontitiedostolla. Uusi ehdotus #90 säilytti Helsinki Openin 728 ottelua ja numeron 556 myös päättyneenä kilpailuna, kun vanhasta epäonnistuneesta ehdotuksesta tilannevedos puuttui. Ajossa 49342265262 pakolliset testit ja automaattinen yhdistäminen onnistuivat. Päähaaran 956b3ec544417e3c0a6e962e86957e8c08997bd1 lopulliset testit ja Pages onnistuivat ajossa 49349984934. Haarasuojausta tai testivaatimuksia ei muutettu. Uuden kilpailuhaun lisävarmennus kirjataan lopuksi #89:n kuvaukseen.
+
+## Arkistoitu valmis suunnitelma
+
+Seuraava alkuperäinen teksti siirrettiin suunnitelmat-kansiosta 14.12.2026 projektin kirjauskäytännön mukaisesti.
+
+# Työnkulkujen toimintavarmuus 14.12.2026
+
+Tarkista viimeisimmät 100 GitHub-ajoa ja kaikkien epäonnistuneiden ajojen lokit. Erota tiedonkeruu, aineiston muodostaminen, pakolliset testit, yhdistäminen ja julkaisu sekä tarkoitukselliset ohitukset ja vanhentuneiden versioiden keskeytykset.
+
+## Toteutetut korjaukset
+
+- Säilytä kerätty kilpailun tilannevedos myös kilpailun päätyttyä ja alkuperän vaihtuessa hyväksytyksi tulosaineistoksi. Ottelunumerot, ilmoittautujatiedot, tarkistusajat ja varoitukset eivät saa kadota maanantain tai pelkän kalenterituonnin yhteydessä. Historialliset kilpailut, joista ei ole kerättyä tilannevedosta, käyttävät edelleen nykyistä hyväksyttyä tulosaineistoa.
+- Rajaa tietokantaikkunan paikallisen käynnistyspyynnön odotus kahdeksaan sekuntiin, yritä vain tämä lukupyyntö kerran uudelleen ja käytä tarvittaessa nykyistä tarkistussummilla varmennettua julkista aineistoa. Älä jätä ikkunaa ikuiseen lataustilaan.
+- Lisää pysyvät testit viikonlopun vaihtumiselle, peräkkäisille vienneille, jumiutuneen paikallispyynnön uudelleenyritykselle ja yhteysvirheen varavaihtoehdolle.
+- Kirjaa vanhemmat, jo korjatut syyt. Älä tee samoja korjauksia uudelleen tai muuta vanhojen ajojen tuloksia jälkikäteen.
+
+## Julkaisu
+
+Normaali kehityshaara, täydet pakolliset testit, suojattu muutospyyntö ja lopullinen päähaaran testaus ennen Pages-julkaisua. Korjauksen jälkeen varmista uudella aineistoajolla myös muodostaminen, hyväksytty yhdistäminen ja julkaisu. Säilytä haarasuojaus, eheystarkistukset, failOnFlakyTests ja kaikki nykyiset testit. Tarkat lopulliset ajo- ja julkaisutunnukset kirjataan muutospyynnön kuvaukseen ilman uutta aineistoon vaikuttavaa dokumentointijulkaisua.
+
+Ulkoisen lähteen katkoksia ja GitHubin palveluhäiriöitä ei voi estää kokonaan. Oikeaa virhettä ei saa muuttaa onnistumiseksi tai julkaista epävarmaa aineistoa pelkän vihreän ajohistorian vuoksi.
