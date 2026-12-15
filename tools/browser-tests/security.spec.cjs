@@ -1,5 +1,6 @@
 const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('./_fixtures.cjs');
+const {useSmallAdminData}=require('./_admin-fixtures.cjs');
 test('CSP blocks inline scripts and local administration sends real frame restrictions',async({page,request})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
  await page.evaluate(()=>{const script=document.createElement('script');script.textContent='window.UNTRUSTED_INLINE_RAN=true';document.head.append(script);});expect(await page.evaluate(()=>window.UNTRUSTED_INLINE_RAN)).toBeUndefined();
@@ -11,6 +12,7 @@ test('a bad athlete link error disappears when leaving that view',async({page})=
  await page.locator('#nav-home').click();await expect(page.locator('#status')).toBeHidden();await athleteView(page,'bouts');await expect(page.locator('#status')).toBeHidden();
 });
 test('feedback logout revokes the server session and clears the UI even on network failure',async({page})=>{
+ await useSmallAdminData(page);
  let revoke=0,fail=false;
  await page.route('https://wufqfkrcbduahtibktdi.supabase.co/**',route=>{
   const req=route.request(),url=req.url();if(req.method()==='OPTIONS')return route.fulfill({status:204,headers:{'access-control-allow-origin':'*','access-control-allow-headers':'authorization,apikey,content-type','access-control-allow-methods':'POST'}});
