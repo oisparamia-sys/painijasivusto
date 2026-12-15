@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-19481-0r",
+      "eventId": "painiliitto-21091-0r",
       "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-13T23:28:12Z",
+      "checkedAt": "2026-12-14T23:30:00Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -34,49 +34,55 @@
   ],
   "changes": [
     {
-      "id": "painiliitto-19481-0r",
+      "id": "painiliitto-21091-0r",
       "before": {
-        "id": "painiliitto-19481-0r",
-        "title": "Himberg-haastajaryhmän leiri",
-        "start": "2026-12-14",
-        "end": "2026-12-17",
+        "id": "painiliitto-21091-0r",
+        "title": "Naisten ja tyttöjen maajoukkueleiri",
+        "start": "2026-12-18",
+        "end": "2026-12-20",
         "location": "Kuortane OTC",
-        "category": "camp",
-        "tags": [],
-        "description": "Leirikutsu",
-        "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
+        "category": "women-camp",
+        "tags": [
+          "Naiset",
+          "Tytöt"
+        ],
+        "description": "LEIRIKUTSU",
+        "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
         "links": [
           {
-            "label": "Leirikutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
+            "label": "LEIRIKUTSU",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
           }
         ],
         "status": "scheduled",
         "verifiedAt": "2026-12-03T06:00:19Z"
       },
       "after": {
-        "id": "painiliitto-19481-0r",
-        "title": "Himberg-haastajaryhmän leiri",
-        "start": "2026-12-14",
-        "end": "2026-12-17",
+        "id": "painiliitto-21091-0r",
+        "title": "Naisten ja tyttöjen maajoukkueleiri",
+        "start": "2026-12-18",
+        "end": "2026-12-20",
         "location": "Kuortane OTC",
-        "category": "camp",
-        "tags": [],
-        "description": "Leirikutsu",
-        "sourceUrl": "https://www.painiliitto.fi/events/himberg-haastajaryhman-leiri-16/",
+        "category": "women-camp",
+        "tags": [
+          "Naiset",
+          "Tytöt"
+        ],
+        "description": "Naispainin maajoukkue ja U15-leiriryhmä; Kuortane OTC, Opistotie 1. Kokoontuminen pe klo 15, päättyy su lounaaseen. Ilmoittautuminen 3.12. klo 12 mennessä.",
+        "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
         "links": [
           {
-            "label": "Leirikutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/14-17122026_himberg_haastajat_joulukuu_kutsu2.pdf"
+            "label": "LEIRIKUTSU",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-13T23:28:12Z"
+        "verifiedAt": "2026-12-14T23:30:00Z"
       }
     }
   ],
-  "checkedAt": "2026-12-13T23:28:12Z",
+  "checkedAt": "2026-12-14T23:30:00Z",
   "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "ba763482b443648805d679e2bd1c074f14b23b3d363315edd166d159de6c7ca6"
+  "baseSha256": "0fd2e01fca2ce9a4fcd007cdb467481f8f493a08cad8ee6ed93dee00cb75b124"
 }
