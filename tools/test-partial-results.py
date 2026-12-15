@@ -24,6 +24,19 @@ class PartialStandings(unittest.TestCase):
   swapped=txt.replace('1.\tA Testi','2.\tA Testi').replace('2.\tB Testi','1.\tB Testi')
   with self.assertRaisesRegex(ValueError,'ristiriidassa'):run(html=html,txt=swapped)
   with self.assertRaisesRegex(ValueError,'nimi tai päivämäärä'):run(html=html,txt=txt.replace('Testi\nHelsinki, 1.1.2026','Toinen kilpailu\nTurku, 1.1.2020'))
+ def test_country_parentheses_are_presentation_but_country_and_club_still_match(self):
+  html=category([('1.','A Testi'),('2.','B Testi')]).replace('Seura','Seura (FIN)')
+  txt=text([('1.','A Testi','Seura FIN'),('2.','B Testi','Seura FIN')],category='Pojat').replace('90 kg','30 kg')
+  result=run(html=html,txt=txt);self.assertIn('Seura FIN',result['text'])
+  for wrong in ['Seura SWE','Toinen FIN']:
+   with self.subTest(wrong=wrong),self.assertRaisesRegex(ValueError,'ristiriidassa'):run(html=html,txt=txt.replace('Seura FIN',wrong))
+
+ def test_numeric_entry_marker_parentheses_do_not_change_the_marker(self):
+  html=category([('1.','A Testi(1)'),('2.','B Testi (2)')])
+  txt=text([('1.','A Testi1','Seura'),('2.','B Testi 2','Seura')],category='Pojat').replace('90 kg','30 kg')
+  self.assertEqual(run(html=html,txt=txt)['text'],txt)
+  with self.assertRaisesRegex(ValueError,'ristiriidassa'):run(html=html,txt=txt.replace('Testi1','Testi3'))
+
  def test_html_place_cannot_exceed_official_weight_entrant_count(self):
   with self.assertRaisesRegex(ValueError,'sijoitus ylittää'):run(html=category([('1.','A Testi'),('999.','B Testi')]))
 

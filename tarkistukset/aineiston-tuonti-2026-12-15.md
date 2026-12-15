@@ -1,0 +1,58 @@
+# Kilpailuaineiston tuonnin P1-tarkistus 15.12.2026
+
+## Löydös ja korjaus
+
+RingerDB:n HTML-muoto käyttää seuran maatunnuksessa sulkeita (esim. `Seura (FIN)`), TXT-muoto kirjoittaa saman `Seura FIN`. Lisäksi saman osallistujamerkinnän numero voi olla HTML:ssä `(1)` ja TXT:ssä `1`. Aiempi vertailu hylkäsi yhdeksän kilpailun lähteet näiden esitystapaerojen takia. Korjattu vertailu säilyttää maatunnuksen kaikki kirjaimet ja osallistujamerkinnän numeron. Eri nimet, numerot, maat, seurat, painoluokat ja sijoitukset hylätään edelleen. Alkuperäisiä lähderivejä ei muokata vertailun takia.
+
+Toinen virhe oli painimuotokoodien vertailu: julkinen vienti tulkitsee naisten sarjan legacy-freestyle-koodin jo women-luokitukseksi, mutta tuonti vertasi raakakoodeja keskenään. Jonon 260 odottavasta ehdotuksesta 256 oli tällä jo käytössä olevalla luokituksella samaa tietoa. Vertailu käyttää nyt samaa `site-utils.categoryStyle`-toimintoa kuin julkinen vienti. Ekvivalentit ehdotukset merkitään withdrawn-tilaan vain, jos nykyinen hyväksytty kilpailu vastaa alkuperäistä beforeHash-tarkistussummaa ja kaikki ehdotuksen tunniste-/sisältötarkistussummat ovat ehjät. Alkuperäiset before/after-sisällöt ja kaikki päätöshistoria säilyvät. Aitoja painimuodon muutoksia, tulosmuutoksia, lähdepolkujen muutoksia, varoitusten poistoja tai tunnisteiden vaihtoja ei hyväksytä automaattisesti.
+
+## Avoimet 12 aineistopyyntöä
+
+Tarkistettiin #43, #50, #51, #53, #54, #58, #61, #66, #73, #78, #87 ja #88. Niiden lisäämät hyväksytyt sijoitus- ja ottelutiedot löytyvät jo nykyisestä aineistosta myöhempien tuontien kautta. #43:n 68 sijoitusta / 76 ottelua ja #78:n 162 sijoitusta / 202 ottelua verrattiin sisällön perusteella: yhtään niistä ei puutu eikä sijoitus eroa. Muissa ei ollut näitä lisääviä hyväksytyn aineiston muutoksia. Kaikkien haarojen odottavat ehdotustunnukset ja kalenteritapahtumat löytyivät nykyisestä aineistosta/historiasta.
+
+Pelkkä tunnistenumero ei riitä vanhan yhdistämättömän haaran vertailuun: #43:n ja #78:n luonnosten 68 + 162 tulostunnusta ovat nykyisessä hyväksytyssä haarassa eri riveillä. Nämä ovat eri lähtöversioista muodostuneita yhdistämättömiä luonnoksia. Vertailussa käytettiin kilpailun lähdettä, nimeä, seuraa, sarjaa, painoa ja sijoitusta sekä ottelun osapuolia, kierrosta, voittajaa, voittotapaa ja pisteitä. Vanhoja haaroja ei yhdistetty sellaisenaan eikä hyväksyttyjen tunnisteita kierrätetty.
+
+Vanhoissa haaroissa oli 353 alkuperäistä lähdeversiota, joita ei ollut nykyisessä lähdearkistossa tai yhteisen tietokannan source_versions-taulussa. Ne palautettiin nykyiseen arkistoon SHA-256-, polku- ja tavumäärätarkistusten jälkeen. Lähteen alkuperäinen havaintoaika säilytettiin: palauttaminen ei väitä vanhaa havaintoa tämän päivän uudeksi lähdetarkistukseksi. Pelkkä arkistopalautus ei luonut hyväksyttyjä tuloksia eikä siirtänyt vanhaa havaintoa uusimman live-välimuistin tilalle. Luettelo lähdeversioista ja PR-vertailut ovat saman nimisessä JSON-raportissa.
+
+## Ajantasainen luettelo ja jäljelle jäävät lähdeongelmat
+
+Vuoden 2026 virallisessa luettelossa oli 73 kilpailuosoitetta. Kaikki osoitteet käsiteltiin nykyisellä yhteisellä hakuketjulla. Korjauksen jälkeen 68 lähdettä voitiin lukea. Kolmessa on vain osallistujalistat: Oulu 22.8., Lahti 7.11. ja Kotka 10.10. Niiden englanninkieliset index-vastineet vastasivat 404. Vahvistettuja sijoituksia ei keksitty.
+
+Kahdessa lähteessä on aito virheellinen sijoitus: Rauman 28.11. U17 WW 69 kg -listalla sijoitus 99, vaikka osallistujamäärä on 3; Helsingin 31.10. 41 kg -listalla sijoitus 4, vaikka osallistujamäärä on 3. Määrä- ja sijoitustarkistukset säilytettiin, eikä aiemmin hyväksyttyjä tuloksia poistettu.
+
+## Hyväksytty aineisto ja neljä jäljellä olevaa ehdotusta
+
+Korjattu normaali tuonti lisäsi uuden Arvo Haavisto Tournament -kilpailun (5.12.2026, Ilmajoki): 53 sijoitusta vahvistettiin HTML- ja TXT-listoista, 87 ottelua hyväksyttiin nykyisen ottelukeruun lähdetarkistuksilla. Tämä oli aiemmin kokonaan puuttunut kilpailu, ei vanhan kilpailun epävarman muutoksen hyväksyminen.
+
+Kaikki 351 vanhaa kilpailua, 41 104 sijoitusriviä, 58 014 ottelua ja 40 715 painijatunnusta viittauksineen säilyivät. Rekisterihistoria ja päätöshistoria säilyivät. Lopputulos on 352 kilpailua, 41 157 sijoitusta ja 58 101 hyväksyttyä ottelua. Tietokannassa on 18 609 lähdeversiota.
+
+Odottaa edelleen neljä ehdotusta: Turun Voimamiesten ja Symppispainit+Piirinmestaruuskisojen lähdepolkumuutokset sekä Helsinki Openin sijoitus- ja ottelumuutokset. Helsingin sijoitusehdotuksessa on 265 lisäystä ja yksi poistoehdotus; otteluehdotus ehdottaa kahta aiemman ottelun poistoa sekä kattavuusmetadataa. Näitä ei hyväksytty. Kaikki alkuperäiset ehdotukset säilyvät arkistossa.
+
+## Kuinka usein haku toimii
+
+Sama Kilpailujen automaattihaku käynnistyy tunnin välein minuutilla 23. Tunnin välein käynnistyminen ei tarkoita koko historian uudelleenlukua: kevyet Kisat-ilmoittautumis- ja listatarkistukset käyttävät omaa välimuistia ja tarkistusvälejä. `run-scan.full_scan_due` valitsee nykyvuoden täydellisen tuloshaun ma–to ensimmäisessä klo 04 jälkeen tehtävässä ajossa ja pe–su kolmen tunnin jaksoissa. `years.years_for('auto')` laajentaa sunnuntain täydet ajot kaikkiin vuosiin 2020–kuluva vuosi. GitHubin jonotus voi siirtää todellista alkamista.
+
+Haun checkedAt ja hyväksytyn aineiston updatedAt tarkoittavat eri asioita. Tarkistus ei muuta hyväksytyn aineiston päivämäärää, jos hyväksytyt sijoitukset eivät muutu. Vanhojen kilpailujen muutokset jäävät jonoon, joten changed voi olla nolla onnistuneessakin haussa. Tässä korjauksessa aineiston päivitysaika muuttui 15.12.2026 todellisen uuden kilpailun 53 sijoituksen takia.
+
+## Testit ja säilymisvarmistus
+
+- Node: 238/238.
+- Python: 85/85 kahdeksassa lähde-, tuonti-, tietokanta- ja putkitestisarjassa.
+- Kohdennetut selaintestit: 27/27 kolmessa selainkokoonpanossa, mukaan lukien uuden kilpailun sijoitusmäärän vertailu hyväksyttyyn aineistoon, 87 ottelua, painijaprofiilin linkki, Takaisin, hyväksyntärajaus ja puhelinasettelu.
+- Negatiiviset testit: väärä maa/seura/nimi/merkintänumero/sijoitus ei muutu vastaavaksi; todellinen greco/women-muutos, lähdepolku, varoitus, vanhentunut beforeHash ja pysyvän tunnisteen vaihto jäävät tarkistettaviksi.
+- Arkiston tarkistussummat ja alkuperäiset havaintoajat testattiin, myös virheelliset ja tulevat ajat. Uusi arkistotesti lisättiin sekä mobiili- että keruutyönkulun pakollisiin testeihin.
+- Julkiset tiedostot muodostettiin nykyisillä vientityökaluilla. Kaksi koevientiä ei saanut korvata säilytettävää julkaistua lähtöversiota: lopullinen tulosvienti muodostettiin oikeaa julkaistua tuloshakemistoa vasten ja kaikki säilytettävät osat tarkistettiin nykyisellä result-parts-suojauksella. Tiedostorajoituksia ei löysennetty.
+
+Lopullinen pakollinen GitHub-testiajo, Pages-julkaisu ja julkisen sivun tarkistus kirjataan muutospyynnön kuvaukseen. Paikallinen testitulos ei yksin tarkoita julkaistua korjausta.
+
+## Arkistoitu alkuperäinen suunnitelma
+
+# Uusimpien kilpailutietojen puuttuminen hyväksytystä aineistosta
+
+Prioriteetti: P1. Kirjattu ja päivitetty 15.12.2026. Toteutustila: Työn alla.
+
+Selvitä kaikki avoimet aineistopyynnöt, 260 odottavaa ehdotusta, oikeat tulos- ja metatietomuutokset, uusimpien kilpailujen löytyminen ja täydellisen haun aikataulu. Tarkista HTML/TXT-ristiriitojen syyt sekä yhteisen tietokannan, julkisen aineiston ja Kisat-näkymän vastaavuus.
+
+Korjaa toistetut tekniset virheet olemassa olevaan yhteiseen hakuketjuun. Säilytä kaikki hyväksytyt tulokset, tunnisteet, lähdehavainnot ja päätöshistoria. Älä hyväksy epävarmoja sijoitus- tai ottelumuutoksia automaattisesti. Älä poista vanhoja hyväksyttyjä rivejä tai heikennä lähde- ja julkaisutarkistuksia.
+
+Kirjaa tarkat kilpailu- ja ehdotuskohtaiset löydökset tarkistukset-kansioon. Testaa muutokset ja käytä normaalia suojattua julkaisuketjua. Valmiin suunnitelman alkuperäinen teksti arkistoidaan raporttiin projektin ohjeen mukaisesti.

@@ -86,6 +86,7 @@ jobs:
       - run: python3 tools/test-partial-results.py
       - run: python3 tools/test-shared-database.py
       - run: python3 tools/test-fetch-cache.py
+      - run: python3 tools/test-source-archive.py
       - run: python3 tools/test-live-bouts.py
       - run: python3 tools/test-competition-feed.py
       - run: python3 tools/test-competition-index.py
