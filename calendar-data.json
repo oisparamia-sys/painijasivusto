@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T23:28:12Z",
+  "updatedAt": "2026-12-14T23:30:00Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2208,7 +2208,7 @@
         "Naiset",
         "Tytöt"
       ],
-      "description": "LEIRIKUTSU",
+      "description": "Naispainin maajoukkue ja U15-leiriryhmä; Kuortane OTC, Opistotie 1. Kokoontuminen pe klo 15, päättyy su lounaaseen. Ilmoittautuminen 3.12. klo 12 mennessä.",
       "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
       "links": [
         {
@@ -2217,7 +2217,7 @@
         }
       ],
       "status": "scheduled",
-      "verifiedAt": "2026-12-03T06:00:19Z"
+      "verifiedAt": "2026-12-14T23:30:00Z"
     },
     {
       "id": "painiliitto-21696-0r",
