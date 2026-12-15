@@ -11,6 +11,8 @@
 .duplicate-warning{padding:14px;background:#fff4d8;color:#684600;border-radius:8px;overflow-wrap:anywhere}
 .feedback-read-badge{display:inline-block;margin:0 0 4px 8px;padding:3px 8px;border-radius:6px;background:#eaf1ff;color:#174397;font-size:14px;font-weight:650}
 .feedback-read-badge[data-read="true"]{background:#eef2f6;color:#4b5a70;font-weight:500}.review-card{border:1px solid #dfe7ef;border-radius:12px;padding:18px;margin:16px 0}.review-card pre{white-space:pre-wrap;overflow-wrap:anywhere}.review-filters input,.review-filters select{width:100%;max-width:600px}.review-actions button[aria-pressed="true"]{background:#2357bf;color:white}.review-actions button{min-height:44px}
+
+.admin-panel{padding:0;background:#fff;margin:12px 0}.admin-panel>summary{min-height:56px;padding:16px;list-style-position:inside}.admin-panel>summary h2{display:inline;font-size:19px;margin:0}.admin-panel>section{border:0;margin:0;padding:16px}.admin-panel>summary:focus-visible{outline:3px solid #95b9ff;outline-offset:3px;border-radius:10px}
 </style>
 
 <link rel="stylesheet" href="palaute.css?v=1">
@@ -22,9 +24,12 @@
 <p><a href="painijat.html">Avaa painijamerkintöjen ylläpito</a></p>
 <p>Tarkista uudet tulostiedostot ja muodosta sivuston yhteinen data.js.</p>
 <p class="hint">Työkalu aloittaa samassa kansiossa olevasta data.js. Sivuston selaimeen tekemät omat tuonnit eivät tule automaattisesti mukaan. Tiedostoja ei lähetetä verkkoon.</p>
-<section class="card" aria-labelledby="calendar-admin-heading"><h2 id="calendar-admin-heading">Kisakalenterin automaattihaku</h2><p id="calendar-scan-status" role="status">Ladataan kalenterin hakuraporttia…</p><p>Oma haku päivittää Painiliiton tapahtumat kuuden tunnin välein. Haku tarkistaa kuluvan ja seuraavan vuoden kaikki kuukaudet. Epäonnistunut haku säilyttää aiemman kalenterin.</p><p><a href="index.html#nakyma=calendar" target="_blank" rel="noopener">Avaa kisakalenteri</a> · <a href="https://github.com/oisparamia-sys/painijasivusto/actions/workflows/calendar-scan.yml" target="_blank" rel="noopener">Avaa kalenterin automaattihaku GitHubissa</a> · <a href="calendar-report.json" target="_blank" rel="noopener">Avaa hakuraportti</a></p></section>
+<details class="admin-panel" id="admin-panel-calendar-admin-heading"><summary><h2 id="calendar-admin-heading">Kisakalenterin automaattihaku</h2></summary>
+<section class="card" aria-labelledby="calendar-admin-heading"><p id="calendar-scan-status" role="status">Ladataan kalenterin hakuraporttia…</p><p>Kalenteritiedot vastaanotetaan ChatGPT:n keräämästä aineistosta. GitHub tarkistaa tuonnin ja julkaisee hyväksytyt muutokset. Puutteellinen haku ei poista aiempia tapahtumia.</p><p><a href="index.html#nakyma=calendar" target="_blank" rel="noopener">Avaa kisakalenteri</a> · <a href="https://github.com/oisparamia-sys/painijasivusto/actions/workflows/calendar-import.yml" target="_blank" rel="noopener">Avaa kalenterituonti GitHubissa</a> · <a href="calendar-report.json" target="_blank" rel="noopener">Avaa hakuraportti</a></p></section>
+</details>
+<details class="admin-panel" id="admin-panel-review-queue"><summary><h2 id="review-heading">Automaattihaun muutosehdotukset</h2></summary>
 <section id="review-queue" aria-labelledby="review-heading">
-<h2 id="review-heading">Automaattihaun muutosehdotukset</h2>
+
 <p>Uudet tarkistetut kilpailut lisätään automaattisesti. Vanhojen kilpailujen muuttuneet sijoitukset ja ottelut odottavat päätöstäsi. Lähteestä kadonnut tieto ei poista hyväksyttyjä tietoja.</p>
 <p class="hint">Hyväksyntä- ja hylkäysvalinnat ovat ensin vain tällä sivulla. Lataa päätöstiedosto, siirrä se projektin pääkansioon ja lähetä GitHubiin. Käynnistä sitten automaattihaku valinnalla <strong>Käsittele vain ylläpidon päätökset</strong>. Sivuston tiedot muuttuvat vasta ajon ja julkaisun jälkeen.</p>
 <p role="status" aria-live="polite">Ladataan muutosehdotuksia…</p>
@@ -41,8 +46,10 @@
 <ul id="review-versions"></ul>
 </details>
 </section>
+</details>
+<details class="admin-panel" id="admin-panel-palautteet"><summary><h2 id="feedback-admin-title">Sivuston palautteet</h2></summary>
 <section id="palautteet" aria-labelledby="feedback-admin-title">
-<h2 id="feedback-admin-title">Sivuston palautteet</h2>
+
 <p id="feedback-admin-status" class="feedback-status" role="status" aria-live="polite">Palautelaatikko odottaa käyttöönottoa.</p>
 <form id="feedback-login" method="post" hidden>
   <label for="feedback-email">Ylläpitäjän sähköposti</label>
@@ -63,7 +70,9 @@
   </div>
 </div>
 </section>
-<section aria-labelledby="scan-report-title"><h2 id="scan-report-title">Viimeisin tallennettu automaattihaun raportti</h2>
+</details>
+<details class="admin-panel" id="admin-panel-scan-report-title"><summary><h2 id="scan-report-title">Viimeisin tallennettu automaattihaun raportti</h2></summary>
+<section aria-labelledby="scan-report-title">
 <div class="actions"><button id="scan-report-reload" type="button" aria-describedby="scan-report-help" disabled>Hae uusin raportti</button></div>
 <p id="scan-report-help" class="hint">Hakee vain hakuraportin. Keskeneräiset tuonnit säilyvät. Painike ei käynnistä kilpailuhakua eikä vaihda ylläpidon työaineistoa. Lähdelinkit avautuvat uuteen välilehteen.</p>
 <p id="scan-report-status" class="hint" role="status" aria-live="polite"></p>
@@ -80,8 +89,10 @@
 <details><summary>Tiedot vaativat tarkistamista (<span id="scan-review-count">…</span>)</summary>
 <p>Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia. Alkuperäinen syy näkyy jokaisen lähteen kohdalla.</p><ul id="scan-review"></ul></details>
 </section>
+</details>
+<details class="admin-panel" id="admin-panel-bout-report-admin"><summary><h2 id="bout-report-heading">Ottelutietojen kattavuus ja hakuraportti</h2></summary>
 <section id="bout-report-admin" aria-labelledby="bout-report-heading">
-<h2 id="bout-report-heading">Ottelutietojen kattavuus ja hakuraportti</h2>
+
 <p><a href="ottelut-raportti.md" target="_blank" rel="noopener noreferrer">Avaa viimeisin otteluhaun raportti</a></p>
 <p id="admin-bout-report-status" role="status">Otteluhaun yhteenvetoa ladataan…</p>
 <p id="admin-bout-search-summary"></p><p id="admin-bout-coverage-summary"></p><p id="admin-bout-checked-at" class="hint"></p>
@@ -89,10 +100,14 @@
 <details><summary>Mukana olevat kilpailut ja kattavuus</summary><p>Aineistossa on osa vuodesta 2020 alkaen kerätyistä kilpailuista. Pois jätetyt ottelut eivät sisälly näkyviin voittoihin tai tappioihin. Lähderistiriidat, tunnistamattomat painijat ja tarkistettavat voittotavat jätetään ulkopuolelle.</p><ul id="admin-bout-coverage-list"></ul></details>
 <button id="admin-bout-report-retry" type="button" hidden>Yritä yhteenvedon lataamista uudelleen</button>
 </section>
-<section id="coverage-admin" aria-labelledby="coverage-admin-title"><h2 id="coverage-admin-title">Julkaistun aineiston kattavuus</h2><p>Kattavuus koskee tallennettuja tietoja. Taulukko ei arvioi löytämättä jääneitä kilpailuja eikä keskeneräistä tuontia.</p>
+</details>
+<details class="admin-panel" id="admin-panel-coverage-admin"><summary><h2 id="coverage-admin-title">Julkaistun aineiston kattavuus</h2></summary>
+<section id="coverage-admin" aria-labelledby="coverage-admin-title"><p>Kattavuus koskee tallennettuja tietoja. Taulukko ei arvioi löytämättä jääneitä kilpailuja eikä keskeneräistä tuontia.</p>
 <label for="coverage-query">Etsi kilpailua kattavuustaulukosta</label><input id="coverage-query" type="search"><label for="coverage-year">Vuosi</label><select id="coverage-year"><option value="">Kaikki vuodet</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select><label><input id="coverage-missing-only" type="checkbox" checked> Näytä vain puutteita sisältävät kilpailut</label><p id="coverage-admin-status" role="status">Kattavuustietoja ladataan…</p><div class="scroll"><table><thead><tr><th scope="col">Kilpailu</th><th scope="col">Vahvistetut ottelut</th><th scope="col">Pisteet puuttuvat</th><th scope="col">Voittotapa puuttuu</th><th scope="col">Pois jätetyt ottelut</th><th scope="col">Tunnistusristiriidat</th><th scope="col">Tuonnin varoitukset</th><th scope="col">Viimeisin tarkistus</th><th scope="col">Lähde ja huomiot</th></tr></thead><tbody id="coverage-admin-rows"></tbody></table></div></section>
+</details>
+<details class="admin-panel" id="admin-panel-current-title"><summary><h2 id="current-title">1. Nykyinen aineisto</h2></summary>
 <section aria-labelledby="current-title">
-<h2 id="current-title">1. Nykyinen aineisto</h2>
+
 <p id="dataset-summary"></p>
 <h3>Aineisto vuosittain</h3>
 <p class="hint">Taulukko päivittyy, kun hyväksyt tai perut tuonnin. Luvut kertovat tämän työaineiston sisällöstä. Tulosrivit eivät tarkoita eri painijoiden määrää.</p>
@@ -104,8 +119,10 @@
 <h3>Kaikki kilpailut</h3>
 <div class="scroll"><table aria-label="Työaineiston kilpailut"><thead><tr><th scope="col">Kilpailu</th><th scope="col">Paikka ja aika</th><th scope="col">Tulosrivejä</th></tr></thead><tbody id="dataset-rows"></tbody></table></div>
 </section>
+</details>
+<details class="admin-panel" id="admin-panel-import-title"><summary><h2 id="import-title">2. Valitse tulostiedostot</h2></summary>
 <section aria-labelledby="import-title">
-<h2 id="import-title">2. Valitse tulostiedostot</h2>
+
 <label for="files">LigaDB:n tab-erotellut .txt- tai .tsv-tiedostot</label>
 <input id="files" type="file" multiple accept=".txt,.tsv,text/plain,text/tab-separated-values" disabled>
 <p class="hint">Voit valita monta tiedostoa kerralla. Kilpailu tunnistetaan nimen ja paikka-/päivämäärärivin perusteella. Tarkista nämä ennen hyväksymistä, jotta eri kilpailut eivät korvaa toisiaan.</p>
@@ -126,14 +143,17 @@
 </div>
 </div>
 </section>
+</details>
+<details class="admin-panel" id="admin-panel-export-title"><summary><h2 id="export-title">3. Lataa päivitetty aineisto</h2></summary>
 <section aria-labelledby="export-title">
-<h2 id="export-title">3. Lataa päivitetty aineisto</h2>
+
 <p>Kun olet hyväksynyt muutokset, lataa kokonainen uusi data.js. Se sisältää myös aiemmat kilpailut.</p>
 <button id="undo-import" type="button" disabled>Peru viimeisin hyväksytty muutos</button>
 <button id="export" class="primary" type="button" disabled>Lataa data.js</button>
 <p class="hint">Ladattu tiedosto ei korvaa projektin tiedostoa automaattisesti. Säilytä vanha versio, siirrä lataamasi tiedosto alkuperäiseen painijasivusto-kansioon nimellä data.js ja tarkista sivu Safarissa. Pelkkä data.js-tiedoston lähettäminen ei päivitä julkista sivustoa: muodosta ensin yhteinen tietokanta ja julkiset hakutiedostot projektin vientityökaluilla (tools/shared-database.py build ja tools/export-bouts.cjs). Lähetä vasta tarkistuksen jälkeen myös muuttunut tietokantapaketti, tulokset-kansio ja julkiset manifestit GitHubiin. Julkaisu odottaa automaattisten testien onnistumista.</p>
 <p class="hint">Hyväksytyt muutokset ovat tämän ylläpitosivun muistissa, kunnes lataat uuden data.js. Sivun päivittäminen aloittaa uudelleen projektin nykyisestä tiedostosta. Säilytä päivitetty data.js ennen kuin avaat toisen ylläpitotyökalun. Samat etu- ja sukunimet yhdistetään automaattisesti, jos valinta on käytössä. Erottamispäätökset estävät uudelleenyhdistämisen.</p>
 </section>
+</details>
 <noscript>Tämä työkalu tarvitsee JavaScriptin.</noscript>
 </main>
 <script src="coverage-admin.js?v=20261129-security1" defer></script>

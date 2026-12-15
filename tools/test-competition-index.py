@@ -10,6 +10,20 @@ class EmptyReader:
  day=staticmethod(lambda:datetime.date(2026,12,3))
  def catalog(self):return {'version':1,'competitions':[],'weekend':F.L.weekend(self.day()),'checkedAt':'2026-12-02T00:00:00Z','stale':False}
 class Index(unittest.TestCase):
+ def test_finished_export_identifies_approved_matches_without_approving_raw_source_observations(self):
+  import copy
+  with tempfile.TemporaryDirectory()as tmp:
+   root=pathlib.Path(tmp);data,bouts=self.seed(root);service=F.Collector(root,EmptyReader());catalog=service.catalog();key=F.INDEX.ident(PAST);event=next(e for e in catalog['competitions']if e['id']==key);accepted=F.INDEX.accepted(service,event,key);raw=copy.deepcopy(accepted['matches'][0]);raw.update(id='unapproved-source-1212',number=1212,category='U14',weight='52',points='6:0')
+   stored={**accepted,'matches':[raw],'matchesScope':'source','coreRevision':service._core_revision,'issues':['Source placements await approval']}
+   with service.database()as db:
+    db.execute('insert or replace into live_documents values (?,?)',(key,json.dumps(stored)))
+    db.execute('insert into live_match_details values (?,?,?,?,?,?,?,?,?,?)',(raw['id'],key,'U14','52',None,None,None,None,'finished',json.dumps(raw)))
+   F.export_public(service,catalog);public=json.loads((root/'kisat-public.json').read_text())['snapshots'][key]
+   self.assertEqual(public['matchesScope'],'accepted');self.assertEqual([m['id']for m in public['matches']],['ottelu-1']);self.assertEqual(public['issues'],stored['issues']);self.assertEqual(service.stored(key)['matchesScope'],'accepted')
+   with service.database()as db:
+    self.assertEqual(json.loads(db.execute('select payload from live_match_details where id=?',(raw['id'],)).fetchone()[0]),raw)
+    self.assertEqual(db.execute('select count(*) from matches').fetchone()[0],1)
+   self.assertEqual(F.S.read(root)['data'],data);self.assertEqual(F.S.read(root)['bouts'],bouts)
  def seed(self,root):
   data={'version':1,'updatedAt':'2026-12-01T10:00:00Z','athleteRegistry':{'athletes':[{'id':'painija-000001','name':'Aino Iso-Korpi'},{'id':'painija-000002','name':'Matti Testi'}]},'competitions':[{'source':PAST,'title':'Marraskuun painit','details':'Lahti, 28.–29.11.2026','rows':[{'resultId':'tulos-1','athleteId':'painija-000001','name':'Aino Isokorpi2','club':'Seura','category':'U17','weight':'50','place':1},{'resultId':'tulos-2','athleteId':'painija-000002','name':'Matti Testi','club':'Seura','category':'U17','weight':'50','place':2}]}]}
   bouts={'checkedAt':'2026-12-01T09:00:00Z','competitions':[{'key':PAST,'checkedAt':'2026-12-01T09:00:00Z'}],'participants':[{'resultId':r['resultId'],'athleteId':r['athleteId'],'competition':PAST}for r in data['competitions'][0]['rows']],'matches':[{'id':'ottelu-1','competition':PAST,'red':'tulos-1','blue':'tulos-2','winner':'tulos-1','code':'PV','points':[4,2],'round':'Finaali','source':PAST}],'methodLabels':{'PV':'Pistevoitto'},'issues':[],'excluded':[]}
