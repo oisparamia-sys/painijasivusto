@@ -1,15 +1,15 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-15T02:20:28.437505+00:00
+Tarkistettu: 2026-12-15T18:54:35.324955+00:00
 
 ```json
 {
-  "updated": 68,
+  "updated": 69,
   "preserved": 1,
   "failed": 0,
-  "attempted": 69,
-  "competitions": 349,
-  "matches": 58014,
+  "attempted": 70,
+  "competitions": 350,
+  "matches": 58101,
   "excluded": 2582,
   "sourceIssues": 626,
   "coverageMissing": 2
@@ -26,7 +26,7 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 69 kilpailua, 11071 ottelua
+- 2026: 70 kilpailua, 11158 ottelua
 
 ## Tarkistettavat kilpailut
 
