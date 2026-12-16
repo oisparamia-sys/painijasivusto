@@ -17,3 +17,7 @@ Pakollisten GitHub-testien ja julkisen sivun tarkistuksen lopputulos kirjataan m
 # Hakujärjestys, ottelukortit ja viimeksi katsotut
 
 P2/P3, 15.12.2026. Toteuta käyttäjän neljä ilmoittamaa korjausta: tarkat sana- ja alkuosumat ennen epätarkkoja otteluhaussa; painijan nimi ja seura eri riveille; viimeksi katsottujen kilpailujen yhdistäminen kilpailutunnuksen perusteella viimeisin näkymä säilyttäen; kalenterin kuukausirajauksen selventäminen FI/EN/SV. Älä muuta tietosuojaselostetta tai aineistoa. Lisää kohdennetut selaintestit, tarkista puhelinkoko ja julkaise pakollisten testien kautta.
+
+## Yhdistetyn version lisävarmistus
+
+Uusimpaan hyväksyttyyn aineistoon sovitetun kokonaisuuden kohdennetut selaintestit: 39/39. Neljän uuden regression loppuvarmistus: 36/36 (kolme peräkkäistä kierrosta kaikissa kolmessa selainkokoonpanossa, ei uusintayrityksiä). Myöhemmässä lisäajossa löytyi testin kahden erillisen boundingBox-kutsun ajoituskilpa WebKitissä: kortti saattoi vaihtua mittausten välissä. Testi mittaa nyt molemmat linkit yhdestä nykyisestä kortista samalla kertaa ja odottaa vaadittua näkyvää asettelua. Näkyvyys-, vähimmäisväli- ja ylivuototarkistuksia ei poistettu. Hakutesti varmentaa tarkat sanat/alkuosumat ja Enterin valinnan jäädyttämättä ensimmäiseksi yhtä nimettyä henkilöä; useat oikeat Arvi-/Arv-osumat sallitaan tulevissa aineistoissa.
