@@ -64,7 +64,8 @@ jobs:
     # A PR preview awaiting GitHub approval must not replace its check context.
     name: ${{ github.event_name == 'pull_request' && github.actor == 'github-actions[bot]' && 'bot-pr-preview' || 'mobile' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # Browser installation must not consume the full browser-test budget.
+    timeout-minutes: 75
     outputs:
       revision: ${{ steps.version.outputs.revision }}
     steps:
@@ -80,6 +81,7 @@ jobs:
       - run: npm install -g pnpm@12.23.0
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium webkit
+        timeout-minutes: 20
       - run: pnpm test
       - run: python3 tools/test-calendar.py
       - run: python3 tools/test-local-security.py
@@ -92,6 +94,7 @@ jobs:
       - run: python3 tools/test-competition-index.py
       - run: python3 tools/test-ops-health.py
       - run: pnpm test:mobile
+        timeout-minutes: 45
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: failure()
         with:

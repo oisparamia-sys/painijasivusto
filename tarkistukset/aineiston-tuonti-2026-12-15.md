@@ -56,3 +56,7 @@ Selvitä kaikki avoimet aineistopyynnöt, 260 odottavaa ehdotusta, oikeat tulos-
 Korjaa toistetut tekniset virheet olemassa olevaan yhteiseen hakuketjuun. Säilytä kaikki hyväksytyt tulokset, tunnisteet, lähdehavainnot ja päätöshistoria. Älä hyväksy epävarmoja sijoitus- tai ottelumuutoksia automaattisesti. Älä poista vanhoja hyväksyttyjä rivejä tai heikennä lähde- ja julkaisutarkistuksia.
 
 Kirjaa tarkat kilpailu- ja ehdotuskohtaiset löydökset tarkistukset-kansioon. Testaa muutokset ja käytä normaalia suojattua julkaisuketjua. Valmiin suunnitelman alkuperäinen teksti arkistoidaan raporttiin projektin ohjeen mukaisesti.
+
+## Julkaisutestin aikarajan korjaus 16.12.2026
+
+Ensimmäinen pakollinen ajo 49626325978 keskeytyi työn 45 minuutin rajaan 15.12.2026 klo 20.07 UTC. Selainten asennus alkoi klo 19.22 ja kesti noin 15 minuuttia; kaikki sitä seuranneet Node- ja Python-vaiheet onnistuivat, mutta koko selaintestisarja ei ehtinyt loppuun. Työn kokonaisraja on nyt 75 minuuttia; asennuksella on oma 20 minuutin raja ja varsinaisilla selaintesteillä oma 45 minuutin raja. Yhtään testiä, virheen hylkäämistä tai haarasuojauksen vaatimusta ei poistettu. Lopputulos varmennetaan uudella täydellä ajolla.
