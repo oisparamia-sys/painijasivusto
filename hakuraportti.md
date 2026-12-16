@@ -1,12 +1,12 @@
 # Kilpailuhaku
 
-Lisätty 1, päivitetty 0, ennallaan 66. Osittaisia kilpailuja 18. Hyväksyntäjonossa 4 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 67. Osittaisia kilpailuja 18. Hyväksyntäjonossa 4 ehdotusta.
 
 Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 2.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
-- Arvo Haavisto Tournament · Ilmajoki, 5.12.2026
+Ei merkintöjä.
 
 ## Osittain tuodut kilpailut
 

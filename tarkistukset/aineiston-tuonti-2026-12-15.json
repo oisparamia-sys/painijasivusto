@@ -3258,5 +3258,88 @@
     "newPlacements": 53,
     "newBouts": 87,
     "resultsVersion": "0dda163248fec312de8cb3a6cf944fa4ac4a0acd8337beb3196ccfe11d1564cc"
+  },
+  "mainReconciliation20261216": {
+    "main": "34ae7b3ce55b043a7e86d4742c58ba50177ceece",
+    "acceptedDataAndRegistryByteExact": true,
+    "boutsPreservedFromBothBranches": true,
+    "proposalComparisons": 717,
+    "historyPreserved": true,
+    "retainedResultParts": 44,
+    "competitions": 352,
+    "placements": 41157,
+    "bouts": 58101,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "title": "Turun Voimamiesten ikäkausipainit",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "title": "Symppispainit+Piirinmestaruuskisat",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "title": "Helsinki Open Wrestling Tournament 2026",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "title": "Helsinki Open Wrestling Tournament 2026",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      }
+    ],
+    "withdrawn": 272,
+    "sourceErrors": 5,
+    "arvoSingleProfile": true
+  },
+  "sharedDatabasePreservation20261216": {
+    "live_source_cache": {
+      "rows": 274,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 5
+    },
+    "live_source_failures": {
+      "rows": 0,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_documents": {
+      "before": 92,
+      "after": 92,
+      "otherSnapshotsUnchangedExceptRevision": 89
+    },
+    "live_competitions": {
+      "rows": 3,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_participants": {
+      "rows": 944,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 21
+    },
+    "live_matches": {
+      "rows": 2028,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_review": {
+      "rows": 330,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_refresh": {
+      "rows": 4,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_match_details": {
+      "rows": 2028,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 69
+    },
+    "sqliteIntegrity": true,
+    "sourceVersions": 18609,
+    "recoveredOriginalSourcesVerified": 353,
+    "oldRawSourceRowsAndOriginalTimesPreserved": true
   }
 }
