@@ -1523,7 +1523,7 @@ const PAINI_TRANSLATIONS = [
   ["Seuraava kuukausi","Next month","Nästa månad"],
   ["Valitse kuukausi","Choose month","Välj månad"],
   ["Tämä kuukausi","This month","Denna månad"],
-  ["Hae tapahtumaa tai paikkakuntaa","Search events or locations","Sök evenemang eller ort"],
+  ["Hae valitun kuukauden tapahtumista","Search events in the selected month","Sök evenemang i den valda månaden"],
   ["Nimi, paikkakunta tai tapahtumatyyppi…","Name, location or event type…","Namn, ort eller evenemangstyp…"],
   ["Tapahtumatyyppi","Event type","Evenemangstyp"],
   ["Kaikki tapahtumat","All events","Alla evenemang"],
