@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T02:20:24.487Z",
+  "checkedAt": "2026-12-16T09:57:14.567Z",
   "updatedAt": "2026-12-13T01:27:59.748Z",
   "competitions": 351,
   "results": 41104,
   "added": 0,
   "changed": 0,
   "unchanged": 11,
-  "pending": 260,
+  "pending": 265,
   "changes": [],
   "partial": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm",
-      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Alavus/indexFIN.htm",

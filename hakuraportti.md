@@ -1,8 +1,8 @@
 # Kilpailuhaku
 
-Lisätty 0, päivitetty 0, ennallaan 11. Osittaisia kilpailuja 1. Hyväksyntäjonossa 260 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 11. Osittaisia kilpailuja 1. Hyväksyntäjonossa 265 ehdotusta.
 
-Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 11.
+Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 1. Tiedot vaativat tarkistamista: 10.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
@@ -20,13 +20,13 @@ Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksi
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 
-## Lähde ei lataudu (0)
+## Lähde ei lataudu (1)
 
 Lähdesivua ei saatu ladattua. Syynä voi olla esimerkiksi puuttuva sivu tai yhteysongelma.
 
-Ei merkintöjä.
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm — <urlopen error timed out>
 
-## Tiedot vaativat tarkistamista (11)
+## Tiedot vaativat tarkistamista (10)
 
 Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia.
 
@@ -38,6 +38,5 @@ Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Kouvola/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Alavus/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
