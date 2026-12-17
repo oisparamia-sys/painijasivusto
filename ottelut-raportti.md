@@ -1,17 +1,17 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-16T09:57:18.195529+00:00
+Tarkistettu: 2026-12-17T08:40:49.896335+00:00
 
 ```json
 {
-  "updated": 63,
-  "preserved": 6,
+  "updated": 69,
+  "preserved": 1,
   "failed": 0,
-  "attempted": 69,
-  "competitions": 349,
-  "matches": 58014,
-  "excluded": 2582,
-  "sourceIssues": 626,
+  "attempted": 70,
+  "competitions": 350,
+  "matches": 58047,
+  "excluded": 2584,
+  "sourceIssues": 630,
   "coverageMissing": 2
 }
 ```
@@ -26,15 +26,10 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 69 kilpailua, 11071 ottelua
+- 2026: 70 kilpailua, 11104 ottelua
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260214_Tampere/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260322_Haukipudas/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260516_Vantaa/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260725_KuortaneOTC/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260912_Vantaa/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
