@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T09:57:14.567Z",
-  "updatedAt": "2026-12-13T01:27:59.748Z",
-  "competitions": 351,
-  "results": 41104,
-  "added": 0,
+  "checkedAt": "2026-12-17T08:40:45.838Z",
+  "updatedAt": "2026-12-17T08:40:45.838Z",
+  "competitions": 352,
+  "results": 41132,
+  "added": 1,
   "changed": 0,
   "unchanged": 11,
-  "pending": 265,
-  "changes": [],
+  "pending": 260,
+  "changes": [
+    {
+      "partial": false,
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/indexFIN.htm",
+      "kind": "added",
+      "title": "Kooveen jäsentenväliset",
+      "details": "Tampere, 16.12.2026",
+      "rows": 28
+    }
+  ],
   "partial": [
     {
       "title": "TaPs painit 12.5.2026",
@@ -85,7 +94,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm",
-      "error": "<urlopen error timed out>"
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Alavus/indexFIN.htm",
