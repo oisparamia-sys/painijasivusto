@@ -148,7 +148,7 @@ html[data-theme] .public-site .data-refresh-box{display:block;margin:0 0 12px;pa
  .public-site #bouts-view .bout-stat{border-radius:12px;padding:16px}.public-site .coverage-box{padding:18px 16px}.public-site .coverage-grid{gap:18px}
  .public-site footer{padding-top:22px;margin-top:28px}
 }
-@media(max-width:350px){.public-site main{padding-right:12px;padding-left:12px}html[data-theme] .public-site .home-hero{margin-right:-12px;margin-left:-12px;padding:26px 18px 20px}.public-site .home-hero h1{font-size:31px}.public-site #home-stats .feature-stat strong{font-size:23px}.public-site #home-stats .feature-stat span{font-size:14px}.public-site .hero-shortcuts button{overflow-wrap:normal!important}}
+@media(max-width:350px){.public-site main{padding-right:12px;padding-left:12px}html[data-theme] .public-site .home-hero{margin-right:-12px;margin-left:-12px;padding:26px 18px 20px}.public-site .home-hero h1{font-size:31px}.public-site #home-stats .feature-stat strong{font-size:23px}.public-site #home-stats .feature-stat span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.public-site *{transition:none!important;scroll-behavior:auto!important}}
 /* Keep both wrestlers in the composition instead of cropping a tall slice. */
 .public-site .hero-picture{left:auto;width:76%}
@@ -204,3 +204,10 @@ html[data-theme] .public-site .data-refresh-box{display:block;margin:0 0 12px;pa
 
 .public-site .header-preferences .appearance-picker{flex-direction:column;align-items:flex-start;gap:4px}.public-site .appearance-picker select{max-width:235px}
 @media(max-width:700px){.public-site .header-preferences .appearance-picker{align-items:stretch}.public-site .appearance-picker select{max-width:none}}
+
+/* Keep the longest translated shortcuts inside narrow phone buttons. */
+@media(max-width:400px){
+ html[data-appearance]:not([data-appearance=champions]) .public-site .home-hero .hero-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html[data-appearance]:not([data-appearance=champions]) .public-site .hero-shortcuts button{min-width:0;white-space:normal;overflow-wrap:anywhere;min-height:88px}
+ html[data-appearance]:not([data-appearance=champions]) .public-site .hero-shortcuts [data-open-view=clubs]{grid-column:1/-1;flex-direction:row;min-height:60px}
+}

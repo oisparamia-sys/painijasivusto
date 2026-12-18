@@ -5,7 +5,7 @@ const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..
 const source='https://turniereklassisch.ringerdb.de/VT/2025/FI/251204_Tampere/indexFIN.htm';
 const source2='https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Helsinki/indexFIN.htm';
 const clone=Q.copy;
-function state(){const data=R.initialize({version:1,competitions:[{title:'Testipainit',details:'Tampere, 4.12.2025',fileInfo:'testi',source,categoryStyles:{Pojat:'freestyle'},styleSources:{Pojat:source},rows:[{name:'A Testi',club:'Seura',category:'Pojat',weight:'30',place:1},{name:'B Testi',club:'Seura',category:'Pojat',weight:'30',place:2}]}]});
+function state(){const data=R.initialize({version:1,competitions:[{title:'Testipainit',details:'Tampere, 4.12.2025',fileInfo:'testi',source,textSource:source,categoryStyles:{Pojat:'freestyle'},styleSources:{Pojat:source},rows:[{name:'A Testi',club:'Seura',category:'Pojat',weight:'30',place:1},{name:'B Testi',club:'Seura',category:'Pojat',weight:'30',place:2}]}]});
 const rows=data.competitions[0].rows,bouts={version:2,checkedAt:'2026-11-16T00:00:00Z',competitions:[{key:source,title:'Testipainit',details:'Tampere, 4.12.2025',year:2025,stats:{accepted:1,excluded:0,unmatchedNumbered:0,unreadable:0}}],participants:rows.map(r=>({competition:source,resultId:r.resultId,athleteId:r.athleteId,category:r.category,weight:r.weight})),matches:[{id:'m1',competition:source,category:'Pojat',weight:'30',round:'1',red:rows[0].resultId,blue:rows[1].resultId,winner:rows[0].resultId,code:'PV',points:[4,2],source:source.replace('indexFIN.htm','FIN30beg.htm'),comparisonSource:source.replace('indexFIN.htm','FINKF1.htm')}],excluded:[],issues:[],errors:[]};return{R,data,bouts};}
 function payload(c){return{errors:[],items:[{source:c.source,textSource:c.source,text:c.title+'\n'+c.details+'\n30 kg\tPojat\n'+c.rows.map(r=>r.place+'.\t'+r.name+'\t'+r.club).join('\n'),pages:[{category:'Pojat',style:'freestyle',count:c.rows.length,url:c.source}]}]};}
 function queue(){return{version:1,proposals:[],history:[]};}
@@ -98,3 +98,22 @@ test('category and source object order does not create a standings proposal',()=
  incoming.items[0].pages[1].url=source2;
  assert.equal(update(s.data,R,incoming,queue()).queue.proposals.length,1);
 });
+
+
+test('women division normalization does not create a false proposal or change approved metadata',()=>{
+ const s=state(),old=s.data.competitions[0];old.rows.forEach(r=>r.category='Naiset');old.categoryStyles={Naiset:'freestyle'};old.styleSources={Naiset:source};const before=JSON.stringify(s.data),incoming=payload(old);incoming.items[0].text=incoming.items[0].text.replace('Pojat','Naiset');incoming.items[0].pages=[{category:'Naiset',style:'women',count:2,url:source}];const result=update(s.data,R,incoming,queue());assert.equal(result.unchanged,1);assert.equal(result.queue.proposals.length,0);assert.equal(JSON.stringify(result.data),before);
+});
+test('withdrawal of source-equivalent proposals preserves evidence and real changes',()=>{
+ const s=state(),old=s.data.competitions[0];old.rows.forEach(r=>r.category='Naiset');old.categoryStyles={Naiset:'freestyle'};old.styleSources={Naiset:source};
+ for(const change of [null,'place','club','textSource','styleSources','importNotes','identity','greco','stale']){
+  const q=queue(),after=clone(old);after.rows.forEach(r=>{delete r.resultId;delete r.athleteId});after.categoryStyles.Naiset='women';
+  if(change==='place')after.rows[0].place=2;if(change==='club')after.rows[0].club='Eri seura';if(change==='textSource')after.textSource=source2;if(change==='styleSources')after.styleSources.Naiset=source2;if(change==='importNotes')after.importNotes=[{reason:'Puuttuu'}];if(change==='identity')after.rows[0].resultId='tulos-999999';if(change==='greco')after.categoryStyles.Naiset='greco';
+  const p=Q.propose(q,'competition',source,old,after,'testi'),before=JSON.stringify(s.data),evidence=JSON.stringify([p.before,p.after,p.beforeHash,p.afterHash,p.id]);const current=clone(s.data);if(change==='stale')current.competitions[0].title='Korjattu';assert.equal(D.withdrawEquivalentProposals(q,current),change?0:1,change||'normalization');assert.equal(p.status,change?'pending':'withdrawn');assert.equal(JSON.stringify([p.before,p.after,p.beforeHash,p.afterHash,p.id]),evidence);assert.equal(JSON.stringify(s.data),before);assert.deepEqual(q.history,[]);
+ }
+});
+test('new text-source evidence remains reviewable with equal standings',()=>{const s=state(),p=payload(s.data.competitions[0]);p.items[0].textSource=source2;assert.equal(update(s.data,R,p,queue()).queue.proposals.length,1);});
+test('terminal country parentheses are formatting but country or club changes are not',()=>{const {sourceEquivalent}=require('./competition-comparison.cjs'),s=state(),a=s.data.competitions[0];a.rows[0].club='Seura (FIN)';const b=clone(a);b.rows[0].club='Seura FIN';assert.equal(sourceEquivalent(a,b),true);b.rows[0].club='Seura SWE';assert.equal(sourceEquivalent(a,b),false);b.rows[0].club='Toinen FIN';assert.equal(sourceEquivalent(a,b),false);});
+
+test('entry-marker parentheses compare equal but different marker numbers remain reviewable',()=>{const {sourceEquivalent}=require('./competition-comparison.cjs'),s=state(),a=s.data.competitions[0];a.rows[0].name='A Testi(1)';const b=clone(a);b.rows[0].name='A Testi1';assert.equal(sourceEquivalent(a,b),true);b.rows[0].name='A Testi2';assert.equal(sourceEquivalent(a,b),false);});
+
+test('equivalence never hides a swap of persistent row identifiers',()=>{const {sourceEquivalent}=require('./competition-comparison.cjs'),s=state(),before=s.data.competitions[0],after=clone(before);for(let i=0;i<2;i++){after.rows[i].resultId=before.rows[1-i].resultId;after.rows[i].athleteId=before.rows[1-i].athleteId;}assert.equal(sourceEquivalent(before,after),false);});

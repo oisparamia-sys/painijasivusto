@@ -296,6 +296,70 @@
       "blob": "tietovarasto/versiot/a43ca69d8da62ca16e05abcc7b4b3045fef8fa19c467c2bd4193e4315b51a4e9.gz",
       "createdAt": "2026-12-17T08:46:25.097Z",
       "bytes": 37321087
+    },
+    {
+      "file": "data.js",
+      "semanticHash": "8d03c9dc46d847baf6714fe548eb5153ddbe7f6e549da4127f36459331714038",
+      "sha256": "bdf1bc8667d8aee918e2be5dd971802134104f0f837b8b67ce1227bc811d04cf",
+      "blob": "tietovarasto/versiot/bdf1bc8667d8aee918e2be5dd971802134104f0f837b8b67ce1227bc811d04cf.gz",
+      "createdAt": "2026-12-15T19:00:18.365Z",
+      "bytes": 52390519
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "a63b8dc2149242109f839bda7d2c9379970d4085c57de7ca03464b5f7882e683",
+      "sha256": "155f7ba8763a0212dbefce620beea8cb85c66c86a581a41dddc14372c58e214a",
+      "blob": "tietovarasto/versiot/155f7ba8763a0212dbefce620beea8cb85c66c86a581a41dddc14372c58e214a.gz",
+      "createdAt": "2026-12-15T19:00:18.969Z",
+      "bytes": 37350272
+    },
+    {
+      "file": "data.js",
+      "semanticHash": "73ebcbf384ea14c041a4e6f222ca7f6f3b1e2075335bf2c1c67bc25110ec5216",
+      "sha256": "6968c1416af1e86d5830f53ce8e8cba0e705765a35aa25b48df3f8e67de933e6",
+      "blob": "tietovarasto/versiot/6968c1416af1e86d5830f53ce8e8cba0e705765a35aa25b48df3f8e67de933e6.gz",
+      "createdAt": "2026-12-15T19:06:58.620Z",
+      "bytes": 52390519
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "e74334002b743aa04cd5c141f9c4d2a9728518af0fa998963c70296658497218",
+      "sha256": "93440ffd15765e09b7067ee0fd450492ea995fa529b4c251ef3000840c3d3e6f",
+      "blob": "tietovarasto/versiot/93440ffd15765e09b7067ee0fd450492ea995fa529b4c251ef3000840c3d3e6f.gz",
+      "createdAt": "2026-12-16T14:08:02.659Z",
+      "bytes": 37351337
+    },
+    {
+      "file": "data.js",
+      "semanticHash": "b198261458db1ba4c84a76c589c87e17f2c5e4bb89191c151e68d57ac0a237be",
+      "sha256": "67d56a301cfa5a81e5cdb5279c5423efad71295d28599e78e0f3aba52a906dec",
+      "blob": "tietovarasto/versiot/67d56a301cfa5a81e5cdb5279c5423efad71295d28599e78e0f3aba52a906dec.gz",
+      "createdAt": "2026-12-18T13:51:55.296Z",
+      "bytes": 52366075
+    },
+    {
+      "file": "data.js",
+      "semanticHash": "4660d8221b8e7b23dbdd2f65b0be707e6bd51b2ee77e3240e4359096de70c539",
+      "sha256": "21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df",
+      "blob": "tietovarasto/versiot/21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df.gz",
+      "createdAt": "2026-12-18T13:59:34.751Z",
+      "bytes": 52419579
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "4d24b76543a9ea9e3a78e359fda831a3b1c517181484804fca7e487333ccf7e2",
+      "sha256": "5d6bb895ea36b8988b80929ebd3953db74a7fec78da02add39831139f6758e03",
+      "blob": "tietovarasto/versiot/5d6bb895ea36b8988b80929ebd3953db74a7fec78da02add39831139f6758e03.gz",
+      "createdAt": "2026-12-18T13:59:35.365Z",
+      "bytes": 37373488
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "f297d6fbc5c485f572a38facb344f5129d5fa32f14ef7d185a3480ad64a4cf49",
+      "sha256": "4875afe6f1517e4558ed32568be70dbabb7ac6cb3ca72c511679182945226535",
+      "blob": "tietovarasto/versiot/4875afe6f1517e4558ed32568be70dbabb7ac6cb3ca72c511679182945226535.gz",
+      "createdAt": "2026-12-18T19:32:44.376Z",
+      "bytes": 37373488
     }
   ],
   "runs": [
@@ -1207,6 +1271,122 @@
         "data.js": "be8e6b21374ab7ac41bda60993bbc86babb1aab1d49300179c342f4961c21850",
         "ottelut-data.js": "a43ca69d8da62ca16e05abcc7b4b3045fef8fa19c467c2bd4193e4315b51a4e9"
       }
+    },
+    {
+      "at": "2026-12-18T13:51:55.680Z",
+      "label": "before",
+      "run": null,
+      "refs": {
+        "data.js": "67d56a301cfa5a81e5cdb5279c5423efad71295d28599e78e0f3aba52a906dec",
+        "ottelut-data.js": "a43ca69d8da62ca16e05abcc7b4b3045fef8fa19c467c2bd4193e4315b51a4e9"
+      }
+    },
+    {
+      "at": "2026-12-18T13:59:35.365Z",
+      "label": "after",
+      "run": null,
+      "refs": {
+        "data.js": "21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df",
+        "ottelut-data.js": "5d6bb895ea36b8988b80929ebd3953db74a7fec78da02add39831139f6758e03"
+      }
+    },
+    {
+      "at": "2026-12-18T19:32:44.377Z",
+      "label": "before",
+      "run": null,
+      "refs": {
+        "data.js": "21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df",
+        "ottelut-data.js": "4875afe6f1517e4558ed32568be70dbabb7ac6cb3ca72c511679182945226535"
+      }
+    },
+    {
+      "at": "2026-12-18T19:40:23.807Z",
+      "label": "after",
+      "run": null,
+      "refs": {
+        "data.js": "21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df",
+        "ottelut-data.js": "5d6bb895ea36b8988b80929ebd3953db74a7fec78da02add39831139f6758e03"
+      }
+    }
+  ],
+  "retiredRuns": [
+    {
+      "run": {
+        "at": "2026-12-15T18:53:11.210Z",
+        "label": "before",
+        "run": null,
+        "refs": {
+          "data.js": "45dc1ac6d49a4650fdaf09d32d47ab622b37f269d7ebc99fd05d45d84d485214",
+          "ottelut-data.js": "658fddf4494e2ccef9abe08b7a0d88602222b4674a5eaba1f6a52a87b3e8a9b6"
+        }
+      },
+      "retiredAt": "2026-12-18T13:51:26.260Z",
+      "reason": "Julkaisematon korjaushaaran tallennuspiste. Uudempi julkaistu aineisto on käyttänyt osan samoista tunnistenumeroista; alkuperäiset versiot säilyvät auditointiin ja tunnistenumeroinnin ylärajaan."
+    },
+    {
+      "run": {
+        "at": "2026-12-15T19:00:18.969Z",
+        "label": "after",
+        "run": null,
+        "refs": {
+          "data.js": "bdf1bc8667d8aee918e2be5dd971802134104f0f837b8b67ce1227bc811d04cf",
+          "ottelut-data.js": "155f7ba8763a0212dbefce620beea8cb85c66c86a581a41dddc14372c58e214a"
+        }
+      },
+      "retiredAt": "2026-12-18T13:51:26.273Z",
+      "reason": "Julkaisematon korjaushaaran tallennuspiste. Uudempi julkaistu aineisto on käyttänyt osan samoista tunnistenumeroista; alkuperäiset versiot säilyvät auditointiin ja tunnistenumeroinnin ylärajaan."
+    },
+    {
+      "run": {
+        "at": "2026-12-15T19:06:58.983Z",
+        "label": "before",
+        "run": null,
+        "refs": {
+          "data.js": "6968c1416af1e86d5830f53ce8e8cba0e705765a35aa25b48df3f8e67de933e6",
+          "ottelut-data.js": "155f7ba8763a0212dbefce620beea8cb85c66c86a581a41dddc14372c58e214a"
+        }
+      },
+      "retiredAt": "2026-12-18T13:51:26.273Z",
+      "reason": "Julkaisematon korjaushaaran tallennuspiste. Uudempi julkaistu aineisto on käyttänyt osan samoista tunnistenumeroista; alkuperäiset versiot säilyvät auditointiin ja tunnistenumeroinnin ylärajaan."
+    },
+    {
+      "run": {
+        "at": "2026-12-15T19:07:15.280Z",
+        "label": "after",
+        "run": null,
+        "refs": {
+          "data.js": "6968c1416af1e86d5830f53ce8e8cba0e705765a35aa25b48df3f8e67de933e6",
+          "ottelut-data.js": "155f7ba8763a0212dbefce620beea8cb85c66c86a581a41dddc14372c58e214a"
+        }
+      },
+      "retiredAt": "2026-12-18T13:51:26.273Z",
+      "reason": "Julkaisematon korjaushaaran tallennuspiste. Uudempi julkaistu aineisto on käyttänyt osan samoista tunnistenumeroista; alkuperäiset versiot säilyvät auditointiin ja tunnistenumeroinnin ylärajaan."
+    },
+    {
+      "run": {
+        "at": "2026-12-16T14:08:02.659Z",
+        "label": "before",
+        "run": null,
+        "refs": {
+          "data.js": "6968c1416af1e86d5830f53ce8e8cba0e705765a35aa25b48df3f8e67de933e6",
+          "ottelut-data.js": "93440ffd15765e09b7067ee0fd450492ea995fa529b4c251ef3000840c3d3e6f"
+        }
+      },
+      "retiredAt": "2026-12-18T13:51:26.273Z",
+      "reason": "Julkaisematon korjaushaaran tallennuspiste. Uudempi julkaistu aineisto on käyttänyt osan samoista tunnistenumeroista; alkuperäiset versiot säilyvät auditointiin ja tunnistenumeroinnin ylärajaan."
+    },
+    {
+      "run": {
+        "at": "2026-12-16T14:14:34.330Z",
+        "label": "after",
+        "run": null,
+        "refs": {
+          "data.js": "6968c1416af1e86d5830f53ce8e8cba0e705765a35aa25b48df3f8e67de933e6",
+          "ottelut-data.js": "155f7ba8763a0212dbefce620beea8cb85c66c86a581a41dddc14372c58e214a"
+        }
+      },
+      "retiredAt": "2026-12-18T13:51:26.273Z",
+      "reason": "Julkaisematon korjaushaaran tallennuspiste. Uudempi julkaistu aineisto on käyttänyt osan samoista tunnistenumeroista; alkuperäiset versiot säilyvät auditointiin ja tunnistenumeroinnin ylärajaan."
     }
   ]
 }

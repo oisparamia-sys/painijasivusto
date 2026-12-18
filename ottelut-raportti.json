@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T14:10:00.699813+00:00",
-  "scope": "auto",
+  "checkedAt": "2026-12-18T19:34:16.477361+00:00",
+  "scope": "2026",
   "events": [
     {
       "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/260123_Vaajakoski/indexFIN.htm",
@@ -31,6 +31,12 @@
       "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
       "status": "updated",
       "matches": 131,
+      "reason": null
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+      "status": "updated",
+      "matches": 87,
       "reason": null
     },
     {
@@ -425,12 +431,12 @@
     }
   ],
   "summary": {
-    "updated": 69,
+    "updated": 70,
     "preserved": 1,
     "failed": 0,
-    "attempted": 70,
-    "competitions": 350,
-    "matches": 58047,
+    "attempted": 71,
+    "competitions": 351,
+    "matches": 58134,
     "excluded": 2584,
     "sourceIssues": 630,
     "coverageMissing": 2
@@ -36408,6 +36414,7 @@
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/260321_Haukipudas/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
     "https://turniereklassisch.ringerdb.de/LM/2026/FI/260103_Jaervenpaeae/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/LM/2026/FI/260411_Lappeenranta/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Vaasa,Teeriniemenpainisali/indexFIN.htm",
@@ -62052,8 +62059,8 @@
       "matches": 11689
     },
     "2026": {
-      "competitions": 70,
-      "matches": 11104
+      "competitions": 71,
+      "matches": 11191
     }
   }
 }
