@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-21472-0r",
+      "eventId": "painiliitto-21091-0r",
       "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-16T23:33:30Z",
+      "checkedAt": "2026-12-17T23:28:06Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -34,59 +34,55 @@
   ],
   "changes": [
     {
-      "id": "painiliitto-21472-0r",
+      "id": "painiliitto-21091-0r",
       "before": {
-        "id": "painiliitto-21472-0r",
-        "title": "Uudenmaan ja Itä-Suomen avoin alueleiri",
-        "start": "2026-12-27",
-        "end": "2026-12-30",
-        "location": "Liikuntakeskus Pajulahti",
-        "category": "camp",
+        "id": "painiliitto-21091-0r",
+        "title": "Naisten ja tyttöjen maajoukkueleiri",
+        "start": "2026-12-18",
+        "end": "2026-12-20",
+        "location": "Kuortane OTC",
+        "category": "women-camp",
         "tags": [
-          "Pojat",
-          "Tytöt",
-          "Kreikkalais-roomalainen",
-          "Vapaapaini"
+          "Naiset",
+          "Tytöt"
         ],
-        "description": "Pajulahti, Pajulahdentie 167. Leiri 27.12. klo 15–30.12. noin klo 13; pojille kreikkalais-roomalainen ja tytöille vapaapaini. Ilmoittautuminen 13.12. mennessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/uudenmaan-ja-ita-suomen-avoin-alueleiri/",
+        "description": "Naispainin maajoukkue ja U15-leiriryhmä; Kuortane OTC, Opistotie 1. Kokoontuminen pe klo 15, päättyy su lounaaseen. Ilmoittautuminen 3.12. klo 12 mennessä.",
+        "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
         "links": [
           {
-            "label": "Leirikutsu ja ilmoittautuminen",
-            "href": "https://kolmekampusta.willba.store/event/pl651047?locationId=1"
+            "label": "LEIRIKUTSU",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-12T06:06:04Z"
+        "verifiedAt": "2026-12-14T23:30:00Z"
       },
       "after": {
-        "id": "painiliitto-21472-0r",
-        "title": "Uudenmaan ja Itä-Suomen avoin alueleiri",
-        "start": "2026-12-27",
-        "end": "2026-12-30",
-        "location": "Liikuntakeskus Pajulahti",
-        "category": "camp",
+        "id": "painiliitto-21091-0r",
+        "title": "Naisten ja tyttöjen maajoukkueleiri",
+        "start": "2026-12-18",
+        "end": "2026-12-20",
+        "location": "Kuortane OTC",
+        "category": "women-camp",
         "tags": [
-          "Pojat",
-          "Tytöt",
-          "Kreikkalais-roomalainen",
-          "Vapaapaini"
+          "Naiset",
+          "Tytöt"
         ],
-        "description": "Pajulahti, Pajulahdentie 167. Leiri 27.12. klo 15–30.12. noin klo 13; pojille kreikkalais-roomalainen ja tytöille vapaapaini. Ilmoittautuminen 13.12. mennessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/uudenmaan-ja-ita-suomen-avoin-alueleiri/",
+        "description": "Naispainin maajoukkue ja U15-leiriryhmä; Kuortane OTC, Opistotie 1. Kokoontuminen pe klo 15, päättyy su lounaaseen. Ilmoittautuminen 3.12. klo 12 mennessä.",
+        "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
         "links": [
           {
-            "label": "Leirikutsu ja ilmoittautuminen",
-            "href": "https://kolmekampusta.willba.store/event/pl651047?locationId=1"
+            "label": "LEIRIKUTSU",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-16T23:33:30Z"
+        "verifiedAt": "2026-12-17T23:28:06Z"
       }
     }
   ],
-  "checkedAt": "2026-12-16T23:33:30Z",
+  "checkedAt": "2026-12-17T23:28:06Z",
   "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "fd7016c9e7dddb5bc0576a554f08b12769ff5d1314acd812517e8c24caa56b69"
+  "baseSha256": "1c2e5c3b2f7f5cbb9f9a8f93fc0b2c9adcadbd7736459102a54fbf1e77a83014"
 }
