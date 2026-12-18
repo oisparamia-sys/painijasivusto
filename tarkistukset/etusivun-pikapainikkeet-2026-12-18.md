@@ -6,6 +6,8 @@ Enintään 400 pikselin leveillä näytöillä neljän aiemman ulkoasun pikatoim
 
 Kohdennettu Playwright-regressio läpäisi 3/3 selainkokoonpanoa. Kukin tarkisti suomen, englannin ja ruotsin kaikissa viidessä ulkoasussa 320 × 568 ja 390 × 568 -koossa (yhteensä 90 yhdistelmää). Tarkistuksissa mitattiin todellisten tekstirivien rajat, painikkeen sisäinen leveys/korkeus, vähintään 44 pikselin kosketuskorkeus ja koko sivun vaakaylivuodon puuttuminen. Tulokset- ja Ottelut-pikatoimintojen siirtymät testattiin myös. PWA-tiedostot muodostettiin nykyisellä vientityökalulla.
 
+Myös lopullisen sovitetun aineiston 42 kohdennettua selaintestiä läpäisivät kaikissa kolmessa selainkokoonpanossa ilman uusintayrityksiä. Node-testeistä läpäisi 238/238 ja Python-testeistä 85/85.
+
 Pakollinen koko GitHub-testisarja ja julkisen sivun tarkistus tehdään yhdistetylle julkaisuversiolle. Niiden lopputulos merkitään muutospyyntöön #95. Tietosuojaselostetta ei muutettu.
 
 ## Alkuperäinen suunnitelma

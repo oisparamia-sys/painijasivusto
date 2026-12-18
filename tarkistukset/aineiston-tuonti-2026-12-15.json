@@ -3568,5 +3568,86 @@
     "sourceVersions": 18669,
     "recoveredOriginalSourcesVerified": 353,
     "oldRawSourceRowsAndOriginalTimesPreserved": true
+  },
+  "finalMerge20261218SwedishButtons": {
+    "base": "7004fb3599a494f6196d53895776dac5928bbbcc",
+    "allPublishedCompetitionsRowsAndIdsPreserved": true,
+    "allPublishedBoutsAndParticipantIdsPreserved": true,
+    "registryHistoryPrefixPreserved": true,
+    "oldProposalEvidenceAndDecisionsPreserved": true,
+    "allBackupVersionsAndRetiredDraftAuditPreserved": true,
+    "retainedParts": 44,
+    "arvoResultsAndBoutsSemanticallyUnchanged": true,
+    "arvoReimportedWithoutPublishedIdCollisions": true,
+    "competitions": 353,
+    "placements": 41185,
+    "bouts": 58134,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      }
+    ],
+    "approved": 82,
+    "withdrawn": 272,
+    "sqlite": {
+      "live_source_cache": {
+        "rows": 299,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 5
+      },
+      "live_source_failures": {
+        "rows": 0,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_documents": {
+        "before": 93,
+        "after": 93,
+        "otherSnapshotsUnchangedExceptRevision": 90
+      },
+      "live_competitions": {
+        "rows": 4,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_participants": {
+        "rows": 944,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 21
+      },
+      "live_matches": {
+        "rows": 2065,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_review": {
+        "rows": 330,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_refresh": {
+        "rows": 6,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_match_details": {
+        "rows": 2065,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 69
+      },
+      "sqliteIntegrity": true,
+      "sourceVersions": 18669,
+      "recoveredOriginalSourcesVerified": 353,
+      "oldRawSourceRowsAndOriginalTimesPreserved": true
+    }
   }
 }
