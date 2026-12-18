@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T15:58:25.730192+00:00",
+  "checkedAt": "2026-12-18T11:18:09.588206+00:00",
   "ok": true,
   "checks": [
     {
@@ -45,66 +45,273 @@
     }
   ],
   "database": {
-    "athletes": 40715,
-    "competitions": 351,
-    "placements": 41104,
-    "matches": 58014,
+    "athletes": 40743,
+    "competitions": 352,
+    "placements": 41132,
+    "matches": 58047,
     "calendar_events": 173
   },
   "runs": [
     {
-      "id": 49819896953,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "created_at": "2026-12-16T14:28:05Z",
-      "updated_at": "2026-12-16T15:08:43Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49819896953"
-    },
-    {
-      "id": 49819678294,
+      "id": 50250755979,
       "name": "Puhelinselainten testit",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-16T14:27:02Z",
-      "updated_at": "2026-12-16T15:04:19Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49819678294"
+      "created_at": "2026-12-18T07:45:31Z",
+      "updated_at": "2026-12-18T08:16:51Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50250755979"
     },
     {
-      "id": 49818456199,
+      "id": 50244641358,
       "name": "Puhelinselainten testit",
       "status": "completed",
-      "conclusion": "cancelled",
-      "created_at": "2026-12-16T14:21:17Z",
-      "updated_at": "2026-12-16T14:27:18Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49818456199"
+      "conclusion": "success",
+      "created_at": "2026-12-18T07:01:18Z",
+      "updated_at": "2026-12-18T07:45:34Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50244641358"
     },
     {
-      "id": 49818343394,
+      "id": 50243007471,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T06:48:56Z",
+      "updated_at": "2026-12-18T07:01:21Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50243007471"
+    },
+    {
+      "id": 50202492374,
       "name": "Puhelinselainten testit",
       "status": "completed",
-      "conclusion": "cancelled",
-      "created_at": "2026-12-16T14:20:45Z",
-      "updated_at": "2026-12-16T14:28:22Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49818343394"
+      "conclusion": "success",
+      "created_at": "2026-12-18T01:36:05Z",
+      "updated_at": "2026-12-18T02:08:52Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50202492374"
     },
     {
-      "id": 49777619235,
+      "id": 50197286507,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T00:59:45Z",
+      "updated_at": "2026-12-18T01:36:08Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50197286507"
+    },
+    {
+      "id": 50195822611,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T00:49:31Z",
+      "updated_at": "2026-12-18T00:59:49Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50195822611"
+    },
+    {
+      "id": 50188496563,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-18T00:01:37Z",
+      "updated_at": "2026-12-18T00:45:39Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50188496563"
+    },
+    {
+      "id": 50183471529,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T23:29:25Z",
+      "updated_at": "2026-12-18T00:01:41Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50183471529"
+    },
+    {
+      "id": 50183302181,
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T23:28:19Z",
+      "updated_at": "2026-12-17T23:29:27Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50183302181"
+    },
+    {
+      "id": 50159189611,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T21:14:16Z",
+      "updated_at": "2026-12-17T21:45:52Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50159189611"
+    },
+    {
+      "id": 50152839326,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T20:41:22Z",
+      "updated_at": "2026-12-17T21:14:19Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50152839326"
+    },
+    {
+      "id": 50152493197,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T20:39:35Z",
+      "updated_at": "2026-12-17T20:41:25Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50152493197"
+    },
+    {
+      "id": 50094696338,
       "name": "Puhelinselainten testit",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-16T10:41:39Z",
-      "updated_at": "2026-12-16T11:24:56Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49777619235"
+      "created_at": "2026-12-17T15:56:09Z",
+      "updated_at": "2026-12-17T16:39:53Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50094696338"
     },
     {
-      "id": 49771767288,
+      "id": 50094349361,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:54:31Z",
+      "updated_at": "2026-12-17T15:56:12Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50094349361"
+    },
+    {
+      "id": 50044515078,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-17T11:41:13Z",
+      "updated_at": "2026-12-17T12:19:28Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50044515078"
+    },
+    {
+      "id": 50018867560,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-17T09:17:32Z",
+      "updated_at": "2026-12-17T09:59:48Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50018867560"
+    },
+    {
+      "id": 50013593827,
       "name": "Puhelinselainten testit",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-16T10:09:51Z",
-      "updated_at": "2026-12-16T10:41:43Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49771767288"
+      "created_at": "2026-12-17T08:47:24Z",
+      "updated_at": "2026-12-17T09:17:35Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50013593827"
+    },
+    {
+      "id": 50012108166,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T08:38:31Z",
+      "updated_at": "2026-12-17T08:47:27Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/50012108166"
+    },
+    {
+      "id": 49956480602,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T02:06:53Z",
+      "updated_at": "2026-12-17T02:42:53Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49956480602"
+    },
+    {
+      "id": 49951227880,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T01:30:45Z",
+      "updated_at": "2026-12-17T02:06:56Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49951227880"
+    },
+    {
+      "id": 49950954241,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T01:28:54Z",
+      "updated_at": "2026-12-17T01:30:48Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49950954241"
+    },
+    {
+      "id": 49938850267,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T00:11:08Z",
+      "updated_at": "2026-12-17T00:52:04Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49938850267"
+    },
+    {
+      "id": 49932936719,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T23:34:53Z",
+      "updated_at": "2026-12-17T00:11:11Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49932936719"
+    },
+    {
+      "id": 49932749008,
+      "name": "Tarkistetun kalenterituonnin vastaanotto",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T23:33:46Z",
+      "updated_at": "2026-12-16T23:34:56Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49932749008"
+    },
+    {
+      "id": 49897949712,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T20:31:46Z",
+      "updated_at": "2026-12-16T21:05:27Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49897949712"
+    },
+    {
+      "id": 49891564229,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T20:01:02Z",
+      "updated_at": "2026-12-16T20:31:48Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49891564229"
+    },
+    {
+      "id": 49891060098,
+      "name": "Kilpailujen automaattihaku",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T19:58:41Z",
+      "updated_at": "2026-12-16T20:01:06Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49891060098"
+    },
+    {
+      "id": 49847839053,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T16:34:48Z",
+      "updated_at": "2026-12-16T17:12:33Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49847839053"
+    },
+    {
+      "id": 49839783208,
+      "name": "Puhelinselainten testit",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T15:58:48Z",
+      "updated_at": "2026-12-16T16:34:52Z",
+      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49839783208"
     },
     {
       "id": 49768863939,
@@ -116,42 +323,6 @@
       "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49768863939"
     },
     {
-      "id": 49695017462,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-16T01:41:54Z",
-      "updated_at": "2026-12-16T02:24:49Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49695017462"
-    },
-    {
-      "id": 49690438725,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-16T01:11:21Z",
-      "updated_at": "2026-12-16T01:41:57Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49690438725"
-    },
-    {
-      "id": 49665560195,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-15T22:40:00Z",
-      "updated_at": "2026-12-15T23:11:02Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49665560195"
-    },
-    {
-      "id": 49657165220,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-15T21:55:43Z",
-      "updated_at": "2026-12-15T22:40:03Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49657165220"
-    },
-    {
       "id": 49656826651,
       "name": "Kilpailujen automaattihaku",
       "status": "completed",
@@ -159,51 +330,6 @@
       "created_at": "2026-12-15T21:54:00Z",
       "updated_at": "2026-12-15T21:55:46Z",
       "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49656826651"
-    },
-    {
-      "id": 49626325978,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "created_at": "2026-12-15T19:22:08Z",
-      "updated_at": "2026-12-15T20:07:26Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49626325978"
-    },
-    {
-      "id": 49485004242,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-15T07:06:22Z",
-      "updated_at": "2026-12-15T07:36:26Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49485004242"
-    },
-    {
-      "id": 49479529915,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-15T06:28:26Z",
-      "updated_at": "2026-12-15T07:05:44Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49479529915"
-    },
-    {
-      "id": 49452822480,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-15T03:10:23Z",
-      "updated_at": "2026-12-15T03:51:47Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49452822480"
-    },
-    {
-      "id": 49447024709,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-15T02:28:29Z",
-      "updated_at": "2026-12-15T03:10:26Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49447024709"
     },
     {
       "id": 49445562060,
@@ -215,24 +341,6 @@
       "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49445562060"
     },
     {
-      "id": 49425445210,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "created_at": "2026-12-15T00:03:42Z",
-      "updated_at": "2026-12-15T00:49:02Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49425445210"
-    },
-    {
-      "id": 49420174160,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-14T23:31:24Z",
-      "updated_at": "2026-12-15T00:03:44Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49420174160"
-    },
-    {
       "id": 49419981699,
       "name": "Tarkistetun kalenterituonnin vastaanotto",
       "status": "completed",
@@ -240,33 +348,6 @@
       "created_at": "2026-12-14T23:30:19Z",
       "updated_at": "2026-12-14T23:31:28Z",
       "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49419981699"
-    },
-    {
-      "id": 49417056939,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-14T23:13:21Z",
-      "updated_at": "2026-12-14T23:42:47Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49417056939"
-    },
-    {
-      "id": 49410791064,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:38:21Z",
-      "updated_at": "2026-12-14T23:13:24Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49410791064"
-    },
-    {
-      "id": 49367674273,
-      "name": "Puhelinselainten testit",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-14T19:03:00Z",
-      "updated_at": "2026-12-14T19:47:57Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/49367674273"
     },
     {
       "id": 49342001212,
@@ -413,24 +494,6 @@
       "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48216011999"
     },
     {
-      "id": 48112171992,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-08T16:56:36Z",
-      "updated_at": "2026-12-08T16:58:56Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/48112171992"
-    },
-    {
-      "id": 47992759109,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-08T05:14:53Z",
-      "updated_at": "2026-12-08T05:27:43Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47992759109"
-    },
-    {
       "id": 47971986626,
       "name": "Tarkistetun kalenterituonnin vastaanotto",
       "status": "completed",
@@ -438,51 +501,6 @@
       "created_at": "2026-12-08T02:34:58Z",
       "updated_at": "2026-12-08T02:36:07Z",
       "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47971986626"
-    },
-    {
-      "id": 47858982091,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-07T15:50:27Z",
-      "updated_at": "2026-12-07T15:53:03Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47858982091"
-    },
-    {
-      "id": 47743868095,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-07T03:39:21Z",
-      "updated_at": "2026-12-07T03:51:12Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47743868095"
-    },
-    {
-      "id": 47707183811,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-06T21:58:45Z",
-      "updated_at": "2026-12-06T22:13:08Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47707183811"
-    },
-    {
-      "id": 47656835880,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-06T13:45:30Z",
-      "updated_at": "2026-12-06T14:18:43Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47656835880"
-    },
-    {
-      "id": 47606444232,
-      "name": "Kilpailujen automaattihaku",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-06T04:05:11Z",
-      "updated_at": "2026-12-06T04:41:21Z",
-      "html_url": "https://github.com/oisparamia-sys/painijasivusto/actions/runs/47606444232"
     },
     {
       "id": 47598387455,
