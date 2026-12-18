@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "29d5dd06c473ab39e749d43e8b6d30d8c35de384f36503c2d534391d0cba4296",
+  "release": "eb63117f8b03ac2f13dbf5547f6e3d7c8021252b7dedfcd16ab29130ff2d5968",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -157,7 +157,7 @@
     },
     {
       "file": "design.css",
-      "sha256": "0635ba5e53eed8192de74325a57bc5dc83a07cb8d5a3a7c7d349b33a85a47191"
+      "sha256": "f18ff1e4286759ff74bc1d2b771947e8cd6feaa18e8e65eec7cf4f7e93abf990"
     },
     {
       "file": "design.js",
