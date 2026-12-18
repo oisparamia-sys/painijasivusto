@@ -1,12 +1,12 @@
 # Kilpailuhaku
 
-Lisätty 1, päivitetty 0, ennallaan 11. Osittaisia kilpailuja 1. Hyväksyntäjonossa 260 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 12. Osittaisia kilpailuja 1. Hyväksyntäjonossa 260 ehdotusta.
 
 Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 11.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
-- Kooveen jäsentenväliset · Tampere, 16.12.2026
+Ei merkintöjä.
 
 ## Osittain tuodut kilpailut
 
