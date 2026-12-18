@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T14:09:21.741403+00:00",
+  "checkedAt": "2026-12-18T13:53:26.578372+00:00",
   "scope": "2026",
   "events": [
     {
@@ -422,17 +422,23 @@
       "status": "preserved",
       "matches": 728,
       "reason": "Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/indexFIN.htm",
+      "status": "updated",
+      "matches": 33,
+      "reason": null
     }
   ],
   "summary": {
-    "updated": 69,
+    "updated": 70,
     "preserved": 1,
     "failed": 0,
-    "attempted": 70,
-    "competitions": 350,
-    "matches": 58101,
-    "excluded": 2582,
-    "sourceIssues": 626,
+    "attempted": 71,
+    "competitions": 351,
+    "matches": 58134,
+    "excluded": 2584,
+    "sourceIssues": 630,
     "coverageMissing": 2
   },
   "proposals": [
@@ -36471,7 +36477,8 @@
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Vaajakoski/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261203_Tampere/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm"
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/indexFIN.htm"
   ],
   "excluded": [
     {
@@ -58867,6 +58874,24 @@
       ],
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434268beg.htm",
       "reason": "Voittotavan lyhenne vaatii tarkistamista: RE"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/indexFIN.htm",
+      "people": [
+        "tulos-041106",
+        "tulos-041107"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/FIN5603249922221beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+    },
+    {
+      "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/indexFIN.htm",
+      "people": [
+        "tulos-041114",
+        "tulos-041115"
+      ],
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/FIN5603249922228beg.htm",
+      "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
     }
   ],
   "sourceIssues": [
@@ -61968,6 +61993,26 @@
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434076beg.htm",
       "reason": "Ottelutulos puuttuu tai on epäselvä",
       "position": 11
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/FIN5603249922221beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/FIN5603249922231beg.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 8
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/FIN560324992KF0002.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 15
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261216_Tampere/FIN560324992KF0002.htm",
+      "reason": "Ottelutulos puuttuu tai on epäselvä",
+      "position": 19
     }
   ],
   "coverageMissing": [
@@ -62014,8 +62059,8 @@
       "matches": 11689
     },
     "2026": {
-      "competitions": 70,
-      "matches": 11158
+      "competitions": 71,
+      "matches": 11191
     }
   }
 }

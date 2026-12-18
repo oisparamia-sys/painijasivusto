@@ -3341,5 +3341,232 @@
     "sourceVersions": 18609,
     "recoveredOriginalSourcesVerified": 353,
     "oldRawSourceRowsAndOriginalTimesPreserved": true
+  },
+  "publishedMainReconciliation20261218": {
+    "base": "c166cb1ed6ade712d6629f5af6a0cffc901f46fc",
+    "allPublishedCompetitionsRowsAndIdsPreserved": true,
+    "allPublishedBoutsAndParticipantIdsPreserved": true,
+    "registryHistoryPrefixPreserved": true,
+    "oldProposalEvidenceAndDecisionsPreserved": true,
+    "allBackupVersionsAndRetiredDraftAuditPreserved": true,
+    "retainedParts": 44,
+    "arvoResultsAndBoutsSemanticallyUnchanged": true,
+    "arvoReimportedWithoutPublishedIdCollisions": true,
+    "competitions": 353,
+    "placements": 41185,
+    "bouts": 58134,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      }
+    ],
+    "approved": 82,
+    "withdrawn": 272,
+    "changedFiles": [
+      {
+        "f": "aineisto-manifest.json",
+        "remove": false
+      },
+      {
+        "f": "data.js",
+        "remove": false
+      },
+      {
+        "f": "database-live.json",
+        "remove": false
+      },
+      {
+        "f": "database-public-index.json",
+        "remove": false
+      },
+      {
+        "f": "etusivu-aineisto.json",
+        "remove": false
+      },
+      {
+        "f": "hakuraportti.md",
+        "remove": false
+      },
+      {
+        "f": "haun-tila.json",
+        "remove": false
+      },
+      {
+        "f": "kattavuus.json",
+        "remove": false
+      },
+      {
+        "f": "kattavuushistoria.json",
+        "remove": false
+      },
+      {
+        "f": "kisat-public.json",
+        "remove": false
+      },
+      {
+        "f": "muutosjono.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-data.js",
+        "remove": false
+      },
+      {
+        "f": "ottelut-manifest.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-public.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-raportti.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-raportti.md",
+        "remove": false
+      },
+      {
+        "f": "tietokanta-tila.json",
+        "remove": false
+      },
+      {
+        "f": "tietokanta.sqlite.gz",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/index.json",
+        "remove": false
+      },
+      {
+        "f": "tulokset/athletes-094f71690398446b54d0854cd19080b13590fcfa2975f8d50d0ff6e5154e129c.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/athletes-2eee18d00a4493eb113e67810fb2b43330c94e9e636de9d09308c5d281640d4f.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/competitions-0d165231af26eafabdbf4e9fa5442c431b37338c04ae04a83f7c5dfe93a565cf.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/competitions-2eb95ad0e075b89845ac018261d10740adc3409972a2ffe5408924593897749c.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/index.json",
+        "remove": false
+      },
+      {
+        "f": "tulokset/previous-index.json",
+        "remove": false
+      },
+      {
+        "f": "tulosmuutokset.json",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/versiot/21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df.gz",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/versiot/5d6bb895ea36b8988b80929ebd3953db74a7fec78da02add39831139f6758e03.gz",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/versiot/67d56a301cfa5a81e5cdb5279c5423efad71295d28599e78e0f3aba52a906dec.gz",
+        "remove": false
+      },
+      {
+        "f": "tulokset/athletes-5016dcc2531e7ffa904daa545b40fe2a8b1a81c86d8db96d66c8d3707290f073.json",
+        "remove": false
+      },
+      {
+        "f": "tulokset/competitions-042cb8709f73dc83a501acd1e555d92c8ae5552286fe3ebee4788d2d1ba310b6.json",
+        "remove": false
+      }
+    ]
+  },
+  "identifierReservations20261218": {
+    "main": "c166cb1ed6ade712d6629f5af6a0cffc901f46fc",
+    "reservations": {
+      "nextAthlete": {
+        "published": 40744,
+        "draft": 40769,
+        "reserved": 40769
+      },
+      "nextResult": {
+        "published": 41134,
+        "draft": 41159,
+        "reserved": 41159
+      }
+    },
+    "retiredUnpublishedRuns": 6,
+    "allRawVersionsKept": true,
+    "publishedRunsUnchanged": true,
+    "publishedCompetitions": 352,
+    "publishedPlacements": 41132
+  },
+  "sharedDatabasePreservation20261218": {
+    "live_source_cache": {
+      "rows": 299,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 5
+    },
+    "live_source_failures": {
+      "rows": 0,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_documents": {
+      "before": 93,
+      "after": 93,
+      "otherSnapshotsUnchangedExceptRevision": 90
+    },
+    "live_competitions": {
+      "rows": 4,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_participants": {
+      "rows": 944,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 21
+    },
+    "live_matches": {
+      "rows": 2065,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_review": {
+      "rows": 330,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_refresh": {
+      "rows": 6,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_match_details": {
+      "rows": 2065,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 69
+    },
+    "sqliteIntegrity": true,
+    "sourceVersions": 18669,
+    "recoveredOriginalSourcesVerified": 353,
+    "oldRawSourceRowsAndOriginalTimesPreserved": true
   }
 }

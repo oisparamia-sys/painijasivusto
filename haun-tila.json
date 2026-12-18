@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T14:09:19.884Z",
-  "updatedAt": "2026-12-15T19:06:55.820Z",
-  "competitions": 352,
-  "results": 41157,
-  "added": 0,
+  "checkedAt": "2026-12-18T13:53:24.321Z",
+  "updatedAt": "2026-12-18T13:53:24.321Z",
+  "competitions": 353,
+  "results": 41185,
+  "added": 1,
   "changed": 0,
   "unchanged": 67,
   "pending": 4,
-  "changes": [],
+  "changes": [
+    {
+      "partial": false,
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+      "kind": "added",
+      "title": "Arvo Haavisto Tournament",
+      "details": "Ilmajoki, 5.12.2026",
+      "rows": 53
+    }
+  ],
   "partial": [
     {
       "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2026",
