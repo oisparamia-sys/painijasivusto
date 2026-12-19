@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T09:30:15.775Z",
-  "updatedAt": "2026-12-17T08:40:45.838Z",
-  "competitions": 352,
-  "results": 41132,
-  "added": 0,
+  "checkedAt": "2026-12-19T15:33:29.792Z",
+  "updatedAt": "2026-12-19T15:33:29.792Z",
+  "competitions": 353,
+  "results": 41191,
+  "added": 1,
   "changed": 0,
   "unchanged": 12,
-  "pending": 260,
-  "changes": [],
+  "pending": 263,
+  "changes": [
+    {
+      "partial": true,
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "kind": "added",
+      "title": "HPM Puuropainit 2026",
+      "details": "Helsinki, 19/12/2026",
+      "rows": 59
+    }
+  ],
   "partial": [
     {
       "title": "TaPs painit 12.5.2026",
@@ -36,6 +45,24 @@
         }
       ],
       "status": "unchanged"
+    },
+    {
+      "title": "HPM Puuropainit 2026",
+      "details": "Helsinki, 19/12/2026",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "rows": 59,
+      "notes": [
+        {
+          "category": "Seuramestaruus",
+          "weight": "70",
+          "included": 0,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "added"
     }
   ],
   "errors": [
