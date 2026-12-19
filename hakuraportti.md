@@ -1,6 +1,6 @@
 # Kilpailuhaku
 
-Lisätty 1, päivitetty 0, ennallaan 12. Osittaisia kilpailuja 2. Hyväksyntäjonossa 263 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 13. Osittaisia kilpailuja 2. Hyväksyntäjonossa 260 ehdotusta.
 
 Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 11.
 
