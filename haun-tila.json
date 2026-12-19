@@ -1,23 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T15:33:29.792Z",
+  "checkedAt": "2026-12-19T19:56:43.341Z",
   "updatedAt": "2026-12-19T15:33:29.792Z",
   "competitions": 353,
   "results": 41191,
-  "added": 1,
+  "added": 0,
   "changed": 0,
-  "unchanged": 12,
-  "pending": 263,
-  "changes": [
-    {
-      "partial": true,
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
-      "kind": "added",
-      "title": "HPM Puuropainit 2026",
-      "details": "Helsinki, 19/12/2026",
-      "rows": 59
-    }
-  ],
+  "unchanged": 13,
+  "pending": 260,
+  "changes": [],
   "partial": [
     {
       "title": "TaPs painit 12.5.2026",
@@ -62,7 +53,7 @@
           "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
         }
       ],
-      "status": "added"
+      "status": "unchanged"
     }
   ],
   "errors": [
