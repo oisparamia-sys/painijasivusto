@@ -1,6 +1,6 @@
 # Kilpailuhaku
 
-Lisätty 0, päivitetty 0, ennallaan 12. Osittaisia kilpailuja 1. Hyväksyntäjonossa 260 ehdotusta.
+Lisätty 1, päivitetty 0, ennallaan 12. Osittaisia kilpailuja 2. Hyväksyntäjonossa 263 ehdotusta.
 
 Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 11.
 
@@ -11,6 +11,7 @@ Ei merkintöjä.
 ## Osittain tuodut kilpailut
 
 - TaPs painit 12.5.2026 · Tampere, 12.5.2026 · mukana 27 tulosta; osittaiset tai pois jätetyt painoluokat: Pojat U17 70 kg, Tytöt ja Pojat U15 47 kg
+- HPM Puuropainit 2026 · Helsinki, 19/12/2026 · mukana 59 tulosta; osittaiset tai pois jätetyt painoluokat: Seuramestaruus 70 kg
 
 ## Lähteestä puuttuvat vahvistetut tulokset (3)
 

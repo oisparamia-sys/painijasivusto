@@ -1,17 +1,17 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-19T09:30:18.904468+00:00
+Tarkistettu: 2026-12-19T15:33:33.932939+00:00
 
 ```json
 {
-  "updated": 69,
-  "preserved": 1,
+  "updated": 67,
+  "preserved": 4,
   "failed": 0,
-  "attempted": 70,
-  "competitions": 350,
-  "matches": 58047,
-  "excluded": 2584,
-  "sourceIssues": 630,
+  "attempted": 71,
+  "competitions": 351,
+  "matches": 58096,
+  "excluded": 2603,
+  "sourceIssues": 633,
   "coverageMissing": 2
 }
 ```
@@ -26,10 +26,13 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 70 kilpailua, 11104 ottelua
+- 2026: 71 kilpailua, 11153 ottelua
 
 ## Tarkistettavat kilpailut
 
+- https://turniereklassisch.ringerdb.de/DM/2026/FI/260307_Kajaani/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260411_Nurmo/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261104_Kankaanpaeae/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
