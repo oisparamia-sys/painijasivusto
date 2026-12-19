@@ -1,11 +1,11 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-18T22:59:13.990056+00:00
+Tarkistettu: 2026-12-19T02:26:17.842999+00:00
 
 ```json
 {
-  "updated": 66,
-  "preserved": 4,
+  "updated": 69,
+  "preserved": 1,
   "failed": 0,
   "attempted": 70,
   "competitions": 350,
@@ -30,9 +30,6 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260221_Ilmajoki/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260912_Kemi/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
