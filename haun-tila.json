@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T22:59:10.490Z",
+  "checkedAt": "2026-12-19T02:26:13.630Z",
   "updatedAt": "2026-12-17T08:40:45.838Z",
   "competitions": 352,
   "results": 41132,
   "added": 0,
   "changed": 0,
   "unchanged": 12,
-  "pending": 263,
+  "pending": 260,
   "changes": [],
   "partial": [
     {
@@ -94,10 +94,6 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm",
       "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
-    },
-    {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
-      "error": "<urlopen error timed out>"
     }
   ]
 }

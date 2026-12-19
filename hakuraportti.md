@@ -1,8 +1,8 @@
 # Kilpailuhaku
 
-Lisätty 0, päivitetty 0, ennallaan 12. Osittaisia kilpailuja 1. Hyväksyntäjonossa 263 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 12. Osittaisia kilpailuja 1. Hyväksyntäjonossa 260 ehdotusta.
 
-Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 1. Tiedot vaativat tarkistamista: 11.
+Lähteestä puuttuvat vahvistetut tulokset: 3. Lähde ei lataudu: 0. Tiedot vaativat tarkistamista: 11.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
@@ -20,11 +20,11 @@ Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksi
 - https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 
-## Lähde ei lataudu (1)
+## Lähde ei lataudu (0)
 
 Lähdesivua ei saatu ladattua. Syynä voi olla esimerkiksi puuttuva sivu tai yhteysongelma.
 
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — <urlopen error timed out>
+Ei merkintöjä.
 
 ## Tiedot vaativat tarkistamista (11)
 
