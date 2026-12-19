@@ -1,15 +1,114 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T19:56:43.341Z",
+  "checkedAt": "2026-12-19T23:19:19.641Z",
   "updatedAt": "2026-12-19T15:33:29.792Z",
   "competitions": 353,
   "results": 41191,
   "added": 0,
   "changed": 0,
-  "unchanged": 13,
+  "unchanged": 56,
   "pending": 260,
   "changes": [],
   "partial": [
+    {
+      "title": "Kr.room. painin Suomenmestaruuskilpailut",
+      "details": "Porvoo, 06.-7.5.2022",
+      "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/indexFIN.htm",
+      "rows": 41,
+      "notes": [
+        {
+          "category": "Miehet",
+          "weight": "77",
+          "included": 3,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/220506_Porvoo/FIN195670054322tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "title": "Symppispainit (JäVo)",
+      "details": "Järvenpää, 25.1.2020",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200125_Jaervenpaeae/indexFIN.htm",
+      "rows": 73,
+      "notes": [
+        {
+          "category": "Ystävyysottelut",
+          "weight": "23",
+          "included": 0,
+          "excluded": 2,
+          "unranked": 2,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200125_Jaervenpaeae/FIN1811374464_tab.txt",
+          "reason": "Tekstitiedostosta puuttuu numeerisia sijoituksia; ilmoitetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "title": "Champions Cup osakilpailu 4/6",
+      "details": "Helsinki, 2.9.2023",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230902_Helsinki/indexFIN.htm",
+      "rows": 32,
+      "notes": [
+        {
+          "category": "Champions Cup U17",
+          "weight": "47",
+          "included": 4,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230902_Helsinki/FIN1499993623tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        },
+        {
+          "category": "Champions Cup U17",
+          "weight": "71",
+          "included": 3,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230902_Helsinki/FIN1499993623tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "title": "KLL:n mestaruuskilpailut, kr",
+      "details": "Vaasa, 27/04/2024",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240427_Vaasa/indexFIN.htm",
+      "rows": 325,
+      "notes": [
+        {
+          "category": "Pojat 17-20 v",
+          "weight": "100",
+          "included": 0,
+          "excluded": 5,
+          "unranked": 5,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240427_Vaasa/FIN97873958423tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "unchanged"
+    },
+    {
+      "title": "Aikuisharrastajien painikilpailut VI",
+      "details": "Helsinki, 22/11/2025",
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/251122_Helsinki/indexFIN.htm",
+      "rows": 21,
+      "notes": [
+        {
+          "category": "Ystävyysottelut",
+          "weight": "1",
+          "included": 0,
+          "excluded": 2,
+          "unranked": 2,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/251122_Helsinki/FIN55029798421tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "status": "unchanged"
+    },
     {
       "title": "TaPs painit 12.5.2026",
       "details": "Tampere, 12.5.2026",
@@ -58,8 +157,44 @@
   ],
   "errors": [
     {
+      "source": "https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm",
+      "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm",
+      "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+    },
+    {
       "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
       "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2020/FI/200111_Kouvola/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2021/FI/211204_Ilmajoki/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2022/FI/220115_Kouvola/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2022/FI/221210_Ilmajoki/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2023/FI/231209_Ilmajoki/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2024/FI/241207_Ilmajoki/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2025/FI/251129_Ilmajoki/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
@@ -72,6 +207,98 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm",
       "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200125_Nokia/indexFIN.htm",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200208_Janakkala/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200222_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200307_Sodankylae/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200411_Turku/indexFIN.htm",
+      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220219_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230114_Kouvola/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230204_Kajaani/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230225_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm",
+      "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/231014_Hyvinkaeae/indexFIN.htm",
+      "error": "Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/231202_Helsinki/indexENG.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240224_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240224_Kotka/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240928_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2024/FI/241026_Kotka/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250111_Peraeseinaejoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250322_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250416_Tampere/indexFIN.htm",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm",
+      "error": "Tekstitiedoston kilpailuotsikko tai painoluokat puuttuvat"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250927_Ilmajoki/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/251011_Kotka/indexFIN.htm",
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260110_Peraeseinaejoki/indexFIN.htm",
