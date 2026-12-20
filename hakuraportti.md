@@ -1,8 +1,8 @@
 # Kilpailuhaku
 
-Lisätty 0, päivitetty 0, ennallaan 56. Osittaisia kilpailuja 7. Hyväksyntäjonossa 260 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 56. Osittaisia kilpailuja 7. Hyväksyntäjonossa 276 ehdotusta.
 
-Lähteestä puuttuvat vahvistetut tulokset: 5. Lähde ei lataudu: 2. Tiedot vaativat tarkistamista: 39.
+Lähteestä puuttuvat vahvistetut tulokset: 5. Lähde ei lataudu: 6. Tiedot vaativat tarkistamista: 38.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
@@ -28,14 +28,18 @@ Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksi
 - https://turniereklassisch.ringerdb.de/VT/2023/FI/231014_Hyvinkaeae/indexFIN.htm — Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 
-## Lähde ei lataudu (2)
+## Lähde ei lataudu (6)
 
 Lähdesivua ei saatu ladattua. Syynä voi olla esimerkiksi puuttuva sivu tai yhteysongelma.
 
 - https://turniereklassisch.ringerdb.de/VT/2020/FI/200125_Nokia/indexFIN.htm — HTTP Error 404: Not Found
+- https://turniereklassisch.ringerdb.de/VT/2022/FI/221001_Ylistaro/indexFIN.htm — <urlopen error timed out>
+- https://turniereklassisch.ringerdb.de/VT/2025/FI/250111_Peraeseinaejoki/indexFIN.htm — <urlopen error timed out>
 - https://turniereklassisch.ringerdb.de/VT/2025/FI/250416_Tampere/indexFIN.htm — HTTP Error 404: Not Found
+- https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Kokkola/indexFIN.htm — <urlopen error timed out>
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/indexFIN.htm — <urlopen error timed out>
 
-## Tiedot vaativat tarkistamista (39)
+## Tiedot vaativat tarkistamista (38)
 
 Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia.
 
@@ -64,7 +68,6 @@ Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia
 - https://turniereklassisch.ringerdb.de/VT/2024/FI/240224_Kotka/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2024/FI/240928_Ilmajoki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2024/FI/241026_Kotka/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
-- https://turniereklassisch.ringerdb.de/VT/2025/FI/250111_Peraeseinaejoki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2025/FI/250322_Ilmajoki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
 - https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm — Tekstitiedoston kilpailuotsikko tai painoluokat puuttuvat
 - https://turniereklassisch.ringerdb.de/VT/2025/FI/250927_Ilmajoki/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
