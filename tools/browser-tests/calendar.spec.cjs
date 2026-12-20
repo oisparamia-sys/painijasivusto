@@ -46,3 +46,16 @@ test('the next-event shortcut respects a date query across a camp month boundary
  let release;const blocked=new Promise(resolve=>release=resolve);await page.route('**/tulokset/competitions-*.json*',async route=>{await blocked;await route.continue();});
  try{await page.clock.setFixedTime(new Date('2026-11-29T12:00:00Z'));await ready(page);await filters(page);await page.locator('#calendar-search').fill('3.12');await page.locator('#calendar-search').blur();await expect(page.locator('#calendar-empty')).toBeVisible();await page.locator('#calendar-upcoming').click();await expect(page.locator('#calendar-month')).toHaveValue('2026-12');const target=page.locator('#calendar-events button[data-event-id=camp]');await expect(target).toBeFocused();await expect(page.locator('#calendar-events > li')).toHaveCount(1);expect(await page.evaluate(()=>!!window.PAINI_PAGE_STATE)).toBe(false);release();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await expect(target).toBeFocused();await page.evaluate(()=>window.PAINI_CALENDAR.open());await expect(target).toBeFocused();}finally{release();}
 });
+
+test('January regional championship Cup stays visible in both filters in every language',async({page})=>{
+ await page.goto('/index.html#nakyma=calendar&kuukausi=2027-01');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await page.waitForFunction(()=>!!window.PAINI_I18N);await filters(page);
+ const target=page.locator('#calendar-events button[data-event-id="painiliitto-19570-0r"]');
+ for(const language of ['fi','en','sv']){
+  await page.evaluate(value=>window.PAINI_I18N.setLanguage(value),language);
+  for(const category of ['all-competitions','regional','cup','']){
+   await page.selectOption('#calendar-type',category);await expect(target).toHaveCount(1);await expect(target).toContainText('Mannin Matsit');await fits(page);
+  }
+  await page.selectOption('#calendar-type','regional');await target.click();await expect(page.locator('#calendar-event-title')).toContainText('Mannin Matsit');await page.locator('#calendar-event-close').click();
+ }
+ await page.reload();await expect(page.locator('#calendar-type')).toHaveValue('regional');await expect(target).toHaveCount(1);await fits(page);
+});

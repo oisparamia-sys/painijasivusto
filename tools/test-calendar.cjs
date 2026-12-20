@@ -77,3 +77,16 @@ test('calendar timing is derived only from a verified exact event date, without 
  const event={id:'e',category:'meeting',location:'Teams',start:'2026-12-09',end:'2026-12-09',description:'Seurainfo 9.12.2026 klo 19:30. Ilmoittaudu klo 14.',sourceUrl:'https://www.painiliitto.fi/events/seurainfo/',verifiedAt:'2026-12-03T06:00:00Z'};
  const timed=C.withTiming(event);assert.equal(timed.startTime,'19:30');assert.equal(timed.timeZone,'Europe/Helsinki');assert.equal(timed.timeEvidence.sourceUrl,event.sourceUrl);assert.equal(C.withTiming(timed),timed);assert.equal(C.withTiming({...event,category:'international',location:'Tokyo'}).startTime,undefined);assert.equal(C.withTiming({...event,verifiedAt:null}).startTime,undefined);assert.equal(C.withTiming({...event,description:'Ilmoittaudu 8.12.2026 klo 14:00'}).startTime,undefined);assert.equal(C.withTiming({...event,description:event.description+' Toinen tilaisuus 9.12.2026 klo 20:30'}).startTime,undefined);
 });
+
+ test('a regional championship Cup remains in both filters without modifying source data',()=>{
+  const real=JSON.parse(fs.readFileSync(path.join(__dirname,'../calendar-data.json'),'utf8'));
+  const actual=real.events.find(e=>e.id==='painiliitto-19570-0r');assert.ok(actual);assert.equal(actual.category,'cup');
+  const before=JSON.stringify(real),U=require('../site-utils.js');
+  for(const category of ['cup','regional','all-competitions'])assert.equal(C.events(real,'2027-01',{category}).filter(e=>e.id===actual.id).length,1);
+  assert.equal(C.events(real,'2027-02',{category:'regional'}).filter(e=>e.id===actual.id).length,0);
+  for(const query of ['Regional championships','Region- och distriktsmästerskap'])assert.ok(C.events(real,'2027-01',{category:'regional',query,matches:U.matchesCompetitionQuery}).some(e=>e.id===actual.id));
+  assert.equal(JSON.stringify(real),before);
+  for(const category of ['camp','youth-camp','course','meeting','other'])assert.equal(C.belongs({...actual,category},'regional'),false,category);
+  assert.equal(C.belongs({...actual,title:'Nuorten Suomi Cup'},'regional'),false);
+  assert.equal(C.belongs({...actual,title:'Etelä-Pohjanmaan piirinmestaruuspainit'},'regional'),true);
+ });
