@@ -60,12 +60,25 @@ function apply(state,queue,document){
  }
  return{data,bouts,queue:q};
 }
+function withdrawEquivalentProposals(queue,data){
+ const {sourceEquivalent}=require('./competition-comparison.cjs');
+ const current=new Map(data.competitions.filter(c=>c.source).map(c=>[c.source,c]));let count=0;
+ for(const proposal of queue.proposals){
+  if(proposal.status!=='pending'||proposal.kind!=='competition')continue;
+  const item=current.get(proposal.target);
+  if(!item||Q.hash(item)!==proposal.beforeHash||Q.hash(proposal.before)!==proposal.beforeHash||Q.hash(proposal.after)!==proposal.afterHash||Q.hash({kind:proposal.kind,target:proposal.target,beforeHash:proposal.beforeHash,afterHash:proposal.afterHash})!==proposal.id)continue;
+  if(!sourceEquivalent(proposal.before,proposal.after))continue;
+  proposal.status='withdrawn';proposal.withdrawnAt=new Date().toISOString();proposal.withdrawalReason='Lähteen esitystapa ja painimuotokoodi vastaavat jo hyväksyttyä aineistoa; sijoitukset ja muut lähdetiedot eivät muutu.';count++;
+ }
+ return count;
+}
 function ingestUnlocked(root='.'){
  const file=path.join(root,'muutosjono.json'),q=Q.readQueue(file),reportPath=path.join(root,'ottelut-raportti.json');
  if(fs.existsSync(reportPath)){const report=JSON.parse(fs.readFileSync(reportPath));
  for(const target of report.unchangedTargets||[])Q.withdraw(q,'bout-event',target);
  for(const p of report.proposals||[])Q.propose(q,'bout-event',p.target,p.before,p.after,'Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.');
  }
+ const state=load(root);withdrawEquivalentProposals(q,state.data);
  Q.saveQueue(q,file);
  const statePath=path.join(root,'haun-tila.json');
  if(fs.existsSync(statePath)){const state=JSON.parse(fs.readFileSync(statePath));state.pending=q.proposals.filter(p=>p.status==='pending').length;Q.atomic(statePath,JSON.stringify(state,null,2)+'\n');const {renderMarkdown}=require('../haun-tila.js');Q.atomic(path.join(root,'hakuraportti.md'),renderMarkdown(state));}
@@ -88,7 +101,7 @@ function applyFilesUnlocked(root='.'){
  console.log('Käsitelty päätöksiä:',document.decisions.length);
 }
 if(require.main===module){const mode=process.argv[2],root=process.argv[3]||'.';if(mode==='snapshot')Q.snapshot(root,process.argv[4]||'snapshot');else if(mode==='ingest')ingest(root);else if(mode==='apply')applyFiles(root);else throw Error('Tuntematon toiminto');}
-module.exports={load,event,validateBouts,rebindBouts,apply,ingest,applyFiles};
+module.exports={withdrawEquivalentProposals,load,event,validateBouts,rebindBouts,apply,ingest,applyFiles};
 
 function load(root='.') {return Q.withLock(root,()=>loadUnlocked(root));}
 

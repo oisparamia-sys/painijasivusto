@@ -1,0 +1,3829 @@
+{
+  "checkedAt": "2026-12-15T19:18:43.597645+00:00",
+  "baselineCommit": "306cd9455a9bf431da2184c804ad1d2ee651af17",
+  "beforeQueue": {
+    "counts": {
+      "withdrawn": 11,
+      "superseded": 3,
+      "approved": 82,
+      "pending": 260
+    },
+    "kinds": {
+      "competition": 259,
+      "bout-event": 1
+    },
+    "groups": {
+      "competition|0|0|0|categoryStyles": 256,
+      "competition|0|0|0|categoryStyles,textSource": 2,
+      "bout-event|0|0|2|excluded,issues,stats": 1,
+      "competition|265|0|1|categoryStyles,importNotes,styleSources": 1
+    }
+  },
+  "afterScan": {
+    "version": 1,
+    "checkedAt": "2026-12-15T19:06:55.820Z",
+    "updatedAt": "2026-12-15T19:06:55.820Z",
+    "competitions": 352,
+    "results": 41157,
+    "added": 1,
+    "changed": 0,
+    "unchanged": 66,
+    "pending": 4,
+    "changes": [
+      {
+        "partial": false,
+        "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+        "kind": "added",
+        "title": "Arvo Haavisto Tournament",
+        "details": "Ilmajoki, 5.12.2026",
+        "rows": 53
+      }
+    ],
+    "partial": [
+      {
+        "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2026",
+        "details": "Nokia, 17.1.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260117_Nokia/indexFIN.htm",
+        "rows": 63,
+        "notes": [
+          {
+            "category": "Pojat Ystävyysottelu",
+            "weight": "20",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260117_Nokia/FIN176553203115tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Tytöt 12",
+            "weight": "41",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260117_Nokia/FIN17655320312tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Laihian Lujan 30v painit",
+        "details": "Laihia, 31/01/2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Laihia/indexFIN.htm",
+        "rows": 157,
+        "notes": [
+          {
+            "category": "Yst",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Laihia/FIN142625216039tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Yst",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Laihia/FIN142625216039tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Raimo ja Esko Taskisen muistopainit",
+        "details": "Kemi, 7.2.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/indexFIN.htm",
+        "rows": 171,
+        "notes": [
+          {
+            "category": "Extra pojat",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/FIN175756940741tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extra pojat",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/FIN175756940741tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extra tytöt",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/FIN175756940740tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extra tytöt",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/FIN175756940740tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U15",
+            "weight": "58",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/FIN175756940725tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U15",
+            "weight": "59",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/FIN175756940725tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Nokian Pyryn Sarjapainit 2.osakilpailu 2026",
+        "details": "Nokia, 7.2.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Nokia/indexFIN.htm",
+        "rows": 68,
+        "notes": [
+          {
+            "category": "Tytöt 12",
+            "weight": "41",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Nokia/FIN10872344312tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Taisto Kangasniemen XXVI muistopainit",
+        "details": "Tampere, 14.2.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260214_Tampere/indexFIN.htm",
+        "rows": 200,
+        "notes": [
+          {
+            "category": "Ystävyys",
+            "weight": "39",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260214_Tampere/FIN18041280014tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Ystävyys",
+            "weight": "60",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260214_Tampere/FIN18041280014tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Nokian Pyryn Sarjapainit 3.osakilpailu 2026",
+        "details": "Nokia, 28.3.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/indexFIN.htm",
+        "rows": 60,
+        "notes": [
+          {
+            "category": "Tytöt Ystävyysottelu",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/FIN170700838314tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Tytöt Ystävyysottelu",
+            "weight": "3",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/FIN170700838314tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat 12",
+            "weight": "30",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/FIN170700838311tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Tytöt 12",
+            "weight": "41",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/FIN17070083832tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Olavi Niemen muistopainit ja Lo-Suomen av. AM kilp",
+        "details": "Pori, 18.4.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260418_Pori/indexFIN.htm",
+        "rows": 111,
+        "notes": [
+          {
+            "category": "Ystävyys",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260418_Pori/FIN79962969621tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Pertti Ukkola Turnaus",
+        "details": "Tampere, 2.5.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260502_Tampere/indexFIN.htm",
+        "rows": 66,
+        "notes": [
+          {
+            "category": "Ystävyysottelut",
+            "weight": "75",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260502_Tampere/FIN2260913924tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Nokian Pyryn Sarjapainit 4.osakilpailu 2026",
+        "details": "Nokia, 9.5.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Nokia/indexFIN.htm",
+        "rows": 61,
+        "notes": [
+          {
+            "category": "Tytöt Ystävyysottelu",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Nokia/FIN76774643214tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Vivo Cup",
+        "details": "Ylivieska, 9.5.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/indexFIN.htm",
+        "rows": 12,
+        "notes": [
+          {
+            "category": "Tytöt U11",
+            "weight": "40",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131234tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U11",
+            "weight": "28",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131231tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U11",
+            "weight": "35",
+            "included": 0,
+            "excluded": 6,
+            "unranked": 6,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131231tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U11",
+            "weight": "36",
+            "included": 0,
+            "excluded": 4,
+            "unranked": 4,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131231tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U11",
+            "weight": "44",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131231tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokastytöt",
+            "weight": "26",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131239tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokastytöt",
+            "weight": "28",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131239tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokastytöt",
+            "weight": "33",
+            "included": 0,
+            "excluded": 4,
+            "unranked": 4,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131239tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "23",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "24",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "26",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "28",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "29",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "31",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "32",
+            "included": 0,
+            "excluded": 6,
+            "unranked": 6,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "35",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Alokaspojat",
+            "weight": "61",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131238tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Tytöt U13",
+            "weight": "42",
+            "included": 0,
+            "excluded": 4,
+            "unranked": 4,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131227tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U15",
+            "weight": "52",
+            "included": 0,
+            "excluded": 5,
+            "unranked": 5,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131225tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U9",
+            "weight": "30",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131224tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U9",
+            "weight": "33",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131224tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U13",
+            "weight": "40",
+            "included": 0,
+            "excluded": 4,
+            "unranked": 4,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131219tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U13",
+            "weight": "46",
+            "included": 0,
+            "excluded": 4,
+            "unranked": 4,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131219tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U13",
+            "weight": "49",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131219tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U13",
+            "weight": "52",
+            "included": 0,
+            "excluded": 4,
+            "unranked": 4,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131219tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat U13",
+            "weight": "61",
+            "included": 0,
+            "excluded": 3,
+            "unranked": 3,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/FIN294131219tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "TaPs painit 12.5.2026",
+        "details": "Tampere, 12.5.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260512_Tampere/indexFIN.htm",
+        "rows": 27,
+        "notes": [
+          {
+            "category": "Pojat U17",
+            "weight": "70",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260512_Tampere/FIN852217609tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Tytöt ja Pojat U15",
+            "weight": "47",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260512_Tampere/FIN852217607tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Kemi Cup",
+        "details": "Kemi, 12.9.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260912_Kemi/indexFIN.htm",
+        "rows": 106,
+        "notes": [
+          {
+            "category": "Extra",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260912_Kemi/FIN173879334344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Nuoriso-turnaus",
+        "details": "Ilmajoki, 26.9.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/indexFIN.htm",
+        "rows": 152,
+        "notes": [
+          {
+            "category": "Ystävyysottelu",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/FIN1636032896_tab.txt",
+            "reason": "Tekstitiedostosta puuttuu numeerisia sijoituksia; ilmoitetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Ystävyysottelu",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/FIN1636032896_tab.txt",
+            "reason": "Tekstitiedostosta puuttuu numeerisia sijoituksia; ilmoitetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Ystävyysottelu",
+            "weight": "3",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/FIN1636032896_tab.txt",
+            "reason": "Tekstitiedostosta puuttuu numeerisia sijoituksia; ilmoitetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Ystävyysottelu",
+            "weight": "4",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/FIN1636032896_tab.txt",
+            "reason": "Tekstitiedostosta puuttuu numeerisia sijoituksia; ilmoitetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Tampere Cup",
+        "details": "Lempäälä, 24.10.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Lempaeaelae/indexFIN.htm",
+        "rows": 84,
+        "notes": [
+          {
+            "category": "Pojat 17v",
+            "weight": "65",
+            "included": 1,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Lempaeaelae/FIN61386790417tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Freundschaftskämpfe",
+            "weight": "60",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Lempaeaelae/FIN61386790416tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Pojat 17vp",
+            "weight": "60",
+            "included": 4,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Lempaeaelae/FIN6138679043tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Kurun Ryhdin Marraspainit 2026",
+        "details": "Kuru, 31.10.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Kuru/indexFIN.htm",
+        "rows": 41,
+        "notes": [
+          {
+            "category": "Tytöt 8v",
+            "weight": "29",
+            "included": 5,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Kuru/FIN98224576019tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "YST Seka",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Kuru/FIN98224576018tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "YST Seka 2",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Kuru/FIN98224576020tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Kamppailupäivät - SotUL 2026",
+        "details": "Kankaanpää, 04.-5.11.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261104_Kankaanpaeae/indexFIN.htm",
+        "rows": 108,
+        "notes": [
+          {
+            "category": "Super Finaali",
+            "weight": "130",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261104_Kankaanpaeae/FIN1247633792_tab.txt",
+            "reason": "Tekstitiedostosta puuttuu numeerisia sijoituksia; ilmoitetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Limingan Aluemestaruuskilpailut",
+        "details": "Liminka, 7.11.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/indexFIN.htm",
+        "rows": 92,
+        "notes": [
+          {
+            "category": "Extrat",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extrat",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extrat",
+            "weight": "3",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extrat",
+            "weight": "4",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extrat",
+            "weight": "5",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extrat",
+            "weight": "6",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extrat",
+            "weight": "7",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/FIN165949478344tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      },
+      {
+        "title": "Joulumaapainit",
+        "details": "Rovaniemi, 21.11.2026",
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/indexFIN.htm",
+        "rows": 144,
+        "notes": [
+          {
+            "category": "Extra",
+            "weight": "1",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/FIN95685056045tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          },
+          {
+            "category": "Extra",
+            "weight": "2",
+            "included": 0,
+            "excluded": 2,
+            "unranked": 2,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261121_Rovaniemi/FIN95685056045tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "status": "unchanged"
+      }
+    ],
+    "errors": [
+      {
+        "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+        "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+      },
+      {
+        "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm",
+        "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+      },
+      {
+        "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm",
+        "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+      },
+      {
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm",
+        "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+      },
+      {
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm",
+        "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
+      }
+    ]
+  },
+  "pendingProposals": [
+    {
+      "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm",
+      "title": "Turun Voimamiesten ikäkausipainit"
+    },
+    {
+      "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm",
+      "title": "Symppispainit+Piirinmestaruuskisat"
+    },
+    {
+      "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "title": "Helsinki Open Wrestling Tournament 2026"
+    },
+    {
+      "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "title": "Helsinki Open Wrestling Tournament 2026"
+    }
+  ],
+  "oldPullRequests": [
+    {
+      "number": 43,
+      "introducedPlacements": 68,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 68,
+      "introducedMatches": 76,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 50,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 51,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 53,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 54,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 58,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 61,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 66,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 73,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 78,
+      "introducedPlacements": 162,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 162,
+      "introducedMatches": 202,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 87,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    },
+    {
+      "number": 88,
+      "introducedPlacements": 0,
+      "semanticMissingPlacements": [],
+      "changedPlaces": [],
+      "collidingDraftResultIds": 0,
+      "introducedMatches": 0,
+      "semanticMissingMatches": []
+    }
+  ],
+  "recoveredSourceEvidence": [
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG58732582425130.htm",
+      "sha256": "6bdf92af0d40468fa1947badaacb075d5708fdb5a0da546d63cadc472f957e26",
+      "fetchedAt": "2026-12-05T14:42:18.730579+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG58732582425130beg.htm",
+      "sha256": "8db5a54a209adba36a01cded21ccce11556b1d0e9d2549da81f5606b0f874ef6",
+      "fetchedAt": "2026-12-05T14:42:21.868684+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242560.htm",
+      "sha256": "4cdd45de4e774925465b9b8f6bf2cc139b96a7d2e48a5081e64a8e06e6f82410",
+      "fetchedAt": "2026-12-05T14:42:16.103762+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242560beg.htm",
+      "sha256": "1c5751cf91f13577974a709831d03a5e4cc74b5b4d636408d049b678f5cdf5f4",
+      "fetchedAt": "2026-12-05T14:42:19.113293+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242567.htm",
+      "sha256": "2894318ccb5b1d5cdf6d07fc593d72d63ec71d1edd3d14a54ad14893fd0e8a11",
+      "fetchedAt": "2026-12-05T14:42:16.506639+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242567beg.htm",
+      "sha256": "733da43b4d169f1b2d2ed003286c54af1b4558d4c655f8fc066cc1006e2e1135",
+      "fetchedAt": "2026-12-05T14:42:19.522090+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242572.htm",
+      "sha256": "edd7548df4e374e229f4e9462d0925977b3969cbcd0f17a7788cd34adbc65fb0",
+      "fetchedAt": "2026-12-05T14:42:16.885472+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242572beg.htm",
+      "sha256": "7a5d74ec1d3132bae4472f0fc846f81f63082e714d88ab1778711288182e6e6b",
+      "fetchedAt": "2026-12-05T14:42:19.893167+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242577.htm",
+      "sha256": "b01da97fd93cbf8ffd78b70a3b1e5fec8565ce605e0aab93ca2b2d8dd66ab17f",
+      "fetchedAt": "2026-12-05T14:42:17.260697+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242577beg.htm",
+      "sha256": "e8cae29361722680d020c468418bac01ec12d96c4f24ff1e2ae80cf974c6177c",
+      "fetchedAt": "2026-12-05T14:42:20.304806+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242582.htm",
+      "sha256": "fef4bee446f63c4ef9ddc42c3694f5ac0b6fe830fcac1428d50e7d5513138c99",
+      "fetchedAt": "2026-12-05T14:42:17.633162+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242582beg.htm",
+      "sha256": "1ad8fea7992db0a3d72afa183a576b351cca65c004e4830ebe00b08e558cd06c",
+      "fetchedAt": "2026-12-05T14:42:20.677888+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242587.htm",
+      "sha256": "ba16df3786e6acd12358c750f9e006d4deedb96e8afbb5b25cfb95047755337b",
+      "fetchedAt": "2026-12-05T14:42:18.006011+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242587beg.htm",
+      "sha256": "648ddc5fae53e35697a799117328fdd956554679510745f58271a1f30ab26691",
+      "fetchedAt": "2026-12-05T14:42:21.088764+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242597.htm",
+      "sha256": "3d914ea3ab2f4a7f0e3acb8487afcc6de1e0ce1d3b47ff21b6b9cd2d3d5b1bd6",
+      "fetchedAt": "2026-12-05T14:42:18.361610+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG5873258242597beg.htm",
+      "sha256": "bb24bba1ff11c701ffb5767fd1689fba414e6f4bf8072b7cfb40082c2c099870",
+      "fetchedAt": "2026-12-05T14:42:21.473097+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG58732582425tlges.htm",
+      "sha256": "5410a9833fe6ca3978cfbabcfb3d76faafad2fab8522d6f2358f444718b9870d",
+      "fetchedAt": "2026-12-05T14:42:15.731501+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824KF0001.htm",
+      "sha256": "3d28dddfc8a19cfebc88857cceaf0180e1f4709668301fbd297373685e7bf281",
+      "fetchedAt": "2026-12-05T14:42:13.364060+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824KF0002.htm",
+      "sha256": "c59a61fda9b6e7b942dc5dfc129cc86b070527a98d01ea7511667b9c520174e6",
+      "fetchedAt": "2026-12-05T14:42:12.989713+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824KF0003.htm",
+      "sha256": "9ab9567f667c5b0dc0ea8a4233561263316216d022a9ef1b96827063438b63b5",
+      "fetchedAt": "2026-12-05T14:42:12.562247+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824KF0004.htm",
+      "sha256": "c1347f5f7b55b3438646a980c84720aa54e79ab33d335e8a34eafd5f840fe0ac",
+      "fetchedAt": "2026-12-05T14:42:12.170265+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824KF0005.htm",
+      "sha256": "b9fc2fcb6ee796d679a374bf7e04b081b7d1595d49262ed052c5fde3ba9cc531",
+      "fetchedAt": "2026-12-05T14:42:11.768465+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+      "sha256": "8d8bf52c8f4c931f9aa76da45b0d5b4a3cc911cde9b649c068c94c2014c639b3",
+      "fetchedAt": "2026-12-05T14:34:11.628108+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123021beg.htm",
+      "sha256": "a7591198775c13a0832b562267e4c10f8300ad4281108f2cb2d5416c84d6429e",
+      "fetchedAt": "2026-12-05T14:41:42.988398+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611230tlges.htm",
+      "sha256": "803f193a9bbd5ce35286d59b2408bacaadd20b93dabd31b256ce92a95994ab05",
+      "fetchedAt": "2026-12-05T14:35:45.096354+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123119beg.htm",
+      "sha256": "61cd01436ac45187afc13834d9caae62d2271508623da784ea9e33233942b697",
+      "fetchedAt": "2026-12-05T14:41:40.879514+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123120beg.htm",
+      "sha256": "41627d15a71dd89d656ac90c5622b1b8c81797148bc0e44f1a4d95f6959c655b",
+      "fetchedAt": "2026-12-05T14:41:41.239453+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123122beg.htm",
+      "sha256": "2a636f0b845aa89fd378bf5f4c5b644d0f47a579d5c7fe653cb9b043da15599f",
+      "fetchedAt": "2026-12-05T14:41:41.255990+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123123beg.htm",
+      "sha256": "ad8cec7f950f9770aa423e1e18cfc9609b66bd437a8c5182600e5e81283b3f0e",
+      "fetchedAt": "2026-12-05T14:41:41.276244+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123124beg.htm",
+      "sha256": "87d3b9b75e415e3af8b8dcc2fed0cf195edf7897b5272d203c07ff3cb642a8dc",
+      "fetchedAt": "2026-12-05T14:41:41.637876+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123125beg.htm",
+      "sha256": "4009010086f15143a47005ed184b0325027e59359366ced49c18f143cfcad243",
+      "fetchedAt": "2026-12-05T14:41:41.675221+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123126beg.htm",
+      "sha256": "09b618d256801f887aef69f8c5b6964e6be25d270ccd654749ed81c7b9a4775c",
+      "fetchedAt": "2026-12-05T14:41:41.657318+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123127beg.htm",
+      "sha256": "e73b2c95300882f4b0dd459950caa12b8ef4252ab207d2dfe32ab71a3c6bd8f5",
+      "fetchedAt": "2026-12-05T14:41:42.004835+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123128beg.htm",
+      "sha256": "9d369b525f3d8040c6b65a11919ba9c4d62dd8240a8dae848af8b0a492e1eea5",
+      "fetchedAt": "2026-12-05T14:41:42.026219+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123129beg.htm",
+      "sha256": "c3aea31da4a0cad496b8e2fcdc68e625e3a16f8f3ac031e01cd70182dbb16032",
+      "fetchedAt": "2026-12-05T14:41:42.046161+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123132beg.htm",
+      "sha256": "782c8be8b93c5ff4bf3ac721c9b9f206eeee9c47ba8090a59bc9d0e2f33c83e2",
+      "fetchedAt": "2026-12-05T14:41:42.396581+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123134beg.htm",
+      "sha256": "ae5d03de38681a08d1dae25fee80ed08ace4353f8dcceaaf3cc7552c98fbe796",
+      "fetchedAt": "2026-12-05T14:41:42.444748+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123137beg.htm",
+      "sha256": "0f78b31d0f02a0496ec854a36f4ee767aa1655b7fdbf2a8329632e98da6c1655",
+      "fetchedAt": "2026-12-05T14:41:42.604739+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123145beg.htm",
+      "sha256": "736d1a07311e4fb5989f102001092e3666c4761cf30bb61e0737b600f545633c",
+      "fetchedAt": "2026-12-05T14:41:42.795256+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123160beg.htm",
+      "sha256": "df7a7fe8539a63d678e58357eacc146bc76f5a801ccf11e1670725c2e730f199",
+      "fetchedAt": "2026-12-05T14:41:42.885338+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611231tlges.htm",
+      "sha256": "e4fa1d175c38dc00367d18a8a685c1eb71e3e70e799c65b2ccdd68355b747675",
+      "fetchedAt": "2026-12-05T14:35:44.739423+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123320.htm",
+      "sha256": "5948dac346da5f303744bee7b2f9dac8fb66e095cde9cff9e5c9ecfdf15b9b4a",
+      "fetchedAt": "2026-12-05T14:35:41.416714+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123320beg.htm",
+      "sha256": "64ad56164637560bae19fd96b2079ebb488df20dcaa14edf6144b87bc9050673",
+      "fetchedAt": "2026-12-05T14:41:40.098796+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123325.htm",
+      "sha256": "0d66c3ac5472c8daa5a2cc07fe840f4caab85082a557e2b9dec25f343f9d5b56",
+      "fetchedAt": "2026-12-05T14:35:41.814642+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123325beg.htm",
+      "sha256": "d1ceb06f5fa3720576eccbf729c2df98b411db9fa3b293b490a4d804da33c025",
+      "fetchedAt": "2026-12-05T14:41:40.112195+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123327.htm",
+      "sha256": "d4d397b098b41dcfe366b12ba0f9e311b1d9a2daed888b213d1be1231cf2e5ff",
+      "fetchedAt": "2026-12-05T14:35:42.229787+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123327beg.htm",
+      "sha256": "3d51a377f46f8e5d3d4ea372dbb31c26cf6a3271e47bddbc704c8e1ba8f9bd86",
+      "fetchedAt": "2026-12-05T14:41:40.111557+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123330.htm",
+      "sha256": "8842cdeb37ff245340cd543c60347dfde859c840563f49df588e003dd5f6825e",
+      "fetchedAt": "2026-12-05T14:35:42.634638+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123330beg.htm",
+      "sha256": "788fa567b666ead0b4727b7531370ef56def3a1bf463b3aa1d838e6997ea0fc3",
+      "fetchedAt": "2026-12-05T14:41:40.469371+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333.htm",
+      "sha256": "4c03b51149a68220b052d144bac4af8c7558bcedfdf96166ba01b5a32880dddf",
+      "fetchedAt": "2026-12-05T14:35:43.011668+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123333beg.htm",
+      "sha256": "4d36ab8fe83ded9ef1216caf715fdeac2483f0ef90e09f3e0efa0ba24a9320bb",
+      "fetchedAt": "2026-12-05T14:41:40.484648+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123342.htm",
+      "sha256": "438f20f027468e143e70ab66f9a9a69eb731801dc1ad398f09c5ba8f384facda",
+      "fetchedAt": "2026-12-05T14:35:43.403958+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123342beg.htm",
+      "sha256": "337d208bd6e5ac6be25cc992bb69b38bf2c26fa35d6f05e78053666f343d0fa1",
+      "fetchedAt": "2026-12-05T14:41:40.498253+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123352.htm",
+      "sha256": "9a10233f31b5759eebbb26fdcf1e1c4ad2b51e375a89685ca76801e456c4130c",
+      "fetchedAt": "2026-12-05T14:35:43.809127+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123352beg.htm",
+      "sha256": "3fd0ce69f94ed6c196650d351f1a3116b5e0a8b42eadec0962db4711956077f9",
+      "fetchedAt": "2026-12-05T14:41:40.863319+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123360.htm",
+      "sha256": "dcf5515570961a74901b5170afcd8ce3479767607ee96b63db2cd7d71b26db12",
+      "fetchedAt": "2026-12-05T14:35:44.205706+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN1209061123360beg.htm",
+      "sha256": "38b7cea4ba5f690aa1d8348d099b784082a35343458e4d481189c80348dcbf23",
+      "fetchedAt": "2026-12-05T14:41:40.857221+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0505.htm",
+      "sha256": "81daa545de496be808814c3626982f9db9b673c546f2cc1d64d9535ddd9801d6",
+      "fetchedAt": "2026-12-05T14:41:44.011440+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0506.htm",
+      "sha256": "6cb72106df6bf0b421977d36651a83a66d242a9ae5536aba177d74074a729e1f",
+      "fetchedAt": "2026-12-05T14:41:43.981022+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0507.htm",
+      "sha256": "c02320642e60e882d6fe16dd6e370f9320d2d07c3905931c1b8bcbbcbba2f877",
+      "fetchedAt": "2026-12-05T14:41:44.010843+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0515.htm",
+      "sha256": "86448c00df830f6208f0d1961f18065f7a9134296470a1eeb9d5e7d587c1ae81",
+      "fetchedAt": "2026-12-05T14:41:44.412513+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0517.htm",
+      "sha256": "0585fa6d496feea7b8f69cd33b30d9fa7710b58cba041987e3049ee3cb99d194",
+      "fetchedAt": "2026-12-05T14:41:44.413824+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0519.htm",
+      "sha256": "638f55761891e26b49f43cb7c216097e63c5c7caa05e291680fd57a364659c72",
+      "fetchedAt": "2026-12-05T14:41:44.383110+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0521.htm",
+      "sha256": "1814e9d265d27519a64f5d2b6adda226cc8b9f425bf4fb9efacb2f3e4ec6e529",
+      "fetchedAt": "2026-12-05T14:41:44.775295+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0523.htm",
+      "sha256": "641f2e504a672c7bae18ae9f110f8756f67833e1ea606f24dcd762ded0530571",
+      "fetchedAt": "2026-12-05T14:41:44.819051+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0525.htm",
+      "sha256": "507929a151be5170fd76cf88a51d3d990a1161405f279a6b6c8520705a64bb79",
+      "fetchedAt": "2026-12-05T14:41:44.801051+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0528.htm",
+      "sha256": "49a6f3ef49d9e3c7f2600e728854499d9c056a622ee8c7bebbc1f239a1b75e7a",
+      "fetchedAt": "2026-12-05T14:41:45.174640+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0544.htm",
+      "sha256": "aff891e7263d6dbd752a244dc157375104d6382fbbd33751911decebb7dd5f67",
+      "fetchedAt": "2026-12-05T14:41:45.172206+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0554.htm",
+      "sha256": "9a56977cdb884ef6e2381e23dd2814c688e6226e7424240f81130581cc7eed88",
+      "fetchedAt": "2026-12-05T14:41:45.211795+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0556.htm",
+      "sha256": "50e3bcaafd8e20c00ea286e72122557063e100e24c87e41185e02d0ee4487d4d",
+      "fetchedAt": "2026-12-05T14:41:45.579185+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0560.htm",
+      "sha256": "3289b0ddbe1abe34037d8f021c3bd8fb24a945c01521d738a5827b9c0b77aa60",
+      "fetchedAt": "2026-12-05T14:41:45.536417+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0562.htm",
+      "sha256": "775f396ee5c13ff72cc4f35cff79fef74e66751bdf15f2c719ded5c4ee2abe02",
+      "fetchedAt": "2026-12-05T14:41:45.594953+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0565.htm",
+      "sha256": "1da372e2df6de1c15341997692b4889f83da84fa5f67a31c44fad3c574c5b790",
+      "fetchedAt": "2026-12-05T14:41:45.953074+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233NR0568.htm",
+      "sha256": "d7ac3ba0ff1797b1d0a77e55adc710d59ece3a0d1351f746d231595cf403122f",
+      "fetchedAt": "2026-12-05T14:41:45.989775+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN12090611233tlges.htm",
+      "sha256": "6ad3b611916b01bd24fc213ede9b42bb0a6b34e7006da00a27e2b76b1f5daf3e",
+      "fetchedAt": "2026-12-05T14:35:41.034944+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/FIN120906112KF0004.htm",
+      "sha256": "3306779327af2af46dcd90fdf1b483e5576318ba9ef71c96e5ce1c36158805ae",
+      "fetchedAt": "2026-12-05T14:41:43.172552+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261205_Hyvinkaeae/indexFIN.htm",
+      "sha256": "763b7a153012924256693c0b4cfce8866843f6ec4dd589030be877df5508651c",
+      "fetchedAt": "2026-12-05T14:35:40.667841+00:00",
+      "fromPR": 43
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143331.htm",
+      "sha256": "d86affac31f8d1c78f2789c8c3ff8657cf9b23fdd20540375ebdedce7e5021f3",
+      "fetchedAt": "2026-12-11T16:38:30.970847+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323.htm",
+      "sha256": "69d6f2044af066f6249011d7e032d866b92fb37af55c44178c5b6f9b86e07cb9",
+      "fetchedAt": "2026-12-12T08:55:09.763087+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433323beg.htm",
+      "sha256": "c51ad10adc203a92c55cc5029b6a369a36a5e2ff0e0e1352b1194d36aaba4c7f",
+      "fetchedAt": "2026-12-12T09:02:58.760680+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325.htm",
+      "sha256": "c6149022cfa66bc558471b4123453011f5c8137b9ba4bec2fb0a99ba7d2f2777",
+      "fetchedAt": "2026-12-12T08:55:10.242743+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433325beg.htm",
+      "sha256": "baa188b0ced5e157f55dbaa53198c8e24343c070c473e20597dc76915a4d9c8b",
+      "fetchedAt": "2026-12-12T09:02:58.779070+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327.htm",
+      "sha256": "9fdff5e41bb7f42d721977d3ac511ba706515d63df28cea7371d6da48170145c",
+      "fetchedAt": "2026-12-12T08:55:10.720177+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433327beg.htm",
+      "sha256": "46d74f9c54f13d5b248d55ce2f3c2c28bb042fb3491d1fae6928208546ecdeab",
+      "fetchedAt": "2026-12-12T09:02:58.759276+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329.htm",
+      "sha256": "9c2eb2a5c51163d5b70e7ae59514d2af3e2659ca81330885a743f450ec303242",
+      "fetchedAt": "2026-12-12T08:55:11.187088+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433329beg.htm",
+      "sha256": "0242f220f845ef662500a43a59223b3dc8c5ac70cc5147f10744bddf5b855c55",
+      "fetchedAt": "2026-12-12T09:02:59.224999+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332.htm",
+      "sha256": "2f9175f14aec94a1ff0829778b2618acf0cbae737a2f08a568939a29f86d7eff",
+      "fetchedAt": "2026-12-12T08:55:11.655284+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433332beg.htm",
+      "sha256": "48d158d7aeb329246c0b6edf35c82985461952f8f39abe40e1ce061ff2bf57e5",
+      "fetchedAt": "2026-12-12T09:02:59.223576+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335.htm",
+      "sha256": "8db0c55e9382c2e364f943f7af86439d62fb2ec5b8e6cbbc665025c6dfa4904d",
+      "fetchedAt": "2026-12-12T08:55:12.119450+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433335beg.htm",
+      "sha256": "8125cf7b16aff9ba528f300d60020db05057c7d52d7f4cbe65671edb9f731a49",
+      "fetchedAt": "2026-12-12T09:02:59.242149+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337.htm",
+      "sha256": "4f556647d7e8830fc122b3f97b4e7b269746202b9d5059c79aad07ae56e23411",
+      "fetchedAt": "2026-12-12T08:55:12.585449+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433337beg.htm",
+      "sha256": "8a612e8753a3b744b43d221de0142c1f8b44a4de23f700987d4a5e9267a3d9e2",
+      "fetchedAt": "2026-12-12T09:02:59.686168+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341.htm",
+      "sha256": "8af59fd5863d9101969dc4ae50b426b68a5ddbdb1d177f32d87f5613a6fda95f",
+      "fetchedAt": "2026-12-12T08:55:13.050869+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433341beg.htm",
+      "sha256": "e4270fa2529fe90fba11dbab95a8f6401afdadfa6a7ffd7dd0fc8d6ca0e2c423",
+      "fetchedAt": "2026-12-12T09:02:59.700349+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014333tlges.htm",
+      "sha256": "7f0139925600b61b8a040ffa531327aec144ac709551665a8b92fb4e95ae568d",
+      "fetchedAt": "2026-12-11T16:38:30.585447+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432.htm",
+      "sha256": "ce77054bf3307659f88c5a731f63e4028c945be23b33d3ac5ef65bc2b54cf336",
+      "fetchedAt": "2026-12-11T16:38:31.771672+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432.htm",
+      "sha256": "eac171e03026f89e8f2dbb8e5a3802f663d2b42df640313f7e2a6f6d12ab3666",
+      "fetchedAt": "2026-12-12T08:55:14.127376+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433432beg.htm",
+      "sha256": "eae93577547308ff593260212e89c95dfef2ca190650b37327fe1489ecdced22",
+      "fetchedAt": "2026-12-12T09:02:59.707779+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435.htm",
+      "sha256": "42e6b634f4a9a9841af121bac058fa0455ad221929487897b215c506aa93304f",
+      "fetchedAt": "2026-12-12T08:55:14.596845+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435.htm",
+      "sha256": "9fb593b9997078be9d3983f82ebcf6f6187b52e4bf37d37fe978544c3318b122",
+      "fetchedAt": "2026-12-11T16:38:32.165695+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433435beg.htm",
+      "sha256": "30f70d1fa65df0227e9a101820a7d2605824aae3349c6b4cf69aec6b1cd33cd6",
+      "fetchedAt": "2026-12-12T09:03:00.151754+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438.htm",
+      "sha256": "305172cef0d95283f25535ff1573c405741b6beed42fc0cd4a5573cdf22e46d3",
+      "fetchedAt": "2026-12-11T16:38:32.544960+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438.htm",
+      "sha256": "9254fce2900f54f0a4dc81de887c071b428908af76d4726657b903e3e20d737d",
+      "fetchedAt": "2026-12-12T08:55:15.062190+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433438beg.htm",
+      "sha256": "e883f6beac916aa585b8f9423fb2288321370db3bc2e250ea1516543264d60b3",
+      "fetchedAt": "2026-12-12T09:03:00.163319+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442.htm",
+      "sha256": "be470f86eed80351d102a0ad6b8e275944d1936d12592cbe1169cba16e8e1390",
+      "fetchedAt": "2026-12-11T16:38:32.872219+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442.htm",
+      "sha256": "d4bd32267b6fe0f5c5c96e3a2716a3a71930c7c2185bfbe1b33702c36f55856b",
+      "fetchedAt": "2026-12-12T08:55:15.528678+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433442beg.htm",
+      "sha256": "513b4234146d5a26748925e8b0d3b0b43cdd19ac3d6f72a876f32f5ed39dc342",
+      "fetchedAt": "2026-12-12T09:03:00.180656+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446.htm",
+      "sha256": "4566f8b4a4e1db33bc2d8320b90a397b8f1ae9f00be064b49dcebf0a7ca01382",
+      "fetchedAt": "2026-12-12T08:55:15.994874+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446.htm",
+      "sha256": "c3f427424fdb66fa3fbed500d9eb42adf8e3b4a1358b24af1b033dfec38c66ae",
+      "fetchedAt": "2026-12-11T16:38:33.189631+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433446beg.htm",
+      "sha256": "c70b14fbf570435b551ab683f39887694258fe7cc2afa47581effa3630a98bc0",
+      "fetchedAt": "2026-12-12T09:03:00.613326+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450.htm",
+      "sha256": "83987a3ddaa358fc7a3d68142b3afec2233e755ff55532bffca36f34f083cc26",
+      "fetchedAt": "2026-12-12T08:55:16.459868+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450.htm",
+      "sha256": "a0aea70ac5aed6b33e455f3a84dc42e26852246d3c1670cf7b9ffd031ca51a79",
+      "fetchedAt": "2026-12-11T16:38:33.477090+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433450beg.htm",
+      "sha256": "b7b16189eec7094217e4754f9e3208a8ce6ce5717d36893f9412620e3f148b38",
+      "fetchedAt": "2026-12-12T09:03:00.627012+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456.htm",
+      "sha256": "74d1e41a1dd40c28f1d2374df5adf18ebd4a19f97c9b9324be3caa2b781c4490",
+      "fetchedAt": "2026-12-12T08:55:16.937148+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456.htm",
+      "sha256": "b025ec162964fb4c80e7fa1cafbf5de3799d310a5a356593a2d9e28af46d7792",
+      "fetchedAt": "2026-12-11T16:38:33.770286+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433456beg.htm",
+      "sha256": "d91e4a3e04108d7d0f45c0de189780100a249f5130f74255b2a6218ab33297d1",
+      "fetchedAt": "2026-12-12T09:03:00.644229+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465.htm",
+      "sha256": "2129663879fe1cea6e3f4a78a3c707edfa4cd33da45116c4dd9d5b9f1119f2df",
+      "fetchedAt": "2026-12-12T08:55:17.400143+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465.htm",
+      "sha256": "f3b705356b1754cc99cfa37460ca0d6a49b52c1d707c5b4a535d508867be0602",
+      "fetchedAt": "2026-12-11T16:38:34.170013+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433465beg.htm",
+      "sha256": "6db2821eebcf359703cf49293ade0337b961000e3e6b2b9f91c00f94c0963d67",
+      "fetchedAt": "2026-12-12T09:03:01.077434+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466.htm",
+      "sha256": "9720343f6cac7f1597cfab9b4cebf373f2e0176a1aafcbe72823324f9cba05c4",
+      "fetchedAt": "2026-12-12T08:55:17.865591+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466.htm",
+      "sha256": "d89b8bb5d607b32b41de6953b1315d47d86f4557cdc7f0603b561f1436d182dc",
+      "fetchedAt": "2026-12-11T16:38:34.558688+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433466beg.htm",
+      "sha256": "0b8dac89b1ea7926f5edd671b24ca9b44b6000373fb1ee35cab33e98b72bbd79",
+      "fetchedAt": "2026-12-12T09:03:01.090922+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014334tlges.htm",
+      "sha256": "13e6f5ab54c4d24713a2740302f1ab5bb67fd4605f2db7f307c27b0fc5a8d2f8",
+      "fetchedAt": "2026-12-11T16:38:31.370646+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433525.htm",
+      "sha256": "d58b8a91dc7018178c49ff2ca139c7041f71e4b993ccb48fa06de3b46edbe0c6",
+      "fetchedAt": "2026-12-11T16:38:35.371141+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528.htm",
+      "sha256": "19e990dab0f339dd1d2a475ae9dce367dd1d28f408747abe9fd46ec9dc203d6b",
+      "fetchedAt": "2026-12-12T08:55:18.804513+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528.htm",
+      "sha256": "47010d1eaa669decd90e1f3e107826e6b2826509c83f62d2f41942f7463065a5",
+      "fetchedAt": "2026-12-11T16:38:35.665930+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433528beg.htm",
+      "sha256": "498abfae9a057118f57e4e5b4d5fe3127a64b40687680ab2d42e38864702f51b",
+      "fetchedAt": "2026-12-12T09:03:01.107715+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532.htm",
+      "sha256": "5bf733bca97ebeae9d639b958cb62474c1c8beb105354795b11727dd79f69d8d",
+      "fetchedAt": "2026-12-12T08:55:19.273481+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532.htm",
+      "sha256": "67662c9e6945b4b7cf24deef84d576d76ef2bc82fe483152484db37348d90c49",
+      "fetchedAt": "2026-12-11T16:38:36.646435+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433532beg.htm",
+      "sha256": "4b30e8e5c6a645964746ca900ddcce874b6ebdcdb72931700505a9c8b32d83fc",
+      "fetchedAt": "2026-12-12T09:03:01.554156+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536.htm",
+      "sha256": "5bd3a05fa4c9f4844ba35920fd83318aa2ded09e1be1c40d012ec502ab100557",
+      "fetchedAt": "2026-12-12T08:55:19.737246+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536.htm",
+      "sha256": "c427383779a4bf9506e8e7ee29f9d5ef1074d1ecea22efd323154c868012b95d",
+      "fetchedAt": "2026-12-11T16:38:36.970722+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433536beg.htm",
+      "sha256": "157d728f89d83d870f6138825f7e391594d5071e9138f67e10b3ca55bc1995f0",
+      "fetchedAt": "2026-12-12T09:03:01.556923+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541.htm",
+      "sha256": "5abf43af08263e3b9db4cca1a3166aa7393f941b22a1d6e1b2b10085ba0053a4",
+      "fetchedAt": "2026-12-12T08:55:20.359347+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541.htm",
+      "sha256": "a92cb656032efcb8e2665cd4cf35dd238a8536e0a80fe5b520bb9f2507811c7b",
+      "fetchedAt": "2026-12-11T16:38:37.359397+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433541beg.htm",
+      "sha256": "f0ce56ef1c5ad8b8832c2755d650cb657206c1ef726e530ef1cdd0328c3073de",
+      "fetchedAt": "2026-12-12T09:03:01.571449+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545.htm",
+      "sha256": "86fd66d016fa499f225a9a0406fb9c02a90ca391fc10804dace8a4c11e87968f",
+      "fetchedAt": "2026-12-11T16:38:37.648065+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545.htm",
+      "sha256": "877bdaa8abc3a45c51a47c6bbdca9708ba245257a2deeb187e6dc26a5c2e69bf",
+      "fetchedAt": "2026-12-12T08:55:20.823067+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433545beg.htm",
+      "sha256": "5ade0b8536d75c0e4b2deeb63e7f10a0d84ab5b1fc657cbb7f4701688037f719",
+      "fetchedAt": "2026-12-12T09:03:02.018657+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546.htm",
+      "sha256": "9ed3ca1e128ccf83f492d4c6387c309c6e40be47506d3deb7f6ead1fdc279437",
+      "fetchedAt": "2026-12-12T08:55:21.290395+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546.htm",
+      "sha256": "e567e264195f8d793403a4cf334e4f654104ee2a292c3fa52bdf96d1e78cc5db",
+      "fetchedAt": "2026-12-11T16:38:37.979565+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433546beg.htm",
+      "sha256": "32b30bfe6509735f8fa6d429cd551b78f99aaa19967bca018d0ad32328faecc2",
+      "fetchedAt": "2026-12-12T09:03:02.022411+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014335tlges.htm",
+      "sha256": "8a1ce598d5a3bbc384ff8ed98d62fc1b0530b2d69a95456ac3ac52f6d8c66ba2",
+      "fetchedAt": "2026-12-11T16:38:34.953539+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433640.htm",
+      "sha256": "6b875d42f42aff701db65442ee363961ed92894206f825740fdd290870323484",
+      "fetchedAt": "2026-12-11T16:38:38.663799+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433640beg.htm",
+      "sha256": "739f0eabf0945b1af3c09e146e46d899eaaeb9e407d8b14be7ee65330fc66f0f",
+      "fetchedAt": "2026-12-11T16:44:21.696090+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433643.htm",
+      "sha256": "089f8c1f83ce0ac5ebf7df5ed507958abc6c0c2043bbf82ffac92d3881d436a8",
+      "fetchedAt": "2026-12-11T16:38:38.952637+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433643beg.htm",
+      "sha256": "26e2c67caea573b12423d346df00f70eaaa14edf6fd3a2ff2a36c134e0b95ce3",
+      "fetchedAt": "2026-12-11T16:44:22.012386+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433646.htm",
+      "sha256": "f012b872ff930d908a26819d47fbac7b1dc7ed104e5be0e3157ddd84c6e5e6f9",
+      "fetchedAt": "2026-12-11T16:38:39.258165+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433646beg.htm",
+      "sha256": "76f548cdfe8eb138f58ab92b746c7cdbbaa534c73fc72401b1562cc0ceb128b4",
+      "fetchedAt": "2026-12-11T16:44:22.303281+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433649.htm",
+      "sha256": "1ceccf83577926310cf16cb0ed921d192c9977456a0f95b4c86a14b5c4a6b72e",
+      "fetchedAt": "2026-12-11T16:38:39.559699+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433649beg.htm",
+      "sha256": "d05651a4d9d8d44a20e72aa8d7076e4fffeb724e70c1c2e0f1cfcdef5a726ac8",
+      "fetchedAt": "2026-12-11T16:44:22.595995+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433653.htm",
+      "sha256": "c11e7b74511e343410358f37c35c258ae65810eabc212ddf886c97de9f68c1ec",
+      "fetchedAt": "2026-12-11T16:38:40.273546+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433653beg.htm",
+      "sha256": "2e9fe4db9adc458cef086b8348e15dc45b65f5857583fbbc93e79621323b7aaf",
+      "fetchedAt": "2026-12-11T16:44:22.884993+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433657.htm",
+      "sha256": "3617eea535b08d8cb59a5e3d810dc151411df06b93301c78f5165ba9f3e77cd8",
+      "fetchedAt": "2026-12-11T16:38:40.569344+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433657beg.htm",
+      "sha256": "6925d07bd71210ca36c6526e74a57f83e8f90d888e6e10d740179fa8c05b4700",
+      "fetchedAt": "2026-12-11T16:44:23.184431+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433661.htm",
+      "sha256": "9205919fc5c940005f7bcaa49d6b678f1022cc687af6faa984dfd33d68e0e775",
+      "fetchedAt": "2026-12-11T16:38:40.863284+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433661beg.htm",
+      "sha256": "a7e8eba0a6830442e722821cdebc201ffd55fc3b211b3df2056edfe0ddbc8951",
+      "fetchedAt": "2026-12-11T16:44:23.509521+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433669.htm",
+      "sha256": "c3e8c6998ea232d6a3e6d58445271513b98546faa994cc47a17dd81e444097d7",
+      "fetchedAt": "2026-12-11T16:38:41.170784+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433669beg.htm",
+      "sha256": "56026a0b2dcb5c14d05540e07dac2fecc635b368f673712a553cfc17d04dd4e2",
+      "fetchedAt": "2026-12-11T16:44:23.817865+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433670.htm",
+      "sha256": "9798abc5992a945d22c211391a52dc21e98374ec71d7fb86779f9fe915d9b2cc",
+      "fetchedAt": "2026-12-11T16:38:41.565848+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433670beg.htm",
+      "sha256": "bca80e314b3744d45ea7acad533e53f26b3283ea620903fca6ddcff4c54a4f42",
+      "fetchedAt": "2026-12-11T16:44:24.125224+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014336tlges.htm",
+      "sha256": "ce5732dfa9b2aa0691e8df4c37f9b0c2a417050917e2644320f798967429b66e",
+      "fetchedAt": "2026-12-11T16:38:38.373606+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433751.htm",
+      "sha256": "664389d06f4e619488b4d539d7bdcda6e5ee953030f59286c03a57ebaea37aae",
+      "fetchedAt": "2026-12-11T16:38:42.253702+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433751beg.htm",
+      "sha256": "9706a762bf055e1e8158d2cd91740f832aa9377d0ee55fef7b5bb023fa16ecec",
+      "fetchedAt": "2026-12-11T16:44:24.436950+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433755.htm",
+      "sha256": "6f06d7cfb3517f2d1081e9a381c4c1ceea2173a6e5596ce8be2da10b6bb5ecb4",
+      "fetchedAt": "2026-12-11T16:38:42.647253+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433755beg.htm",
+      "sha256": "5ee4629f6bca61df4c857348d8876fee1d15bbb0fcc62ba481674cea73bed8a2",
+      "fetchedAt": "2026-12-11T16:44:24.729185+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433760.htm",
+      "sha256": "20dacdc2b7826b1b1779198641d6694dbcc88b498a55e57b79096a9c7c45e357",
+      "fetchedAt": "2026-12-11T16:38:42.939020+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433760beg.htm",
+      "sha256": "2ed3da61082dfbe91fa6b9e280cce4c45bd4b19d7f959dee7435a2245ed0238f",
+      "fetchedAt": "2026-12-11T16:44:25.027555+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433765.htm",
+      "sha256": "582b61d1fc76ed835a5d8b424e41af1c3811e3443556852cbc63ddbed17a3f8c",
+      "fetchedAt": "2026-12-11T16:38:43.226945+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433765beg.htm",
+      "sha256": "9e36ab20f2fad4f7aefc68504356f2dd4971938b86b9da587c80d3c8260e5e39",
+      "fetchedAt": "2026-12-11T16:44:25.331001+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433771.htm",
+      "sha256": "6a2d601c264e3363b5ce1f90088ae7ed16ce6b81c7a406074bea14583854f7b0",
+      "fetchedAt": "2026-12-11T16:38:43.616358+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433771beg.htm",
+      "sha256": "37c45db4f0b49c9e62d74ace43ead96e5de57c9e475ea1b844f62da923da4273",
+      "fetchedAt": "2026-12-11T16:44:25.637768+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433780.htm",
+      "sha256": "4ba05450b43958cb941db9c6e55cf67ca6fddab413bf9a30d5b12e3b8a000680",
+      "fetchedAt": "2026-12-11T16:38:43.904836+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433780beg.htm",
+      "sha256": "ac2320f19d165f94b66676e430fc5dca3d7e38ac32ed88fcd712b586f2f38d45",
+      "fetchedAt": "2026-12-11T16:44:25.944111+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433792.htm",
+      "sha256": "39770431035cc9d469a2a75385d4a98f9e394a2ccc48abe55c5dad68d9e618b9",
+      "fetchedAt": "2026-12-11T16:38:44.202728+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433792beg.htm",
+      "sha256": "a9b6f85568ffce9fb09e238ddbe452b5cdca4cfc7eb744fe81975d90349fddb6",
+      "fetchedAt": "2026-12-11T16:44:26.235358+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433793.htm",
+      "sha256": "2c1b29abfc77e72d56205f1ab723e1cde2b33a1fa37eeb661ab5838625cd2dc5",
+      "fetchedAt": "2026-12-11T16:38:44.582797+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433793beg.htm",
+      "sha256": "323c19c9b670263b947f02cfa4797317321eb524be21c15d12a11422cc6de3b5",
+      "fetchedAt": "2026-12-11T16:44:26.523973+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014337tlges.htm",
+      "sha256": "0c0402e06f956aaf8c0590a075f5c68dafec5f1f9df27ad14e7098f449215943",
+      "fetchedAt": "2026-12-11T16:38:41.949489+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433827.htm",
+      "sha256": "5bacb98cc5d77fd1e8e5d3520652fee64e7dbdaa40eec2a0820f64f2daa11d63",
+      "fetchedAt": "2026-12-11T16:38:45.346755+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433827.htm",
+      "sha256": "93d99835f3b3e76c1f7faf76a060073261657713b0f89c60631388836928adc3",
+      "fetchedAt": "2026-12-12T08:55:23.667515+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433829.htm",
+      "sha256": "ad47d6b04eb6c5303506d737db55ca0b2283c4ff9919a8f13597e10b83fd7504",
+      "fetchedAt": "2026-12-12T08:55:24.149772+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433829.htm",
+      "sha256": "ec5b8b9c799065ff9a7583b356547cce18fa7ce852ffe8e70f0d2e022c270f8b",
+      "fetchedAt": "2026-12-11T16:38:45.650192+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433832.htm",
+      "sha256": "3dacb79df3843683b8b1b375c4e67d7aa26d2365154cde5343a789c9e079e458",
+      "fetchedAt": "2026-12-11T16:38:45.964576+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433832.htm",
+      "sha256": "efa4fc5694bb7a879b870202aeedf8b5b69f486c1630fa964990090df5baa05e",
+      "fetchedAt": "2026-12-12T08:55:24.636436+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433835.htm",
+      "sha256": "99acaffe67de270364109c863b5fda6ce5947e51dc66ebb5f35c914d120ae691",
+      "fetchedAt": "2026-12-12T08:55:25.120206+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433835.htm",
+      "sha256": "b2cca2d14f3135460e5cc323746aa0bd825a5d6d3c1a0caaf5a6a0355f4a7ea5",
+      "fetchedAt": "2026-12-11T16:38:46.382030+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433838.htm",
+      "sha256": "5402bf236b5c40be9753bf3f6510ee078e8496c73b6c33136d21b84921c5b287",
+      "fetchedAt": "2026-12-12T08:55:25.607335+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433838.htm",
+      "sha256": "d17864c2bfdac64700856c301b16735cbb75c1e74dc8ef8df2eca5e37fa3e64e",
+      "fetchedAt": "2026-12-11T16:38:46.670575+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433842.htm",
+      "sha256": "1ef844265a0beab1da116a4a611975d4b9c94da0dab12882e7ecc0fa5521de0e",
+      "fetchedAt": "2026-12-12T08:55:26.098868+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433842.htm",
+      "sha256": "429e5fd190f12000f11ec820376ab42ae28711e9dfe0a36dfaf10cc27ea55405",
+      "fetchedAt": "2026-12-11T16:38:46.958727+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433847.htm",
+      "sha256": "0a4f31e579b72c3a9c6a1f6118acb22764f455811d84b829313584c3c86bad01",
+      "fetchedAt": "2026-12-11T16:38:47.255589+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433847.htm",
+      "sha256": "9ab25954b32fdcf23a95dccde8f34ddb28ae0ad126bba039140744192f16d442",
+      "fetchedAt": "2026-12-12T08:55:26.580035+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433853.htm",
+      "sha256": "7e23444f92c24e947ca69aaa535515ab95a3c283351d72a100a0bb29fdb7fb65",
+      "fetchedAt": "2026-12-12T08:55:27.042260+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433853.htm",
+      "sha256": "d5f378f32c323e1f2deb06a8ede3c2b94ecb92c37fae10ace25294a96b7fc0bf",
+      "fetchedAt": "2026-12-11T16:38:47.547709+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433854.htm",
+      "sha256": "b04f0ee4c77a2f9cb321539f6fe9d97f435c84532850d91309b670170c258115",
+      "fetchedAt": "2026-12-11T16:38:47.840733+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433854.htm",
+      "sha256": "b5b5971c4f56597a7d3d4f3e09dbdf829df6f21991fdb9a9c92e4c72c5c6e82c",
+      "fetchedAt": "2026-12-12T08:55:27.524872+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "sha256": "048e3a82530eb57c68b248b16063c3acaa511252e2d640bf5bb5d42b95f8543c",
+      "fetchedAt": "2026-12-11T16:38:45.056793+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014338tlges.htm",
+      "sha256": "e1e979969ab3e620fe050115a79d3cee3b084f804a3b8d1b6fd6d9986bae8360",
+      "fetchedAt": "2026-12-12T08:55:23.193645+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433932.htm",
+      "sha256": "32a927b8a26c930957c8687d1a9c89d2528996cf3a74c250a3f8f90e82c3e979",
+      "fetchedAt": "2026-12-12T08:55:28.642445+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433932.htm",
+      "sha256": "a58f8201f47240f01977bf6920a021f3aad02cbfbd0a5fd4a735b4769c528846",
+      "fetchedAt": "2026-12-11T16:38:48.522190+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433936.htm",
+      "sha256": "0fb8d0677edba8b9e013597a1c8688f38caee6358a84e2a8837c50605fef1aae",
+      "fetchedAt": "2026-12-12T08:55:29.107103+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433936.htm",
+      "sha256": "5c7a97664f5d419e81858ef7bbc2c85466cd97f894fb424d44f9c31f791882fc",
+      "fetchedAt": "2026-12-11T16:38:48.811169+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433941.htm",
+      "sha256": "75a8fb8177647be16e77176fa479944adc0356a8e07622e6b5d34521a96693c6",
+      "fetchedAt": "2026-12-11T16:38:49.110693+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433941.htm",
+      "sha256": "aa208e6a3a83eac51b65ff0338f466b40eca548206ebfb72b7ae471b3559afeb",
+      "fetchedAt": "2026-12-12T08:55:29.597708+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433946.htm",
+      "sha256": "a5fe440ba5b9cb021f663bb0041ef7154f1af2081b56bb77491991da1702233f",
+      "fetchedAt": "2026-12-12T08:55:30.065504+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433946.htm",
+      "sha256": "ea31dc48e7f928481dd25145fa91ff42b0e7af48c8b1e07c6cf894ee68ae824f",
+      "fetchedAt": "2026-12-11T16:38:49.408187+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433952.htm",
+      "sha256": "2d95c0b1fd294b0c04f7a222f6886579ca92dc24c345e71f5cd9b37f9e79882c",
+      "fetchedAt": "2026-12-11T16:38:49.700446+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433952.htm",
+      "sha256": "8f6378e098c50bc1c49ef34fba64a3055ee218f178662c2f8b4288dd25379a37",
+      "fetchedAt": "2026-12-12T08:55:30.534297+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433958.htm",
+      "sha256": "021386a34c75c6fa65174688150bfaef3a9ba4185d63da2ca85eacc81bc91704",
+      "fetchedAt": "2026-12-11T16:38:50.000463+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433958.htm",
+      "sha256": "d33c1eace8adfdc1116332d60293d9f305fca9e38874fcabd2bb5b5ae5094a86",
+      "fetchedAt": "2026-12-12T08:55:31.006529+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433965.htm",
+      "sha256": "7324dfdc301a8efa1351aae50022de6eb6a59799cf55c7e4363adaac4bbf9fff",
+      "fetchedAt": "2026-12-11T16:38:50.295558+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433965.htm",
+      "sha256": "86f1641b4544351d34c467bcc45d789ec3d99c19789765db98133c7512f5e18b",
+      "fetchedAt": "2026-12-12T08:55:31.492683+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433966.htm",
+      "sha256": "1f678eae0a84aef3277b28c1f74cdd2a0fae75841dfdd1f6dc8ea25d36e233c0",
+      "fetchedAt": "2026-12-12T08:55:31.962891+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701433966.htm",
+      "sha256": "ab28120b4766145f031b5e77b848c45dcbb9de8e58e9cc12e1c945e8a767954d",
+      "fetchedAt": "2026-12-11T16:38:50.706996+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "sha256": "73e7688258cb825282b707dae3fe69ee5c3e1508c2256f36359ca9a30bb62242",
+      "fetchedAt": "2026-12-12T08:55:28.155069+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014339tlges.htm",
+      "sha256": "7bfa54178b15c19b74be7205169579d2309c2c06834d3f1b0df47941a33e97b5",
+      "fetchedAt": "2026-12-11T16:38:48.231925+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434040.htm",
+      "sha256": "50c30235ac60159340c29eab4419b8eaa430ad62475431794c5e92193d7fc31f",
+      "fetchedAt": "2026-12-12T08:55:33.094461+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434040.htm",
+      "sha256": "5d026c17ed87d2a8ed5f62f12f477831b8468c9c5eb9eebbb7a299049919cc6e",
+      "fetchedAt": "2026-12-11T16:38:51.383849+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434044.htm",
+      "sha256": "00499488a6a5d7e4d4d26da94a827ed600dc9f88e3999af60f33df2433a57e5d",
+      "fetchedAt": "2026-12-12T08:55:33.574174+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434044.htm",
+      "sha256": "e3818f1c4a5238eec2c35c31e1c1bd7265f02f4fd9ac52a74ee5c80d612f9c9e",
+      "fetchedAt": "2026-12-11T16:38:51.682701+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434048.htm",
+      "sha256": "2ec3f87a850ccea1141fcc34ebdbc62967f63dd73084103ae2da51eca892bcee",
+      "fetchedAt": "2026-12-11T16:38:51.973951+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434048.htm",
+      "sha256": "4349ec6e2f9199df7a69c11c7cfdced61f9c830c895cc9b30cfd61f6d43387d1",
+      "fetchedAt": "2026-12-12T08:55:34.039834+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434052.htm",
+      "sha256": "63e32b88b2e5127045fdda21eeb90a2e8d73821f84afcea2e3828730b7eeda03",
+      "fetchedAt": "2026-12-11T16:38:52.266806+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434052.htm",
+      "sha256": "777ea8f95c4894be598199778635f90ce6b4de6828c4146063789ed7ce9c39f3",
+      "fetchedAt": "2026-12-12T08:55:34.508453+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434057.htm",
+      "sha256": "89fa58ef0b249a4b23e8810cb866b3df804e2205979bd01f3465f39c68d98d87",
+      "fetchedAt": "2026-12-11T16:38:52.556737+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434057.htm",
+      "sha256": "aaadfd0afc03864cc54be188c7c48e0c51250d8604f71bfc9eaec17964530ae1",
+      "fetchedAt": "2026-12-12T08:55:34.983953+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434062.htm",
+      "sha256": "726f0bc8b2ad836c14cd0de1fd4fc85ac50ba6395b90a6599cb573353bf52aef",
+      "fetchedAt": "2026-12-11T16:38:52.845007+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434062.htm",
+      "sha256": "ea83623b32bff73e797805f2586860855015463c51e42cd46f420da9d9baf5bc",
+      "fetchedAt": "2026-12-12T08:55:35.446067+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434068.htm",
+      "sha256": "75e7b10ffe783f97c103a31321cb52812f92a4c6e12df020b6efc50005d440d5",
+      "fetchedAt": "2026-12-11T16:38:53.136614+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434068.htm",
+      "sha256": "8edf2e183ec37f36e87f1e7371046f5c2c1a077f1cdbb56634c05d92af13dfd6",
+      "fetchedAt": "2026-12-12T08:55:35.914251+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434075.htm",
+      "sha256": "93a3243efb2f66c8039ae6dee32a98466f76de07aef5e13eafa3b0fd91f561eb",
+      "fetchedAt": "2026-12-11T16:38:53.424452+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434075.htm",
+      "sha256": "c29fdf33143ef29fcc86180371b6d3ea098bb6995d1a05c61fbe644937d06d20",
+      "fetchedAt": "2026-12-12T08:55:36.380339+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434076.htm",
+      "sha256": "12814ea6e90d48d99741e9d541edcd5d1566b9c2e631038d72cec987ded5cf48",
+      "fetchedAt": "2026-12-11T16:38:53.712928+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434076.htm",
+      "sha256": "dc5be8739777c0bf5216b004c2396e880f8551aca493a013c77e33e4e528159d",
+      "fetchedAt": "2026-12-12T08:55:36.859449+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "sha256": "8df1aa9e2a3c4f72e61ed82170f29a9b23ca13de9e41c5c056f03a1d8c5e48e7",
+      "fetchedAt": "2026-12-11T16:38:51.090924+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014340tlges.htm",
+      "sha256": "a7acd09fe0affba51af83d15eb29a5a1fbe182469f55a6d13266827def2c47e7",
+      "fetchedAt": "2026-12-12T08:55:32.607901+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434157.htm",
+      "sha256": "1dc1c1906ef916aca4ed672e19467b1e8e8bef7cfba301a16c1c8a2595faf234",
+      "fetchedAt": "2026-12-11T16:38:54.476923+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434157.htm",
+      "sha256": "441b5aafecc43662faf23448f1ce3814ecc2ea91e31bc403906f9a828c354543",
+      "fetchedAt": "2026-12-12T08:55:37.963854+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434161.htm",
+      "sha256": "51f381829872a89412fce0d7ecd239c8055134fb96c6f51e0169b85c843be5b9",
+      "fetchedAt": "2026-12-11T16:38:54.768541+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434161.htm",
+      "sha256": "d81fcfbfedb8f3a54c6dbc029b634809c6c03543624c926ef624ff0967f73b4d",
+      "fetchedAt": "2026-12-12T08:55:38.447978+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434165.htm",
+      "sha256": "1148e03ad8fc9c1b62424ec1cf62a144f2254935c1ba6d94327e1e0303221c0a",
+      "fetchedAt": "2026-12-11T16:38:55.085497+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434165.htm",
+      "sha256": "b826ce7445635333a4e16111b3d4874e2e6b426e88e05bec621c0a9d0f42404f",
+      "fetchedAt": "2026-12-12T08:55:38.915015+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434170.htm",
+      "sha256": "1117e9657d5f78c6140aac19c679474321e4bdb94499aab83f601b98c9bced26",
+      "fetchedAt": "2026-12-11T16:38:55.375388+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434170.htm",
+      "sha256": "8a9f2d1e1ec1d1df34b584fe517afde00e999e83a9cc4996f75d8eb7ca305bec",
+      "fetchedAt": "2026-12-12T08:55:39.395562+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434174.htm",
+      "sha256": "11e2ece88c852f8478ffbcd01b0e22f266fc9a8924c7db512c0c9be2c8621932",
+      "fetchedAt": "2026-12-11T16:38:55.694911+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434174.htm",
+      "sha256": "e892b34b01f2cf537873dccae987a5d6b588a68a06478a577d7493f3faeebc77",
+      "fetchedAt": "2026-12-12T08:55:39.860596+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434179.htm",
+      "sha256": "33dae40e1b9985e8ae561b3605e9f0d492cace1fc3fa88659e52555097fdc564",
+      "fetchedAt": "2026-12-12T08:55:40.333016+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434179.htm",
+      "sha256": "e0a3366c3503db0ac7496de87898ce1c6f17c5598d029d3f5b3a2c966e24b5a7",
+      "fetchedAt": "2026-12-11T16:38:55.982841+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434186.htm",
+      "sha256": "9fc345ad5196c8a2382a479337fea6578cdc5ed0beebf5f549ac811f5b658b4c",
+      "fetchedAt": "2026-12-12T08:55:40.795302+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434186.htm",
+      "sha256": "9fd5ea8f2366546aeeac01e0ca0592f00bb68f6de7de5b42cebf917e3312851b",
+      "fetchedAt": "2026-12-11T16:38:56.285134+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434197.htm",
+      "sha256": "00767aafb28b9fb1fb864269537d10068bc322d2d0ec25091b3028449d7a0da0",
+      "fetchedAt": "2026-12-11T16:38:56.572221+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434197.htm",
+      "sha256": "a39bf542b4337b5a7d09d6043b350a1d76fc1f2533d5452f3ec0d2427974bb8f",
+      "fetchedAt": "2026-12-12T08:55:41.260563+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434198.htm",
+      "sha256": "8745984422b2a40a54102a934d3c1d230e0006606b5ded2cfa35bcdf34cd074f",
+      "fetchedAt": "2026-12-11T16:38:56.887972+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434198.htm",
+      "sha256": "f5251012f3a85a1e7cbc0eec7b4c433a7729d4448b2512490c8b7f00b6ffbadc",
+      "fetchedAt": "2026-12-12T08:55:41.742823+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "sha256": "8bf9985b532d583770f206c45a6ab14541c279864f8d08fc3ec2b119c3b37d02",
+      "fetchedAt": "2026-12-11T16:38:54.092711+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014341tlges.htm",
+      "sha256": "d787ce9577af7810037f2928ea7f1a55bacb117b091a11b50a5bd848b4ba621a",
+      "fetchedAt": "2026-12-12T08:55:37.496890+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434249.htm",
+      "sha256": "43997d56db73b002b333afb10ea8b360d868ac090bb42725e4a74f904a2abba5",
+      "fetchedAt": "2026-12-12T08:55:42.687110+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434249.htm",
+      "sha256": "5e6413f27ece666412e9b7896de331e997f4f96d400ed680444751b0c67d76c8",
+      "fetchedAt": "2026-12-11T16:38:57.484015+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434253.htm",
+      "sha256": "42aaabcf51fc6cc0e617944fb08a5e9212887da2378ddf73c62d246b71affb9d",
+      "fetchedAt": "2026-12-11T16:38:57.771668+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434253.htm",
+      "sha256": "cd2cbac927e130ae9abb8836f034e6d7b1a271cd308700c9c78d432afda68237",
+      "fetchedAt": "2026-12-12T08:55:43.153994+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434257.htm",
+      "sha256": "70008ea154c2b0fb93004678695bc5723005d39c0512ed9256714f921333e826",
+      "fetchedAt": "2026-12-12T08:55:43.619185+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434257.htm",
+      "sha256": "ed3c22d4f6965add0f8f875182e5b9485529ec1a3bd2c70513f75a905a6bfca0",
+      "fetchedAt": "2026-12-11T16:38:58.069867+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434262.htm",
+      "sha256": "7f7f28ff98b6abb075ce0af7edc0853bc82778414d75550a0698dd2543012c81",
+      "fetchedAt": "2026-12-12T08:55:44.095451+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434262.htm",
+      "sha256": "cbe012ea8a7774e486a15ff582868e726472f6c2ce092c1c22e50bb4a062b8e7",
+      "fetchedAt": "2026-12-11T16:38:58.363713+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434268.htm",
+      "sha256": "3259aee3bc9987f86f53f520e9c49b63f0d524be29333f770d09e32192ba9433",
+      "fetchedAt": "2026-12-11T16:38:58.670993+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434268.htm",
+      "sha256": "41bb989c3491d4c5f88b909056f36c193adced9e620044af2fdac7ed948aefd9",
+      "fetchedAt": "2026-12-12T08:55:44.562551+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434269.htm",
+      "sha256": "1fb768e491b5fe297fe965de831d86482a2c943f21a49f6d0cdfd8142f527c86",
+      "fetchedAt": "2026-12-11T16:38:58.978026+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG13324701434269.htm",
+      "sha256": "b1be23263d60680f5b2c45ce5e9eb7c3386b691d15edbe206505133cdd9e86cf",
+      "fetchedAt": "2026-12-12T08:55:45.027016+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "sha256": "5b3b4ae81f71d5d3617dd22a70c9fc3785b9bd85f427eea95396ff8e63ad3346",
+      "fetchedAt": "2026-12-12T08:55:42.224144+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG133247014342tlges.htm",
+      "sha256": "cc121804716686a1ea84f6c4bb759e2f1db4f80719630a50e3d73f464327e798",
+      "fetchedAt": "2026-12-11T16:38:57.181223+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0006.htm",
+      "sha256": "4a509dd7a4910846f6ac611dd83e1d20fe14cfa0d7aae0c4295fad5a07884232",
+      "fetchedAt": "2026-12-11T16:44:19.821229+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0018.htm",
+      "sha256": "660d4ea17768034940172fab79c3347403667fb37bce9e1d05f3d4585c5ed8fb",
+      "fetchedAt": "2026-12-12T09:03:05.311562+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0019.htm",
+      "sha256": "37203a1915fd3e4f1651b394c73b1823071823791699e4eb49f82297b0137f99",
+      "fetchedAt": "2026-12-12T09:03:04.980769+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143KF0020.htm",
+      "sha256": "da4e9de9444c7720aab2c2ab65806471502fa3a18b96eab7cff9b0be98c6460d",
+      "fetchedAt": "2026-12-12T09:03:04.976864+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld331.htm",
+      "sha256": "42fef1b09a4cfc3734939b9ec678c0cb8fd576b57235b71b21d733b75fc577b1",
+      "fetchedAt": "2026-12-09T17:05:24.285604+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3432.htm",
+      "sha256": "ec04eec69bd9a33abf1498c44fc079186772c06b847682e984a4d1f422f52522",
+      "fetchedAt": "2026-12-09T17:05:24.714292+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3435.htm",
+      "sha256": "3d73da742dbf423c70793af6ac933945c9e46d58f826e2c24861f057b823942b",
+      "fetchedAt": "2026-12-09T17:05:25.169042+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3438.htm",
+      "sha256": "a4b5ed457b30b53a0299e27be12f19ef518df9677a104f3646c2b06ba71b1b7f",
+      "fetchedAt": "2026-12-09T17:05:25.730260+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3442.htm",
+      "sha256": "8ddd078d167a10a9afa1f16066e8085d745fb0dd4aadbc116a41acd6a2d53914",
+      "fetchedAt": "2026-12-09T17:05:26.161433+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3446.htm",
+      "sha256": "bfff3bdf205d6ec97c936d3e278ad18e49299d3483e047db3a2bc077ae6b214b",
+      "fetchedAt": "2026-12-09T17:05:26.581091+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3450.htm",
+      "sha256": "4894229fc33053f099f36fd4a370c62526fd8d69456f1e6c561e485e286040ab",
+      "fetchedAt": "2026-12-09T17:05:27.002225+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3456.htm",
+      "sha256": "536070861ad91d0ca998e5b78a452205f6cad0c55c769d01e7c4207c8a0c27dd",
+      "fetchedAt": "2026-12-09T17:05:27.423350+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3465.htm",
+      "sha256": "80d8cf66174ba53ea50f8f2e51d4932d8f74f3acee826075ad94f908e2cfe9b0",
+      "fetchedAt": "2026-12-09T17:05:27.842169+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3466.htm",
+      "sha256": "ba16d419d775dbb09e6e516b71b3147b586fd9ae4301efb4cd2e4f31001707da",
+      "fetchedAt": "2026-12-09T17:05:28.261931+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3525.htm",
+      "sha256": "e433a17823ba2e56d03b3984d0f6cdfd0924eeef2eeac4b0c07b611d66899725",
+      "fetchedAt": "2026-12-09T17:05:28.680470+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3528.htm",
+      "sha256": "f4129da1ed3a1b1fad81aa4ac806a5dad237786242c8e32c490970f9d04fa723",
+      "fetchedAt": "2026-12-09T17:05:29.099707+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3532.htm",
+      "sha256": "8e33571d1a6014524ffadacd62822ca989442de40aec49fc0acd337e6f999be9",
+      "fetchedAt": "2026-12-09T17:05:29.531571+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3536.htm",
+      "sha256": "40f1541a6996b74ba683af779825d84f8f010d22c1ce5885e32d84a477e16ed1",
+      "fetchedAt": "2026-12-09T17:05:29.948277+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3541.htm",
+      "sha256": "a6322c50f5f22bfc51d28421563cc97c78b45904c0dd2c11c21d1bbc67e781a8",
+      "fetchedAt": "2026-12-09T17:05:30.383372+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3545.htm",
+      "sha256": "8422b06d879bbbf3341b06077cbf80a377e944c42906264207830bec05975285",
+      "fetchedAt": "2026-12-09T17:05:30.814702+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3546.htm",
+      "sha256": "7bc05c722b4e7d722d0169b5098f801f2c52c01bab8ffd889d14dce6e564aad0",
+      "fetchedAt": "2026-12-09T17:05:31.231313+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3640.htm",
+      "sha256": "98d122dd3bdd222058ec5ee571688cf855a36a47cb667b6df8a8099bf69df625",
+      "fetchedAt": "2026-12-09T17:05:31.649521+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3643.htm",
+      "sha256": "97896b2324617dd9d0847bdd2cbd2efaece97b38c77f3299cf73fcd31774663b",
+      "fetchedAt": "2026-12-09T17:05:32.069034+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3646.htm",
+      "sha256": "bd8ff1ec3927e1c5bd0336baf118308b00301b8677efacc0f2905b86e340f885",
+      "fetchedAt": "2026-12-09T17:05:32.492359+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3649.htm",
+      "sha256": "e701b59ff15a2253b7f471bb2cc956e5660c4a4a8aed130e869232dff6ba9f08",
+      "fetchedAt": "2026-12-09T17:05:32.910411+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3653.htm",
+      "sha256": "13b0ac0610a42b687e021e882ebdf687dc282a209525a9c1ee42b1ba24d62148",
+      "fetchedAt": "2026-12-09T17:05:33.327343+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3657.htm",
+      "sha256": "ba362ae3347e5d86059470649f70741d7952527558565362c3de1b3770a0e747",
+      "fetchedAt": "2026-12-09T17:05:33.762634+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3661.htm",
+      "sha256": "e888db55add323faaf6f0e577133e7be03fa7a7fa22bb2d80f030aabe8bf62ee",
+      "fetchedAt": "2026-12-09T17:05:34.180016+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3669.htm",
+      "sha256": "d00e832ca8a46314f5e052f65229e3a00ac796330dab69f7f6832123ef2a223a",
+      "fetchedAt": "2026-12-09T17:05:34.600041+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3670.htm",
+      "sha256": "6c933c13f3eb452e1300eb31d719490fe4b2ba67869cd1b776a3a4f5b32f55b7",
+      "fetchedAt": "2026-12-09T17:05:35.016908+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3751.htm",
+      "sha256": "b81f400fd472369f6ee818e00dfd760b8d0c6ccb27d99a08c07179de7da84180",
+      "fetchedAt": "2026-12-09T17:05:35.435675+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3755.htm",
+      "sha256": "2a689ad2e2840675789bf14b750418b6749142f729ac3243e296a54c4c0d5986",
+      "fetchedAt": "2026-12-09T17:05:35.854304+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3760.htm",
+      "sha256": "890fa8170574a6405fe088006dc8207b6a7a9d26671c5279cba6b88de29256bc",
+      "fetchedAt": "2026-12-09T17:05:36.272538+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3765.htm",
+      "sha256": "3399935abd994355c7213974a496411070845db02a137009abe710a9454ec9d8",
+      "fetchedAt": "2026-12-09T17:05:36.706818+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3771.htm",
+      "sha256": "b8bc81fe977263e8ed502f7c9d5a1e3eeba0cd4f412cd3c7e1128787dc1a29c7",
+      "fetchedAt": "2026-12-09T17:05:37.126380+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3780.htm",
+      "sha256": "d8b1733d188b02801d44bab2891575a8ebd49312b6025c8d523b9555bfc907ea",
+      "fetchedAt": "2026-12-09T17:05:37.557784+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3792.htm",
+      "sha256": "3cd618797a5a768b74f9a7c1d55972a94cc2239ee1cd4730ec682f6c035e1051",
+      "fetchedAt": "2026-12-09T17:05:37.980044+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3793.htm",
+      "sha256": "15de9c2748dd0dc53b0dde0b877f59baa9cdeab33225b7e09b41fc1f3399f995",
+      "fetchedAt": "2026-12-09T17:05:38.397360+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3827.htm",
+      "sha256": "40126b787903a62c173c211b7fb7bd1b000d4c6f40e2c7ad01f66b33c8ef95ab",
+      "fetchedAt": "2026-12-09T17:05:38.831663+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3829.htm",
+      "sha256": "ef42547ca4ffd20a269fa610e43dfe7e0c01c0f7fcffc6fd1e502668addc04d1",
+      "fetchedAt": "2026-12-09T17:05:39.261993+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3832.htm",
+      "sha256": "81fd30b0e9d82aad554406774fd8ed3f6eb1efd318878374b881f0e3248757ac",
+      "fetchedAt": "2026-12-09T17:05:39.678430+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3835.htm",
+      "sha256": "0fb590f49390a8abe9c2cb573f45a5e4ac97e0392ac32b180dedda70a69087af",
+      "fetchedAt": "2026-12-09T17:05:40.105272+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3838.htm",
+      "sha256": "1d0ed272540f30dcc97f69601b999ada8ce4d71b21ab1787fb6c65bdaaf07c2b",
+      "fetchedAt": "2026-12-09T17:05:40.524919+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3842.htm",
+      "sha256": "117512667e2b84f3b8179a4397a6b70f59619e46f8ece40a9d3a065dc9011945",
+      "fetchedAt": "2026-12-09T17:05:40.967378+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3847.htm",
+      "sha256": "9611f2da1266963470c0cbf6a66f1efdb9286b197b1d116975985b02c9e17c10",
+      "fetchedAt": "2026-12-09T17:05:41.386400+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3853.htm",
+      "sha256": "e7b2b4e15a293af3862b5daf6c3f067aa514150b01624c54ebf34970e8cc4ec5",
+      "fetchedAt": "2026-12-09T17:05:41.816229+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3854.htm",
+      "sha256": "828ce98e5c1772ab005f8b90e001edb8bd4276132fa948e60e00a7e30a32afd4",
+      "fetchedAt": "2026-12-09T17:05:42.233094+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3932.htm",
+      "sha256": "bc6845d95e5cefc6752bff8fece264f78134048a983c63a5f3653187a670c9b3",
+      "fetchedAt": "2026-12-09T17:05:42.662259+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3936.htm",
+      "sha256": "badd31a425e089f945dbadd600667489fceb3cffbca7601896e8bf26fd6fd583",
+      "fetchedAt": "2026-12-09T17:05:43.080533+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3941.htm",
+      "sha256": "4e1358f4a15c2a1db64f5945495f433ee9c694e7073705b228cd33eb6b7f960e",
+      "fetchedAt": "2026-12-09T17:05:43.497905+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3946.htm",
+      "sha256": "b3e096ef49b59b39481035312d96e9c3aba2cf96309f06bf61d5f57aef48b26a",
+      "fetchedAt": "2026-12-09T17:05:43.927795+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3952.htm",
+      "sha256": "1de56cdd12ab9467e92721f2f1c3a53f0faef988f25a1fb0f3e689b8b6af7ae0",
+      "fetchedAt": "2026-12-09T17:05:44.355082+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3958.htm",
+      "sha256": "7cfa24899ec124565a216a68014d2668b3a66928a595bcbc56b957c34094faa1",
+      "fetchedAt": "2026-12-09T17:05:44.789405+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3965.htm",
+      "sha256": "63e4a6da719b745f904b1e231e806b6dec8f7041e9ffcf552703121936bbc1fe",
+      "fetchedAt": "2026-12-09T17:05:45.209045+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld3966.htm",
+      "sha256": "332a8a3fdfc8c2ad0d8992fa2e08dfd297702191224cff23331ba7cd4d4f4600",
+      "fetchedAt": "2026-12-09T17:05:45.629151+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4040.htm",
+      "sha256": "c2afa9266c7ef5c73ed95e7c7be24a57425e455f371fec0ac5c1a2c8ef18adf0",
+      "fetchedAt": "2026-12-09T17:05:46.047821+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4044.htm",
+      "sha256": "456c2e4f9822c5f9d9a200f48710ce6f0bcc57c57482bb4b2af2bc209cd05a19",
+      "fetchedAt": "2026-12-09T17:05:46.464914+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4048.htm",
+      "sha256": "e13aa52788d4430f4c0080914c05df89b7f448c1a0d42da2cdd81185d0ddd4ce",
+      "fetchedAt": "2026-12-09T17:05:46.899378+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4052.htm",
+      "sha256": "37b15dbc47f4675752ef8ae8b5172379c1e2703c30a9c1dcb5db7b047dcb41b0",
+      "fetchedAt": "2026-12-09T17:05:47.318615+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4057.htm",
+      "sha256": "d082ec0e382e1e0366a4517ad2a7ffae0e624adf7f39d3323f5fe065032fa29d",
+      "fetchedAt": "2026-12-09T17:05:47.736879+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4062.htm",
+      "sha256": "e0e1ecc93d2cd0de0342058b208c5448169f1681d066143df066cc90901185e7",
+      "fetchedAt": "2026-12-09T17:05:48.154142+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4068.htm",
+      "sha256": "78240da5b982e9eb8a133e591787d8dedd1130e728f82b592f4e851a71649450",
+      "fetchedAt": "2026-12-09T17:05:48.575181+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4075.htm",
+      "sha256": "5eeb6620d7857a52a2afe7ef1adced109b024df6cbec15adc71b91b651952595",
+      "fetchedAt": "2026-12-09T17:05:48.992192+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4076.htm",
+      "sha256": "26808d6a33e508d18fce863d2f4fa4b58def92bb10ee8328aea4f32fea580477",
+      "fetchedAt": "2026-12-09T17:05:49.896440+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4157.htm",
+      "sha256": "4bc4abace747375df45418db39dbc8cf0680761257d560e5396d9e05ae601dc0",
+      "fetchedAt": "2026-12-09T17:05:50.315138+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4161.htm",
+      "sha256": "9035b951ccadc3650654185a2471b12c1fe7f34df614b2396b01ea945daed750",
+      "fetchedAt": "2026-12-09T17:05:50.738693+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4165.htm",
+      "sha256": "cbedf09849c0d9b47a6e6855e238671523360c8842c4e6f03357e375e7c273d5",
+      "fetchedAt": "2026-12-09T17:05:51.155362+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4170.htm",
+      "sha256": "e4c55935b4d3be039a328615dbeb4c3fbee24290a46c7736e44e12b457bad233",
+      "fetchedAt": "2026-12-09T17:05:51.573374+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4174.htm",
+      "sha256": "4481d2052458870e4e733c279b9d566653f0554b558f37ff1aad41878e9fa233",
+      "fetchedAt": "2026-12-09T17:05:52.006188+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4179.htm",
+      "sha256": "a1c6fa98a1ee97acaaedc81359c6d23816b5e336f9384eeea82033fe07d47d98",
+      "fetchedAt": "2026-12-09T17:05:52.424249+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4186.htm",
+      "sha256": "7c084900775f2ef12d767ade9ac7f8404b0bb681c8023c74770646d335081b4c",
+      "fetchedAt": "2026-12-09T17:05:52.848753+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4197.htm",
+      "sha256": "201698f6a6c9e5601eeb04a55ec23044e6b45c70f88f4a12694bbaeb809a488a",
+      "fetchedAt": "2026-12-09T17:05:53.269971+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4198.htm",
+      "sha256": "ecf6cde3f7a508b357d2ffeab04ba9deb741c80272a8af3b4b70fc5520b8585e",
+      "fetchedAt": "2026-12-09T17:05:53.687082+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4249.htm",
+      "sha256": "83a68764c4ff3686843417f47225a9466de96b2ab338b8eacbcc3653b62ba3f3",
+      "fetchedAt": "2026-12-09T17:05:54.103373+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4253.htm",
+      "sha256": "760b59dceadc8e355d0bfaf0c1e294651e40ed318f5948f3e78f739539c583e4",
+      "fetchedAt": "2026-12-09T17:05:54.525662+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4257.htm",
+      "sha256": "cfc93832d9725f9dc25fec0ddf8705c4081c48d34f4f8cf8bc4a096fb3d87307",
+      "fetchedAt": "2026-12-09T17:05:54.959339+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4262.htm",
+      "sha256": "3d2c4e9061ad0ee848b5a1ab737172dd118b594cb588272542ce368d3816d863",
+      "fetchedAt": "2026-12-09T17:05:56.383025+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4268.htm",
+      "sha256": "e42dbc5fdafbe0648a40d57679ea33742a4fd889b1ced764c2ceab788233831c",
+      "fetchedAt": "2026-12-09T17:05:56.800463+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/ENG1332470143mld4269.htm",
+      "sha256": "256e770022db450e8af658af3765983fe85a8f126fe274bf53884cccfa33c605",
+      "fetchedAt": "2026-12-09T17:05:57.217894+00:00",
+      "fromPR": 66
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "sha256": "2c8ea0c5e4df776c22b01931fe517431ae11509ae1e0d7b053deff921c6ca0e1",
+      "fetchedAt": "2026-12-11T16:38:30.201890+00:00",
+      "fromPR": 73
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "sha256": "8a1a2a1cfb8348f2953a2196e6dee5adbfd79a077c0dfee881491a5d4e742410",
+      "fetchedAt": "2026-12-12T08:55:08.689582+00:00",
+      "fromPR": 78
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "sha256": "fb0e4334d8f28a5b4471f40447223cd0a52290012db6bfcc52252c35d35cfbc8",
+      "fetchedAt": "2026-12-09T17:05:23.726023+00:00",
+      "fromPR": 66
+    }
+  ],
+  "problemSources": [
+    {
+      "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
+      "previousError": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän",
+      "status": "error",
+      "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän",
+      "invalidPlaces": {
+        "category": "U17 WW",
+        "weight": "69",
+        "count": 3,
+        "rows": [
+          [
+            "99.",
+            "XXX",
+            "Verein nicht zugeordnet"
+          ]
+        ]
+      }
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 53,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm",
+      "previousError": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia",
+      "status": "error",
+      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm",
+      "previousError": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia",
+      "status": "error",
+      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260110_Peraeseinaejoki/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 275,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Kouvola/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 139,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260221_Ilmajoki/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 340,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Kouvola/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 94,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 208,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm",
+      "previousError": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia",
+      "status": "error",
+      "error": "Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 182,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 118,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Alavus/indexFIN.htm",
+      "previousError": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde",
+      "status": "checked",
+      "rows": 101,
+      "warnings": []
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm",
+      "previousError": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän",
+      "status": "error",
+      "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän",
+      "invalidPlaces": {
+        "category": "Pojat js Tytöt",
+        "weight": "41",
+        "count": 3,
+        "rows": [
+          [
+            "4.",
+            "Dariel Gerguri",
+            "Freestyle Wrestling Legacy (FI"
+          ]
+        ]
+      }
+    }
+  ],
+  "catalog": {
+    "sources": 73,
+    "notAccepted": [
+      "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+      "https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexFIN.htm",
+      "https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexFIN.htm",
+      "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm"
+    ]
+  },
+  "rosterEnglishChecks": [
+    {
+      "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/260822_Oulu/indexENG.htm",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/LM/2026/FI/261107_Lahti/indexENG.htm",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexENG.htm",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "preservation": {
+    "oldCompetitionsPreserved": 351,
+    "oldPlacementsPreserved": 41104,
+    "oldBoutsPreserved": 58014,
+    "oldAthleteIdsPreserved": 40715,
+    "oldHistoriesAndProposalEvidencePreserved": true,
+    "withdrawnEquivalentProposals": 256,
+    "pending": 4,
+    "newCompetition": "Arvo Haavisto Tournament",
+    "newCompetitionSource": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
+    "newPlacements": 53,
+    "newBouts": 87,
+    "resultsVersion": "0dda163248fec312de8cb3a6cf944fa4ac4a0acd8337beb3196ccfe11d1564cc"
+  },
+  "mainReconciliation20261216": {
+    "main": "34ae7b3ce55b043a7e86d4742c58ba50177ceece",
+    "acceptedDataAndRegistryByteExact": true,
+    "boutsPreservedFromBothBranches": true,
+    "proposalComparisons": 717,
+    "historyPreserved": true,
+    "retainedResultParts": 44,
+    "competitions": 352,
+    "placements": 41157,
+    "bouts": 58101,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "title": "Turun Voimamiesten ikäkausipainit",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "title": "Symppispainit+Piirinmestaruuskisat",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "title": "Helsinki Open Wrestling Tournament 2026",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "title": "Helsinki Open Wrestling Tournament 2026",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      }
+    ],
+    "withdrawn": 272,
+    "sourceErrors": 5,
+    "arvoSingleProfile": true
+  },
+  "sharedDatabasePreservation20261216": {
+    "live_source_cache": {
+      "rows": 274,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 5
+    },
+    "live_source_failures": {
+      "rows": 0,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_documents": {
+      "before": 92,
+      "after": 92,
+      "otherSnapshotsUnchangedExceptRevision": 89
+    },
+    "live_competitions": {
+      "rows": 3,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_participants": {
+      "rows": 944,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 21
+    },
+    "live_matches": {
+      "rows": 2028,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_review": {
+      "rows": 330,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_refresh": {
+      "rows": 4,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_match_details": {
+      "rows": 2028,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 69
+    },
+    "sqliteIntegrity": true,
+    "sourceVersions": 18609,
+    "recoveredOriginalSourcesVerified": 353,
+    "oldRawSourceRowsAndOriginalTimesPreserved": true
+  },
+  "publishedMainReconciliation20261218": {
+    "base": "c166cb1ed6ade712d6629f5af6a0cffc901f46fc",
+    "allPublishedCompetitionsRowsAndIdsPreserved": true,
+    "allPublishedBoutsAndParticipantIdsPreserved": true,
+    "registryHistoryPrefixPreserved": true,
+    "oldProposalEvidenceAndDecisionsPreserved": true,
+    "allBackupVersionsAndRetiredDraftAuditPreserved": true,
+    "retainedParts": 44,
+    "arvoResultsAndBoutsSemanticallyUnchanged": true,
+    "arvoReimportedWithoutPublishedIdCollisions": true,
+    "competitions": 353,
+    "placements": 41185,
+    "bouts": 58134,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      }
+    ],
+    "approved": 82,
+    "withdrawn": 272,
+    "changedFiles": [
+      {
+        "f": "aineisto-manifest.json",
+        "remove": false
+      },
+      {
+        "f": "data.js",
+        "remove": false
+      },
+      {
+        "f": "database-live.json",
+        "remove": false
+      },
+      {
+        "f": "database-public-index.json",
+        "remove": false
+      },
+      {
+        "f": "etusivu-aineisto.json",
+        "remove": false
+      },
+      {
+        "f": "hakuraportti.md",
+        "remove": false
+      },
+      {
+        "f": "haun-tila.json",
+        "remove": false
+      },
+      {
+        "f": "kattavuus.json",
+        "remove": false
+      },
+      {
+        "f": "kattavuushistoria.json",
+        "remove": false
+      },
+      {
+        "f": "kisat-public.json",
+        "remove": false
+      },
+      {
+        "f": "muutosjono.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-data.js",
+        "remove": false
+      },
+      {
+        "f": "ottelut-manifest.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-public.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-raportti.json",
+        "remove": false
+      },
+      {
+        "f": "ottelut-raportti.md",
+        "remove": false
+      },
+      {
+        "f": "tietokanta-tila.json",
+        "remove": false
+      },
+      {
+        "f": "tietokanta.sqlite.gz",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/index.json",
+        "remove": false
+      },
+      {
+        "f": "tulokset/athletes-094f71690398446b54d0854cd19080b13590fcfa2975f8d50d0ff6e5154e129c.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/athletes-2eee18d00a4493eb113e67810fb2b43330c94e9e636de9d09308c5d281640d4f.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/competitions-0d165231af26eafabdbf4e9fa5442c431b37338c04ae04a83f7c5dfe93a565cf.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/competitions-2eb95ad0e075b89845ac018261d10740adc3409972a2ffe5408924593897749c.json",
+        "remove": true
+      },
+      {
+        "f": "tulokset/index.json",
+        "remove": false
+      },
+      {
+        "f": "tulokset/previous-index.json",
+        "remove": false
+      },
+      {
+        "f": "tulosmuutokset.json",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/versiot/21d897bd7d44a95a964b643075b367fa442753f5eabd512ed9ce4a81254d08df.gz",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/versiot/5d6bb895ea36b8988b80929ebd3953db74a7fec78da02add39831139f6758e03.gz",
+        "remove": false
+      },
+      {
+        "f": "tietovarasto/versiot/67d56a301cfa5a81e5cdb5279c5423efad71295d28599e78e0f3aba52a906dec.gz",
+        "remove": false
+      },
+      {
+        "f": "tulokset/athletes-5016dcc2531e7ffa904daa545b40fe2a8b1a81c86d8db96d66c8d3707290f073.json",
+        "remove": false
+      },
+      {
+        "f": "tulokset/competitions-042cb8709f73dc83a501acd1e555d92c8ae5552286fe3ebee4788d2d1ba310b6.json",
+        "remove": false
+      }
+    ]
+  },
+  "identifierReservations20261218": {
+    "main": "c166cb1ed6ade712d6629f5af6a0cffc901f46fc",
+    "reservations": {
+      "nextAthlete": {
+        "published": 40744,
+        "draft": 40769,
+        "reserved": 40769
+      },
+      "nextResult": {
+        "published": 41134,
+        "draft": 41159,
+        "reserved": 41159
+      }
+    },
+    "retiredUnpublishedRuns": 6,
+    "allRawVersionsKept": true,
+    "publishedRunsUnchanged": true,
+    "publishedCompetitions": 352,
+    "publishedPlacements": 41132
+  },
+  "sharedDatabasePreservation20261218": {
+    "live_source_cache": {
+      "rows": 299,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 5
+    },
+    "live_source_failures": {
+      "rows": 0,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_documents": {
+      "before": 93,
+      "after": 93,
+      "otherSnapshotsUnchangedExceptRevision": 90
+    },
+    "live_competitions": {
+      "rows": 4,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_participants": {
+      "rows": 944,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 21
+    },
+    "live_matches": {
+      "rows": 2065,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_review": {
+      "rows": 330,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_refresh": {
+      "rows": 6,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_match_details": {
+      "rows": 2065,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 69
+    },
+    "sqliteIntegrity": true,
+    "sourceVersions": 18669,
+    "recoveredOriginalSourcesVerified": 353,
+    "oldRawSourceRowsAndOriginalTimesPreserved": true
+  },
+  "finalMerge20261218SwedishButtons": {
+    "base": "7004fb3599a494f6196d53895776dac5928bbbcc",
+    "allPublishedCompetitionsRowsAndIdsPreserved": true,
+    "allPublishedBoutsAndParticipantIdsPreserved": true,
+    "registryHistoryPrefixPreserved": true,
+    "oldProposalEvidenceAndDecisionsPreserved": true,
+    "allBackupVersionsAndRetiredDraftAuditPreserved": true,
+    "retainedParts": 44,
+    "arvoResultsAndBoutsSemanticallyUnchanged": true,
+    "arvoReimportedWithoutPublishedIdCollisions": true,
+    "competitions": 353,
+    "placements": 41185,
+    "bouts": 58134,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      }
+    ],
+    "approved": 82,
+    "withdrawn": 272,
+    "sqlite": {
+      "live_source_cache": {
+        "rows": 299,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 5
+      },
+      "live_source_failures": {
+        "rows": 0,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_documents": {
+        "before": 93,
+        "after": 93,
+        "otherSnapshotsUnchangedExceptRevision": 90
+      },
+      "live_competitions": {
+        "rows": 4,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_participants": {
+        "rows": 944,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 21
+      },
+      "live_matches": {
+        "rows": 2065,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_review": {
+        "rows": 330,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_refresh": {
+        "rows": 6,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 0
+      },
+      "live_match_details": {
+        "rows": 2065,
+        "onlyApprovedIdentityBindingsOrCheckTimes": 69
+      },
+      "sqliteIntegrity": true,
+      "sourceVersions": 18669,
+      "recoveredOriginalSourcesVerified": 353,
+      "oldRawSourceRowsAndOriginalTimesPreserved": true
+    }
+  },
+  "finalMainReconciliation20261220": {
+    "base": "f084f12131e68a3ede4103ac328f2a67e2efdbde",
+    "allPublishedCompetitionsRowsAndIdsPreserved": true,
+    "allPublishedBoutsAndParticipantIdsPreserved": true,
+    "registryHistoryPrefixPreserved": true,
+    "oldProposalEvidenceAndDecisionsPreserved": true,
+    "allBackupVersionsAndRetiredDraftAuditPreserved": true,
+    "retainedParts": 44,
+    "arvoResultsAndBoutsSemanticallyUnchanged": true,
+    "arvoReimportedWithoutPublishedIdCollisions": true,
+    "competitions": 354,
+    "placements": 41244,
+    "bouts": 58183,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "aa12cd6b90719940c279a308b85c9d641a2256f1a456fd69fd0daccfa70b6fe8",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm"
+      },
+      {
+        "id": "e818e1bf884c2632ff95b260b06d7d129527ee077bb6ed13bbd2aa3dceca8bc1",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/DM/2024/FI/240309_Ilmajoki/indexFIN.htm"
+      },
+      {
+        "id": "8c1301266a043bdc88e3136e1d6a8a0be9e86996d2f2c7681279874e628677c9",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200215_Nokia/indexFIN.htm"
+      },
+      {
+        "id": "a9f820e80e2b7368978e773ba61dacb37f7fc3d95e34ad4dc54e8109e3117953",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2021/FI/211127_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "7f4e0511a15c79303b3399b34b3aadc1d196aabdb42953d55e185af3688a8ee8",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220618_Jaervenpaeae/indexFIN.htm"
+      },
+      {
+        "id": "fcc331760b400ef4737a211086a9bc49ec0c4336d9ca67a598b3fef2bb33ac9a",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230218_Kotka/indexFIN.htm"
+      },
+      {
+        "id": "f2d2ba0d5b8a37dc7339a6da10a20f0d684c7e1f88f044a26840d4d0a8ca0aa3",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230513_Nokia/indexFIN.htm"
+      },
+      {
+        "id": "06a8327b224269789e8472f24519d040edcbb4006ec5550bf67054f9f20ff908",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/231028_Sodankylae/indexFIN.htm"
+      },
+      {
+        "id": "8f6ad1592bdcd14bd31984d6fd93f20b1c67b0c36dd34fcfd418b162112dbdfb",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240504_Kouvola/indexFIN.htm"
+      },
+      {
+        "id": "b9c574658b0ab18bacd76832e474a9f282eae55cf00cc413e74cf38b23e8f99e",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2024/FI/241109_Botniahalli/indexFIN.htm"
+      },
+      {
+        "id": "ee2efc48be484ace5df932a9fef73cdf3bfd8b6105a122635fda49830d963b06",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250118_Nokia/indexFIN.htm"
+      },
+      {
+        "id": "3930413f9a25a7791b5a068dd9f1293467bf71116bcb09374a93ecd0abc8a910",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm"
+      },
+      {
+        "id": "b2715cff3ddae0274b60e5a98eb4a712e2c274f67a0cc4a54138122bfea19ce6",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/251004_Ylistaro/indexFIN.htm"
+      },
+      {
+        "id": "9f454552ee0ba75476ad60e2a1fd4be9962603a2f41f1b2e615269038bfd1e66",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm"
+      },
+      {
+        "id": "c48bca56894255682bd0a3834ea5f10154d2dd5ead1553971b28fb73e6cbaf54",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm"
+      }
+    ],
+    "approved": 82,
+    "withdrawn": 281
+  },
+  "finalIdentifierReservations20261220": {
+    "main": "f084f12131e68a3ede4103ac328f2a67e2efdbde",
+    "reservations": {
+      "nextAthlete": {
+        "published": 40803,
+        "draft": 40822,
+        "reserved": 40822
+      },
+      "nextResult": {
+        "published": 41193,
+        "draft": 41212,
+        "reserved": 41212
+      }
+    },
+    "retiredUnpublishedRuns": 4,
+    "allRawVersionsKept": true,
+    "publishedRunsUnchanged": true,
+    "publishedCompetitions": 353,
+    "publishedPlacements": 41191
+  },
+  "finalSharedDatabasePreservation20261220": {
+    "live_source_cache": {
+      "rows": 353,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 4
+    },
+    "live_source_failures": {
+      "rows": 0,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_documents": {
+      "before": 94,
+      "after": 94,
+      "otherSnapshotsUnchangedExceptRevision": 91
+    },
+    "live_competitions": {
+      "rows": 5,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_participants": {
+      "rows": 944,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 21
+    },
+    "live_matches": {
+      "rows": 2182,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_review": {
+      "rows": 330,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_refresh": {
+      "rows": 8,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_match_details": {
+      "rows": 2182,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 69
+    },
+    "sqliteIntegrity": true,
+    "sourceVersions": 18878,
+    "recoveredOriginalSourcesVerified": 353,
+    "oldRawSourceRowsAndOriginalTimesPreserved": true
+  }
+}

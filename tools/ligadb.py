@@ -344,7 +344,12 @@ def competition(url):
   header=re.search(r'<a\b[^>]*href\s*=\s*["\']index(?:FIN|ENG)\.htm["\'][^>]*>(.*?)</a>',s,re.I|re.S)
   parts=re.split(r'<br\s*/?>',header[1],flags=re.I) if header else []
   if len(parts)!=2 or [clean(parsed['title']),clean(parsed['details'])]!=list(map(clean,parts)):raise ValueError('Tekstitiedoston kilpailun nimi tai päivämäärä ei vastaa HTML-lähdettä')
-  signature=lambda groups:sorted((g['category'].casefold(),g['weight'],sorted(tuple(clean(cell).casefold() for cell in row) for row in g['rows'])) for g in groups)
+  # RingerDB renders the same country suffix as 'Club (FIN)' in HTML
+  # and 'Club FIN' in TXT. Keep every country letter and all other fields;
+  # only these terminal parentheses are presentation, not a result change.
+  def club_key(value):return re.sub(r'\s+\(([A-Za-z]{3})\)$',r' \1',clean(value)).casefold()
+  def name_key(value):return re.sub(r'\(([1-9]\d*)\)$',r'\1',clean(value)).casefold()
+  signature=lambda groups:sorted((g['category'].casefold(),g['weight'],sorted((clean(row[0]).casefold(),name_key(row[1]),club_key(row[2])) for row in g['rows'])) for g in groups)
   if signature(parsed['groups'])!=signature(generated):raise ValueError('Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde')
   text=rawtext
  else:

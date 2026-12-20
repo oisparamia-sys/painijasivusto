@@ -71,6 +71,7 @@ jobs:
           python tools/test-scan-pipeline.py
           python tools/test-shared-database.py
           python tools/test-fetch-cache.py
+          python tools/test-source-archive.py
           python tools/test-live-bouts.py
           python tools/test-competition-feed.py
           python tools/test-competition-index.py

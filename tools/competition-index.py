@@ -132,15 +132,28 @@ def numbered_metadata(service,matches,source_people):
     except (ValueError,UnicodeError,OSError):pass
    cache[token]=candidates
  def fold(value):return ' '.join(str(value or '').casefold().split())
+ def club(value):
+  # The country marker is retained; only its terminal parentheses differ
+  # between official HTML bout lists and accepted text standings.
+  return fold(re.sub(r'\(([A-Z]{3})\)\s*$',r'\1',str(value or '')))
  for match in matches:
   if match.get('number') is not None or any(match[color].get('resultId') not in source_people for color in ['red','blue']):continue
   rows=cache.get((getattr(service,'_core_revision',None),match.get('comparisonSource')),[])
   found=[]
   for row in rows:
    if row.get('state')!='finished' or row.get('winner')!=match.get('winner') or row.get('result','').split(' ')[0]!=match.get('result') or re.sub(r'\s','',row.get('points',''))!=match.get('points'):continue
-   if fold(row.get('category'))!=fold(match.get('category')) or str(row.get('weight'))!=str(match.get('weight')):continue
+   if str(row.get('weight'))!=str(match.get('weight')):continue
+   if row.get('category'):
+    if fold(row['category'])!=fold(match.get('category')):continue
+   else:
+    # Some official numbered lists omit the category header. The approved
+    # pair must then have exactly one shared category at this weight.
+    categories=[]
+    for color in ['red','blue']:
+     categories.append({fold(p.get('category')) for p in source_people.values() if fold(p.get('name'))==fold(row[color].get('name')) and club(p.get('club'))==club(row[color].get('club')) and str(p.get('weight'))==str(row.get('weight'))})
+    if (categories[0] & categories[1]) != {fold(match.get('category'))} or not match.get('category'):continue
    if fold(match.get('round')) not in {fold(row.get('round')),fold(row.get('round','').split(' ',1)[-1])}:continue
-   if not all(all(fold(row[color].get(field))==fold(source_people[match[color]['resultId']].get(field)) for field in ['name','club']) for color in ['red','blue']):continue
+   if not all(fold(row[color].get('name'))==fold(source_people[match[color]['resultId']].get('name')) and club(row[color].get('club'))==club(source_people[match[color]['resultId']].get('club')) for color in ['red','blue']):continue
    found.append(row)
   if len(found)==1:match.update(number=found[0]['number'],numberSource=match['comparisonSource'])
  return matches

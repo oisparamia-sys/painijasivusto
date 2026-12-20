@@ -1,15 +1,15 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-20T08:39:33.939421+00:00
+Tarkistettu: 2026-12-20T18:41:50.918036+00:00
 
 ```json
 {
-  "updated": 334,
-  "preserved": 17,
-  "failed": 2,
-  "attempted": 353,
-  "competitions": 351,
-  "matches": 58096,
+  "updated": 70,
+  "preserved": 2,
+  "failed": 0,
+  "attempted": 72,
+  "competitions": 352,
+  "matches": 58183,
   "excluded": 2603,
   "sourceIssues": 633,
   "coverageMissing": 2
@@ -26,29 +26,12 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 71 kilpailua, 11153 ottelua
+- 2026: 72 kilpailua, 11240 ottelua
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/DM/2024/FI/240309_Ilmajoki/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2020/FI/200215_Nokia/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2020/FI/200229_Seinaejoki/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
-- https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
-- https://turniereklassisch.ringerdb.de/VT/2021/FI/211127_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2022/FI/220618_Jaervenpaeae/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2023/FI/230218_Kotka/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2023/FI/230513_Nokia/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2023/FI/231028_Sodankylae/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2024/FI/240504_Kouvola/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2024/FI/241109_Botniahalli/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2025/FI/250118_Nokia/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2025/FI/251004_Ylistaro/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260207_Kemi/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261107_Liminka/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
 

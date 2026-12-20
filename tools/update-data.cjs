@@ -1,6 +1,7 @@
 'use strict';
 const {renderMarkdown}=require('../haun-tila.js');
 const Q=require('./review-core.cjs');
+const {styles,countryClub,entryName}=require('./competition-comparison.cjs');
 const fs=require('fs'),vm=require('vm');const {parseLigaDB}=require('./ligadb-parser.cjs');
 // Officially separate Symppis and district championships, checked against both
 // source result lists. These exceptions do not permit arbitrary same-day imports.
@@ -19,7 +20,7 @@ function verifiedSeparate(a,b,R,sig){
 }
 function update(base,R,payload,queue=Q.readQueue()){
  R.validate(base);const existing=new Map(base.competitions.map(c=>[R.compKey(c),c])),incoming=[],seen=new Set(),errors=[...payload.errors],log=[],changes=[],partial=[];let unchanged=0;
- const sig=c=>JSON.stringify(c.rows.map(r=>JSON.stringify([r.name,r.club,r.category,r.weight,r.place])).sort());
+ const sig=c=>JSON.stringify(c.rows.map(r=>JSON.stringify([entryName(r.name),countryClub(r.club),r.category,r.weight,r.place])).sort());
  for(const response of payload.items){try{
   const item=parseLigaDB(response.text);
   if(response.warnings?.length){
@@ -30,7 +31,7 @@ function update(base,R,payload,queue=Q.readQueue()){
   for(const category of new Set(item.rows.map(r=>r.category))){const pages=response.pages.filter(p=>R.norm(p.category)===R.norm(category));if(pages.length!==1)throw Error('Sarjavastaavuus puuttuu: '+category);const p=pages[0];if(!(['greco','freestyle','women'].includes(p.style)||p.style==='unknown'&&p.verification==='official-txt')||item.rows.filter(r=>r.category===category).length!==p.count)throw Error('Sarjan määrä/painimuoto ei täsmää');item.categoryStyles[category]=p.style;item.styleSources[category]=p.url;}
   if(item.rows.length!==response.pages.reduce((n,p)=>n+p.count,0))throw Error('Kokonaistulosmäärä ei täsmää');
   const key=R.compKey(item),old=existing.get(key)||base.competitions.find(c=>c.source===response.source);if(seen.has(key))throw Error('Toistuva kilpailu samassa haussa');seen.add(key);
-  if(old&&R.compKey(old)===key&&sig(old)===sig(item)&&Q.hash(old.categoryStyles||{})===Q.hash(item.categoryStyles||{})&&Q.hash(old.styleSources||{})===Q.hash(item.styleSources||{})&&Q.hash(old.importNotes||[])===Q.hash(item.importNotes||[])){if(item.importNotes?.length)partial.push({title:item.title,details:item.details,source:response.source,rows:item.rows.length,notes:item.importNotes,status:"unchanged"});Q.withdraw(queue,'competition',old.source||response.source);unchanged++;continue;}
+  if(old&&R.compKey(old)===key&&sig(old)===sig(item)&&Q.hash(styles(old))===Q.hash(styles(item))&&Q.hash(old.styleSources||{})===Q.hash(item.styleSources||{})&&Q.hash(old.importNotes||[])===Q.hash(item.importNotes||[])&&Q.hash(old.textSource||'')===Q.hash(response.textSource||'')){if(item.importNotes?.length)partial.push({title:item.title,details:item.details,source:response.source,rows:item.rows.length,notes:item.importNotes,status:"unchanged"});Q.withdraw(queue,'competition',old.source||response.source);unchanged++;continue;}
   Object.assign(item,{source:response.source,textSource:response.textSource,fileInfo:'LigaDB · ajastettu haku · '+new Date().toISOString().slice(0,10)});
   if(old){Q.propose(queue,'competition',old.source||response.source,old,item,'Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.');continue;}
   if(!old&&[...base.competitions,...incoming].some(c=>c.source===response.source||R.norm(c.details)===R.norm(item.details)&&!verifiedSeparate(c,{...item,source:response.source},R,sig)))throw Error('Mahdollinen kaksoiskilpailu; tarkista käsin');

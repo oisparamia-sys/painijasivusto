@@ -229,12 +229,9 @@
         if(person.id===a)return false;
         return counts.has(person.id)?matching.has(person.id):strict.has(person.id);
       });
-      if(!prioritize&&queryWords.length)candidates.sort((left,right)=>Number(exact(right))-Number(exact(left)));
-      if(prioritize)candidates.sort((left,right)=>{
-        // A complete exact name remains easy to select even without recorded bouts.
-        const tier=person=>exact(person)?0:counts.has(person.id)?1:2;
-        return tier(left)-tier(right)||left.name.localeCompare(right.name,'fi');
-      });
+      // Exact words and prefixes precede typo matches, including Enter's first choice.
+      const relevance=person=>exact(person)?0:queryWords.every(q=>person.nameWords.includes(q))?1:queryWords.every(q=>person.nameWords.some(n=>n.startsWith(q)))?2:3;
+      if(queryWords.length||prioritize)candidates.sort((left,right)=>relevance(left)-relevance(right)||(prioritize?Number(counts.has(right.id))-Number(counts.has(left.id)):0)||left.name.localeCompare(right.name,'fi'));
       return {candidates,counts,prioritize};
     }
     function picker(letter,changed) {
