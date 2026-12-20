@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T08:39:30.447Z",
+  "checkedAt": "2026-12-20T15:29:05.440Z",
   "updatedAt": "2026-12-19T15:33:29.792Z",
   "competitions": 353,
   "results": 41191,
   "added": 0,
   "changed": 0,
-  "unchanged": 56,
-  "pending": 276,
+  "unchanged": 55,
+  "pending": 262,
   "changes": [],
   "partial": [
     {
@@ -135,24 +135,6 @@
         }
       ],
       "status": "unchanged"
-    },
-    {
-      "title": "HPM Puuropainit 2026",
-      "details": "Helsinki, 19/12/2026",
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
-      "rows": 59,
-      "notes": [
-        {
-          "category": "Seuramestaruus",
-          "weight": "70",
-          "included": 0,
-          "excluded": 1,
-          "unranked": 1,
-          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
-          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
-        }
-      ],
-      "status": "unchanged"
     }
   ],
   "errors": [
@@ -237,10 +219,6 @@
       "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
     {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2022/FI/221001_Ylistaro/indexFIN.htm",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230114_Kouvola/indexFIN.htm",
       "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
@@ -282,7 +260,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250111_Peraeseinaejoki/indexFIN.htm",
-      "error": "<urlopen error timed out>"
+      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250322_Ilmajoki/indexFIN.htm",
@@ -291,10 +269,6 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250416_Tampere/indexFIN.htm",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Kokkola/indexFIN.htm",
-      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm",
@@ -323,10 +297,6 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Kouvola/indexFIN.htm",
       "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
-    },
-    {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/indexFIN.htm",
-      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm",
