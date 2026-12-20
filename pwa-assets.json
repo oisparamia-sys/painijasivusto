@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "eb63117f8b03ac2f13dbf5547f6e3d7c8021252b7dedfcd16ab29130ff2d5968",
+  "release": "54bb8ecdf0581d5013092edef7c0b57c3a509ada05b3e842b122bb43de7b4e88",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -133,7 +133,7 @@
     },
     {
       "file": "calendar-core.js",
-      "sha256": "96471014feb0838bdf341b884142683ec6ae1b735e1e633c2a821ed206b7bb63"
+      "sha256": "daaa4637fb9b69ab970840babbcf2a514209565e595481d4be441505dd06465c"
     },
     {
       "file": "calendar.css",

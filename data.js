@@ -381153,6 +381153,570 @@ window.PAINI_SHARED_DATA = {
       "fileInfo": "LigaDB · ajastettu haku · 2026-12-17"
     },
     {
+      "title": "HPM Puuropainit 2026",
+      "details": "Helsinki, 19/12/2026",
+      "rows": [
+        {
+          "place": 1,
+          "name": "Saima Kaarto",
+          "club": "Nassikkapaini",
+          "weight": "17",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041134",
+          "athleteId": "painija-040744"
+        },
+        {
+          "place": 2,
+          "name": "Atlas Löppönen",
+          "club": "Nassikkapaini",
+          "weight": "17",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041135",
+          "athleteId": "painija-040745"
+        },
+        {
+          "place": 1,
+          "name": "Ellen Bäck",
+          "club": "Nassikkapaini",
+          "weight": "20",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041136",
+          "athleteId": "painija-040746"
+        },
+        {
+          "place": 2,
+          "name": "Arsames Strengell",
+          "club": "Nassikkapaini",
+          "weight": "20",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041137",
+          "athleteId": "painija-040747"
+        },
+        {
+          "place": 3,
+          "name": "Armas Kauppinen",
+          "club": "Nassikkapaini",
+          "weight": "20",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041138",
+          "athleteId": "painija-040748"
+        },
+        {
+          "place": 4,
+          "name": "Amalia Westman",
+          "club": "Nassikkapaini",
+          "weight": "20",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041139",
+          "athleteId": "painija-040749"
+        },
+        {
+          "place": 1,
+          "name": "Dominic Mäkelä",
+          "club": "Nassikkapaini",
+          "weight": "22",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041140",
+          "athleteId": "painija-040750"
+        },
+        {
+          "place": 2,
+          "name": "David Odzeli",
+          "club": "Nassikkapaini",
+          "weight": "22",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041141",
+          "athleteId": "painija-040751"
+        },
+        {
+          "place": 3,
+          "name": "Mark Mäkelä",
+          "club": "Nassikkapaini",
+          "weight": "22",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041142",
+          "athleteId": "painija-040752"
+        },
+        {
+          "place": 1,
+          "name": "Kasperi Laurikainen",
+          "club": "Nassikkapaini",
+          "weight": "23",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041143",
+          "athleteId": "painija-040753"
+        },
+        {
+          "place": 2,
+          "name": "Hugo Haverinen",
+          "club": "Nassikkapaini",
+          "weight": "23",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041144",
+          "athleteId": "painija-040754"
+        },
+        {
+          "place": 3,
+          "name": "Alim Rasuev",
+          "club": "Nassikkapaini",
+          "weight": "23",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041145",
+          "athleteId": "painija-040755"
+        },
+        {
+          "place": 4,
+          "name": "Eino Erkkilä",
+          "club": "Nassikkapaini",
+          "weight": "23",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041146",
+          "athleteId": "painija-040756"
+        },
+        {
+          "place": 1,
+          "name": "Aleksi Iho",
+          "club": "Nassikkapaini",
+          "weight": "26",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041147",
+          "athleteId": "painija-040757"
+        },
+        {
+          "place": 2,
+          "name": "Aamos Haataja",
+          "club": "Nassikkapaini",
+          "weight": "26",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041148",
+          "athleteId": "painija-040758"
+        },
+        {
+          "place": 3,
+          "name": "Oliver Räty",
+          "club": "Nassikkapaini",
+          "weight": "26",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041149",
+          "athleteId": "painija-040759"
+        },
+        {
+          "place": 1,
+          "name": "Viljami Iho",
+          "club": "Painikoulut",
+          "weight": "31",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041150",
+          "athleteId": "painija-040760"
+        },
+        {
+          "place": 2,
+          "name": "Vili Vertanen",
+          "club": "Painikoulut",
+          "weight": "31",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041151",
+          "athleteId": "painija-040761"
+        },
+        {
+          "place": 3,
+          "name": "Jaakko Peltonen",
+          "club": "Painikoulut",
+          "weight": "31",
+          "category": "Aloittalijat",
+          "resultId": "tulos-041152",
+          "athleteId": "painija-040762"
+        },
+        {
+          "place": 1,
+          "name": "Suleiman Ehsan",
+          "club": "Painikoulut",
+          "weight": "25",
+          "category": "Kokeneemmat",
+          "resultId": "tulos-041153",
+          "athleteId": "painija-040763"
+        },
+        {
+          "place": 2,
+          "name": "Oliver Westerlund",
+          "club": "Painikoulut",
+          "weight": "25",
+          "category": "Kokeneemmat",
+          "resultId": "tulos-041154",
+          "athleteId": "painija-015827"
+        },
+        {
+          "place": 3,
+          "name": "Levi Kamyab",
+          "club": "Nassikkapaini",
+          "weight": "25",
+          "category": "Kokeneemmat",
+          "resultId": "tulos-041155",
+          "athleteId": "painija-033096"
+        },
+        {
+          "place": 1,
+          "name": "Aurora Dean",
+          "club": "Kilparyhmät",
+          "weight": "29",
+          "category": "Kokeneemmat",
+          "resultId": "tulos-041156",
+          "athleteId": "painija-000911"
+        },
+        {
+          "place": 2,
+          "name": "Oliver Bäck",
+          "club": "Kilparyhmät",
+          "weight": "29",
+          "category": "Kokeneemmat",
+          "resultId": "tulos-041157",
+          "athleteId": "painija-000891"
+        },
+        {
+          "place": 1,
+          "name": "Tim Paasonen",
+          "club": "Kilparyhmät",
+          "weight": "27",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041158",
+          "athleteId": "painija-000613"
+        },
+        {
+          "place": 2,
+          "name": "Voitto Kaskinen",
+          "club": "Kilparyhmät",
+          "weight": "27",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041159",
+          "athleteId": "painija-000887"
+        },
+        {
+          "place": 1,
+          "name": "Elias Ehsan",
+          "club": "Kilparyhmät",
+          "weight": "31",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041160",
+          "athleteId": "painija-000889"
+        },
+        {
+          "place": 2,
+          "name": "Khamzat Meserbiev",
+          "club": "Kilparyhmät",
+          "weight": "31",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041161",
+          "athleteId": "painija-000920"
+        },
+        {
+          "place": 3,
+          "name": "Roope Savola",
+          "club": "Kilparyhmät",
+          "weight": "31",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041162",
+          "athleteId": "painija-000896"
+        },
+        {
+          "place": 1,
+          "name": "Amis Hadis",
+          "club": "Kilparyhmät",
+          "weight": "36",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041163",
+          "athleteId": "painija-040773"
+        },
+        {
+          "place": 2,
+          "name": "Nietos Nikkilä",
+          "club": "Kilparyhmät",
+          "weight": "36",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041164",
+          "athleteId": "painija-008353"
+        },
+        {
+          "place": 3,
+          "name": "Mikail Imani",
+          "club": "Kilparyhmät",
+          "weight": "36",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041165",
+          "athleteId": "painija-000898"
+        },
+        {
+          "place": 1,
+          "name": "Kaleb Dean",
+          "club": "Kilparyhmät",
+          "weight": "38",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041166",
+          "athleteId": "painija-000925"
+        },
+        {
+          "place": 2,
+          "name": "Aroandes Strengell",
+          "club": "Kilparyhmät",
+          "weight": "38",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041167",
+          "athleteId": "painija-000586"
+        },
+        {
+          "place": 3,
+          "name": "Mykhailo Hirzhu",
+          "club": "Kilparyhmät",
+          "weight": "38",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041168",
+          "athleteId": "painija-000931"
+        },
+        {
+          "place": 1,
+          "name": "Damir Korotkov",
+          "club": "Kilparyhmät",
+          "weight": "44",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041169",
+          "athleteId": "painija-000588"
+        },
+        {
+          "place": 2,
+          "name": "Omar Abdul Wahab",
+          "club": "Painikoulut",
+          "weight": "44",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041170",
+          "athleteId": "painija-040780"
+        },
+        {
+          "place": 3,
+          "name": "Abdullakh Ekazhev",
+          "club": "Painikoulut",
+          "weight": "44",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041171",
+          "athleteId": "painija-040781"
+        },
+        {
+          "place": 1,
+          "name": "Shania Kangaslaakso",
+          "club": "Kilparyhmät",
+          "weight": "49",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041172",
+          "athleteId": "painija-000608"
+        },
+        {
+          "place": 2,
+          "name": "Omar Tajik",
+          "club": "Painikoulut",
+          "weight": "49",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041173",
+          "athleteId": "painija-040783"
+        },
+        {
+          "place": 3,
+          "name": "Luukas Nousimaa",
+          "club": "Painikoulut",
+          "weight": "49",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041174",
+          "athleteId": "painija-014436"
+        },
+        {
+          "place": 1,
+          "name": "Valtteri Kotilainen",
+          "club": "Kilparyhmät",
+          "weight": "58",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041175",
+          "athleteId": "painija-000032"
+        },
+        {
+          "place": 2,
+          "name": "Aino Setälä",
+          "club": "Kilparyhmät",
+          "weight": "58",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041176",
+          "athleteId": "painija-000573"
+        },
+        {
+          "place": 3,
+          "name": "Sayfullah Tasukhanov",
+          "club": "Kilparyhmät",
+          "weight": "58",
+          "category": "Seuramestaruus",
+          "resultId": "tulos-041177",
+          "athleteId": "painija-040787"
+        },
+        {
+          "place": 1,
+          "name": "Luka Kuivanen",
+          "club": "Nassikkapaini",
+          "weight": "20",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041178",
+          "athleteId": "painija-040788"
+        },
+        {
+          "place": 2,
+          "name": "Eemeli Paunonen",
+          "club": "Nassikkapaini",
+          "weight": "20",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041179",
+          "athleteId": "painija-014382"
+        },
+        {
+          "place": 1,
+          "name": "Reino Kaarto",
+          "club": "Painikoulut",
+          "weight": "22",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041180",
+          "athleteId": "painija-015810"
+        },
+        {
+          "place": 2,
+          "name": "Edvin Koskivirta",
+          "club": "Nassikkapaini",
+          "weight": "22",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041181",
+          "athleteId": "painija-014379"
+        },
+        {
+          "place": 3,
+          "name": "Viljo Jäkärä",
+          "club": "Nassikkapaini",
+          "weight": "22",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041182",
+          "athleteId": "painija-040792"
+        },
+        {
+          "place": 4,
+          "name": "Emil Leimuvirta",
+          "club": "Nassikkapaini",
+          "weight": "22",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041183",
+          "athleteId": "painija-033083"
+        },
+        {
+          "place": 1,
+          "name": "Arian Rosta",
+          "club": "Painikoulut",
+          "weight": "24",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041184",
+          "athleteId": "painija-040794"
+        },
+        {
+          "place": 2,
+          "name": "Konsta Purola",
+          "club": "Painikoulut",
+          "weight": "24",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041185",
+          "athleteId": "painija-014401"
+        },
+        {
+          "place": 3,
+          "name": "Edvin Juslin",
+          "club": "Painikoulut",
+          "weight": "24",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041186",
+          "athleteId": "painija-014390"
+        },
+        {
+          "place": 1,
+          "name": "Leo Jaarinen",
+          "club": "Painikoulut",
+          "weight": "27",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041187",
+          "athleteId": "painija-040797"
+        },
+        {
+          "place": 2,
+          "name": "Riku Savola",
+          "club": "Painikoulut",
+          "weight": "27",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041188",
+          "athleteId": "painija-040798"
+        },
+        {
+          "place": 3,
+          "name": "Jooa Salmenkannas",
+          "club": "Painikoulut",
+          "weight": "27",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041189",
+          "athleteId": "painija-033107"
+        },
+        {
+          "place": 1,
+          "name": "Sisu Savolainen",
+          "club": "Kilparyhmät",
+          "weight": "37",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041190",
+          "athleteId": "painija-014425"
+        },
+        {
+          "place": 2,
+          "name": "Artagnes Strengell",
+          "club": "Kilparyhmät",
+          "weight": "37",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041191",
+          "athleteId": "painija-016040"
+        },
+        {
+          "place": 3,
+          "name": "Jonathan Sirkiä",
+          "club": "Kilparyhmät",
+          "weight": "37",
+          "category": "TP kokemusta",
+          "resultId": "tulos-041192",
+          "athleteId": "painija-040802"
+        }
+      ],
+      "skipped": 0,
+      "importNotes": [
+        {
+          "category": "Seuramestaruus",
+          "weight": "70",
+          "included": 0,
+          "excluded": 1,
+          "unranked": 1,
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+          "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+        }
+      ],
+      "categoryStyles": {
+        "Aloittalijat": "freestyle",
+        "Kokeneemmat": "freestyle",
+        "Seuramestaruus": "freestyle",
+        "TP kokemusta": "freestyle"
+      },
+      "styleSources": {
+        "Aloittalijat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436724tlges.htm",
+        "Kokeneemmat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436723tlges.htm",
+        "Seuramestaruus": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+        "TP kokemusta": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436722tlges.htm"
+      },
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "textSource": "",
+      "fileInfo": "LigaDB · ajastettu haku · 2026-12-19"
+    },
+    {
       "title": "Arvo Haavisto Tournament",
       "details": "Ilmajoki, 5.12.2026",
       "rows": [
@@ -381162,8 +381726,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "60",
           "category": "Senior",
-          "resultId": "tulos-041159",
-          "athleteId": "painija-040769"
+          "resultId": "tulos-041212",
+          "athleteId": "painija-040822"
         },
         {
           "place": 2,
@@ -381171,8 +381735,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "60",
           "category": "Senior",
-          "resultId": "tulos-041160",
-          "athleteId": "painija-040770"
+          "resultId": "tulos-041213",
+          "athleteId": "painija-040823"
         },
         {
           "place": 3,
@@ -381180,7 +381744,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Helsingin Haka FIN",
           "weight": "60",
           "category": "Senior",
-          "resultId": "tulos-041161",
+          "resultId": "tulos-041214",
           "athleteId": "painija-007056"
         },
         {
@@ -381189,8 +381753,8 @@ window.PAINI_SHARED_DATA = {
           "club": "USA",
           "weight": "60",
           "category": "Senior",
-          "resultId": "tulos-041162",
-          "athleteId": "painija-040772"
+          "resultId": "tulos-041215",
+          "athleteId": "painija-040825"
         },
         {
           "place": 5,
@@ -381198,7 +381762,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Koovee FIN",
           "weight": "60",
           "category": "Senior",
-          "resultId": "tulos-041163",
+          "resultId": "tulos-041216",
           "athleteId": "painija-002278"
         },
         {
@@ -381207,8 +381771,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041164",
-          "athleteId": "painija-040774"
+          "resultId": "tulos-041217",
+          "athleteId": "painija-040827"
         },
         {
           "place": 2,
@@ -381216,7 +381780,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Sundsvalls AIK SWE",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041165",
+          "resultId": "tulos-041218",
           "athleteId": "painija-004445"
         },
         {
@@ -381225,8 +381789,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041166",
-          "athleteId": "painija-040776"
+          "resultId": "tulos-041219",
+          "athleteId": "painija-040829"
         },
         {
           "place": 4,
@@ -381234,8 +381798,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041167",
-          "athleteId": "painija-040777"
+          "resultId": "tulos-041220",
+          "athleteId": "painija-040830"
         },
         {
           "place": 5,
@@ -381243,7 +381807,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ilmajoen Kisailijat FIN",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041168",
+          "resultId": "tulos-041221",
           "athleteId": "painija-002245"
         },
         {
@@ -381252,7 +381816,7 @@ window.PAINI_SHARED_DATA = {
           "club": "ESTONIA",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041169",
+          "resultId": "tulos-041222",
           "athleteId": "painija-010844"
         },
         {
@@ -381261,7 +381825,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Koskelankylän Riento FIN",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041170",
+          "resultId": "tulos-041223",
           "athleteId": "painija-002739"
         },
         {
@@ -381270,7 +381834,7 @@ window.PAINI_SHARED_DATA = {
           "club": "NORWAY",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041171",
+          "resultId": "tulos-041224",
           "athleteId": "painija-031925"
         },
         {
@@ -381279,8 +381843,8 @@ window.PAINI_SHARED_DATA = {
           "club": "UKRAINE",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041172",
-          "athleteId": "painija-040782"
+          "resultId": "tulos-041225",
+          "athleteId": "painija-040835"
         },
         {
           "place": 10,
@@ -381288,7 +381852,7 @@ window.PAINI_SHARED_DATA = {
           "club": "NORWAY",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041173",
+          "resultId": "tulos-041226",
           "athleteId": "painija-031918"
         },
         {
@@ -381297,8 +381861,8 @@ window.PAINI_SHARED_DATA = {
           "club": "USA",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041174",
-          "athleteId": "painija-040784"
+          "resultId": "tulos-041227",
+          "athleteId": "painija-040837"
         },
         {
           "place": 12,
@@ -381306,7 +381870,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Kuortaneen Kunto FIN",
           "weight": "67",
           "category": "Senior",
-          "resultId": "tulos-041175",
+          "resultId": "tulos-041228",
           "athleteId": "painija-004452"
         },
         {
@@ -381315,7 +381879,7 @@ window.PAINI_SHARED_DATA = {
           "club": "NORWAY",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041176",
+          "resultId": "tulos-041229",
           "athleteId": "painija-028166"
         },
         {
@@ -381324,8 +381888,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041177",
-          "athleteId": "painija-040787"
+          "resultId": "tulos-041230",
+          "athleteId": "painija-040840"
         },
         {
           "place": 3,
@@ -381333,8 +381897,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041178",
-          "athleteId": "painija-040788"
+          "resultId": "tulos-041231",
+          "athleteId": "painija-040841"
         },
         {
           "place": 4,
@@ -381342,8 +381906,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041179",
-          "athleteId": "painija-040789"
+          "resultId": "tulos-041232",
+          "athleteId": "painija-040842"
         },
         {
           "place": 5,
@@ -381351,7 +381915,7 @@ window.PAINI_SHARED_DATA = {
           "club": "NORWAY",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041180",
+          "resultId": "tulos-041233",
           "athleteId": "painija-028198"
         },
         {
@@ -381360,7 +381924,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Vantaan Sampo FIN",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041181",
+          "resultId": "tulos-041234",
           "athleteId": "painija-007065"
         },
         {
@@ -381369,7 +381933,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Helsingin Tarmo FIN",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041182",
+          "resultId": "tulos-041235",
           "athleteId": "painija-002865"
         },
         {
@@ -381378,7 +381942,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Helsingin Tarmo FIN",
           "weight": "72",
           "category": "Senior",
-          "resultId": "tulos-041183",
+          "resultId": "tulos-041236",
           "athleteId": "painija-001079"
         },
         {
@@ -381387,7 +381951,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ilmajoen Kisailijat FIN",
           "weight": "77",
           "category": "Senior",
-          "resultId": "tulos-041184",
+          "resultId": "tulos-041237",
           "athleteId": "painija-006117"
         },
         {
@@ -381396,7 +381960,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Sundsvalls AIK SWE",
           "weight": "77",
           "category": "Senior",
-          "resultId": "tulos-041185",
+          "resultId": "tulos-041238",
           "athleteId": "painija-036185"
         },
         {
@@ -381405,7 +381969,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ylä-Tikkurilan Kipinä FIN",
           "weight": "77",
           "category": "Senior",
-          "resultId": "tulos-041186",
+          "resultId": "tulos-041239",
           "athleteId": "painija-001083"
         },
         {
@@ -381414,7 +381978,7 @@ window.PAINI_SHARED_DATA = {
           "club": "NORWAY",
           "weight": "77",
           "category": "Senior",
-          "resultId": "tulos-041187",
+          "resultId": "tulos-041240",
           "athleteId": "painija-031876"
         },
         {
@@ -381423,7 +381987,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Harjun Woima Jyväskylä FIN",
           "weight": "82",
           "category": "Senior",
-          "resultId": "tulos-041188",
+          "resultId": "tulos-041241",
           "athleteId": "painija-005885"
         },
         {
@@ -381432,7 +381996,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ilmajoen Kisailijat FIN",
           "weight": "82",
           "category": "Senior",
-          "resultId": "tulos-041189",
+          "resultId": "tulos-041242",
           "athleteId": "painija-027217"
         },
         {
@@ -381441,8 +382005,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "82",
           "category": "Senior",
-          "resultId": "tulos-041190",
-          "athleteId": "painija-040800"
+          "resultId": "tulos-041243",
+          "athleteId": "painija-040853"
         },
         {
           "place": 4,
@@ -381450,8 +382014,8 @@ window.PAINI_SHARED_DATA = {
           "club": "USA",
           "weight": "82",
           "category": "Senior",
-          "resultId": "tulos-041191",
-          "athleteId": "painija-040801"
+          "resultId": "tulos-041244",
+          "athleteId": "painija-040854"
         },
         {
           "place": 5,
@@ -381459,8 +382023,8 @@ window.PAINI_SHARED_DATA = {
           "club": "UKRAINE",
           "weight": "82",
           "category": "Senior",
-          "resultId": "tulos-041192",
-          "athleteId": "painija-040802"
+          "resultId": "tulos-041245",
+          "athleteId": "painija-040855"
         },
         {
           "place": 6,
@@ -381468,8 +382032,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "82",
           "category": "Senior",
-          "resultId": "tulos-041193",
-          "athleteId": "painija-040803"
+          "resultId": "tulos-041246",
+          "athleteId": "painija-040856"
         },
         {
           "place": 1,
@@ -381477,7 +382041,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ilmajoen Kisailijat FIN",
           "weight": "87",
           "category": "Senior",
-          "resultId": "tulos-041194",
+          "resultId": "tulos-041247",
           "athleteId": "painija-002252"
         },
         {
@@ -381486,8 +382050,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "87",
           "category": "Senior",
-          "resultId": "tulos-041195",
-          "athleteId": "painija-040805"
+          "resultId": "tulos-041248",
+          "athleteId": "painija-040858"
         },
         {
           "place": 3,
@@ -381495,7 +382059,7 @@ window.PAINI_SHARED_DATA = {
           "club": "ESTONIA",
           "weight": "87",
           "category": "Senior",
-          "resultId": "tulos-041196",
+          "resultId": "tulos-041249",
           "athleteId": "painija-031708"
         },
         {
@@ -381504,8 +382068,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "87",
           "category": "Senior",
-          "resultId": "tulos-041197",
-          "athleteId": "painija-040807"
+          "resultId": "tulos-041250",
+          "athleteId": "painija-040860"
         },
         {
           "place": 5,
@@ -381513,8 +382077,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "87",
           "category": "Senior",
-          "resultId": "tulos-041198",
-          "athleteId": "painija-040808"
+          "resultId": "tulos-041251",
+          "athleteId": "painija-040861"
         },
         {
           "place": 5,
@@ -381522,7 +382086,7 @@ window.PAINI_SHARED_DATA = {
           "club": "ESTONIA",
           "weight": "87",
           "category": "Senior",
-          "resultId": "tulos-041199",
+          "resultId": "tulos-041252",
           "athleteId": "painija-011243"
         },
         {
@@ -381531,8 +382095,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "97",
           "category": "Senior",
-          "resultId": "tulos-041200",
-          "athleteId": "painija-040810"
+          "resultId": "tulos-041253",
+          "athleteId": "painija-040863"
         },
         {
           "place": 2,
@@ -381540,7 +382104,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ilmajoen Kisailijat FIN",
           "weight": "97",
           "category": "Senior",
-          "resultId": "tulos-041201",
+          "resultId": "tulos-041254",
           "athleteId": "painija-002961"
         },
         {
@@ -381549,7 +382113,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Helsingin Haka FIN",
           "weight": "97",
           "category": "Senior",
-          "resultId": "tulos-041202",
+          "resultId": "tulos-041255",
           "athleteId": "painija-004439"
         },
         {
@@ -381558,8 +382122,8 @@ window.PAINI_SHARED_DATA = {
           "club": "CSKA-BUL",
           "weight": "97",
           "category": "Senior",
-          "resultId": "tulos-041203",
-          "athleteId": "painija-040813"
+          "resultId": "tulos-041256",
+          "athleteId": "painija-040866"
         },
         {
           "place": 5,
@@ -381567,8 +382131,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KOREA",
           "weight": "97",
           "category": "Senior",
-          "resultId": "tulos-041204",
-          "athleteId": "painija-040814"
+          "resultId": "tulos-041257",
+          "athleteId": "painija-040867"
         },
         {
           "place": 1,
@@ -381576,7 +382140,7 @@ window.PAINI_SHARED_DATA = {
           "club": "ESTONIA",
           "weight": "130",
           "category": "Senior",
-          "resultId": "tulos-041205",
+          "resultId": "tulos-041258",
           "athleteId": "painija-031722"
         },
         {
@@ -381585,8 +382149,8 @@ window.PAINI_SHARED_DATA = {
           "club": "Turun Voimamiehet FIN",
           "weight": "130",
           "category": "Senior",
-          "resultId": "tulos-041206",
-          "athleteId": "painija-040816"
+          "resultId": "tulos-041259",
+          "athleteId": "painija-040869"
         },
         {
           "place": 3,
@@ -381594,7 +382158,7 @@ window.PAINI_SHARED_DATA = {
           "club": "NORWAY",
           "weight": "130",
           "category": "Senior",
-          "resultId": "tulos-041207",
+          "resultId": "tulos-041260",
           "athleteId": "painija-031914"
         },
         {
@@ -381603,8 +382167,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KAZAKSTAN",
           "weight": "60",
           "category": "EXTRA",
-          "resultId": "tulos-041208",
-          "athleteId": "painija-040818"
+          "resultId": "tulos-041261",
+          "athleteId": "painija-040871"
         },
         {
           "place": 2,
@@ -381612,8 +382176,8 @@ window.PAINI_SHARED_DATA = {
           "club": "USA",
           "weight": "60",
           "category": "EXTRA",
-          "resultId": "tulos-041209",
-          "athleteId": "painija-040772"
+          "resultId": "tulos-041262",
+          "athleteId": "painija-040825"
         },
         {
           "place": 1,
@@ -381621,8 +382185,8 @@ window.PAINI_SHARED_DATA = {
           "club": "KAZAKSTAN",
           "weight": "67",
           "category": "EXTRA",
-          "resultId": "tulos-041210",
-          "athleteId": "painija-040818"
+          "resultId": "tulos-041263",
+          "athleteId": "painija-040871"
         },
         {
           "place": 2,
@@ -381630,7 +382194,7 @@ window.PAINI_SHARED_DATA = {
           "club": "Ilmajoen Kisailijat FIN",
           "weight": "67",
           "category": "EXTRA",
-          "resultId": "tulos-041211",
+          "resultId": "tulos-041264",
           "athleteId": "painija-002245"
         }
       ],
@@ -381645,13 +382209,13 @@ window.PAINI_SHARED_DATA = {
       },
       "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
       "textSource": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824_tab.txt",
-      "fileInfo": "LigaDB · ajastettu haku · 2026-12-18"
+      "fileInfo": "LigaDB · ajastettu haku · 2026-12-20"
     }
   ],
   "athleteRegistry": {
     "version": 1,
-    "nextAthlete": 40822,
-    "nextResult": 41212,
+    "nextAthlete": 40875,
+    "nextResult": 41265,
     "athletes": [
       {
         "id": "painija-000001",
@@ -618959,296 +619523,619 @@ window.PAINI_SHARED_DATA = {
         "mergedInto": "painija-016147"
       },
       {
+        "id": "painija-040744",
+        "name": "Saima Kaarto",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040745",
+        "name": "Atlas Löppönen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040746",
+        "name": "Ellen Bäck",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040747",
+        "name": "Arsames Strengell",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040748",
+        "name": "Armas Kauppinen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040749",
+        "name": "Amalia Westman",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040750",
+        "name": "Dominic Mäkelä",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040751",
+        "name": "David Odzeli",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040752",
+        "name": "Mark Mäkelä",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040753",
+        "name": "Kasperi Laurikainen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040754",
+        "name": "Hugo Haverinen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040755",
+        "name": "Alim Rasuev",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040756",
+        "name": "Eino Erkkilä",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040757",
+        "name": "Aleksi Iho",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040758",
+        "name": "Aamos Haataja",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040759",
+        "name": "Oliver Räty",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040760",
+        "name": "Viljami Iho",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040761",
+        "name": "Vili Vertanen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040762",
+        "name": "Jaakko Peltonen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040763",
+        "name": "Suleiman Ehsan",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040764",
+        "name": "Oliver Westerlund",
+        "status": "unreviewed",
+        "mergedInto": "painija-015827"
+      },
+      {
+        "id": "painija-040765",
+        "name": "Levi Kamyab",
+        "status": "unreviewed",
+        "mergedInto": "painija-033096"
+      },
+      {
+        "id": "painija-040766",
+        "name": "Aurora Dean",
+        "status": "unreviewed",
+        "mergedInto": "painija-000911"
+      },
+      {
+        "id": "painija-040767",
+        "name": "Oliver Bäck",
+        "status": "unreviewed",
+        "mergedInto": "painija-000891"
+      },
+      {
+        "id": "painija-040768",
+        "name": "Tim Paasonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000613"
+      },
+      {
         "id": "painija-040769",
+        "name": "Voitto Kaskinen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000887"
+      },
+      {
+        "id": "painija-040770",
+        "name": "Elias Ehsan",
+        "status": "unreviewed",
+        "mergedInto": "painija-000889"
+      },
+      {
+        "id": "painija-040771",
+        "name": "Khamzat Meserbiev",
+        "status": "unreviewed",
+        "mergedInto": "painija-000920"
+      },
+      {
+        "id": "painija-040772",
+        "name": "Roope Savola",
+        "status": "unreviewed",
+        "mergedInto": "painija-000896"
+      },
+      {
+        "id": "painija-040773",
+        "name": "Amis Hadis",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040774",
+        "name": "Nietos Nikkilä",
+        "status": "unreviewed",
+        "mergedInto": "painija-008353"
+      },
+      {
+        "id": "painija-040775",
+        "name": "Mikail Imani",
+        "status": "unreviewed",
+        "mergedInto": "painija-000898"
+      },
+      {
+        "id": "painija-040776",
+        "name": "Kaleb Dean",
+        "status": "unreviewed",
+        "mergedInto": "painija-000925"
+      },
+      {
+        "id": "painija-040777",
+        "name": "Aroandes Strengell",
+        "status": "unreviewed",
+        "mergedInto": "painija-000586"
+      },
+      {
+        "id": "painija-040778",
+        "name": "Mykhailo Hirzhu",
+        "status": "unreviewed",
+        "mergedInto": "painija-000931"
+      },
+      {
+        "id": "painija-040779",
+        "name": "Damir Korotkov",
+        "status": "unreviewed",
+        "mergedInto": "painija-000588"
+      },
+      {
+        "id": "painija-040780",
+        "name": "Omar Abdul Wahab",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040781",
+        "name": "Abdullakh Ekazhev",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040782",
+        "name": "Shania Kangaslaakso",
+        "status": "unreviewed",
+        "mergedInto": "painija-000608"
+      },
+      {
+        "id": "painija-040783",
+        "name": "Omar Tajik",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040784",
+        "name": "Luukas Nousimaa",
+        "status": "unreviewed",
+        "mergedInto": "painija-014436"
+      },
+      {
+        "id": "painija-040785",
+        "name": "Valtteri Kotilainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-000032"
+      },
+      {
+        "id": "painija-040786",
+        "name": "Aino Setälä",
+        "status": "unreviewed",
+        "mergedInto": "painija-000573"
+      },
+      {
+        "id": "painija-040787",
+        "name": "Sayfullah Tasukhanov",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040788",
+        "name": "Luka Kuivanen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040789",
+        "name": "Eemeli Paunonen",
+        "status": "unreviewed",
+        "mergedInto": "painija-014382"
+      },
+      {
+        "id": "painija-040790",
+        "name": "Reino Kaarto",
+        "status": "unreviewed",
+        "mergedInto": "painija-015810"
+      },
+      {
+        "id": "painija-040791",
+        "name": "Edvin Koskivirta",
+        "status": "unreviewed",
+        "mergedInto": "painija-014379"
+      },
+      {
+        "id": "painija-040792",
+        "name": "Viljo Jäkärä",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040793",
+        "name": "Emil Leimuvirta",
+        "status": "unreviewed",
+        "mergedInto": "painija-033083"
+      },
+      {
+        "id": "painija-040794",
+        "name": "Arian Rosta",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040795",
+        "name": "Konsta Purola",
+        "status": "unreviewed",
+        "mergedInto": "painija-014401"
+      },
+      {
+        "id": "painija-040796",
+        "name": "Edvin Juslin",
+        "status": "unreviewed",
+        "mergedInto": "painija-014390"
+      },
+      {
+        "id": "painija-040797",
+        "name": "Leo Jaarinen",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040798",
+        "name": "Riku Savola",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040799",
+        "name": "Jooa Salmenkannas",
+        "status": "unreviewed",
+        "mergedInto": "painija-033107"
+      },
+      {
+        "id": "painija-040800",
+        "name": "Sisu Savolainen",
+        "status": "unreviewed",
+        "mergedInto": "painija-014425"
+      },
+      {
+        "id": "painija-040801",
+        "name": "Artagnes Strengell",
+        "status": "unreviewed",
+        "mergedInto": "painija-016040"
+      },
+      {
+        "id": "painija-040802",
+        "name": "Jonathan Sirkiä",
+        "status": "unreviewed"
+      },
+      {
+        "id": "painija-040822",
         "name": "Aiz Mo",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040770",
+        "id": "painija-040823",
         "name": "Petrov Nedyalko",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040771",
+        "id": "painija-040824",
         "name": "Tino Ojala",
         "status": "unreviewed",
         "mergedInto": "painija-007056"
       },
       {
-        "id": "painija-040772",
+        "id": "painija-040825",
         "name": "Dylan Koontz",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040773",
+        "id": "painija-040826",
         "name": "Mauno Kaura",
         "status": "unreviewed",
         "mergedInto": "painija-002278"
       },
       {
-        "id": "painija-040774",
+        "id": "painija-040827",
         "name": "Tae Yang Son",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040775",
+        "id": "painija-040828",
         "name": "William Ekeroth",
         "status": "unreviewed",
         "mergedInto": "painija-004445"
       },
       {
-        "id": "painija-040776",
+        "id": "painija-040829",
         "name": "Nazaryan Grisha",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040777",
+        "id": "painija-040830",
         "name": "Beomsu Kim",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040778",
+        "id": "painija-040831",
         "name": "Lauri Perkka",
         "status": "unreviewed",
         "mergedInto": "painija-002245"
       },
       {
-        "id": "painija-040779",
+        "id": "painija-040832",
         "name": "Al-Bara Chopalaev",
         "status": "unreviewed",
         "mergedInto": "painija-010844"
       },
       {
-        "id": "painija-040780",
+        "id": "painija-040833",
         "name": "Akseli Schmitt",
         "status": "unreviewed",
         "mergedInto": "painija-002739"
       },
       {
-        "id": "painija-040781",
+        "id": "painija-040834",
         "name": "Noah Bekk Johansen",
         "status": "unreviewed",
         "mergedInto": "painija-031925"
       },
       {
-        "id": "painija-040782",
+        "id": "painija-040835",
         "name": "Denys Kovshun",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040783",
+        "id": "painija-040836",
         "name": "Vetle Amadeus Gunheim-Hatland",
         "status": "unreviewed",
         "mergedInto": "painija-031918"
       },
       {
-        "id": "painija-040784",
+        "id": "painija-040837",
         "name": "Nicholas Leonetti",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040785",
+        "id": "painija-040838",
         "name": "Onni Mäkelä",
         "status": "unreviewed",
         "mergedInto": "painija-004452"
       },
       {
-        "id": "painija-040786",
+        "id": "painija-040839",
         "name": "Bers Idal Timirbiev",
         "status": "unreviewed",
         "mergedInto": "painija-028166"
       },
       {
-        "id": "painija-040787",
+        "id": "painija-040840",
         "name": "Iliev Ivo",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040788",
+        "id": "painija-040841",
         "name": "Jiwon Yun",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040789",
+        "id": "painija-040842",
         "name": "Dohun Lim",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040790",
+        "id": "painija-040843",
         "name": "Lars Olaussen",
         "status": "unreviewed",
         "mergedInto": "painija-028198"
       },
       {
-        "id": "painija-040791",
+        "id": "painija-040844",
         "name": "Joona Mustonen",
         "status": "unreviewed",
         "mergedInto": "painija-007065"
       },
       {
-        "id": "painija-040792",
+        "id": "painija-040845",
         "name": "Ukko Riehunkangas",
         "status": "unreviewed",
         "mergedInto": "painija-002865"
       },
       {
-        "id": "painija-040793",
+        "id": "painija-040846",
         "name": "Hugo Riehunkangas",
         "status": "unreviewed",
         "mergedInto": "painija-001079"
       },
       {
-        "id": "painija-040794",
+        "id": "painija-040847",
         "name": "Matias Lipasti",
         "status": "unreviewed",
         "mergedInto": "painija-006117"
       },
       {
-        "id": "painija-040795",
+        "id": "painija-040848",
         "name": "Oscar Pettersson",
         "status": "unreviewed",
         "mergedInto": "painija-036185"
       },
       {
-        "id": "painija-040796",
+        "id": "painija-040849",
         "name": "Luka Kajanne",
         "status": "unreviewed",
         "mergedInto": "painija-001083"
       },
       {
-        "id": "painija-040797",
+        "id": "painija-040850",
         "name": "Lars Letvik",
         "status": "unreviewed",
         "mergedInto": "painija-031876"
       },
       {
-        "id": "painija-040798",
+        "id": "painija-040851",
         "name": "Jonni Sarkkinen",
         "status": "unreviewed",
         "mergedInto": "painija-005885"
       },
       {
-        "id": "painija-040799",
+        "id": "painija-040852",
         "name": "Otto Ketonen",
         "status": "unreviewed",
         "mergedInto": "painija-027217"
       },
       {
-        "id": "painija-040800",
+        "id": "painija-040853",
         "name": "Dermanski Rosian",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040801",
+        "id": "painija-040854",
         "name": "George Sikes",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040802",
+        "id": "painija-040855",
         "name": "Myhailo Timoshenkov",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040803",
+        "id": "painija-040856",
         "name": "Jun Sung",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040804",
+        "id": "painija-040857",
         "name": "Severi Mäenpää",
         "status": "unreviewed",
         "mergedInto": "painija-002252"
       },
       {
-        "id": "painija-040805",
+        "id": "painija-040858",
         "name": "Atanasov Andrey",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040806",
+        "id": "painija-040859",
         "name": "Edvin Kin",
         "status": "unreviewed",
         "mergedInto": "painija-031708"
       },
       {
-        "id": "painija-040807",
+        "id": "painija-040860",
         "name": "Jongwon Choi",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040808",
+        "id": "painija-040861",
         "name": "Sungyoon Ha",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040809",
+        "id": "painija-040862",
         "name": "Marcus-Evert Uhtjärv",
         "status": "unreviewed",
         "mergedInto": "painija-011243"
       },
       {
-        "id": "painija-040810",
+        "id": "painija-040863",
         "name": "Ivanov Kaloyan",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040811",
+        "id": "painija-040864",
         "name": "Aapo Viitala",
         "status": "unreviewed",
         "mergedInto": "painija-002961"
       },
       {
-        "id": "painija-040812",
+        "id": "painija-040865",
         "name": "Pauli Perkiö",
         "status": "unreviewed",
         "mergedInto": "painija-004439"
       },
       {
-        "id": "painija-040813",
+        "id": "painija-040866",
         "name": "Vasiliev Radostin",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040814",
+        "id": "painija-040867",
         "name": "Donghyun Yun",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040815",
+        "id": "painija-040868",
         "name": "Kevin Uspenski",
         "status": "unreviewed",
         "mergedInto": "painija-031722"
       },
       {
-        "id": "painija-040816",
+        "id": "painija-040869",
         "name": "Tomas Rusi",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040817",
+        "id": "painija-040870",
         "name": "Barnabas Peter Tolnai",
         "status": "unreviewed",
         "mergedInto": "painija-031914"
       },
       {
-        "id": "painija-040818",
+        "id": "painija-040871",
         "name": "Iskhar Kurbayev",
         "status": "unreviewed"
       },
       {
-        "id": "painija-040819",
+        "id": "painija-040872",
         "name": "Dylan Koontz",
         "status": "unreviewed",
-        "mergedInto": "painija-040772"
+        "mergedInto": "painija-040825"
       },
       {
-        "id": "painija-040820",
+        "id": "painija-040873",
         "name": "Iskhar Kurbayev",
         "status": "unreviewed",
-        "mergedInto": "painija-040818"
+        "mergedInto": "painija-040871"
       },
       {
-        "id": "painija-040821",
+        "id": "painija-040874",
         "name": "Lauri Perkka",
         "status": "unreviewed",
         "mergedInto": "painija-002245"
@@ -1689291,15 +1690178,246 @@ window.PAINI_SHARED_DATA = {
       {
         "label": "Hyväksy kilpailutuonti (1)",
         "kind": "import",
-        "at": "2026-12-18T13:53:24.220Z",
+        "at": "2026-12-19T15:33:29.626Z",
         "people": [
+          {
+            "id": "painija-040744",
+            "before": null,
+            "after": {
+              "id": "painija-040744",
+              "name": "Saima Kaarto",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040745",
+            "before": null,
+            "after": {
+              "id": "painija-040745",
+              "name": "Atlas Löppönen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040746",
+            "before": null,
+            "after": {
+              "id": "painija-040746",
+              "name": "Ellen Bäck",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040747",
+            "before": null,
+            "after": {
+              "id": "painija-040747",
+              "name": "Arsames Strengell",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040748",
+            "before": null,
+            "after": {
+              "id": "painija-040748",
+              "name": "Armas Kauppinen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040749",
+            "before": null,
+            "after": {
+              "id": "painija-040749",
+              "name": "Amalia Westman",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040750",
+            "before": null,
+            "after": {
+              "id": "painija-040750",
+              "name": "Dominic Mäkelä",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040751",
+            "before": null,
+            "after": {
+              "id": "painija-040751",
+              "name": "David Odzeli",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040752",
+            "before": null,
+            "after": {
+              "id": "painija-040752",
+              "name": "Mark Mäkelä",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040753",
+            "before": null,
+            "after": {
+              "id": "painija-040753",
+              "name": "Kasperi Laurikainen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040754",
+            "before": null,
+            "after": {
+              "id": "painija-040754",
+              "name": "Hugo Haverinen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040755",
+            "before": null,
+            "after": {
+              "id": "painija-040755",
+              "name": "Alim Rasuev",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040756",
+            "before": null,
+            "after": {
+              "id": "painija-040756",
+              "name": "Eino Erkkilä",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040757",
+            "before": null,
+            "after": {
+              "id": "painija-040757",
+              "name": "Aleksi Iho",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040758",
+            "before": null,
+            "after": {
+              "id": "painija-040758",
+              "name": "Aamos Haataja",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040759",
+            "before": null,
+            "after": {
+              "id": "painija-040759",
+              "name": "Oliver Räty",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040760",
+            "before": null,
+            "after": {
+              "id": "painija-040760",
+              "name": "Viljami Iho",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040761",
+            "before": null,
+            "after": {
+              "id": "painija-040761",
+              "name": "Vili Vertanen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040762",
+            "before": null,
+            "after": {
+              "id": "painija-040762",
+              "name": "Jaakko Peltonen",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040763",
+            "before": null,
+            "after": {
+              "id": "painija-040763",
+              "name": "Suleiman Ehsan",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040764",
+            "before": null,
+            "after": {
+              "id": "painija-040764",
+              "name": "Oliver Westerlund",
+              "status": "unreviewed",
+              "mergedInto": "painija-015827"
+            }
+          },
+          {
+            "id": "painija-040765",
+            "before": null,
+            "after": {
+              "id": "painija-040765",
+              "name": "Levi Kamyab",
+              "status": "unreviewed",
+              "mergedInto": "painija-033096"
+            }
+          },
+          {
+            "id": "painija-040766",
+            "before": null,
+            "after": {
+              "id": "painija-040766",
+              "name": "Aurora Dean",
+              "status": "unreviewed",
+              "mergedInto": "painija-000911"
+            }
+          },
+          {
+            "id": "painija-040767",
+            "before": null,
+            "after": {
+              "id": "painija-040767",
+              "name": "Oliver Bäck",
+              "status": "unreviewed",
+              "mergedInto": "painija-000891"
+            }
+          },
+          {
+            "id": "painija-040768",
+            "before": null,
+            "after": {
+              "id": "painija-040768",
+              "name": "Tim Paasonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000613"
+            }
+          },
           {
             "id": "painija-040769",
             "before": null,
             "after": {
               "id": "painija-040769",
-              "name": "Aiz Mo",
-              "status": "unreviewed"
+              "name": "Voitto Kaskinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-000887"
             }
           },
           {
@@ -1689307,8 +1690425,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040770",
-              "name": "Petrov Nedyalko",
-              "status": "unreviewed"
+              "name": "Elias Ehsan",
+              "status": "unreviewed",
+              "mergedInto": "painija-000889"
             }
           },
           {
@@ -1689316,9 +1690435,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040771",
-              "name": "Tino Ojala",
+              "name": "Khamzat Meserbiev",
               "status": "unreviewed",
-              "mergedInto": "painija-007056"
+              "mergedInto": "painija-000920"
             }
           },
           {
@@ -1689326,8 +1690445,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040772",
-              "name": "Dylan Koontz",
-              "status": "unreviewed"
+              "name": "Roope Savola",
+              "status": "unreviewed",
+              "mergedInto": "painija-000896"
             }
           },
           {
@@ -1689335,9 +1690455,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040773",
-              "name": "Mauno Kaura",
-              "status": "unreviewed",
-              "mergedInto": "painija-002278"
+              "name": "Amis Hadis",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689345,8 +1690464,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040774",
-              "name": "Tae Yang Son",
-              "status": "unreviewed"
+              "name": "Nietos Nikkilä",
+              "status": "unreviewed",
+              "mergedInto": "painija-008353"
             }
           },
           {
@@ -1689354,9 +1690474,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040775",
-              "name": "William Ekeroth",
+              "name": "Mikail Imani",
               "status": "unreviewed",
-              "mergedInto": "painija-004445"
+              "mergedInto": "painija-000898"
             }
           },
           {
@@ -1689364,8 +1690484,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040776",
-              "name": "Nazaryan Grisha",
-              "status": "unreviewed"
+              "name": "Kaleb Dean",
+              "status": "unreviewed",
+              "mergedInto": "painija-000925"
             }
           },
           {
@@ -1689373,8 +1690494,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040777",
-              "name": "Beomsu Kim",
-              "status": "unreviewed"
+              "name": "Aroandes Strengell",
+              "status": "unreviewed",
+              "mergedInto": "painija-000586"
             }
           },
           {
@@ -1689382,9 +1690504,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040778",
-              "name": "Lauri Perkka",
+              "name": "Mykhailo Hirzhu",
               "status": "unreviewed",
-              "mergedInto": "painija-002245"
+              "mergedInto": "painija-000931"
             }
           },
           {
@@ -1689392,9 +1690514,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040779",
-              "name": "Al-Bara Chopalaev",
+              "name": "Damir Korotkov",
               "status": "unreviewed",
-              "mergedInto": "painija-010844"
+              "mergedInto": "painija-000588"
             }
           },
           {
@@ -1689402,9 +1690524,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040780",
-              "name": "Akseli Schmitt",
-              "status": "unreviewed",
-              "mergedInto": "painija-002739"
+              "name": "Omar Abdul Wahab",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689412,9 +1690533,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040781",
-              "name": "Noah Bekk Johansen",
-              "status": "unreviewed",
-              "mergedInto": "painija-031925"
+              "name": "Abdullakh Ekazhev",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689422,8 +1690542,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040782",
-              "name": "Denys Kovshun",
-              "status": "unreviewed"
+              "name": "Shania Kangaslaakso",
+              "status": "unreviewed",
+              "mergedInto": "painija-000608"
             }
           },
           {
@@ -1689431,9 +1690552,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040783",
-              "name": "Vetle Amadeus Gunheim-Hatland",
-              "status": "unreviewed",
-              "mergedInto": "painija-031918"
+              "name": "Omar Tajik",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689441,8 +1690561,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040784",
-              "name": "Nicholas Leonetti",
-              "status": "unreviewed"
+              "name": "Luukas Nousimaa",
+              "status": "unreviewed",
+              "mergedInto": "painija-014436"
             }
           },
           {
@@ -1689450,9 +1690571,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040785",
-              "name": "Onni Mäkelä",
+              "name": "Valtteri Kotilainen",
               "status": "unreviewed",
-              "mergedInto": "painija-004452"
+              "mergedInto": "painija-000032"
             }
           },
           {
@@ -1689460,9 +1690581,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040786",
-              "name": "Bers Idal Timirbiev",
+              "name": "Aino Setälä",
               "status": "unreviewed",
-              "mergedInto": "painija-028166"
+              "mergedInto": "painija-000573"
             }
           },
           {
@@ -1689470,7 +1690591,7 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040787",
-              "name": "Iliev Ivo",
+              "name": "Sayfullah Tasukhanov",
               "status": "unreviewed"
             }
           },
@@ -1689479,7 +1690600,7 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040788",
-              "name": "Jiwon Yun",
+              "name": "Luka Kuivanen",
               "status": "unreviewed"
             }
           },
@@ -1689488,8 +1690609,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040789",
-              "name": "Dohun Lim",
-              "status": "unreviewed"
+              "name": "Eemeli Paunonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-014382"
             }
           },
           {
@@ -1689497,9 +1690619,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040790",
-              "name": "Lars Olaussen",
+              "name": "Reino Kaarto",
               "status": "unreviewed",
-              "mergedInto": "painija-028198"
+              "mergedInto": "painija-015810"
             }
           },
           {
@@ -1689507,9 +1690629,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040791",
-              "name": "Joona Mustonen",
+              "name": "Edvin Koskivirta",
               "status": "unreviewed",
-              "mergedInto": "painija-007065"
+              "mergedInto": "painija-014379"
             }
           },
           {
@@ -1689517,9 +1690639,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040792",
-              "name": "Ukko Riehunkangas",
-              "status": "unreviewed",
-              "mergedInto": "painija-002865"
+              "name": "Viljo Jäkärä",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689527,9 +1690648,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040793",
-              "name": "Hugo Riehunkangas",
+              "name": "Emil Leimuvirta",
               "status": "unreviewed",
-              "mergedInto": "painija-001079"
+              "mergedInto": "painija-033083"
             }
           },
           {
@@ -1689537,9 +1690658,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040794",
-              "name": "Matias Lipasti",
-              "status": "unreviewed",
-              "mergedInto": "painija-006117"
+              "name": "Arian Rosta",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689547,9 +1690667,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040795",
-              "name": "Oscar Pettersson",
+              "name": "Konsta Purola",
               "status": "unreviewed",
-              "mergedInto": "painija-036185"
+              "mergedInto": "painija-014401"
             }
           },
           {
@@ -1689557,9 +1690677,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040796",
-              "name": "Luka Kajanne",
+              "name": "Edvin Juslin",
               "status": "unreviewed",
-              "mergedInto": "painija-001083"
+              "mergedInto": "painija-014390"
             }
           },
           {
@@ -1689567,9 +1690687,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040797",
-              "name": "Lars Letvik",
-              "status": "unreviewed",
-              "mergedInto": "painija-031876"
+              "name": "Leo Jaarinen",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689577,9 +1690696,8 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040798",
-              "name": "Jonni Sarkkinen",
-              "status": "unreviewed",
-              "mergedInto": "painija-005885"
+              "name": "Riku Savola",
+              "status": "unreviewed"
             }
           },
           {
@@ -1689587,9 +1690705,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040799",
-              "name": "Otto Ketonen",
+              "name": "Jooa Salmenkannas",
               "status": "unreviewed",
-              "mergedInto": "painija-027217"
+              "mergedInto": "painija-033107"
             }
           },
           {
@@ -1689597,8 +1690715,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040800",
-              "name": "Dermanski Rosian",
-              "status": "unreviewed"
+              "name": "Sisu Savolainen",
+              "status": "unreviewed",
+              "mergedInto": "painija-014425"
             }
           },
           {
@@ -1689606,8 +1690725,9 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040801",
-              "name": "George Sikes",
-              "status": "unreviewed"
+              "name": "Artagnes Strengell",
+              "status": "unreviewed",
+              "mergedInto": "painija-016040"
             }
           },
           {
@@ -1689615,186 +1690735,1090 @@ window.PAINI_SHARED_DATA = {
             "before": null,
             "after": {
               "id": "painija-040802",
+              "name": "Jonathan Sirkiä",
+              "status": "unreviewed"
+            }
+          }
+        ],
+        "assignments": [],
+        "competitions": [
+          {
+            "key": "[\"hpm puuropainit 2026\",\"helsinki, 19/12/2026\"]",
+            "before": null,
+            "after": {
+              "title": "HPM Puuropainit 2026",
+              "details": "Helsinki, 19/12/2026",
+              "rows": [
+                {
+                  "place": 1,
+                  "name": "Saima Kaarto",
+                  "club": "Nassikkapaini",
+                  "weight": "17",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041134",
+                  "athleteId": "painija-040744"
+                },
+                {
+                  "place": 2,
+                  "name": "Atlas Löppönen",
+                  "club": "Nassikkapaini",
+                  "weight": "17",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041135",
+                  "athleteId": "painija-040745"
+                },
+                {
+                  "place": 1,
+                  "name": "Ellen Bäck",
+                  "club": "Nassikkapaini",
+                  "weight": "20",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041136",
+                  "athleteId": "painija-040746"
+                },
+                {
+                  "place": 2,
+                  "name": "Arsames Strengell",
+                  "club": "Nassikkapaini",
+                  "weight": "20",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041137",
+                  "athleteId": "painija-040747"
+                },
+                {
+                  "place": 3,
+                  "name": "Armas Kauppinen",
+                  "club": "Nassikkapaini",
+                  "weight": "20",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041138",
+                  "athleteId": "painija-040748"
+                },
+                {
+                  "place": 4,
+                  "name": "Amalia Westman",
+                  "club": "Nassikkapaini",
+                  "weight": "20",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041139",
+                  "athleteId": "painija-040749"
+                },
+                {
+                  "place": 1,
+                  "name": "Dominic Mäkelä",
+                  "club": "Nassikkapaini",
+                  "weight": "22",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041140",
+                  "athleteId": "painija-040750"
+                },
+                {
+                  "place": 2,
+                  "name": "David Odzeli",
+                  "club": "Nassikkapaini",
+                  "weight": "22",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041141",
+                  "athleteId": "painija-040751"
+                },
+                {
+                  "place": 3,
+                  "name": "Mark Mäkelä",
+                  "club": "Nassikkapaini",
+                  "weight": "22",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041142",
+                  "athleteId": "painija-040752"
+                },
+                {
+                  "place": 1,
+                  "name": "Kasperi Laurikainen",
+                  "club": "Nassikkapaini",
+                  "weight": "23",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041143",
+                  "athleteId": "painija-040753"
+                },
+                {
+                  "place": 2,
+                  "name": "Hugo Haverinen",
+                  "club": "Nassikkapaini",
+                  "weight": "23",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041144",
+                  "athleteId": "painija-040754"
+                },
+                {
+                  "place": 3,
+                  "name": "Alim Rasuev",
+                  "club": "Nassikkapaini",
+                  "weight": "23",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041145",
+                  "athleteId": "painija-040755"
+                },
+                {
+                  "place": 4,
+                  "name": "Eino Erkkilä",
+                  "club": "Nassikkapaini",
+                  "weight": "23",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041146",
+                  "athleteId": "painija-040756"
+                },
+                {
+                  "place": 1,
+                  "name": "Aleksi Iho",
+                  "club": "Nassikkapaini",
+                  "weight": "26",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041147",
+                  "athleteId": "painija-040757"
+                },
+                {
+                  "place": 2,
+                  "name": "Aamos Haataja",
+                  "club": "Nassikkapaini",
+                  "weight": "26",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041148",
+                  "athleteId": "painija-040758"
+                },
+                {
+                  "place": 3,
+                  "name": "Oliver Räty",
+                  "club": "Nassikkapaini",
+                  "weight": "26",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041149",
+                  "athleteId": "painija-040759"
+                },
+                {
+                  "place": 1,
+                  "name": "Viljami Iho",
+                  "club": "Painikoulut",
+                  "weight": "31",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041150",
+                  "athleteId": "painija-040760"
+                },
+                {
+                  "place": 2,
+                  "name": "Vili Vertanen",
+                  "club": "Painikoulut",
+                  "weight": "31",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041151",
+                  "athleteId": "painija-040761"
+                },
+                {
+                  "place": 3,
+                  "name": "Jaakko Peltonen",
+                  "club": "Painikoulut",
+                  "weight": "31",
+                  "category": "Aloittalijat",
+                  "resultId": "tulos-041152",
+                  "athleteId": "painija-040762"
+                },
+                {
+                  "place": 1,
+                  "name": "Suleiman Ehsan",
+                  "club": "Painikoulut",
+                  "weight": "25",
+                  "category": "Kokeneemmat",
+                  "resultId": "tulos-041153",
+                  "athleteId": "painija-040763"
+                },
+                {
+                  "place": 2,
+                  "name": "Oliver Westerlund",
+                  "club": "Painikoulut",
+                  "weight": "25",
+                  "category": "Kokeneemmat",
+                  "resultId": "tulos-041154",
+                  "athleteId": "painija-015827"
+                },
+                {
+                  "place": 3,
+                  "name": "Levi Kamyab",
+                  "club": "Nassikkapaini",
+                  "weight": "25",
+                  "category": "Kokeneemmat",
+                  "resultId": "tulos-041155",
+                  "athleteId": "painija-033096"
+                },
+                {
+                  "place": 1,
+                  "name": "Aurora Dean",
+                  "club": "Kilparyhmät",
+                  "weight": "29",
+                  "category": "Kokeneemmat",
+                  "resultId": "tulos-041156",
+                  "athleteId": "painija-000911"
+                },
+                {
+                  "place": 2,
+                  "name": "Oliver Bäck",
+                  "club": "Kilparyhmät",
+                  "weight": "29",
+                  "category": "Kokeneemmat",
+                  "resultId": "tulos-041157",
+                  "athleteId": "painija-000891"
+                },
+                {
+                  "place": 1,
+                  "name": "Tim Paasonen",
+                  "club": "Kilparyhmät",
+                  "weight": "27",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041158",
+                  "athleteId": "painija-000613"
+                },
+                {
+                  "place": 2,
+                  "name": "Voitto Kaskinen",
+                  "club": "Kilparyhmät",
+                  "weight": "27",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041159",
+                  "athleteId": "painija-000887"
+                },
+                {
+                  "place": 1,
+                  "name": "Elias Ehsan",
+                  "club": "Kilparyhmät",
+                  "weight": "31",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041160",
+                  "athleteId": "painija-000889"
+                },
+                {
+                  "place": 2,
+                  "name": "Khamzat Meserbiev",
+                  "club": "Kilparyhmät",
+                  "weight": "31",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041161",
+                  "athleteId": "painija-000920"
+                },
+                {
+                  "place": 3,
+                  "name": "Roope Savola",
+                  "club": "Kilparyhmät",
+                  "weight": "31",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041162",
+                  "athleteId": "painija-000896"
+                },
+                {
+                  "place": 1,
+                  "name": "Amis Hadis",
+                  "club": "Kilparyhmät",
+                  "weight": "36",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041163",
+                  "athleteId": "painija-040773"
+                },
+                {
+                  "place": 2,
+                  "name": "Nietos Nikkilä",
+                  "club": "Kilparyhmät",
+                  "weight": "36",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041164",
+                  "athleteId": "painija-008353"
+                },
+                {
+                  "place": 3,
+                  "name": "Mikail Imani",
+                  "club": "Kilparyhmät",
+                  "weight": "36",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041165",
+                  "athleteId": "painija-000898"
+                },
+                {
+                  "place": 1,
+                  "name": "Kaleb Dean",
+                  "club": "Kilparyhmät",
+                  "weight": "38",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041166",
+                  "athleteId": "painija-000925"
+                },
+                {
+                  "place": 2,
+                  "name": "Aroandes Strengell",
+                  "club": "Kilparyhmät",
+                  "weight": "38",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041167",
+                  "athleteId": "painija-000586"
+                },
+                {
+                  "place": 3,
+                  "name": "Mykhailo Hirzhu",
+                  "club": "Kilparyhmät",
+                  "weight": "38",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041168",
+                  "athleteId": "painija-000931"
+                },
+                {
+                  "place": 1,
+                  "name": "Damir Korotkov",
+                  "club": "Kilparyhmät",
+                  "weight": "44",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041169",
+                  "athleteId": "painija-000588"
+                },
+                {
+                  "place": 2,
+                  "name": "Omar Abdul Wahab",
+                  "club": "Painikoulut",
+                  "weight": "44",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041170",
+                  "athleteId": "painija-040780"
+                },
+                {
+                  "place": 3,
+                  "name": "Abdullakh Ekazhev",
+                  "club": "Painikoulut",
+                  "weight": "44",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041171",
+                  "athleteId": "painija-040781"
+                },
+                {
+                  "place": 1,
+                  "name": "Shania Kangaslaakso",
+                  "club": "Kilparyhmät",
+                  "weight": "49",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041172",
+                  "athleteId": "painija-000608"
+                },
+                {
+                  "place": 2,
+                  "name": "Omar Tajik",
+                  "club": "Painikoulut",
+                  "weight": "49",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041173",
+                  "athleteId": "painija-040783"
+                },
+                {
+                  "place": 3,
+                  "name": "Luukas Nousimaa",
+                  "club": "Painikoulut",
+                  "weight": "49",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041174",
+                  "athleteId": "painija-014436"
+                },
+                {
+                  "place": 1,
+                  "name": "Valtteri Kotilainen",
+                  "club": "Kilparyhmät",
+                  "weight": "58",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041175",
+                  "athleteId": "painija-000032"
+                },
+                {
+                  "place": 2,
+                  "name": "Aino Setälä",
+                  "club": "Kilparyhmät",
+                  "weight": "58",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041176",
+                  "athleteId": "painija-000573"
+                },
+                {
+                  "place": 3,
+                  "name": "Sayfullah Tasukhanov",
+                  "club": "Kilparyhmät",
+                  "weight": "58",
+                  "category": "Seuramestaruus",
+                  "resultId": "tulos-041177",
+                  "athleteId": "painija-040787"
+                },
+                {
+                  "place": 1,
+                  "name": "Luka Kuivanen",
+                  "club": "Nassikkapaini",
+                  "weight": "20",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041178",
+                  "athleteId": "painija-040788"
+                },
+                {
+                  "place": 2,
+                  "name": "Eemeli Paunonen",
+                  "club": "Nassikkapaini",
+                  "weight": "20",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041179",
+                  "athleteId": "painija-014382"
+                },
+                {
+                  "place": 1,
+                  "name": "Reino Kaarto",
+                  "club": "Painikoulut",
+                  "weight": "22",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041180",
+                  "athleteId": "painija-015810"
+                },
+                {
+                  "place": 2,
+                  "name": "Edvin Koskivirta",
+                  "club": "Nassikkapaini",
+                  "weight": "22",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041181",
+                  "athleteId": "painija-014379"
+                },
+                {
+                  "place": 3,
+                  "name": "Viljo Jäkärä",
+                  "club": "Nassikkapaini",
+                  "weight": "22",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041182",
+                  "athleteId": "painija-040792"
+                },
+                {
+                  "place": 4,
+                  "name": "Emil Leimuvirta",
+                  "club": "Nassikkapaini",
+                  "weight": "22",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041183",
+                  "athleteId": "painija-033083"
+                },
+                {
+                  "place": 1,
+                  "name": "Arian Rosta",
+                  "club": "Painikoulut",
+                  "weight": "24",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041184",
+                  "athleteId": "painija-040794"
+                },
+                {
+                  "place": 2,
+                  "name": "Konsta Purola",
+                  "club": "Painikoulut",
+                  "weight": "24",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041185",
+                  "athleteId": "painija-014401"
+                },
+                {
+                  "place": 3,
+                  "name": "Edvin Juslin",
+                  "club": "Painikoulut",
+                  "weight": "24",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041186",
+                  "athleteId": "painija-014390"
+                },
+                {
+                  "place": 1,
+                  "name": "Leo Jaarinen",
+                  "club": "Painikoulut",
+                  "weight": "27",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041187",
+                  "athleteId": "painija-040797"
+                },
+                {
+                  "place": 2,
+                  "name": "Riku Savola",
+                  "club": "Painikoulut",
+                  "weight": "27",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041188",
+                  "athleteId": "painija-040798"
+                },
+                {
+                  "place": 3,
+                  "name": "Jooa Salmenkannas",
+                  "club": "Painikoulut",
+                  "weight": "27",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041189",
+                  "athleteId": "painija-033107"
+                },
+                {
+                  "place": 1,
+                  "name": "Sisu Savolainen",
+                  "club": "Kilparyhmät",
+                  "weight": "37",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041190",
+                  "athleteId": "painija-014425"
+                },
+                {
+                  "place": 2,
+                  "name": "Artagnes Strengell",
+                  "club": "Kilparyhmät",
+                  "weight": "37",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041191",
+                  "athleteId": "painija-016040"
+                },
+                {
+                  "place": 3,
+                  "name": "Jonathan Sirkiä",
+                  "club": "Kilparyhmät",
+                  "weight": "37",
+                  "category": "TP kokemusta",
+                  "resultId": "tulos-041192",
+                  "athleteId": "painija-040802"
+                }
+              ],
+              "skipped": 0,
+              "importNotes": [
+                {
+                  "category": "Seuramestaruus",
+                  "weight": "70",
+                  "included": 0,
+                  "excluded": 1,
+                  "unranked": 1,
+                  "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+                  "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+                }
+              ],
+              "categoryStyles": {
+                "Aloittalijat": "freestyle",
+                "Kokeneemmat": "freestyle",
+                "Seuramestaruus": "freestyle",
+                "TP kokemusta": "freestyle"
+              },
+              "styleSources": {
+                "Aloittalijat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436724tlges.htm",
+                "Kokeneemmat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436723tlges.htm",
+                "Seuramestaruus": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+                "TP kokemusta": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436722tlges.htm"
+              },
+              "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+              "textSource": "",
+              "fileInfo": "LigaDB · ajastettu haku · 2026-12-19"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Hyväksy kilpailutuonti (1)",
+        "kind": "import",
+        "at": "2026-12-20T18:41:48.642Z",
+        "people": [
+          {
+            "id": "painija-040822",
+            "before": null,
+            "after": {
+              "id": "painija-040822",
+              "name": "Aiz Mo",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040823",
+            "before": null,
+            "after": {
+              "id": "painija-040823",
+              "name": "Petrov Nedyalko",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040824",
+            "before": null,
+            "after": {
+              "id": "painija-040824",
+              "name": "Tino Ojala",
+              "status": "unreviewed",
+              "mergedInto": "painija-007056"
+            }
+          },
+          {
+            "id": "painija-040825",
+            "before": null,
+            "after": {
+              "id": "painija-040825",
+              "name": "Dylan Koontz",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040826",
+            "before": null,
+            "after": {
+              "id": "painija-040826",
+              "name": "Mauno Kaura",
+              "status": "unreviewed",
+              "mergedInto": "painija-002278"
+            }
+          },
+          {
+            "id": "painija-040827",
+            "before": null,
+            "after": {
+              "id": "painija-040827",
+              "name": "Tae Yang Son",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040828",
+            "before": null,
+            "after": {
+              "id": "painija-040828",
+              "name": "William Ekeroth",
+              "status": "unreviewed",
+              "mergedInto": "painija-004445"
+            }
+          },
+          {
+            "id": "painija-040829",
+            "before": null,
+            "after": {
+              "id": "painija-040829",
+              "name": "Nazaryan Grisha",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040830",
+            "before": null,
+            "after": {
+              "id": "painija-040830",
+              "name": "Beomsu Kim",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040831",
+            "before": null,
+            "after": {
+              "id": "painija-040831",
+              "name": "Lauri Perkka",
+              "status": "unreviewed",
+              "mergedInto": "painija-002245"
+            }
+          },
+          {
+            "id": "painija-040832",
+            "before": null,
+            "after": {
+              "id": "painija-040832",
+              "name": "Al-Bara Chopalaev",
+              "status": "unreviewed",
+              "mergedInto": "painija-010844"
+            }
+          },
+          {
+            "id": "painija-040833",
+            "before": null,
+            "after": {
+              "id": "painija-040833",
+              "name": "Akseli Schmitt",
+              "status": "unreviewed",
+              "mergedInto": "painija-002739"
+            }
+          },
+          {
+            "id": "painija-040834",
+            "before": null,
+            "after": {
+              "id": "painija-040834",
+              "name": "Noah Bekk Johansen",
+              "status": "unreviewed",
+              "mergedInto": "painija-031925"
+            }
+          },
+          {
+            "id": "painija-040835",
+            "before": null,
+            "after": {
+              "id": "painija-040835",
+              "name": "Denys Kovshun",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040836",
+            "before": null,
+            "after": {
+              "id": "painija-040836",
+              "name": "Vetle Amadeus Gunheim-Hatland",
+              "status": "unreviewed",
+              "mergedInto": "painija-031918"
+            }
+          },
+          {
+            "id": "painija-040837",
+            "before": null,
+            "after": {
+              "id": "painija-040837",
+              "name": "Nicholas Leonetti",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040838",
+            "before": null,
+            "after": {
+              "id": "painija-040838",
+              "name": "Onni Mäkelä",
+              "status": "unreviewed",
+              "mergedInto": "painija-004452"
+            }
+          },
+          {
+            "id": "painija-040839",
+            "before": null,
+            "after": {
+              "id": "painija-040839",
+              "name": "Bers Idal Timirbiev",
+              "status": "unreviewed",
+              "mergedInto": "painija-028166"
+            }
+          },
+          {
+            "id": "painija-040840",
+            "before": null,
+            "after": {
+              "id": "painija-040840",
+              "name": "Iliev Ivo",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040841",
+            "before": null,
+            "after": {
+              "id": "painija-040841",
+              "name": "Jiwon Yun",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040842",
+            "before": null,
+            "after": {
+              "id": "painija-040842",
+              "name": "Dohun Lim",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040843",
+            "before": null,
+            "after": {
+              "id": "painija-040843",
+              "name": "Lars Olaussen",
+              "status": "unreviewed",
+              "mergedInto": "painija-028198"
+            }
+          },
+          {
+            "id": "painija-040844",
+            "before": null,
+            "after": {
+              "id": "painija-040844",
+              "name": "Joona Mustonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-007065"
+            }
+          },
+          {
+            "id": "painija-040845",
+            "before": null,
+            "after": {
+              "id": "painija-040845",
+              "name": "Ukko Riehunkangas",
+              "status": "unreviewed",
+              "mergedInto": "painija-002865"
+            }
+          },
+          {
+            "id": "painija-040846",
+            "before": null,
+            "after": {
+              "id": "painija-040846",
+              "name": "Hugo Riehunkangas",
+              "status": "unreviewed",
+              "mergedInto": "painija-001079"
+            }
+          },
+          {
+            "id": "painija-040847",
+            "before": null,
+            "after": {
+              "id": "painija-040847",
+              "name": "Matias Lipasti",
+              "status": "unreviewed",
+              "mergedInto": "painija-006117"
+            }
+          },
+          {
+            "id": "painija-040848",
+            "before": null,
+            "after": {
+              "id": "painija-040848",
+              "name": "Oscar Pettersson",
+              "status": "unreviewed",
+              "mergedInto": "painija-036185"
+            }
+          },
+          {
+            "id": "painija-040849",
+            "before": null,
+            "after": {
+              "id": "painija-040849",
+              "name": "Luka Kajanne",
+              "status": "unreviewed",
+              "mergedInto": "painija-001083"
+            }
+          },
+          {
+            "id": "painija-040850",
+            "before": null,
+            "after": {
+              "id": "painija-040850",
+              "name": "Lars Letvik",
+              "status": "unreviewed",
+              "mergedInto": "painija-031876"
+            }
+          },
+          {
+            "id": "painija-040851",
+            "before": null,
+            "after": {
+              "id": "painija-040851",
+              "name": "Jonni Sarkkinen",
+              "status": "unreviewed",
+              "mergedInto": "painija-005885"
+            }
+          },
+          {
+            "id": "painija-040852",
+            "before": null,
+            "after": {
+              "id": "painija-040852",
+              "name": "Otto Ketonen",
+              "status": "unreviewed",
+              "mergedInto": "painija-027217"
+            }
+          },
+          {
+            "id": "painija-040853",
+            "before": null,
+            "after": {
+              "id": "painija-040853",
+              "name": "Dermanski Rosian",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040854",
+            "before": null,
+            "after": {
+              "id": "painija-040854",
+              "name": "George Sikes",
+              "status": "unreviewed"
+            }
+          },
+          {
+            "id": "painija-040855",
+            "before": null,
+            "after": {
+              "id": "painija-040855",
               "name": "Myhailo Timoshenkov",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040803",
+            "id": "painija-040856",
             "before": null,
             "after": {
-              "id": "painija-040803",
+              "id": "painija-040856",
               "name": "Jun Sung",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040804",
+            "id": "painija-040857",
             "before": null,
             "after": {
-              "id": "painija-040804",
+              "id": "painija-040857",
               "name": "Severi Mäenpää",
               "status": "unreviewed",
               "mergedInto": "painija-002252"
             }
           },
           {
-            "id": "painija-040805",
+            "id": "painija-040858",
             "before": null,
             "after": {
-              "id": "painija-040805",
+              "id": "painija-040858",
               "name": "Atanasov Andrey",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040806",
+            "id": "painija-040859",
             "before": null,
             "after": {
-              "id": "painija-040806",
+              "id": "painija-040859",
               "name": "Edvin Kin",
               "status": "unreviewed",
               "mergedInto": "painija-031708"
             }
           },
           {
-            "id": "painija-040807",
+            "id": "painija-040860",
             "before": null,
             "after": {
-              "id": "painija-040807",
+              "id": "painija-040860",
               "name": "Jongwon Choi",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040808",
+            "id": "painija-040861",
             "before": null,
             "after": {
-              "id": "painija-040808",
+              "id": "painija-040861",
               "name": "Sungyoon Ha",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040809",
+            "id": "painija-040862",
             "before": null,
             "after": {
-              "id": "painija-040809",
+              "id": "painija-040862",
               "name": "Marcus-Evert Uhtjärv",
               "status": "unreviewed",
               "mergedInto": "painija-011243"
             }
           },
           {
-            "id": "painija-040810",
+            "id": "painija-040863",
             "before": null,
             "after": {
-              "id": "painija-040810",
+              "id": "painija-040863",
               "name": "Ivanov Kaloyan",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040811",
+            "id": "painija-040864",
             "before": null,
             "after": {
-              "id": "painija-040811",
+              "id": "painija-040864",
               "name": "Aapo Viitala",
               "status": "unreviewed",
               "mergedInto": "painija-002961"
             }
           },
           {
-            "id": "painija-040812",
+            "id": "painija-040865",
             "before": null,
             "after": {
-              "id": "painija-040812",
+              "id": "painija-040865",
               "name": "Pauli Perkiö",
               "status": "unreviewed",
               "mergedInto": "painija-004439"
             }
           },
           {
-            "id": "painija-040813",
+            "id": "painija-040866",
             "before": null,
             "after": {
-              "id": "painija-040813",
+              "id": "painija-040866",
               "name": "Vasiliev Radostin",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040814",
+            "id": "painija-040867",
             "before": null,
             "after": {
-              "id": "painija-040814",
+              "id": "painija-040867",
               "name": "Donghyun Yun",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040815",
+            "id": "painija-040868",
             "before": null,
             "after": {
-              "id": "painija-040815",
+              "id": "painija-040868",
               "name": "Kevin Uspenski",
               "status": "unreviewed",
               "mergedInto": "painija-031722"
             }
           },
           {
-            "id": "painija-040816",
+            "id": "painija-040869",
             "before": null,
             "after": {
-              "id": "painija-040816",
+              "id": "painija-040869",
               "name": "Tomas Rusi",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040817",
+            "id": "painija-040870",
             "before": null,
             "after": {
-              "id": "painija-040817",
+              "id": "painija-040870",
               "name": "Barnabas Peter Tolnai",
               "status": "unreviewed",
               "mergedInto": "painija-031914"
             }
           },
           {
-            "id": "painija-040818",
+            "id": "painija-040871",
             "before": null,
             "after": {
-              "id": "painija-040818",
+              "id": "painija-040871",
               "name": "Iskhar Kurbayev",
               "status": "unreviewed"
             }
           },
           {
-            "id": "painija-040819",
+            "id": "painija-040872",
             "before": null,
             "after": {
-              "id": "painija-040819",
+              "id": "painija-040872",
               "name": "Dylan Koontz",
               "status": "unreviewed",
-              "mergedInto": "painija-040772"
+              "mergedInto": "painija-040825"
             }
           },
           {
-            "id": "painija-040820",
+            "id": "painija-040873",
             "before": null,
             "after": {
-              "id": "painija-040820",
+              "id": "painija-040873",
               "name": "Iskhar Kurbayev",
               "status": "unreviewed",
-              "mergedInto": "painija-040818"
+              "mergedInto": "painija-040871"
             }
           },
           {
-            "id": "painija-040821",
+            "id": "painija-040874",
             "before": null,
             "after": {
-              "id": "painija-040821",
+              "id": "painija-040874",
               "name": "Lauri Perkka",
               "status": "unreviewed",
               "mergedInto": "painija-002245"
@@ -1689816,8 +1691840,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "60",
                   "category": "Senior",
-                  "resultId": "tulos-041159",
-                  "athleteId": "painija-040769"
+                  "resultId": "tulos-041212",
+                  "athleteId": "painija-040822"
                 },
                 {
                   "place": 2,
@@ -1689825,8 +1691849,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "60",
                   "category": "Senior",
-                  "resultId": "tulos-041160",
-                  "athleteId": "painija-040770"
+                  "resultId": "tulos-041213",
+                  "athleteId": "painija-040823"
                 },
                 {
                   "place": 3,
@@ -1689834,7 +1691858,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Helsingin Haka FIN",
                   "weight": "60",
                   "category": "Senior",
-                  "resultId": "tulos-041161",
+                  "resultId": "tulos-041214",
                   "athleteId": "painija-007056"
                 },
                 {
@@ -1689843,8 +1691867,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "USA",
                   "weight": "60",
                   "category": "Senior",
-                  "resultId": "tulos-041162",
-                  "athleteId": "painija-040772"
+                  "resultId": "tulos-041215",
+                  "athleteId": "painija-040825"
                 },
                 {
                   "place": 5,
@@ -1689852,7 +1691876,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Koovee FIN",
                   "weight": "60",
                   "category": "Senior",
-                  "resultId": "tulos-041163",
+                  "resultId": "tulos-041216",
                   "athleteId": "painija-002278"
                 },
                 {
@@ -1689861,8 +1691885,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041164",
-                  "athleteId": "painija-040774"
+                  "resultId": "tulos-041217",
+                  "athleteId": "painija-040827"
                 },
                 {
                   "place": 2,
@@ -1689870,7 +1691894,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Sundsvalls AIK SWE",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041165",
+                  "resultId": "tulos-041218",
                   "athleteId": "painija-004445"
                 },
                 {
@@ -1689879,8 +1691903,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041166",
-                  "athleteId": "painija-040776"
+                  "resultId": "tulos-041219",
+                  "athleteId": "painija-040829"
                 },
                 {
                   "place": 4,
@@ -1689888,8 +1691912,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041167",
-                  "athleteId": "painija-040777"
+                  "resultId": "tulos-041220",
+                  "athleteId": "painija-040830"
                 },
                 {
                   "place": 5,
@@ -1689897,7 +1691921,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ilmajoen Kisailijat FIN",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041168",
+                  "resultId": "tulos-041221",
                   "athleteId": "painija-002245"
                 },
                 {
@@ -1689906,7 +1691930,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "ESTONIA",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041169",
+                  "resultId": "tulos-041222",
                   "athleteId": "painija-010844"
                 },
                 {
@@ -1689915,7 +1691939,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Koskelankylän Riento FIN",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041170",
+                  "resultId": "tulos-041223",
                   "athleteId": "painija-002739"
                 },
                 {
@@ -1689924,7 +1691948,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "NORWAY",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041171",
+                  "resultId": "tulos-041224",
                   "athleteId": "painija-031925"
                 },
                 {
@@ -1689933,8 +1691957,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "UKRAINE",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041172",
-                  "athleteId": "painija-040782"
+                  "resultId": "tulos-041225",
+                  "athleteId": "painija-040835"
                 },
                 {
                   "place": 10,
@@ -1689942,7 +1691966,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "NORWAY",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041173",
+                  "resultId": "tulos-041226",
                   "athleteId": "painija-031918"
                 },
                 {
@@ -1689951,8 +1691975,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "USA",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041174",
-                  "athleteId": "painija-040784"
+                  "resultId": "tulos-041227",
+                  "athleteId": "painija-040837"
                 },
                 {
                   "place": 12,
@@ -1689960,7 +1691984,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Kuortaneen Kunto FIN",
                   "weight": "67",
                   "category": "Senior",
-                  "resultId": "tulos-041175",
+                  "resultId": "tulos-041228",
                   "athleteId": "painija-004452"
                 },
                 {
@@ -1689969,7 +1691993,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "NORWAY",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041176",
+                  "resultId": "tulos-041229",
                   "athleteId": "painija-028166"
                 },
                 {
@@ -1689978,8 +1692002,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041177",
-                  "athleteId": "painija-040787"
+                  "resultId": "tulos-041230",
+                  "athleteId": "painija-040840"
                 },
                 {
                   "place": 3,
@@ -1689987,8 +1692011,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041178",
-                  "athleteId": "painija-040788"
+                  "resultId": "tulos-041231",
+                  "athleteId": "painija-040841"
                 },
                 {
                   "place": 4,
@@ -1689996,8 +1692020,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041179",
-                  "athleteId": "painija-040789"
+                  "resultId": "tulos-041232",
+                  "athleteId": "painija-040842"
                 },
                 {
                   "place": 5,
@@ -1690005,7 +1692029,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "NORWAY",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041180",
+                  "resultId": "tulos-041233",
                   "athleteId": "painija-028198"
                 },
                 {
@@ -1690014,7 +1692038,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Vantaan Sampo FIN",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041181",
+                  "resultId": "tulos-041234",
                   "athleteId": "painija-007065"
                 },
                 {
@@ -1690023,7 +1692047,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Helsingin Tarmo FIN",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041182",
+                  "resultId": "tulos-041235",
                   "athleteId": "painija-002865"
                 },
                 {
@@ -1690032,7 +1692056,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Helsingin Tarmo FIN",
                   "weight": "72",
                   "category": "Senior",
-                  "resultId": "tulos-041183",
+                  "resultId": "tulos-041236",
                   "athleteId": "painija-001079"
                 },
                 {
@@ -1690041,7 +1692065,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ilmajoen Kisailijat FIN",
                   "weight": "77",
                   "category": "Senior",
-                  "resultId": "tulos-041184",
+                  "resultId": "tulos-041237",
                   "athleteId": "painija-006117"
                 },
                 {
@@ -1690050,7 +1692074,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Sundsvalls AIK SWE",
                   "weight": "77",
                   "category": "Senior",
-                  "resultId": "tulos-041185",
+                  "resultId": "tulos-041238",
                   "athleteId": "painija-036185"
                 },
                 {
@@ -1690059,7 +1692083,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ylä-Tikkurilan Kipinä FIN",
                   "weight": "77",
                   "category": "Senior",
-                  "resultId": "tulos-041186",
+                  "resultId": "tulos-041239",
                   "athleteId": "painija-001083"
                 },
                 {
@@ -1690068,7 +1692092,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "NORWAY",
                   "weight": "77",
                   "category": "Senior",
-                  "resultId": "tulos-041187",
+                  "resultId": "tulos-041240",
                   "athleteId": "painija-031876"
                 },
                 {
@@ -1690077,7 +1692101,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Harjun Woima Jyväskylä FIN",
                   "weight": "82",
                   "category": "Senior",
-                  "resultId": "tulos-041188",
+                  "resultId": "tulos-041241",
                   "athleteId": "painija-005885"
                 },
                 {
@@ -1690086,7 +1692110,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ilmajoen Kisailijat FIN",
                   "weight": "82",
                   "category": "Senior",
-                  "resultId": "tulos-041189",
+                  "resultId": "tulos-041242",
                   "athleteId": "painija-027217"
                 },
                 {
@@ -1690095,8 +1692119,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "82",
                   "category": "Senior",
-                  "resultId": "tulos-041190",
-                  "athleteId": "painija-040800"
+                  "resultId": "tulos-041243",
+                  "athleteId": "painija-040853"
                 },
                 {
                   "place": 4,
@@ -1690104,8 +1692128,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "USA",
                   "weight": "82",
                   "category": "Senior",
-                  "resultId": "tulos-041191",
-                  "athleteId": "painija-040801"
+                  "resultId": "tulos-041244",
+                  "athleteId": "painija-040854"
                 },
                 {
                   "place": 5,
@@ -1690113,8 +1692137,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "UKRAINE",
                   "weight": "82",
                   "category": "Senior",
-                  "resultId": "tulos-041192",
-                  "athleteId": "painija-040802"
+                  "resultId": "tulos-041245",
+                  "athleteId": "painija-040855"
                 },
                 {
                   "place": 6,
@@ -1690122,8 +1692146,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "82",
                   "category": "Senior",
-                  "resultId": "tulos-041193",
-                  "athleteId": "painija-040803"
+                  "resultId": "tulos-041246",
+                  "athleteId": "painija-040856"
                 },
                 {
                   "place": 1,
@@ -1690131,7 +1692155,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ilmajoen Kisailijat FIN",
                   "weight": "87",
                   "category": "Senior",
-                  "resultId": "tulos-041194",
+                  "resultId": "tulos-041247",
                   "athleteId": "painija-002252"
                 },
                 {
@@ -1690140,8 +1692164,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "87",
                   "category": "Senior",
-                  "resultId": "tulos-041195",
-                  "athleteId": "painija-040805"
+                  "resultId": "tulos-041248",
+                  "athleteId": "painija-040858"
                 },
                 {
                   "place": 3,
@@ -1690149,7 +1692173,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "ESTONIA",
                   "weight": "87",
                   "category": "Senior",
-                  "resultId": "tulos-041196",
+                  "resultId": "tulos-041249",
                   "athleteId": "painija-031708"
                 },
                 {
@@ -1690158,8 +1692182,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "87",
                   "category": "Senior",
-                  "resultId": "tulos-041197",
-                  "athleteId": "painija-040807"
+                  "resultId": "tulos-041250",
+                  "athleteId": "painija-040860"
                 },
                 {
                   "place": 5,
@@ -1690167,8 +1692191,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "87",
                   "category": "Senior",
-                  "resultId": "tulos-041198",
-                  "athleteId": "painija-040808"
+                  "resultId": "tulos-041251",
+                  "athleteId": "painija-040861"
                 },
                 {
                   "place": 5,
@@ -1690176,7 +1692200,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "ESTONIA",
                   "weight": "87",
                   "category": "Senior",
-                  "resultId": "tulos-041199",
+                  "resultId": "tulos-041252",
                   "athleteId": "painija-011243"
                 },
                 {
@@ -1690185,8 +1692209,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "97",
                   "category": "Senior",
-                  "resultId": "tulos-041200",
-                  "athleteId": "painija-040810"
+                  "resultId": "tulos-041253",
+                  "athleteId": "painija-040863"
                 },
                 {
                   "place": 2,
@@ -1690194,7 +1692218,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ilmajoen Kisailijat FIN",
                   "weight": "97",
                   "category": "Senior",
-                  "resultId": "tulos-041201",
+                  "resultId": "tulos-041254",
                   "athleteId": "painija-002961"
                 },
                 {
@@ -1690203,7 +1692227,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Helsingin Haka FIN",
                   "weight": "97",
                   "category": "Senior",
-                  "resultId": "tulos-041202",
+                  "resultId": "tulos-041255",
                   "athleteId": "painija-004439"
                 },
                 {
@@ -1690212,8 +1692236,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "CSKA-BUL",
                   "weight": "97",
                   "category": "Senior",
-                  "resultId": "tulos-041203",
-                  "athleteId": "painija-040813"
+                  "resultId": "tulos-041256",
+                  "athleteId": "painija-040866"
                 },
                 {
                   "place": 5,
@@ -1690221,8 +1692245,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KOREA",
                   "weight": "97",
                   "category": "Senior",
-                  "resultId": "tulos-041204",
-                  "athleteId": "painija-040814"
+                  "resultId": "tulos-041257",
+                  "athleteId": "painija-040867"
                 },
                 {
                   "place": 1,
@@ -1690230,7 +1692254,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "ESTONIA",
                   "weight": "130",
                   "category": "Senior",
-                  "resultId": "tulos-041205",
+                  "resultId": "tulos-041258",
                   "athleteId": "painija-031722"
                 },
                 {
@@ -1690239,8 +1692263,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "Turun Voimamiehet FIN",
                   "weight": "130",
                   "category": "Senior",
-                  "resultId": "tulos-041206",
-                  "athleteId": "painija-040816"
+                  "resultId": "tulos-041259",
+                  "athleteId": "painija-040869"
                 },
                 {
                   "place": 3,
@@ -1690248,7 +1692272,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "NORWAY",
                   "weight": "130",
                   "category": "Senior",
-                  "resultId": "tulos-041207",
+                  "resultId": "tulos-041260",
                   "athleteId": "painija-031914"
                 },
                 {
@@ -1690257,8 +1692281,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KAZAKSTAN",
                   "weight": "60",
                   "category": "EXTRA",
-                  "resultId": "tulos-041208",
-                  "athleteId": "painija-040818"
+                  "resultId": "tulos-041261",
+                  "athleteId": "painija-040871"
                 },
                 {
                   "place": 2,
@@ -1690266,8 +1692290,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "USA",
                   "weight": "60",
                   "category": "EXTRA",
-                  "resultId": "tulos-041209",
-                  "athleteId": "painija-040772"
+                  "resultId": "tulos-041262",
+                  "athleteId": "painija-040825"
                 },
                 {
                   "place": 1,
@@ -1690275,8 +1692299,8 @@ window.PAINI_SHARED_DATA = {
                   "club": "KAZAKSTAN",
                   "weight": "67",
                   "category": "EXTRA",
-                  "resultId": "tulos-041210",
-                  "athleteId": "painija-040818"
+                  "resultId": "tulos-041263",
+                  "athleteId": "painija-040871"
                 },
                 {
                   "place": 2,
@@ -1690284,7 +1692308,7 @@ window.PAINI_SHARED_DATA = {
                   "club": "Ilmajoen Kisailijat FIN",
                   "weight": "67",
                   "category": "EXTRA",
-                  "resultId": "tulos-041211",
+                  "resultId": "tulos-041264",
                   "athleteId": "painija-002245"
                 }
               ],
@@ -1690299,13 +1692323,13 @@ window.PAINI_SHARED_DATA = {
               },
               "source": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
               "textSource": "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/ENG587325824_tab.txt",
-              "fileInfo": "LigaDB · ajastettu haku · 2026-12-18"
+              "fileInfo": "LigaDB · ajastettu haku · 2026-12-20"
             }
           }
         ]
       }
     ]
   },
-  "exportedAt": "2026-12-18T13:53:24.488Z",
-  "updatedAt": "2026-12-18T13:53:24.321Z"
+  "exportedAt": "2026-12-20T18:41:48.941Z",
+  "updatedAt": "2026-12-20T18:41:48.776Z"
 };

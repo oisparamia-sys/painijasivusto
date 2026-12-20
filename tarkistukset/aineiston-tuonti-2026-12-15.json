@@ -3649,5 +3649,181 @@
       "recoveredOriginalSourcesVerified": 353,
       "oldRawSourceRowsAndOriginalTimesPreserved": true
     }
+  },
+  "finalMainReconciliation20261220": {
+    "base": "f084f12131e68a3ede4103ac328f2a67e2efdbde",
+    "allPublishedCompetitionsRowsAndIdsPreserved": true,
+    "allPublishedBoutsAndParticipantIdsPreserved": true,
+    "registryHistoryPrefixPreserved": true,
+    "oldProposalEvidenceAndDecisionsPreserved": true,
+    "allBackupVersionsAndRetiredDraftAuditPreserved": true,
+    "retainedParts": 44,
+    "arvoResultsAndBoutsSemanticallyUnchanged": true,
+    "arvoReimportedWithoutPublishedIdCollisions": true,
+    "competitions": 354,
+    "placements": 41244,
+    "bouts": 58183,
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm"
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm"
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "aa12cd6b90719940c279a308b85c9d641a2256f1a456fd69fd0daccfa70b6fe8",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm"
+      },
+      {
+        "id": "e818e1bf884c2632ff95b260b06d7d129527ee077bb6ed13bbd2aa3dceca8bc1",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/DM/2024/FI/240309_Ilmajoki/indexFIN.htm"
+      },
+      {
+        "id": "8c1301266a043bdc88e3136e1d6a8a0be9e86996d2f2c7681279874e628677c9",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200215_Nokia/indexFIN.htm"
+      },
+      {
+        "id": "a9f820e80e2b7368978e773ba61dacb37f7fc3d95e34ad4dc54e8109e3117953",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2021/FI/211127_Helsinki/indexENG.htm"
+      },
+      {
+        "id": "7f4e0511a15c79303b3399b34b3aadc1d196aabdb42953d55e185af3688a8ee8",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220618_Jaervenpaeae/indexFIN.htm"
+      },
+      {
+        "id": "fcc331760b400ef4737a211086a9bc49ec0c4336d9ca67a598b3fef2bb33ac9a",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230218_Kotka/indexFIN.htm"
+      },
+      {
+        "id": "f2d2ba0d5b8a37dc7339a6da10a20f0d684c7e1f88f044a26840d4d0a8ca0aa3",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230513_Nokia/indexFIN.htm"
+      },
+      {
+        "id": "06a8327b224269789e8472f24519d040edcbb4006ec5550bf67054f9f20ff908",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/231028_Sodankylae/indexFIN.htm"
+      },
+      {
+        "id": "8f6ad1592bdcd14bd31984d6fd93f20b1c67b0c36dd34fcfd418b162112dbdfb",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240504_Kouvola/indexFIN.htm"
+      },
+      {
+        "id": "b9c574658b0ab18bacd76832e474a9f282eae55cf00cc413e74cf38b23e8f99e",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2024/FI/241109_Botniahalli/indexFIN.htm"
+      },
+      {
+        "id": "ee2efc48be484ace5df932a9fef73cdf3bfd8b6105a122635fda49830d963b06",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250118_Nokia/indexFIN.htm"
+      },
+      {
+        "id": "3930413f9a25a7791b5a068dd9f1293467bf71116bcb09374a93ecd0abc8a910",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm"
+      },
+      {
+        "id": "b2715cff3ddae0274b60e5a98eb4a712e2c274f67a0cc4a54138122bfea19ce6",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/251004_Ylistaro/indexFIN.htm"
+      },
+      {
+        "id": "9f454552ee0ba75476ad60e2a1fd4be9962603a2f41f1b2e615269038bfd1e66",
+        "kind": "competition",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm"
+      },
+      {
+        "id": "c48bca56894255682bd0a3834ea5f10154d2dd5ead1553971b28fb73e6cbaf54",
+        "kind": "bout-event",
+        "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm"
+      }
+    ],
+    "approved": 82,
+    "withdrawn": 281
+  },
+  "finalIdentifierReservations20261220": {
+    "main": "f084f12131e68a3ede4103ac328f2a67e2efdbde",
+    "reservations": {
+      "nextAthlete": {
+        "published": 40803,
+        "draft": 40822,
+        "reserved": 40822
+      },
+      "nextResult": {
+        "published": 41193,
+        "draft": 41212,
+        "reserved": 41212
+      }
+    },
+    "retiredUnpublishedRuns": 4,
+    "allRawVersionsKept": true,
+    "publishedRunsUnchanged": true,
+    "publishedCompetitions": 353,
+    "publishedPlacements": 41191
+  },
+  "finalSharedDatabasePreservation20261220": {
+    "live_source_cache": {
+      "rows": 353,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 4
+    },
+    "live_source_failures": {
+      "rows": 0,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_documents": {
+      "before": 94,
+      "after": 94,
+      "otherSnapshotsUnchangedExceptRevision": 91
+    },
+    "live_competitions": {
+      "rows": 5,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_participants": {
+      "rows": 944,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 21
+    },
+    "live_matches": {
+      "rows": 2182,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_review": {
+      "rows": 330,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_refresh": {
+      "rows": 8,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 0
+    },
+    "live_match_details": {
+      "rows": 2182,
+      "onlyApprovedIdentityBindingsOrCheckTimes": 69
+    },
+    "sqliteIntegrity": true,
+    "sourceVersions": 18878,
+    "recoveredOriginalSourcesVerified": 353,
+    "oldRawSourceRowsAndOriginalTimesPreserved": true
   }
 }

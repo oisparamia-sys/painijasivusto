@@ -1,17 +1,17 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-18T19:34:16.477361+00:00
+Tarkistettu: 2026-12-20T18:41:50.918036+00:00
 
 ```json
 {
   "updated": 70,
-  "preserved": 1,
+  "preserved": 2,
   "failed": 0,
-  "attempted": 71,
-  "competitions": 351,
-  "matches": 58134,
-  "excluded": 2584,
-  "sourceIssues": 630,
+  "attempted": 72,
+  "competitions": 352,
+  "matches": 58183,
+  "excluded": 2603,
+  "sourceIssues": 633,
   "coverageMissing": 2
 }
 ```
@@ -26,11 +26,12 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 - 2023: 62 kilpailua, 10489 ottelua
 - 2024: 60 kilpailua, 10218 ottelua
 - 2025: 69 kilpailua, 11689 ottelua
-- 2026: 71 kilpailua, 11191 ottelua
+- 2026: 72 kilpailua, 11240 ottelua
 
 ## Tarkistettavat kilpailut
 
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
+- https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 
 ## Koko aineiston kilpailut ilman vahvistettuja otteluita
 
