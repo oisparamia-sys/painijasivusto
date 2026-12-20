@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T02:10:18.195Z",
+  "checkedAt": "2026-12-20T08:39:30.447Z",
   "updatedAt": "2026-12-19T15:33:29.792Z",
   "competitions": 353,
   "results": 41191,
   "added": 0,
   "changed": 0,
   "unchanged": 56,
-  "pending": 260,
+  "pending": 276,
   "changes": [],
   "partial": [
     {
@@ -237,6 +237,10 @@
       "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
     {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2022/FI/221001_Ylistaro/indexFIN.htm",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230114_Kouvola/indexFIN.htm",
       "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
     },
@@ -278,7 +282,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250111_Peraeseinaejoki/indexFIN.htm",
-      "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250322_Ilmajoki/indexFIN.htm",
@@ -287,6 +291,10 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250416_Tampere/indexFIN.htm",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Kokkola/indexFIN.htm",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm",
@@ -315,6 +323,10 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Kouvola/indexFIN.htm",
       "error": "Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde"
+    },
+    {
+      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260509_Ylivieska/indexFIN.htm",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm",
