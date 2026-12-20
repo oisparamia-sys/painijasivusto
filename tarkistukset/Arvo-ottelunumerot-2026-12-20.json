@@ -1,0 +1,49 @@
+{
+  "matchesPreservedExactlyExceptNumberAndNumberSource": true,
+  "all87NumbersPresentAndUnique": true,
+  "restoredNumbers": 80,
+  "oldNumbersPreserved": true,
+  "changedTables": {
+    "live_documents": {
+      "before": 93,
+      "after": 93
+    }
+  },
+  "allPublishedSnapshotOutcomesAndExistingNumbersPreserved": true,
+  "restoredByCompetition": {
+    "4744af6079e918ad070730b9": {
+      "title": "Arvo Haavisto (UWW)",
+      "restored": 80,
+      "matches": 87
+    },
+    "d4b54d4aa963e6420c3080f2": {
+      "title": "Helsinki Open",
+      "restored": 153,
+      "matches": 728
+    },
+    "54fdfa119d2915d227388690": {
+      "title": "Kooveen jäsentenväliset",
+      "restored": 14,
+      "matches": 33
+    }
+  },
+  "allSQLiteTablesExceptDisplayDocumentsUnchanged": true,
+  "tests": {
+    "competitionFeed": 7,
+    "competitionIndex": 16,
+    "collectBouts": 14,
+    "mobileBrowserTests": 9,
+    "retries": 0
+  },
+  "acceptedSourceFilesUnchanged": [
+    "data.js",
+    "ottelut-data.js",
+    "muutosjono.json",
+    "hyvaksyntapaatokset.json"
+  ],
+  "acceptedSourceFilesUnchangedVerified": true,
+  "generatedDataFiles": [
+    "kisat-public.json",
+    "tietokanta.sqlite.gz"
+  ]
+}
