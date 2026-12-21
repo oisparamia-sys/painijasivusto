@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "baseSha256": "136d294346bf89d0bf4cf984c47eb1cae1e1c01817f5fd65f8121fdf7e9e3971",
+  "checkedAt": "2026-12-21T23:34:01Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "requestedMonth": "2027-10",
+      "observedMonth": "2027-10",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-19844-0r",
+      "title": "Vaasa Wrestling Open - Nuorten Suomi Cup",
+      "start": "2027-10-09",
+      "end": "2027-10-10",
+      "location": "Vaasa (VaaTo & VVV)",
+      "category": "cup",
+      "tags": [],
+      "description": "",
+      "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-ei-viela-myonnetty/",
+      "links": [],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-19844-0r",
+      "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "checkedAt": "2026-12-21T23:34:01Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
