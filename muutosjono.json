@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T06:04:18.009Z",
+  "updatedAt": "2026-12-22T04:10:05.626Z",
   "proposals": [
     {
       "id": "2b6579e5dc506e8a45a72f470c91d726366bcc6d878933176be60907485f7518",
@@ -748776,7 +748776,7 @@
       "afterHash": "efd1aca0e0da5ebe9c5abfd63f45802c5db96cfa231959a2dec8c63028da11dc",
       "status": "pending",
       "createdAt": "2026-12-13T15:33:53.991Z",
-      "lastSeen": "2026-12-21T06:04:16.647Z",
+      "lastSeen": "2026-12-22T04:10:04.605Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {
@@ -784749,7 +784749,7 @@
       "afterHash": "f279062aaa8a76b8eae2437869f4106ea88cee86ecee02533ad20ba87885b94c",
       "status": "pending",
       "createdAt": "2026-12-15T02:20:24.257Z",
-      "lastSeen": "2026-12-21T05:59:03.830Z",
+      "lastSeen": "2026-12-22T04:01:57.209Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Helsinki Open Wrestling Tournament 2026",
@@ -1116277,7 +1116277,7 @@
       "afterHash": "3a310a75391d647ae182dc249828d0cac4cf43a70b39dff64d485df872944d55",
       "status": "pending",
       "createdAt": "2026-12-20T18:41:48.320Z",
-      "lastSeen": "2026-12-21T05:59:03.830Z",
+      "lastSeen": "2026-12-22T04:01:57.209Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "HPM Puuropainit 2026",
@@ -1117287,7 +1117287,7 @@
       "afterHash": "3555a5f7e34042f3f512d0671e7fc2ae6772d840dac63dfc6091af040c99f2cf",
       "status": "pending",
       "createdAt": "2026-12-20T18:47:43.436Z",
-      "lastSeen": "2026-12-21T06:04:16.648Z",
+      "lastSeen": "2026-12-22T04:10:04.606Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {
