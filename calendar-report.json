@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-19844-0r",
+      "eventId": "painiliitto-21909-0r",
       "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "checkedAt": "2026-12-21T23:34:01Z",
+      "checkedAt": "2026-12-22T23:44:21Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -27,45 +27,38 @@
   "sources": [
     {
       "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "requestedMonth": "2027-10",
-      "observedMonth": "2027-10",
+      "requestedMonth": "2027-01",
+      "observedMonth": "2027-01",
       "complete": false
     }
   ],
   "changes": [
     {
-      "id": "painiliitto-19844-0r",
-      "before": {
-        "id": "painiliitto-19844-0r",
-        "title": "VVV-Cup - Nuorten Suomi Cup",
-        "start": "2027-10-09",
-        "end": "2027-10-09",
-        "location": "Vaasa (VVV)",
-        "category": "cup",
-        "tags": [],
-        "description": "VVV-Cup - Nuorten Suomi Cup",
-        "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-ei-viela-myonnetty/",
-        "links": [],
-        "status": "scheduled"
-      },
+      "id": "painiliitto-21909-0r",
+      "before": null,
       "after": {
-        "id": "painiliitto-19844-0r",
-        "title": "Vaasa Wrestling Open - Nuorten Suomi Cup",
-        "start": "2027-10-09",
-        "end": "2027-10-10",
-        "location": "Vaasa (VaaTo & VVV)",
-        "category": "cup",
+        "id": "painiliitto-21909-0r",
+        "title": "Himberg-teamin leiri",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "location": "Kuortane OTC",
+        "category": "camp",
         "tags": [],
-        "description": "",
-        "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-ei-viela-myonnetty/",
-        "links": [],
+        "description": "Himberg-teamin maajoukkueleiri. Ensimmäinen harjoitus 3.1. klo 16.30; leiri päättyy 6.1. lounaaseen.",
+        "sourceUrl": "https://www.painiliitto.fi/events/himberg-teamin-leiri-17/",
+        "links": [
+          {
+            "label": "Leirikutsu",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/3.-6.1.2027_Himberg-team_leirikutsu.pdf"
+          }
+        ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-21T23:34:01Z"
+        "verifiedAt": "2026-12-22T23:44:21Z"
       }
     }
   ],
-  "checkedAt": "2026-12-21T23:34:01Z",
+  "checkedAt": "2026-12-22T23:44:21Z",
   "sourceCount": 1,
-  "retainedEvents": 173,
-  "baseSha256": "136d294346bf89d0bf4cf984c47eb1cae1e1c01817f5fd65f8121fdf7e9e3971"
+  "retainedEvents": 174,
+  "baseSha256": "22df5b4df7cb683c66e114cb21a3eaf37c8bf47b2988d2018bb515f49c1056a2"
 }
