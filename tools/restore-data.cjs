@@ -55,7 +55,15 @@ function prepare(root,number){
    const archive=path.join(temp,'tietovarasto');fs.mkdirSync(archive);
    for(const name of ['index.json','lahdehistoria.jsonl'])if(fs.existsSync(path.join(root,'tietovarasto',name)))fs.copyFileSync(path.join(root,'tietovarasto',name),path.join(archive,name));
    if(!fs.existsSync(path.join(archive,'lahdehistoria.jsonl'))){fs.writeFileSync(path.join(archive,'lahdehistoria.jsonl'),'');files.set('tietovarasto/lahdehistoria.jsonl',Buffer.alloc(0));}
-   for(const name of ['lahteet','versiot'])if(fs.existsSync(path.join(root,'tietovarasto',name)))fs.symlinkSync(path.resolve(root,'tietovarasto',name),path.join(archive,name),'dir');
+   // The database deliberately refuses archive paths escaping this workspace.
+   // Materialize source blobs inside the private recovery copy; never weaken
+   // that boundary with links back into the live project. Snapshot versions
+   // have already been verified above and are not inputs to database rebuild.
+   const blobs=path.join(root,'tietovarasto','lahteet');
+   if(fs.existsSync(blobs)){
+    if(!fs.lstatSync(blobs).isDirectory()||fs.lstatSync(blobs).isSymbolicLink())throw Error('Lähdearkiston hakemistoviite ei kelpaa');
+    fs.cpSync(blobs,path.join(archive,'lahteet'),{recursive:true,dereference:false});
+   }
    const python=process.env.PAINI_PYTHON||'python3';
    execFileSync(python,['-c',"import importlib.util,sys,pathlib,sqlite3,os; spec=importlib.util.spec_from_file_location('restore_db',sys.argv[3]); db=importlib.util.module_from_spec(spec); spec.loader.exec_module(db); target=pathlib.Path(sys.argv[2])/'.private-shared.sqlite'; source=db.cached_database(sys.argv[1],open_connection=True); output=sqlite3.connect(target); source.backup(output); output.close(); source.close(); os.chmod(target,0o600)",path.resolve(root),temp,path.join(__dirname,'shared-database.py')],{maxBuffer:1024*1024});
    execFileSync(python,[path.join(__dirname,'shared-database.py'),'build','--root',temp],{maxBuffer:1024*1024});

@@ -104,7 +104,7 @@ html[data-theme] .public-site .data-refresh-box{display:block;margin:0 0 12px;pa
 @media(min-width:701px){.public-site .site-settings>summary{display:none}.public-site .hero-shortcuts{margin-top:12px}}
 @media(max-width:700px){
  .public-site{--phone-bg:var(--canvas);--phone-card:var(--surface);--phone-text:var(--ink);--phone-muted:var(--muted);--phone-line:var(--line);--phone-accent:var(--accent);--phone-soft:var(--accent-soft)}
- html[data-theme] .public-site{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+ html[data-theme] .public-site{padding-bottom:calc(var(--paini-navigation-height,calc(82px + env(safe-area-inset-bottom,0px))) + 18px)}
  .public-site main{padding:0 16px 24px}.public-site header{padding:14px 18px!important}.public-site header .header-content{gap:12px;align-items:center}
  .public-site .brand-word{font-size:30px}.public-site .brand svg{width:33px;height:33px}
  .public-site #site-settings{position:static}.public-site #site-settings[open]{grid-column:auto}

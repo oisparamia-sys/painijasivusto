@@ -25,6 +25,17 @@ class AutomaticImport(unittest.TestCase):
  def test_network_failure_preserves_matches(self):
   p=old();a,r=self.run_import(previous=p,error=OSError('offline'))
   self.assertEqual(a['matches'],p['matches']);self.assertEqual(r['summary']['preserved'],1)
+ def test_partial_source_failure_cannot_propose_removing_an_old_bout(self):
+  previous=old();second=copy.deepcopy(previous['matches'][0]);second['id']='m2';previous['matches'].append(second)
+  for changed in [False,True]:
+   candidate=sample();candidate[4].append({'source':U,'reason':'connection interrupted','kind':'fetch-error'})
+   if changed:candidate[2][0]['points']=[4,1]
+   result,report=self.run_import(previous=previous,event=candidate)
+   self.assertEqual(result['matches'],previous['matches']);self.assertEqual(report['proposals'],[])
+   self.assertEqual(report['events'][0]['sourceErrors'],candidate[4]);self.assertEqual(report['summary']['preserved'],1)
+ def test_complete_source_removal_still_requires_explicit_review(self):
+  previous=old();second=copy.deepcopy(previous['matches'][0]);second['id']='m2';previous['matches'].append(second)
+  result,report=self.run_import(previous=previous,event=sample());self.assertEqual(result['matches'],previous['matches']);self.assertEqual(len(report['proposals']),1)
  def test_new_failure_does_not_create_empty_competition(self):
   a,r=self.run_import(error=OSError('offline'))
   self.assertFalse(a['competitions']);self.assertEqual(r['summary']['failed'],1)

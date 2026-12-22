@@ -18,6 +18,13 @@
   for(const row of next)changes.push([null,comparable(row,p.kind)]);
   return changes;
  }
+ function incompleteBoutChange(p){
+  if(p.kind!=='bout-event')return false;
+  const failed=(p.after.issues||[]).some(issue=>issue.kind==='fetch-error'||/timed out|<urlopen error|HTTP Error [45]\d\d:|Connection (?:refused|reset)|Network is unreachable|Temporary failure in name resolution/i.test(issue.reason||''));
+  if(!failed)return false;
+  const incoming=new Map(p.after.matches.map(match=>[match.id,match])),fields=['red','blue','winner','code','points','category','weight','round','source'];
+  return p.before.matches.some(match=>!incoming.has(match.id)||fields.some(field=>JSON.stringify(match[field])!==JSON.stringify(incoming.get(match.id)[field])));
+ }
  function proposalSummary(p){
   const changes=comparison(p),metadata=[];
   const fields=p.kind==='competition'?['title','details','categoryStyles','styleSources','importNotes','textSource']:['title','details','year','stats','comparisonMethod','participants','excluded','issues'];
@@ -25,11 +32,11 @@
   for(const field of fields){const a=p.kind==='bout-event'&&Object.hasOwn(p.before.meta,field)?p.before.meta[field]:p.before[field],b=p.kind==='bout-event'&&Object.hasOwn(p.after.meta,field)?p.after.meta[field]:p.after[field];
    if(JSON.stringify(stable(a))!==JSON.stringify(stable(b)))metadata.push({field,label:labels[field],before:a,after:b});
   }
-  return {changes,metadata,added:changes.filter(([a,b])=>!a&&b).length,removed:changes.filter(([a,b])=>a&&!b).length,changed:changes.filter(([a,b])=>a&&b).length};
+  return {changes,metadata,sourceBlocked:incompleteBoutChange(p),added:changes.filter(([a,b])=>!a&&b).length,removed:changes.filter(([a,b])=>a&&!b).length,changed:changes.filter(([a,b])=>a&&b).length};
  }
- function retainDecisions(choices,queue){const pending=new Set(queue.proposals.filter(p=>p.status==='pending').map(p=>p.id));return new Map([...choices].filter(([id])=>pending.has(id)));}
+ function retainDecisions(choices,queue){const pending=new Map(queue.proposals.filter(p=>p.status==='pending').map(p=>[p.id,p]));return new Map([...choices].filter(([id,action])=>pending.has(id)&&!(action==='approve'&&incompleteBoutChange(pending.get(id)))));}
 
- if(typeof module==='object'&&module.exports){module.exports={comparison,proposalSummary,retainDecisions};return;}
+ if(typeof module==='object'&&module.exports){module.exports={comparison,proposalSummary,retainDecisions,incompleteBoutChange};return;}
 
  const section=document.querySelector('#review-queue');if(!section)return;
  const base=new URL('.',document.currentScript?.src||location.href),status=section.querySelector('[role=status]'),list=section.querySelector('#review-list'),exportButton=section.querySelector('#review-export');
@@ -62,6 +69,7 @@
   for(const p of shown){
    const card=document.createElement('article');card.className='review-card';addText(card,'h3',names[p.kind]+' · '+title(p));
    const info=summary(p);addText(card,'p','Lisäyksiä '+info.added+' · korjauksia '+info.changed+' · poistoehdotuksia '+info.removed+' · tietomuutoksia '+info.metadata.length+'.');
+   if(info.sourceBlocked){const warning=addText(card,'p','Lähteen nouto jäi kesken. Hyväksyminen edellyttää onnistunutta uutta lähdetarkistusta. Vanhat ottelut säilyvät.');warning.id='review-source-'+p.id;warning.className='status';}
    const box=document.createElement('details');disclosure(box,p.id);addText(box,'summary','Näytä rivien ja tietojen muutokset');
    addText(box,'p',p.reason);addText(box,'p','Havaittu '+new Intl.DateTimeFormat('fi-FI',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Helsinki'}).format(new Date(p.createdAt)));
    const source=new URL(p.target);if(source.protocol==='https:'&&source.hostname==='turniereklassisch.ringerdb.de'){const link=addText(box,'a','Avaa kilpailun lähde ↗');link.href=source.href;link.target='_blank';link.rel='noopener noreferrer';}
@@ -79,8 +87,8 @@
    card.append(box);
    const actions=document.createElement('div');actions.className='actions review-actions';actions.setAttribute('aria-label','Päätös: '+title(p));
    for(const [value,text]of[['approve','Hyväksy muutos'],['reject','Hylkää muutos'],['','Jätä odottamaan']]){
-    const button=document.createElement('button');button.type='button';button.textContent=text;button.dataset.decision=value;button.setAttribute('aria-pressed',String((choices.get(p.id)||'')===value));
-    button.addEventListener('click',()=>{if(loading)return;if(value)choices.set(p.id,value);else choices.delete(p.id);for(const other of actions.querySelectorAll('button'))other.setAttribute('aria-pressed',String(other.dataset.decision===value));updateCount();});actions.append(button);
+    const button=document.createElement('button');button.type='button';button.textContent=text;button.dataset.decision=value;button.disabled=value==='approve'&&info.sourceBlocked;if(button.disabled)button.setAttribute('aria-describedby','review-source-'+p.id);button.setAttribute('aria-pressed',String((choices.get(p.id)||'')===value));
+    button.addEventListener('click',()=>{if(loading||button.disabled)return;if(value)choices.set(p.id,value);else choices.delete(p.id);for(const other of actions.querySelectorAll('button'))other.setAttribute('aria-pressed',String(other.dataset.decision===value));updateCount();});actions.append(button);
    }
    card.append(actions);list.append(card);
   }

@@ -156,3 +156,18 @@ with d.connection(sys.argv[2]) as db:
  assert db.execute('select count(*) from calendar_events').fetchone()[0]==1
 `,tools,root]);
 }));
+
+test('a real nonempty source archive survives database restoration without escaping the temporary boundary',()=>fixture(({root})=>{
+ const crypto=require('node:crypto'),{execFileSync}=require('node:child_process'),html=Buffer.from('<html><body>Verified source fixture</body></html>'),sha=crypto.createHash('sha256').update(html).digest('hex'),blob='lahteet/'+sha+'.gz';
+ fs.mkdirSync(path.join(root,'tietovarasto/lahteet'),{recursive:true});fs.writeFileSync(path.join(root,'tietovarasto',blob),zlib.gzipSync(html));
+ const history=JSON.stringify({id:'source-fixture',source,sha256:sha,blob,fetchedAt:'2026-12-22T06:00:00Z'})+'\n';fs.writeFileSync(path.join(root,'tietovarasto/lahdehistoria.jsonl'),history);
+ execFileSync(process.env.PAINI_PYTHON||'python3',[path.join(__dirname,'shared-database.py'),'build','--root',root]);S.restore(root,1);
+ assert.equal(fs.readFileSync(path.join(root,'tietovarasto/lahdehistoria.jsonl'),'utf8'),history);assert.deepEqual(zlib.gunzipSync(fs.readFileSync(path.join(root,'tietovarasto',blob))),html);
+ execFileSync(process.env.PAINI_PYTHON||'python3',['-c',`import importlib.util,sys
+s=importlib.util.spec_from_file_location('d',sys.argv[1]);d=importlib.util.module_from_spec(s);s.loader.exec_module(d)
+with d.connection(sys.argv[2]) as db:
+ assert db.execute('pragma integrity_check').fetchone()[0]=='ok'
+ assert db.execute('select count(*) from source_versions').fetchone()[0]==1
+ assert not db.execute('pragma foreign_key_check').fetchall()
+`,path.join(__dirname,'shared-database.py'),root]);
+}));

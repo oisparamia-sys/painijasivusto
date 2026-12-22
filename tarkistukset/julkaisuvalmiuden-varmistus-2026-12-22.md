@@ -1,0 +1,59 @@
+# Julkaisuvalmiuden varmistus 22.12.2026
+
+Käyttäjän lista käsiteltiin tarkistettavina riskeinä, ei valmiiksi todettuina virheinä. Täsmälliset luvut, mittausolosuhteet ja kaikkien 19 odottavan ehdotuksen rivimuutokset ovat saman nimisessä JSON-raportissa. Hyväksyttyjä kilpailutietoja tai ylläpidon oikeuksia ei muutettu tässä tarkistuksessa. Tietosuojaselostetta ei viimeistelty käyttäjän myöhemmäksi jättämän päätöksen vastaisesti.
+
+## Toteutetut korjaukset
+
+1. **P1, palautus aidolla lähdearkistolla:** palautustyökalu linkitti lähdearkiston väliaikaisen palautuskansion ulkopuolelle. Tietokannan turvaraja hylkäsi linkin oikein. Vanha testi käytti tyhjää lähdehistoriaa eikä paljastanut tätä. Uusi ei-tyhjää arkistoa käyttävä regressiotesti epäonnistui vanhalla toteutuksella. Palautus tekee nyt yksityisen tavallisen tiedostokopion. Arkiston polku- ja tarkistussummasuoja säilyy.
+2. **P1, puutteellinen otteluhaku:** sivukohtainen verkkovirhe saattoi näyttää aiemmat ottelut poistuneina ja muodostaa harhaanjohtavan poistoehdotuksen. Latausvirheille lisättiin koneellinen fetch-error-tyyppi. Jos tällainen haku muuttaisi tai poistaisi hyväksyttyjä otteluita, vanha aineisto säilyy eikä muutosehdotusta synny. Raportti säilyttää virhesivujen osoitteet. Täydellisestä lähteestä vahvistettu tulosmuutos menee edelleen hyväksyntään. Myös vanhan, aikakatkaisuja sisältävän ottelupoisto-/tulosmuutosehdotuksen hyväksyminen estyy sekä ylläpidon näkyvällä varoituksella ja lukitulla Hyväksy-painikkeella että samasta jaetusta tarkistuksesta palvelintyökalussa; sen voi edelleen hylätä. Mitään vanhaa ehdotusta ei hyväksytty eikä poistettu tästä tarkistuksesta.
+3. **P2, suurennettu teksti:** alapalkin tekstit eivät rivittyneet, koska kalenterin yhteinen tyylisääntö pakotti ne yhdelle riville. Lisäksi tuloshaun Seuraava-painike saattoi ylittyä iPhonella. Tekstit rivittyvät nyt, ja alapalkin todellinen korkeus varataan sisällön alle ResizeObserverilla. Suljetun asetusvalikon sisältö piilotetaan myös nimenomaisella CSS-säännöllä WebKitin taittoa varten. Taulukon otsikoita tai sisältöä ei poistettu. Alkuperäiset release-readiness-testit säilyvät; uudet tarkistukset ovat erillisessä prelaunch-accessibility.spec.cjs-tiedostossa.
+
+## P1-tarkistukset
+
+| Kohde | Tulos |
+| --- | --- |
+| Ylläpidon tietoturva | Supabase terve. Yksityisten palaute-/tiedotetaulujen RLS käytössä; anon- ja authenticated-rooleilla ei suoria luku- tai kirjoitusoikeuksia. Tavallisen, ylläpitäjiin kuulumattoman kirjautuneen käyttäjän palaute- ja tiedotehallinnan RPC-kutsut hylättiin palvelimella. Kokeilu oli peruttava SQL-transaktio, ei tuotantoon lähetetty palaute tai tiedote. |
+| Tietokannan palautus | Koko oikealla hyväksytyllä aineistolla tehty harjoitus onnistui vain väliaikaisessa kopiossa: 354 kilpailua, 41 244 sijoitusta, 58 183 ottelua, koko painijarekisteri ja kaikki kentät/tunnisteet samat. SQLite integrity_check=ok, foreign_key_check=0. Kaikki 42 tulososaa ja manifestin tarkistussummat täsmäsivät. Kaikki 18 878 lähdeversiota säilyivät samalla koko taulun tarkistussummalla, myös 999 Kisat-lähdeversiota, jotka eivät kuulu erillisen lähdehistorian 17 879 riviin. Alkuperäisen projektin aineistot, arkisto ja päätökset pysyivät samoina. |
+| Automaattihaun virheet | Verkkokatkon, osittaisen sivuhaun, virheellisen viittauksen ja kirjoituskatkoksen suojat testattu. Vanhat ottelut säilyvät. Täydellinen oikea tulosmuutos tarvitsee edelleen hyväksynnän. Edellisen korjauserän vanhentuneen päähaaran ja GitHubin rajattujen uusintojen suojat säilyvät. |
+| Aineiston käyttöoikeudet | **Avoin:** projektista ei löytynyt vahvistettua kirjallista uudelleenjulkaisu-/keruulupaa. RingerDB:n [palveluntarjoaja](https://www.ringerdb.de/en/Info/Impressum.aspx) ja [yhteydenottoreitti](https://www.ringerdb.de/en/Info/Kontakt.aspx) tarkistettiin. Julkinen tulossivu ei yksin ole lupa arkistoida ja uudelleenjulkaista kaikkea aineistoa. Aiemman 12.12. raportin lupapyyntöluonnos ja rajausvaihtoehdot ovat edelleen käytettävissä; viestejä ei lähetetty. |
+| Julkaisuvarmistus | Korjaukset viedään normaaliin suojattuun muutospyyntöön ja päähaaran täydellisiin testeihin. Työn lopullinen valmistumisilmoitus edellyttää Pages-julkaisua ja oikean julkisen sivun tarkistusta; tämä paikallinen raportti ei yksin todista julkaisemista. |
+
+**Julkisen aineiston raja:** yksityiset Supabase-palautteet ja kirjautumistiedot eivät kuulu Pages-pakettiin. Hyväksytty kilpailuaineisto, yhteinen SQLite, lähdearkisto ja indeksoidut palautusversiot ovat nykyisen sivuston ja julkisen Git-repositorion kautta saatavilla. Ylläpidon kirjautuminen ei tee näitä julkisia kilpailutiedostoja yksityisiksi. Alaikäisten tiedot ja loukkaantumiseen viittaavien voittotapojen esittäminen sekä lähdearkiston avoimuus tarvitsevat edelleen vahvistetun julkaisurajauksen; niitä ei muutettu huomaamatta.
+
+## P2-tarkistukset
+
+| Kohde | Tulos ja rajaus |
+| --- | --- |
+| Ylläpitäjän kaksivaiheinen kirjautuminen | **Kesken:** sivuston Supabase Auth -käyttäjille ei ole rekisteröity toista tekijää. Tämä on eri asia kuin Supabasen hallintatilin oma kaksivaiheinen kirjautuminen. Käyttöönotto tarvitsee ylläpitäjän oman todentajasovelluksen, kirjautumisen tukeman vahvistusvaiheen ja palvelinpuolen vaatimuksen. Nykyistä ylläpitäjää ei lukittu ulos. Kysytty todentajasovelluksen saatavuus. [Supabasen TOTP-ohje](https://supabase.com/docs/guides/auth/auth-mfa/totp). |
+| Palautelomakkeen suojaus | Palvelin validoi tyypin/pituuden, sarjoittaa kiintiön lukolla ja estää saman lähetystunnisteen kaksinkertaisen tallennuksen. **Todettu jatkopuute:** raja 30 lähetystä / 5 min on yhteinen, joten yksi lähettäjä voi käyttää kiintiön. Luotettava lähettäjäkohtainen suoja tarvitsee hyväksytyn roskapostisuojan tai palvelinpuolen tunnistustavan. Pelkkää selainrajoitusta ei esitetä turvaksi suoria kutsuja vastaan. IP-tietojen keruuta, uutta käyttäjätilijärjestelmää tai kolmatta palvelua ei lisätty ilman tätä päätöstä. |
+| Kaksoisprofiilit | Koko rekisterin validointi ja nykyinen namePlan: ei yhdistämättä jääneitä automaattisia nimiryhmiä eikä siivottavia numeronimiä. Yksi samannimisten ryhmä on tarkoituksella erotettu. Erottaminen säilyy myös kolmannen profiilin kautta, eikä uusia tunnuksia luotu. Tämä ei todista kaikkien eri tavalla kirjoitettujen henkilöiden olevan eri ihmisiä. |
+| Lähderistiriidat | 19 odottavaa ehdotusta käytiin läpi. 13 otteluehdotuksen taustalla on epäonnistuneita sivulatauksia; uudet suojat estävät niiden käyttämisen poiston/tulosmuutoksen todisteena. Muut joukossa olevat sijoitus-, painimuoto- ja henkilötunnistusristiriidat eivät ole pelkkää esitystavan vaihtelua. Käyttäjän hyväksyntä säilyy tarpeellisena. Täydellinen erittely JSONissa; mitään epävarmaa tulosta ei hyväksytty. |
+| PWA | Edellisen korjauserän 144 + 36 + 9 paikallista toistotestiä, mukaan lukien useat välilehdet, Myöhemmin, päivityksen epäonnistuminen, asetusten säilyminen ja offline. iPhone/WebKit, Android/Chromium ja pieni Chromium ovat selainympäristöjä, eivät fyysisiä puhelimia. Oikeiden puhelinten loppukoe tarvitsee laitteet. |
+| Suorituskyky | Julkinen GitHub Pages, kylmä selainvälimuisti, 1,6 Mbit/s lataus, 0,75 Mbit/s lähetys, 150 ms viive, CPU 6×: HTML 2,7 s; suurin Helsinki Open -sijoitusnäkymä (468 sijoitusta) 15,7 s; jo ladatun aineiston suurin painijaprofiili (104 sijoitusta) 0,51 s. Mitattuun näkymään mennessä siirtyi noin 1,96 MB; tämä ei ole koko offline-välimuistin koko. Yksi hallittu mittaus, ei fyysisen puhelimen takuu. Paikallisen pakkaamattoman palvelimen 22 MB / 125 s on vertailuarvo, ei julkisen sivun tulos. Mittaus toistettavissa tools/measure-slow-network.cjs-työkalulla. |
+| Saavutettavuus | Kaksinkertainen tekstikoko seitsemässä pää-/hakunäkymässä, kaikki viisi ulkoasua ja kolme kieltä: alapalkin nimet ja sivun leveys tarkistettu Android-, iPhone- ja 320 px -ympäristöissä. Näppäimistö ja saavutettavat nimet tarkistettu; WebKit käyttää Safarin luontaista Option-Tab-siirtymää kaikkien ohjainten välillä. Tämä ei korvaa oikeaa VoiceOver-/TalkBack-koetta. |
+| Suorat linkit | Painija- ja kilpailulinkit suoraan avattuina, uudelleenlataus, profiiliin siirtyminen, Takaisin sekä uusi välilehti tarkistettu kolmella selainympäristöllä. Vanhat reititys-, suodatin- ja virheellisten osoitteiden regressiot säilyvät täydessä kokoelmassa. |
+
+## Testit
+
+- 254/254 Node-testiä, ei ohituksia.
+- 78/78 toiminnallista puhelin-, julkaisuvalmius- ja offline-koetta sekä 21/21 ylläpidon muutoslista-/hyväksyntäkoetta onnistui ilman uusintayrityksiä.
+- 9/9 uutta selainkoetta kolmella selainmoottorin/laitteen kokoonpanolla, retries=0. Olemassa olevia julkaisuvalmiustestejä ei korvattu.
+- 16 ottelukeruun, 17 lähdevertailun, 3 yhteisen putken, 2 välimuistin ja 3 paikallisen suojauksen Python-testiä onnistui. Ottelukeruun ja lähdevertailun testit lisättiin myös pakolliseen mobile-työnkulkuun.
+- Palautus uuden ei-tyhjän lähdearkiston regressiossa sekä koko oikean aineiston eristetyssä harjoituksessa. Lähdearkiston turvarajaa ei poistettu.
+- Tuotantoon ei lähetetty testipalautteita tai testitiedotteita, eikä käyttöoikeuksia tai haarasuojausta muutettu.
+
+## Keskeneräisten kohtien seuranta
+
+Alkuperäinen suunnitelma säilyy suunnitelmat-kansiossa, koska aineiston käyttöluvat/julkaisurajaus, ylläpitäjän toisen tekijän käyttöönotto, palautekanavan vahvemman suojan valinta ja fyysisten laitteiden loppukokeet eivät ole vielä valmiit. Näitä ei merkitä tehdyiksi automaattisten testien perusteella.
+
+## Commitin tiedostot
+
+Commit-viesti: `Fix full-data restoration, incomplete source reviews and enlarged mobile text`.
+
+- Palautus ja lähdehaku: tools/restore-data.cjs, tools/collect-bouts.py, tools/review-data.cjs, muutosjono.js.
+- Puhelimen tekstikoko ja PWA-versio: mobile-ui.js, mobile.css, design.css, calendar.css, pwa-assets.json, sw.js.
+- Pysyvät testit ja pakollinen testaus: tools/test-restore.cjs, tools/test-collect-bouts.py, tools/test-review.cjs, tools/test-review-ui.cjs, tools/browser-tests/review-disclosures.spec.cjs, tools/browser-tests/prelaunch-accessibility.spec.cjs, .github/workflows/mobile-tests.yml.
+- Toistettavat tarkistustyökalut: tools/verify-real-restore.cjs ja tools/measure-slow-network.cjs.
+- Seuranta ja tulokset: suunnitelmat/julkaisua-edeltava-varmistus-2026-12-22.md sekä tämä raportti ja samanniminen JSON.
+
+Edellinen iPhone-/työnkulkukorjaus on commitissa 853d3d27, viesti `Fix iPhone profile taps and stabilize protected data publication`, yhdistetty PR:ssä #133. Sen tiedostot ovat nähtävissä commitin muutoksissa; tämän erän diff sisältää vain yllä listatut lisäkorjaukset. Molempien julkaisut varmistetaan pakollisilla testeillä ennen valmiiksi ilmoittamista.

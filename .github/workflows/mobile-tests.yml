@@ -89,6 +89,8 @@ jobs:
       - run: pnpm exec playwright install --with-deps chromium webkit
         timeout-minutes: 20
       - run: pnpm test
+      - run: python3 tools/test-collect-bouts.py
+      - run: python3 tools/test-bout-sources.py
       - run: python3 tools/test-calendar.py
       - run: python3 tools/test-local-security.py
       - run: python3 tools/test-partial-results.py

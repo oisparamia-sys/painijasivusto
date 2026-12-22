@@ -25,3 +25,9 @@ test('reloading retains decisions only for unchanged pending proposal identifier
  const retained=retainDecisions(choices,{proposals:[{id:'new',status:'pending'},{id:'same',status:'pending'},{id:'done',status:'approved'}]});
  assert.deepEqual([...retained],[['same','reject']]);assert.equal(choices.size,3);
 });
+
+test('partial bout source warnings block only unsafe approvals and expire a previous approval selection',()=>{
+ const {incompleteBoutChange}=require('../muutosjono.js'),match={id:'m1',red:'r1',blue:'r2',winner:'r1',points:[4,0]},p={id:'partial',kind:'bout-event',status:'pending',before:{meta:{},matches:[match]},after:{meta:{},matches:[],issues:[{kind:'fetch-error',reason:'unavailable'}]}};
+ assert.equal(incompleteBoutChange(p),true);assert.equal(proposalSummary(p).sourceBlocked,true);assert.equal(retainDecisions(new Map([['partial','approve']]),{proposals:[p]}).size,0);assert.equal(retainDecisions(new Map([['partial','reject']]),{proposals:[p]}).get('partial'),'reject');
+ p.after.matches=[match,{...match,id:'m2'}];assert.equal(incompleteBoutChange(p),false);p.after.matches=[{...match,points:[5,0]}];assert.equal(incompleteBoutChange(p),true);p.after.issues=[];assert.equal(incompleteBoutChange(p),false);
+});
