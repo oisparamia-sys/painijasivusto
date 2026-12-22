@@ -2,7 +2,7 @@
 (() => {
  const section=document.getElementById('pwa-install-options');if(!section)return;
  const $=id=>document.getElementById(id),base=new URL('.',document.currentScript.src),install=$('pwa-install'),status=$('pwa-install-status'),banner=$('pwa-update'),notice=$('pwa-settings-status'),buttons=[$('pwa-update-now'),$('pwa-settings-apply')].filter(Boolean),key='paini-pwa-update:'+base.pathname,deferKey='paini-pwa-deferred:'+base.pathname;
- let latestInstalling=null,initializing=null,prompt=null,registration=null,activating=false,reloading=false,current='',available='',activeVersion='',dismissed='',checking=null,browserOperation=null,last=0,activationTimer,activationRetryTimer,activationPort;
+ let latestInstalling=null,initializing=null,prompt=null,registration=null,activating=false,reloading=false,current='',available='',activeVersion='',dismissed='',checking=null,browserOperation=null,activationRequest=null,last=0,activationTimer,activationRetryTimer,activationPort;
  const storage=name=>{try{return window[name];}catch{return null;}},local=storage('localStorage'),session=storage('sessionStorage');
  const get=(store,k)=>{try{return store.getItem(k);}catch{return null;}},put=(store,k,v)=>{try{store.setItem(k,v);}catch{}};
  const say=text=>{if(notice)notice.textContent=text;};
@@ -53,11 +53,21 @@
  }
  function stopActivationRetry(){clearTimeout(activationRetryTimer);activationPort?.close();activationPort=null;}
  function recover(){stopActivationRetry();clearTimeout(activationTimer);activating=false;buttons.forEach(b=>b.disabled=false);$('pwa-update-status').textContent='Päivitys ei valmistunut. Aiempi versio on käytössä. Voit yrittää uudelleen.';say('Päivitys ei valmistunut. Aiempi versio on käytössä.');}
- function update(){if(activating)return;try{sessionStorage.removeItem(key+':reloaded');}catch{}if(!registration?.waiting){if(activeVersion&&activeVersion!==current)reloadTo(activeVersion);else recover();return;}activating=true;buttons.forEach(b=>b.disabled=true);$('pwa-update-status').textContent='Päivitetään avoimet näkymät…';clearTimeout(activationTimer);activationTimer=setTimeout(recover,20000);const worker=registration.waiting;let attempts=0;
+ function activate(){if(activating)return;try{sessionStorage.removeItem(key+':reloaded');}catch{}if(!registration?.waiting){if(activeVersion&&activeVersion!==current)reloadTo(activeVersion);else recover();return;}activating=true;buttons.forEach(b=>b.disabled=true);$('pwa-update-status').textContent='Päivitetään avoimet näkymät…';clearTimeout(activationTimer);activationTimer=setTimeout(recover,20000);const worker=registration.waiting;let attempts=0;
   const send=()=>{stopActivationRetry();if(!activating||registration.waiting!==worker)return;attempts++;const channel=new MessageChannel();activationPort=channel.port1;let acknowledged=false;
    channel.port1.onmessage=event=>{const value=event.data;if(value?.type!=='PAINI_ACTIVATION_ACK'||! /^[a-f0-9]{64}$/.test(value.version||'')||available!=='waiting'&&value.version!==available)return;acknowledged=true;stopActivationRetry();};
    try{worker.postMessage({type:'PAINI_ACTIVATE_UPDATE'},[channel.port2]);activationRetryTimer=setTimeout(()=>{if(!acknowledged&&attempts<3)send();else stopActivationRetry();},1500);}catch{recover();}
   };send();}
+ function update(){
+  if(activating||activationRequest)return activationRequest;
+  // Native update jobs and activation share the browser's registration queue.
+  // Finish the in-flight check before asking its verified waiting worker to activate.
+  const operation=browserOperation?.result;
+  if(!operation)return activate();
+  buttons.forEach(b=>b.disabled=true);$('pwa-update-status').textContent='Päivitetään avoimet näkymät…';
+  activationRequest=deadline(operation,20000).then(()=>{activationRequest=null;activate();},()=>{activationRequest=null;recover();});
+  return activationRequest;
+ }
  $('pwa-update-later').addEventListener('click',()=>{dismissed=available;put(local,deferKey,available);banner.hidden=true;});buttons.forEach(b=>b.addEventListener('click',update));
  window.addEventListener('storage',e=>{if(e.key===deferKey&&e.newValue===available)banner.hidden=true;if(e.key===timeKey){succeededAt=e.newValue||'';checkedTime();}});
  navigator.serviceWorker.addEventListener('message',event=>{if(!ownWorker(event.source))return;const m=event.data;if(m?.type==='PAINI_PREPARE_UPDATE'&&typeof m.version==='string'&&/^[a-f0-9]{64}$/.test(m.version)){capture(m.version);event.ports?.[0]?.postMessage({prepared:m.version});}else if(m?.type==='PAINI_APPLY_UPDATE'){stopActivationRetry();clearTimeout(activationTimer);reloadTo(m.version);}else if(m?.type==='PAINI_UPDATE_FAILED'||m?.type==='PAINI_UPDATE_OTHER_TABS'){recover();}});
@@ -73,12 +83,12 @@
  function checkError(error){
   say(navigator.onLine===false?'Verkkoyhteyttä ei ole. Päivityksiä ei voitu tarkistaa.':error?.name==='TimeoutError'?(registration?.installing?'Päivitystä ladataan edelleen. Voit jatkaa nykyisen version käyttöä.':installed()?'Selaimen päivitysyhteys ei vastaa. Avaa vain tämä sovellus uudelleen. Muita ikkunoita ei tarvitse sulkea.':'Selaimen päivitysyhteys ei vastaa. Nykyinen versio säilyy käytössä. Voit yrittää uudelleen.'):error?.name==='SecurityError'||error?.name==='NotSupportedError'?'Tämä selain ei salli päivitystarkistusta. Avaa sivusto omassa selaimessa.':'Päivityksiä ei voitu tarkistaa. Yritä uudelleen. Nykyinen versio säilyy käytössä.');
  }
- function browserCheck(value){
+ function browserCheck(value,manual=false){
   if(browserOperation)return browserOperation;
   const previousInstalling=latestInstalling,task={};
   // A UI deadline cannot cancel a native update. Keep its ownership until the
   // actual browser operation ends, including after a timeout or window return.
-  task.update=Promise.resolve().then(()=>value.installing?undefined:value.update());
+  task.update=Promise.resolve().then(()=>value.installing||value.waiting&&!manual||activating?undefined:value.update());
   task.result=task.update.then(async()=>{
    await installedWorker(value.installing||(latestInstalling!==previousInstalling?latestInstalling:null));
    if(!value.waiting&&!value.active)await deadline(navigator.serviceWorker.ready,60000);
@@ -93,11 +103,12 @@
   return task;
  }
  async function check(force=false,manual=false,initial=false){
+  if(activating||activationRequest){if(manual)say('Päivitetään avoimet näkymät…');return activationRequest;}
   if(checking){if(manual)say('Tarkistus on jo käynnissä…');return checking;}
   if(document.hidden&&!manual&&!initial||!force&&Date.now()-last<60000)return;
   last=Date.now();say('Tarkistetaan päivityksiä…');busy(true);
   checking=(async()=>{try{
-   const value=await deadline(ensureRegistration(),15000);await identity();const task=browserCheck(value);await deadline(task.update,20000);await task.result;
+   const value=await deadline(ensureRegistration(),15000);await identity();const task=browserCheck(value,manual);await deadline(task.update,20000);await task.result;
   }catch(error){checkError(error);}
   })().finally(()=>{checking=null;busy(false);});return checking;
  }

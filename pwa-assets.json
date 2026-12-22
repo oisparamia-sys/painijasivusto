@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "54bb8ecdf0581d5013092edef7c0b57c3a509ada05b3e842b122bb43de7b4e88",
+  "release": "871c380fe9e3dfcfc910a091b0d497dcc549f6f79a843e64227872d62aae78fb",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -201,7 +201,7 @@
     },
     {
       "file": "kisat.js",
-      "sha256": "ad5470efedd2984e612c518fbca8e9619a69ef77cb07b964bef0e2ca46bde7b5"
+      "sha256": "17bedca9d2c90d2f77567c27f4435d95c6fa21ddc2b19f30b2a5c7f7a4d5ded3"
     },
     {
       "file": "manifest.webmanifest",
@@ -261,7 +261,7 @@
     },
     {
       "file": "pwa.js",
-      "sha256": "6039194c9dfce6ae1ac649f4bf77571d2373236de694bce270f4947b8154757e"
+      "sha256": "6c5f9d0610f97cf739a698e1fc01b0bb11bec6e826a41747bef7a88493ff10e8"
     },
     {
       "file": "responsive-tables.js",

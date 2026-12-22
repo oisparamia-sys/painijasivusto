@@ -47,13 +47,18 @@ function prepare(root='.',destination='candidate',kind='results'){
 function inspect(root,candidate,kind){
  const m=JSON.parse(fs.readFileSync(safeFile(candidate,'manifest.json'),'utf8'));
  if(m.version!==1||m.kind!==kind||!/^[a-f0-9]{40}$/.test(m.base)||!Array.isArray(m.files)||m.files.length>20000||new Set(m.files.map(e=>e.file)).size!==m.files.length)throw Error('Aineistoehdotuksen hakemisto ei kelpaa');
- if(git(root,['rev-parse','HEAD'])!==m.base)throw Error('Päähaara muuttui haun aikana. Aineistoa ei ylikirjoitettu; käynnistä haku uudelleen.');
+ if(git(root,['rev-parse','HEAD'])!==m.base)throw Object.assign(Error('Päähaara muuttui haun aikana. Aineistoa ei ylikirjoitettu; käynnistä haku uudelleen.'),{code:'STALE_BASE'});
  const readBase=baseline(root);let total=0;const files=[],removals=[],entries=[];for(const e of m.files){if(!allowed(e.file,kind)||!Number.isSafeInteger(e.bytes)||e.bytes<0||e.bytes>128*1024*1024)throw Error('Ehdotuksen tiedostoraja ei kelpaa');total+=e.bytes;if(total>512*1024*1024)throw Error('Aineistoehdotus on liian suuri');if(Object.hasOwn(e,'remove')){if(e.remove!==true||!P.partPattern.test(e.file))throw Error('Aineistopoisto ei kelpaa');const old=readBase(e.file);if(!old||old.length!==e.bytes||digest(old)!==e.sha256)throw Error('Poistettavan tiedoston tarkistussumma ei täsmää');removals.push(e.file);entries.push(e);continue;}const bytes=fs.readFileSync(safeFile(candidate,'payload/'+e.file));if(bytes.length!==e.bytes||digest(bytes)!==e.sha256)throw Error('Aineistoehdotuksen tarkistussumma ei täsmää');validateContent(e.file,bytes);files.push([e.file,bytes]);entries.push({...e,content:bytes});}
  checkRotation(entries,readBase);return{manifest:m,files,removals};
 }
 async function publish({github,context,core,root='.',candidate='candidate',kind,protectedMain=false,attempt=Number(process.env.GITHUB_RUN_ATTEMPT||1)}){
  if(protectedMain&&(!Number.isSafeInteger(attempt)||attempt<1||attempt>1000))throw Error('Aineistoajon yritystunnus ei kelpaa');
- const checked=inspect(root,candidate,kind);if(!checked.manifest.files.length){core.setOutput('revision',checked.manifest.base);core.setOutput('pull_request','');return;}
+ let checked;try{checked=inspect(root,candidate,kind);}catch(error){
+  if(error.code!=='STALE_BASE')throw error;
+  core.notice?.('Aineiston tallennus ohitettiin turvallisesti: päähaara muuttui haun aikana. Vanha ehdotus ei korvaa uudempia tietoja. Uusi haku käyttää uusinta päähaaraa; hakuraportti säilyy.');
+  core.setOutput('stale','true');core.setOutput('revision','');core.setOutput('pull_request','');return {stale:true};
+ }
+ if(!checked.manifest.files.length){core.setOutput('revision',checked.manifest.base);core.setOutput('pull_request','');return;}
  for(const [file,bytes]of checked.files){const target=path.join(root,file);fs.mkdirSync(path.dirname(target),{recursive:true});if(fs.existsSync(target)&&fs.lstatSync(target).isSymbolicLink()||!fs.realpathSync(path.dirname(target)).startsWith(fs.realpathSync(root)+path.sep)&&fs.realpathSync(path.dirname(target))!==fs.realpathSync(root))throw Error('Tallennuksen kohde ei kelpaa');fs.writeFileSync(target,bytes);}
  for(const file of checked.removals){const target=safeFile(root,file),old=checked.manifest.files.find(entry=>entry.file===file);if(digest(fs.readFileSync(target))!==old.sha256)throw Error('Poistettava tiedosto muuttui tallennuksen aikana');fs.unlinkSync(target);}
  git(root,['add','--',...checked.manifest.files.map(entry=>entry.file)]);

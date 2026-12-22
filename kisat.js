@@ -5,6 +5,23 @@
  // Keep an already-open older shell usable during its normal update cycle.
  if(!$('kisat-match-scope')){const scope=document.createElement('p');scope.id='kisat-match-scope';scope.className='kisat-checked';scope.hidden=true;$('kisat-matches').before(scope);}
  const visible=()=>!view.hidden&&!document.hidden;
+ // Keep the pressed link/button connected until the native click has run.
+ // A refresh between pointerdown and click must not replace its target.
+ let pressedPointer=null,pendingRender=false,renderAfterPointer=null;
+ function flushPointerRender(){renderAfterPointer=null;if(pendingRender){pendingRender=false;render();}}
+ function finishPointer(event){
+  if(pressedPointer===null||event?.pointerId!==undefined&&event.pointerId!==pressedPointer)return;
+  pressedPointer=null;if(renderAfterPointer!==null)clearTimeout(renderAfterPointer);
+  renderAfterPointer=setTimeout(flushPointerRender,0);
+ }
+ view.addEventListener('pointerdown',event=>{
+  if(!event.isPrimary||event.button!==0||!event.target.closest('a,button'))return;
+  if(renderAfterPointer!==null){clearTimeout(renderAfterPointer);renderAfterPointer=null;}pressedPointer=event.pointerId;
+ },true);
+ document.addEventListener('pointerup',finishPointer,true);document.addEventListener('pointercancel',finishPointer,true);
+ window.addEventListener('blur',()=>finishPointer());
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)finishPointer();});
+
  const status=(text,error=false)=>{const n=$('kisat-status');n.textContent=text;n.dataset.kind=error?'error':'info';};
  const date=value=>new Intl.DateTimeFormat(locale(),{day:'numeric',month:'numeric',year:'numeric'}).format(new Date(value+'T12:00:00Z'));
  function route(){const p=new URLSearchParams(location.hash.slice(1));return p.get('nakyma')==='kisat'?p:null;}
@@ -28,9 +45,10 @@
  const checkedDate=value=>{const time=new Date(value);return value&&Number.isFinite(time.getTime())?new Intl.DateTimeFormat(locale(),{day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Helsinki'}).format(time):'';};
  function rowsOfPeople(people,extra){const U=window.PAINI_UTILS,q=$('kisat-query').value,club=$('kisat-club').value;const filtered=people.filter(p=>(!club||(p.matchedClub||p.club)===club)&&(!q||U.matchesSearchWords(U.searchWords(p.name+' '+p.club+' '+p.category+' '+p.weight),U.searchWords(q,false))));for(const person of filtered.slice(0,peopleLimit)){const row=document.createElement('article');row.className='kisat-person';row.translate=false;if(person.place){const rank=document.createElement('span');rank.className='kisat-place';rank.textContent=person.place+'.';row.append(rank);}const body=document.createElement('div'),detail=document.createElement('p');detail.textContent=[person.club,person.category,person.weight?person.weight+' kg':''].filter(Boolean).join(' · ');body.append(personName(person),detail);row.append(body);extra.append(row);}if(filtered.length>peopleLimit){const more=document.createElement('button');more.type='button';more.textContent='Näytä lisää';more.addEventListener('click',()=>{peopleLimit+=50;render();});extra.append(more);}if(!filtered.length){const empty=document.createElement('p');empty.textContent='Näillä rajauksilla ei löytynyt tuloksia.';extra.append(empty);}}
  function options(select,values,first){const saved=select.value;select.replaceChildren(new Option(first,''));for(const e of values){const option=new Option(e.label,e.value);option.translate=false;select.add(option);};select.value=saved;return !saved||select.value===saved;}
+ let extraPanelKey=null;
  function extraPanels(){
-  const tabs=$('kisat-panels'),extra=$('kisat-detail');extra.replaceChildren();extra.hidden=true;
-  if(!snapshot||snapshot.competition.id!==$('kisat-competition').value){tabs.replaceChildren();return;}
+  const tabs=$('kisat-panels'),extra=$('kisat-detail');
+  if(!snapshot||snapshot.competition.id!==$('kisat-competition').value){extraPanelKey=null;extra.replaceChildren();extra.hidden=true;tabs.replaceChildren();return;}
   const people=snapshot.participants||[],paths=snapshot.sourceLinks||[],available=[['overview','Yleiskatsaus'],...(people.length?[['participants','Osallistujat']]:[]),...(snapshot.matches.length?[['bouts','Ottelulistat']]:[]),...(paths.some(p=>p.kind==='brackets')?[['brackets','Ottelukaaviot']]:[]),...(snapshot.placements?.length||snapshot.matches.some(m=>m.state==='finished')||paths.some(p=>p.kind==='results')?[['results','Tulokset']]:[]),...(people.length||snapshot.matches.length||paths.some(p=>p.kind==='clubs')?[['clubs','Seurat']]:[])];
   if(!available.some(([id])=>id===panel))panel=available.some(([id])=>id==='bouts')?'bouts':'overview';
   // Keep the focused/clicked tab connected while a background refresh renders.
@@ -39,15 +57,19 @@
    tabs.replaceChildren();for(const [id,label] of available){const button=document.createElement('button');button.type='button';button.dataset.panel=id;button.textContent=label;button.addEventListener('click',()=>{panel=id;peopleLimit=50;render();save();});tabs.append(button);}
   }
   for(const button of tabs.children)button.setAttribute('aria-pressed',String(panel===button.dataset.panel));
-  if(panel==='bouts'||panel==='results'&&!snapshot.placements?.length&&snapshot.matches.some(m=>m.state==='finished'))return;
-  extra.hidden=false;if(panel==='overview')tabs.after(extra);else $('kisat-count').before(extra);const p=text=>{const el=document.createElement('p');el.textContent=text;extra.append(el);};
+  if(panel==='bouts'||panel==='results'&&!snapshot.placements?.length&&snapshot.matches.some(m=>m.state==='finished')){extraPanelKey=null;extra.replaceChildren();extra.hidden=true;return;}
+  // Repeated startup/background refreshes often contain identical cards. Keep
+  // their links connected while scrolling, focusing or beginning a touch.
+  const e=snapshot.competition,key=JSON.stringify([locale(),panel,peopleLimit,$('kisat-query').value,$('kisat-club').value,[e.id,e.date,e.end,e.location,e.description,e.links],people,snapshot.placements,paths,snapshot.participantsFromResults,panel==='clubs'&&!people.length?snapshot.matches:null]);
+  if(key===extraPanelKey&&!extra.hidden)return;
+  extraPanelKey=key;extra.replaceChildren();extra.hidden=false;if(panel==='overview')tabs.after(extra);else $('kisat-count').before(extra);const p=text=>{const el=document.createElement('p');el.textContent=text;extra.append(el);};
   if(panel==='overview'){p([date(snapshot.competition.date),snapshot.competition.end&&snapshot.competition.end!==snapshot.competition.date?date(snapshot.competition.end):'',snapshot.competition.location].filter(Boolean).join(' · '));if(snapshot.competition.description&&snapshot.competition.description!==(snapshot.competition.links||[]).map(l=>l.label).join(' '))p(snapshot.competition.description);for(const path of snapshot.competition.links||[]){try{const url=new URL(path.href);if(!['https:','http:'].includes(url.protocol))continue;const a=document.createElement('a');a.textContent=path.label;a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';extra.append(a);}catch{}}}
   if(panel==='participants'){if(snapshot.participantsFromResults)p('Tuloksiin kirjatut osallistujat');rowsOfPeople(people,extra);}
   if(panel==='results'&&snapshot.placements?.length)rowsOfPeople(snapshot.placements,extra);
   if(panel==='brackets'||panel==='results')for(const path of paths.filter(p=>p.kind===panel)){const a=document.createElement('a');a.textContent=path.label;a.translate=false;a.href=path.href;a.target='_blank';a.rel='noopener noreferrer';extra.append(a);}
   if(panel==='clubs'){for(const path of paths.filter(p=>p.kind==='clubs')){const a=document.createElement('a');a.textContent=path.label;a.translate=false;a.href=path.href;a.target='_blank';a.rel='noopener noreferrer';extra.append(a);}const clubs=new Map();for(const person of people)clubs.set(person.matchedClub||person.club,(clubs.get(person.matchedClub||person.club)||0)+1);if(!people.length)for(const m of snapshot.matches)for(const side of ['red','blue'])clubs.set(m[side].club,null);for(const [name,count]of [...clubs].sort((a,b)=>a[0].localeCompare(b[0],'fi'))){const button=document.createElement('button');button.type='button';button.textContent=name+(count===null?'':' · '+count);button.translate=false;button.addEventListener('click',()=>{$('kisat-club').value=name;panel=people.length?'participants':'bouts';render();save();});extra.append(button);}}
  }
- function render(){freshness();
+ function render(){if(pressedPointer!==null||renderAfterPointer!==null){pendingRender=true;return;}freshness();
   competitionList();extraPanels();$('kisat-back-list').hidden=!snapshot;const root=$('kisat-matches');root.replaceChildren();root.hidden=panel!=='bouts'&&(panel!=='results'||snapshot?.placements?.length||!snapshot?.matches.some(m=>m.state==='finished'));$('kisat-count').hidden=root.hidden;$('kisat-profile-title').hidden=!snapshot;$('kisat-profile-title').textContent=snapshot?.competition.title||'';$('kisat-profile-state').translate=false;$('kisat-profile-state').textContent=snapshot?stateLabel(snapshot.competition):'';$('kisat-registration').translate=false;$('kisat-registration').textContent=snapshot?.registrationCount!==null&&snapshot?.registrationCount!==undefined?text('Ilmoittautujia: ','Registrations: ','Anmälda: ')+snapshot.registrationCount+(snapshot.entriesCheckedAt?text(' · Ilmoittautujat tarkistettu ',' · Registration checked ',' · Anmälningar kontrollerade ')+checkedDate(snapshot.entriesCheckedAt):'')+(snapshot.entriesStale?text(' · viimeisin päivitys ei onnistunut',' · the latest refresh failed',' · den senaste uppdateringen misslyckades'):''):'';if(!snapshot||snapshot.competition?.id!==$('kisat-competition').value){$('kisat-count').textContent='';$('kisat-match-scope').hidden=true;$('kisat-match-scope').replaceChildren();return;}
   const scope=$('kisat-match-scope');scope.replaceChildren();scope.hidden=root.hidden||snapshot.matchesScope!=='accepted';
   if(!scope.hidden){scope.append(document.createTextNode(text('Vain historiatietoihin hyväksytyt ottelut. ','Only bouts approved for historical statistics. ','Endast matcher som godkänts för historikstatistiken. ')));const official=document.createElement('a');official.textContent=text('Kaikki lähteen tulokset ja ottelulistat','All source results and bout lists','Alla resultat och matchlistor hos källan');official.href=snapshot.competition.sourceUrl;official.target='_blank';official.rel='noopener noreferrer';scope.append(official);}
