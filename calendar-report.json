@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-21091-0r",
-      "sourceUrl": "https://www.painiliitto.fi/",
-      "checkedAt": "2026-12-17T23:28:06Z",
+      "eventId": "painiliitto-19844-0r",
+      "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "checkedAt": "2026-12-21T23:34:01Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -26,63 +26,46 @@
   ],
   "sources": [
     {
-      "url": "https://www.painiliitto.fi/",
-      "requestedMonth": "2026-12",
-      "observedMonth": "2026-12",
+      "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "requestedMonth": "2027-10",
+      "observedMonth": "2027-10",
       "complete": false
     }
   ],
   "changes": [
     {
-      "id": "painiliitto-21091-0r",
+      "id": "painiliitto-19844-0r",
       "before": {
-        "id": "painiliitto-21091-0r",
-        "title": "Naisten ja tyttöjen maajoukkueleiri",
-        "start": "2026-12-18",
-        "end": "2026-12-20",
-        "location": "Kuortane OTC",
-        "category": "women-camp",
-        "tags": [
-          "Naiset",
-          "Tytöt"
-        ],
-        "description": "Naispainin maajoukkue ja U15-leiriryhmä; Kuortane OTC, Opistotie 1. Kokoontuminen pe klo 15, päättyy su lounaaseen. Ilmoittautuminen 3.12. klo 12 mennessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
-        "links": [
-          {
-            "label": "LEIRIKUTSU",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
-          }
-        ],
-        "status": "scheduled",
-        "verifiedAt": "2026-12-14T23:30:00Z"
+        "id": "painiliitto-19844-0r",
+        "title": "VVV-Cup - Nuorten Suomi Cup",
+        "start": "2027-10-09",
+        "end": "2027-10-09",
+        "location": "Vaasa (VVV)",
+        "category": "cup",
+        "tags": [],
+        "description": "VVV-Cup - Nuorten Suomi Cup",
+        "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-ei-viela-myonnetty/",
+        "links": [],
+        "status": "scheduled"
       },
       "after": {
-        "id": "painiliitto-21091-0r",
-        "title": "Naisten ja tyttöjen maajoukkueleiri",
-        "start": "2026-12-18",
-        "end": "2026-12-20",
-        "location": "Kuortane OTC",
-        "category": "women-camp",
-        "tags": [
-          "Naiset",
-          "Tytöt"
-        ],
-        "description": "Naispainin maajoukkue ja U15-leiriryhmä; Kuortane OTC, Opistotie 1. Kokoontuminen pe klo 15, päättyy su lounaaseen. Ilmoittautuminen 3.12. klo 12 mennessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/naisten-ja-tyttojen-maajoukkueleiri-4/",
-        "links": [
-          {
-            "label": "LEIRIKUTSU",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/11/18-20122026_maajoukkueleiri_U15_Kuortane.pdf"
-          }
-        ],
+        "id": "painiliitto-19844-0r",
+        "title": "Vaasa Wrestling Open - Nuorten Suomi Cup",
+        "start": "2027-10-09",
+        "end": "2027-10-10",
+        "location": "Vaasa (VaaTo & VVV)",
+        "category": "cup",
+        "tags": [],
+        "description": "",
+        "sourceUrl": "https://www.painiliitto.fi/events/vvv-cup-ei-viela-myonnetty/",
+        "links": [],
         "status": "scheduled",
-        "verifiedAt": "2026-12-17T23:28:06Z"
+        "verifiedAt": "2026-12-21T23:34:01Z"
       }
     }
   ],
-  "checkedAt": "2026-12-17T23:28:06Z",
+  "checkedAt": "2026-12-21T23:34:01Z",
   "sourceCount": 1,
   "retainedEvents": 173,
-  "baseSha256": "1c2e5c3b2f7f5cbb9f9a8f93fc0b2c9adcadbd7736459102a54fbf1e77a83014"
+  "baseSha256": "136d294346bf89d0bf4cf984c47eb1cae1e1c01817f5fd65f8121fdf7e9e3971"
 }
