@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSha256": "22df5b4df7cb683c66e114cb21a3eaf37c8bf47b2988d2018bb515f49c1056a2",
+  "checkedAt": "2026-12-22T23:44:21Z",
+  "sources": [
+    {
+      "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "requestedMonth": "2027-01",
+      "observedMonth": "2027-01",
+      "complete": false
+    }
+  ],
+  "events": [
+    {
+      "id": "painiliitto-21909-0r",
+      "title": "Himberg-teamin leiri",
+      "start": "2027-01-03",
+      "end": "2027-01-06",
+      "location": "Kuortane OTC",
+      "category": "camp",
+      "tags": [],
+      "description": "Himberg-teamin maajoukkueleiri. Ensimmäinen harjoitus 3.1. klo 16.30; leiri päättyy 6.1. lounaaseen.",
+      "sourceUrl": "https://www.painiliitto.fi/events/himberg-teamin-leiri-17/",
+      "links": [
+        {
+          "label": "Leirikutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/3.-6.1.2027_Himberg-team_leirikutsu.pdf"
+        }
+      ],
+      "status": "scheduled"
+    }
+  ],
+  "checks": [
+    {
+      "eventId": "painiliitto-21909-0r",
+      "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
+      "checkedAt": "2026-12-22T23:44:21Z",
+      "confirmed": true,
+      "verifiedFields": [
+        "title",
+        "start",
+        "end",
+        "location",
+        "category",
+        "description",
+        "tags",
+        "links",
+        "status"
+      ],
+      "statusEvidence": ""
+    }
+  ]
+}
