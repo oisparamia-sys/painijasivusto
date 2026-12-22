@@ -64,7 +64,7 @@ jobs:
       artifact: aineistoehdotus-calendar
   validate-and-publish:
     needs: persist
-    if: needs.persist.outputs.pull_request == ''
+    if: needs.persist.outputs.revision != '' && needs.persist.outputs.pull_request == ''
     permissions:
       contents: write
       pull-requests: write

@@ -44,7 +44,7 @@ test('protected mode creates a data PR and dispatches its tests without pushing 
 function mergeFixture(){
  const revision='a'.repeat(40),merged='b'.repeat(40),calls={merge:0,wait:0,dispatch:0,get:0,status:[]};
  const pr={state:'open',user:{login:'github-actions[bot]'},base:{ref:'main',repo:{full_name:'owner/repo'}},head:{ref:'auto-results-123',sha:revision,repo:{full_name:'owner/repo'}}};
- const github={rest:{pulls:{get:async()=>{calls.get++;return{data:structuredClone(pr)}},merge:async()=>{calls.merge++;return{data:{merged:true,sha:merged}}}},git:{getCommit:async()=>({data:{tree:{sha:'same-tested-tree'}}})},repos:{createCommitStatus:async args=>calls.status.push(args)},actions:{createWorkflowDispatch:async()=>{calls.dispatch++},getWorkflowRun:async()=>({data:run}),listJobsForWorkflowRun:()=>{}}},paginate:async method=>method===github.rest.actions.listJobsForWorkflowRun?[job]:[{filename:'tietovarasto/index.json',status:'modified'}]};
+ const github={rest:{pulls:{get:async()=>{calls.get++;return{data:structuredClone(pr)}},merge:async()=>{calls.merge++;return{data:{merged:true,sha:merged}}}},git:{getCommit:async()=>({data:{tree:{sha:'same-tested-tree'}}}),getRef:async()=>({data:{object:{sha:'d'.repeat(40)}}})},repos:{compareCommitsWithBasehead:async()=>({data:{status:'ahead'}}),createCommitStatus:async args=>calls.status.push(args)},actions:{createWorkflowDispatch:async()=>{calls.dispatch++},getWorkflowRun:async()=>({data:run}),listJobsForWorkflowRun:()=>{}}},paginate:async method=>method===github.rest.actions.listJobsForWorkflowRun?[job]:[{filename:'tietovarasto/index.json',status:'modified'}]};
  const run={event:'workflow_dispatch',path:'.github/workflows/mobile-tests.yml',head_sha:revision,head_branch:pr.head.ref,actor:{login:'github-actions[bot]'}},job={run_id:42,head_sha:revision,name:'mobile',status:'completed',conclusion:'success'};
  return{pr,run,job,github,calls,args:{github,context:{eventName:'workflow_dispatch',actor:'github-actions[bot]',runId:42,repo:{owner:'owner',repo:'repo'}},core:{setOutput(){}},number:1,revision,pause:async()=>{calls.wait++},maxAttempts:3}};
 }
@@ -127,3 +127,43 @@ test('rerunning a calendar import preserves the first branch and tests a distinc
   await assert.rejects(D.publish({protectedMain:true,attempt:0}),/yritystunnus/);
  }finally{fs.rmSync(remote,{recursive:true,force:true});}
 }));
+
+test('a stale saved source candidate skips writing and cannot request testing or publication',async()=>fixture(async(root,git)=>{
+ fs.writeFileSync(path.join(root,'calendar-data.json'),'{"events":[]}');D.prepare(root,'candidate','calendar');git(['add','calendar-data.json']);git(['commit','-qm','newer main']);const before=git(['rev-parse','HEAD']),outputs={},notices=[];
+ const result=await D.publish({root,candidate:path.join(root,'candidate'),kind:'calendar',protectedMain:true,context:{runId:50},core:{notice:v=>notices.push(v),setOutput:(k,v)=>outputs[k]=v}});
+ assert.equal(result.stale,true);assert.equal(git(['rev-parse','HEAD']),before);assert.equal(outputs.revision,'');assert.equal(outputs.pull_request,'');assert.equal(outputs.stale,'true');assert.equal(notices.length,1);assert.equal(git(['status','--porcelain']),'');
+}));
+test('strict main advancement is detected before merging and never bypasses the required check',async()=>{
+ const f=mergeFixture(),outputs={};f.github.rest.repos.compareCommitsWithBasehead=async()=>({data:{status:'diverged'}});f.args.core={notice(){},setOutput:(k,v)=>outputs[k]=v};
+ const result=await M.merge(f.args);assert.equal(result.stale,true);assert.equal(f.calls.merge,0);assert.equal(f.calls.dispatch,0);assert.equal(outputs.stale,'true');assert.equal(outputs.revision,'');
+});
+test('main advancing while GitHub registers a required check stops obsolete merge retries',async()=>{
+ const f=mergeFixture();let stale=false;f.github.rest.repos.compareCommitsWithBasehead=async()=>({data:{status:stale?'diverged':'ahead'}});f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('Required status check "mobile" is expected.'),{status:405})};f.args.pause=async()=>{stale=true;f.calls.wait++};
+ assert.equal((await M.merge(f.args)).stale,true);assert.equal(f.calls.merge,1);assert.equal(f.calls.wait,1);assert.equal(f.calls.dispatch,0);
+});
+test('a temporary GitHub merge failure rechecks state and retries the same exact head',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async args=>{assert.equal(args.sha,f.args.revision);f.calls.merge++;if(f.calls.merge===1)throw Object.assign(Error('temporary'),{status:500});return{data:{merged:true,sha:'b'.repeat(40)}}};
+ await M.merge(f.args);assert.equal(f.calls.merge,2);assert.equal(f.calls.wait,1);assert.equal(f.calls.dispatch,1);
+});
+test('a lost merge response still dispatches final tests once GitHub confirms the exact PR merged',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;f.pr.state='closed';f.pr.merged=true;f.pr.merge_commit_sha='b'.repeat(40);throw Object.assign(Error('lost response'),{status:502})};
+ await M.merge(f.args);assert.equal(f.calls.merge,1);assert.equal(f.calls.dispatch,1);
+});
+test('persistent GitHub errors and malformed main references fail closed',async()=>{
+ const f=mergeFixture();f.github.rest.pulls.merge=async()=>{f.calls.merge++;throw Object.assign(Error('unavailable'),{status:503})};await assert.rejects(M.merge(f.args),/unavailable/);assert.equal(f.calls.merge,3);assert.equal(f.calls.dispatch,0);
+ const g=mergeFixture();g.github.rest.git.getRef=async()=>({data:{object:{sha:'invalid'}}});await assert.rejects(M.merge(g.args),/Päähaaran versiota/);assert.equal(g.calls.merge,0);
+});
+test('all candidate callers require a nonempty verified revision before publication',()=>{
+ for(const name of ['kilpailuhaku','calendar-import','calendar-scan'])assert.match(fs.readFileSync('.github/workflows/'+name+'.yml','utf8'),/if: needs.persist.outputs.revision != '' && needs.persist.outputs.pull_request == ''/);
+ const workflow=fs.readFileSync('.github/workflows/mobile-tests.yml','utf8');assert.match(workflow,/id: checkout\n        continue-on-error: true/);assert.match(workflow,/if: steps.checkout.outcome == 'failure'/);assert.match(workflow,/pnpm test:mobile/);assert.match(fs.readFileSync('playwright.config.cjs','utf8'),/failOnFlakyTests:!!process.env.CI/);
+});
+
+test('final publication always tests the newest main that still contains the merged candidate',async()=>{
+ const f=mergeFixture(),main='e'.repeat(40),comparisons=[];let dispatch;
+ f.github.rest.git.getRef=async()=>({data:{object:{sha:main}}});f.github.rest.repos.compareCommitsWithBasehead=async args=>{comparisons.push(args.basehead);return{data:{status:'ahead'}}};f.github.rest.actions.createWorkflowDispatch=async args=>{dispatch=args};
+ await M.merge(f.args);assert.deepEqual(comparisons,[main+'...'+f.args.revision,'b'.repeat(40)+'...'+main]);assert.equal(dispatch.ref,'main');assert.equal(dispatch.inputs.revision,main);
+});
+test('a replaced main cannot publish a merge it no longer contains',async()=>{
+ const f=mergeFixture();f.github.rest.repos.compareCommitsWithBasehead=async args=>({data:{status:args.basehead.startsWith('b'.repeat(40))?'diverged':'ahead'}});
+ await assert.rejects(M.merge(f.args),/ei kuulu nykyiseen/);assert.equal(f.calls.dispatch,0);
+});

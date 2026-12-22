@@ -10,7 +10,7 @@ function page(saved=new Map(),options={}){
  if(options.unsupported)delete navigator.serviceWorker;
  const schedule=(fn,ms)=>{if(options.checkTimers&&ms===20000){const timer={fn,ms,cancelled:false,unref(){}};options.checkTimers.push(timer);return timer;}return setTimeout(fn,ms);},cancel=timer=>{if(options.checkTimers?.includes(timer))timer.cancelled=true;else clearTimeout(timer);};
  vm.runInNewContext(fs.readFileSync('pwa.js','utf8'),{window,document,navigator,location,URL,MessageChannel,localStorage:session,sessionStorage:session,scrollX:0,scrollY:640,setTimeout:schedule,clearTimeout:cancel,setInterval:()=>0,requestAnimationFrame:fn=>fn(),Event,Date});
- return{saved,nodes,swEvents,fields,window,document,get reloads(){return reloads;}};
+ return{saved,nodes,swEvents,winEvents,fields,window,document,get reloads(){return reloads;}};
 }
 test('multiple activation notifications cause exactly one reload and retain the draft and view',()=>{
  const p=page(),version='b'.repeat(64);for(let n=0;n<5;n++)p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version}});assert.equal(p.reloads,1);const saved=JSON.parse(p.saved.get('paini-pwa-update:/paini/'));assert.equal(saved.fields['feedback-message'].value,'Unsent feedback');assert.equal(saved.state.results.search,'Paini');assert.equal(saved.scroll.top,640);assert.equal(saved.feedback,true);assert.equal(saved.fields['login-password'],undefined);assert.equal(saved.fields.language,undefined,'global preferences retain their latest shared stored value');
@@ -57,4 +57,21 @@ test('a timed-out native update remains one operation and a late success repairs
  for(let n=0;n<3;n++){pending=button.listeners.click();await new Promise(r=>setTimeout(r,5));assert.equal(f.updates,2,'a UI timeout must not create another real browser update job');timers.filter(t=>!t.cancelled).at(-1).fn();await pending;}
  assert.match(p.nodes.get('pwa-settings-status').textContent,/sovellus uudelleen/);f.release();await until(()=>p.nodes.get('pwa-settings-status').textContent==='Käytössäsi on uusin versio');assert.equal(button.disabled,false);assert.notEqual(p.saved.get('paini-pwa-last-check:/paini/'),previous);assert.equal(p.reloads,0);
  await button.listeners.click();assert.equal(f.updates,3,'a completed browser operation allows a genuinely new check');
+});
+
+function waitingWorker(f,onActivate=()=>{}){return {scriptURL:'https://example.test/paini/sw.js',state:'installed',postMessage(message,ports){if(message.type==='PAINI_ACTIVATE_UPDATE'){onActivate();ports[0]?.postMessage({type:'PAINI_ACTIVATION_ACK',version:'b'.repeat(64)});}else ports[0]?.postMessage({version:'b'.repeat(64),documentVersion:'a'.repeat(64)});}};}
+test('an automatic focus check does not start a competing native update while a verified release waits',async()=>{
+ const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker});await until(()=>!p.nodes.get('pwa-check-updates').disabled);f.registration.waiting=waitingWorker(f);
+ await p.winEvents.focus();assert.equal(f.updates,1);assert.equal(p.nodes.get('pwa-settings-apply').hidden,false);
+ await p.nodes.get('pwa-check-updates').listeners.click();assert.equal(f.updates,2,'a manual check can still look for a newer release');
+});
+test('applying an update waits for the current native check and repeated clicks share one activation',async()=>{
+ const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker});await until(()=>!p.nodes.get('pwa-check-updates').disabled);let activations=0;f.registration.waiting=waitingWorker(f,()=>activations++);f.hold();const checking=p.nodes.get('pwa-check-updates').listeners.click();await until(()=>f.updates===2);
+ const first=p.nodes.get('pwa-settings-apply').listeners.click(),second=p.nodes.get('pwa-settings-apply').listeners.click();assert.equal(first,second);assert.equal(activations,0);assert.equal(p.nodes.get('pwa-settings-apply').disabled,true);
+ f.release();await Promise.all([checking,first]);assert.equal(activations,1);p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version:'b'.repeat(64)}});assert.equal(p.reloads,1);assert.ok(p.saved.has('paini-pwa-update:/paini/'));
+});
+test('a timed-out activation wait keeps the working release and a late check cannot unexpectedly reload it',async()=>{
+ const timers=[],f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker,checkTimers:timers});await until(()=>!p.nodes.get('pwa-check-updates').disabled);let activations=0;f.registration.waiting=waitingWorker(f,()=>activations++);f.hold();const checking=p.nodes.get('pwa-check-updates').listeners.click();await until(()=>f.updates===2);
+ const applying=p.nodes.get('pwa-settings-apply').listeners.click();timers.filter(t=>!t.cancelled).at(-1).fn();await applying;assert.equal(activations,0);assert.equal(p.nodes.get('pwa-settings-apply').disabled,false);assert.match(p.nodes.get('pwa-settings-status').textContent,/ei valmistunut/);
+ f.release();await checking;assert.equal(activations,0);assert.equal(p.reloads,0);p.nodes.get('pwa-settings-apply').listeners.click();assert.equal(activations,1);p.swEvents.message({data:{type:'PAINI_APPLY_UPDATE',version:'b'.repeat(64)}});assert.equal(p.reloads,1);
 });
