@@ -79,3 +79,9 @@ Jatkokorjauksen paikalliset tarkistukset: **54/54 selainkoetta** (kolme kokoonpa
 Erillisessä iPhone-diagnostiikassa ajo 51284863253 pysähtyi kalenteritapahtuman jaetun linkin kokeeseen. Kun aiemmin suljetun tapahtumaikkunan viivästynyt `close`-tapahtuma toimitettiin uuden avauksen jälkeen, vanha käsittelijä saattoi poistaa uuden tapahtuman tunnisteen osoitteesta. Sulkemistapahtuma ohitetaan, jos sama ikkuna on ehditty avata uudelleen. Tavallinen sulkeminen poistaa edelleen tapahtuman osoitteesta. Lisätty regressio toistaa myöhäisen tapahtuman tarkoituksellisesti ja tarkistaa myös normaalin sulkemisen. Kalenterin ja henkilökohtaisten toimintojen selainkokeet onnistuivat 63/63 kolmessa selainkokoonpanossa ilman uusintayrityksiä.
 
 Tiedostot: `calendar.js`, `tools/browser-tests/calendar.spec.cjs` ja vientityökalun muodostamat `pwa-assets.json` ja `sw.js` sekä tämä raportti. Commit-viesti: `Keep reopened calendar events open after delayed close`.
+
+## Kalenterin linkkitestin ajoitus 23.12.2026
+
+Päähaaran ajossa 51414486715 iPhone/WebKitin kalenteritesti onnistui toisella yrityksellä. Ensimmäisellä yrityksellä testi luki osoitteen heti sulkemispainalluksen jälkeen ennen selaimen asynkronista `close`-tapahtumaa. Testi odottaa nyt osoitteen päivittymistä Playwrightin ehdollisella tarkistuksella. Tapahtumaikkunan avaaminen, sisältö, sulkeminen ja osoitteen puhdistuminen tarkistetaan edelleen; aikarajaa tai satunnaisten virheiden hylkäämistä ei muutettu.
+
+Tiedostot: `tools/browser-tests/personal-tools.spec.cjs` ja tämä raportti. Commit-viesti: `Wait for calendar close event before checking the URL`.
