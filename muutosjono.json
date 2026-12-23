@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T04:10:05.626Z",
+  "updatedAt": "2026-12-23T07:32:11.695Z",
   "proposals": [
     {
       "id": "2b6579e5dc506e8a45a72f470c91d726366bcc6d878933176be60907485f7518",
@@ -748776,7 +748776,7 @@
       "afterHash": "efd1aca0e0da5ebe9c5abfd63f45802c5db96cfa231959a2dec8c63028da11dc",
       "status": "pending",
       "createdAt": "2026-12-13T15:33:53.991Z",
-      "lastSeen": "2026-12-22T04:10:04.605Z",
+      "lastSeen": "2026-12-23T07:32:10.744Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {
@@ -784749,7 +784749,7 @@
       "afterHash": "f279062aaa8a76b8eae2437869f4106ea88cee86ecee02533ad20ba87885b94c",
       "status": "pending",
       "createdAt": "2026-12-15T02:20:24.257Z",
-      "lastSeen": "2026-12-22T04:01:57.209Z",
+      "lastSeen": "2026-12-23T07:27:02.506Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Helsinki Open Wrestling Tournament 2026",
@@ -1116275,7 +1116275,7 @@
       "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
       "beforeHash": "75336abbfaf0c2413b33425fce12431f4db28ea132a4b4ddbdb5a3a47f4cac3c",
       "afterHash": "3a310a75391d647ae182dc249828d0cac4cf43a70b39dff64d485df872944d55",
-      "status": "pending",
+      "status": "superseded",
       "createdAt": "2026-12-20T18:41:48.320Z",
       "lastSeen": "2026-12-22T04:01:57.209Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
@@ -1117285,7 +1117285,7 @@
       "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
       "beforeHash": "1bac79c5ce42931c012f55ea3c428555c214956343a942cd3ad77aa5a909fad0",
       "afterHash": "3555a5f7e34042f3f512d0671e7fc2ae6772d840dac63dfc6091af040c99f2cf",
-      "status": "pending",
+      "status": "superseded",
       "createdAt": "2026-12-20T18:47:43.436Z",
       "lastSeen": "2026-12-22T04:10:04.606Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
@@ -1119354,6 +1119354,3748 @@
             "blue": "tulos-041164",
             "winner": "tulos-041163",
             "code": "SV",
+            "points": [
+              2,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672136beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-83913e0d99fc8555d0df",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "36",
+            "round": "N 3. Kierros",
+            "red": "tulos-041165",
+            "blue": "tulos-041163",
+            "winner": "tulos-041163",
+            "code": "PV",
+            "points": [
+              2,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672136beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-ae8f038075a18f5c1656",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "38",
+            "round": "N 3. Kierros",
+            "red": "tulos-041166",
+            "blue": "tulos-041167",
+            "winner": "tulos-041166",
+            "code": "PV",
+            "points": [
+              12,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672138beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-b5fcd2137176d71c6ad1",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "44",
+            "round": "N 1. Kierros",
+            "red": "tulos-041169",
+            "blue": "tulos-041170",
+            "winner": "tulos-041169",
+            "code": "SV",
+            "points": [
+              8,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672144beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-2687d2f2613592d5db38",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "44",
+            "round": "N 2. Kierros",
+            "red": "tulos-041171",
+            "blue": "tulos-041169",
+            "winner": "tulos-041169",
+            "code": "SV",
+            "points": [
+              0,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672144beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-0390ca4fd48281b0cf8e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "44",
+            "round": "N 3. Kierros",
+            "red": "tulos-041170",
+            "blue": "tulos-041171",
+            "winner": "tulos-041170",
+            "code": "SV",
+            "points": [
+              6,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672144beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-b21f017e77b408f4ffbd",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "49",
+            "round": "N 1. Kierros",
+            "red": "tulos-041174",
+            "blue": "tulos-041172",
+            "winner": "tulos-041172",
+            "code": "YPV",
+            "points": [
+              0,
+              10
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672149beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-dd54fb0819c824cbee31",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "49",
+            "round": "N 2. Kierros",
+            "red": "tulos-041173",
+            "blue": "tulos-041174",
+            "winner": "tulos-041173",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672149beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-80b4cef43b43e5442d07",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "49",
+            "round": "N 3. Kierros",
+            "red": "tulos-041172",
+            "blue": "tulos-041173",
+            "winner": "tulos-041172",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672149beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-02cc7a9a83433860ce00",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "58",
+            "round": "N 2. Kierros",
+            "red": "tulos-041176",
+            "blue": "tulos-041175",
+            "winner": "tulos-041175",
+            "code": "PV",
+            "points": [
+              0,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672158beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-978fc9e27415c81e6617",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "20",
+            "round": "N 1. Kierros",
+            "red": "tulos-041179",
+            "blue": "tulos-041178",
+            "winner": "tulos-041179",
+            "code": "PV",
+            "points": [
+              9,
+              8
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672220beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-7c4f68f0e3df692fe2d7",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "20",
+            "round": "N 2. Kierros",
+            "red": "tulos-041179",
+            "blue": "tulos-041178",
+            "winner": "tulos-041178",
+            "code": "SV",
+            "points": [
+              10,
+              9
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672220beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-aa38329906343d6fbf0c",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "20",
+            "round": "N 3. Kierros",
+            "red": "tulos-041179",
+            "blue": "tulos-041178",
+            "winner": "tulos-041178",
+            "code": "SV",
+            "points": [
+              12,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672220beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-ae165e9e5a646fe8379c",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 1. Kierros",
+            "red": "tulos-041182",
+            "blue": "tulos-041181",
+            "winner": "tulos-041181",
+            "code": "PV",
+            "points": [
+              4,
+              7
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-1f7dfc07b11e4b154f0e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 2. Kierros",
+            "red": "tulos-041182",
+            "blue": "tulos-041180",
+            "winner": "tulos-041182",
+            "code": "PV",
+            "points": [
+              10,
+              8
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-7dfe7305f855ee8ba3cc",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 2. Kierros",
+            "red": "tulos-041181",
+            "blue": "tulos-041183",
+            "winner": "tulos-041181",
+            "code": "SV",
+            "points": null,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-530c3022200ba670260e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 3. Kierros",
+            "red": "tulos-041181",
+            "blue": "tulos-041180",
+            "winner": "tulos-041180",
+            "code": "YPV",
+            "points": [
+              2,
+              12
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-a77562c67e0195cb6852",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "24",
+            "round": "N 1. Kierros",
+            "red": "tulos-041186",
+            "blue": "tulos-041184",
+            "winner": "tulos-041186",
+            "code": "PV",
+            "points": [
+              8,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672224beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-23f3e832cb2596a2eb54",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "24",
+            "round": "N 2. Kierros",
+            "red": "tulos-041185",
+            "blue": "tulos-041186",
+            "winner": "tulos-041186",
+            "code": "SV",
+            "points": [
+              2,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672224beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-15cabc257638649bc9ed",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "24",
+            "round": "N 3. Kierros",
+            "red": "tulos-041184",
+            "blue": "tulos-041185",
+            "winner": "tulos-041184",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672224beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-9bfe428df8f591028e8a",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "27",
+            "round": "N 1. Kierros",
+            "red": "tulos-041187",
+            "blue": "tulos-041189",
+            "winner": "tulos-041187",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672227beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-2819b7182aa18df3ae17",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "27",
+            "round": "N 2. Kierros",
+            "red": "tulos-041188",
+            "blue": "tulos-041187",
+            "winner": "tulos-041187",
+            "code": "PV",
+            "points": [
+              0,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672227beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-b6ff132af72f9de0617d",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "27",
+            "round": "N 3. Kierros",
+            "red": "tulos-041189",
+            "blue": "tulos-041188",
+            "winner": "tulos-041188",
+            "code": "PV",
+            "points": [
+              2,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672227beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-4a165251414279c4b3e1",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "37",
+            "round": "N 1. Kierros",
+            "red": "tulos-041192",
+            "blue": "tulos-041191",
+            "winner": "tulos-041191",
+            "code": "PV",
+            "points": [
+              4,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672237beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-8d8aa270fdf75bc1587b",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "37",
+            "round": "N 2. Kierros",
+            "red": "tulos-041190",
+            "blue": "tulos-041192",
+            "winner": "tulos-041190",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672237beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-a06dc7bb80e92e232834",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "37",
+            "round": "N 3. Kierros",
+            "red": "tulos-041191",
+            "blue": "tulos-041190",
+            "winner": "tulos-041190",
+            "code": "PV",
+            "points": [
+              3,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672237beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          }
+        ],
+        "excluded": [
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672417beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672417beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672417beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672422beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672422beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672422beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672426beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672426beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672426beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672431beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672431beg.htm",
+            "reason": "Painijan lähdetunnus, nimi tai seura ei vastaa sarjan tulosluetteloa"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672431beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041155",
+              "tulos-041154"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672325beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041153",
+              "tulos-041155"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672325beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041168",
+              "tulos-041166"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672138beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041167",
+              "tulos-041168"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672138beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041175",
+              "tulos-041177"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672158beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041177",
+              "tulos-041176"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672158beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041180",
+              "tulos-041183"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041182",
+              "tulos-041183"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          }
+        ],
+        "issues": [
+          {
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672127beg.htm",
+            "reason": "Ottelutulos puuttuu tai on epäselvä",
+            "position": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "1a23ad34463e99afddd2ef4ae1ba8d77c14c42864dde683c9815021eed261530",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "beforeHash": "75336abbfaf0c2413b33425fce12431f4db28ea132a4b4ddbdb5a3a47f4cac3c",
+      "afterHash": "fe66e9cc833914de0626a8083f8ab0c0ce7b07f8877a20f53f9076893fc9ead0",
+      "status": "pending",
+      "createdAt": "2026-12-23T07:27:02.507Z",
+      "lastSeen": "2026-12-23T07:27:02.507Z",
+      "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
+      "before": {
+        "title": "HPM Puuropainit 2026",
+        "details": "Helsinki, 19/12/2026",
+        "rows": [
+          {
+            "place": 1,
+            "name": "Saima Kaarto",
+            "club": "Nassikkapaini",
+            "weight": "17",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041134",
+            "athleteId": "painija-040744"
+          },
+          {
+            "place": 2,
+            "name": "Atlas Löppönen",
+            "club": "Nassikkapaini",
+            "weight": "17",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041135",
+            "athleteId": "painija-040745"
+          },
+          {
+            "place": 1,
+            "name": "Ellen Bäck",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041136",
+            "athleteId": "painija-040746"
+          },
+          {
+            "place": 2,
+            "name": "Arsames Strengell",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041137",
+            "athleteId": "painija-040747"
+          },
+          {
+            "place": 3,
+            "name": "Armas Kauppinen",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041138",
+            "athleteId": "painija-040748"
+          },
+          {
+            "place": 4,
+            "name": "Amalia Westman",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041139",
+            "athleteId": "painija-040749"
+          },
+          {
+            "place": 1,
+            "name": "Dominic Mäkelä",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041140",
+            "athleteId": "painija-040750"
+          },
+          {
+            "place": 2,
+            "name": "David Odzeli",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041141",
+            "athleteId": "painija-040751"
+          },
+          {
+            "place": 3,
+            "name": "Mark Mäkelä",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041142",
+            "athleteId": "painija-040752"
+          },
+          {
+            "place": 1,
+            "name": "Kasperi Laurikainen",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041143",
+            "athleteId": "painija-040753"
+          },
+          {
+            "place": 2,
+            "name": "Hugo Haverinen",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041144",
+            "athleteId": "painija-040754"
+          },
+          {
+            "place": 3,
+            "name": "Alim Rasuev",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041145",
+            "athleteId": "painija-040755"
+          },
+          {
+            "place": 4,
+            "name": "Eino Erkkilä",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041146",
+            "athleteId": "painija-040756"
+          },
+          {
+            "place": 1,
+            "name": "Aleksi Iho",
+            "club": "Nassikkapaini",
+            "weight": "26",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041147",
+            "athleteId": "painija-040757"
+          },
+          {
+            "place": 2,
+            "name": "Aamos Haataja",
+            "club": "Nassikkapaini",
+            "weight": "26",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041148",
+            "athleteId": "painija-040758"
+          },
+          {
+            "place": 3,
+            "name": "Oliver Räty",
+            "club": "Nassikkapaini",
+            "weight": "26",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041149",
+            "athleteId": "painija-040759"
+          },
+          {
+            "place": 1,
+            "name": "Viljami Iho",
+            "club": "Painikoulut",
+            "weight": "31",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041150",
+            "athleteId": "painija-040760"
+          },
+          {
+            "place": 2,
+            "name": "Vili Vertanen",
+            "club": "Painikoulut",
+            "weight": "31",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041151",
+            "athleteId": "painija-040761"
+          },
+          {
+            "place": 3,
+            "name": "Jaakko Peltonen",
+            "club": "Painikoulut",
+            "weight": "31",
+            "category": "Aloittalijat",
+            "resultId": "tulos-041152",
+            "athleteId": "painija-040762"
+          },
+          {
+            "place": 1,
+            "name": "Suleiman Ehsan",
+            "club": "Painikoulut",
+            "weight": "25",
+            "category": "Kokeneemmat",
+            "resultId": "tulos-041153",
+            "athleteId": "painija-040763"
+          },
+          {
+            "place": 2,
+            "name": "Oliver Westerlund",
+            "club": "Painikoulut",
+            "weight": "25",
+            "category": "Kokeneemmat",
+            "resultId": "tulos-041154",
+            "athleteId": "painija-015827"
+          },
+          {
+            "place": 3,
+            "name": "Levi Kamyab",
+            "club": "Nassikkapaini",
+            "weight": "25",
+            "category": "Kokeneemmat",
+            "resultId": "tulos-041155",
+            "athleteId": "painija-033096"
+          },
+          {
+            "place": 1,
+            "name": "Aurora Dean",
+            "club": "Kilparyhmät",
+            "weight": "29",
+            "category": "Kokeneemmat",
+            "resultId": "tulos-041156",
+            "athleteId": "painija-000911"
+          },
+          {
+            "place": 2,
+            "name": "Oliver Bäck",
+            "club": "Kilparyhmät",
+            "weight": "29",
+            "category": "Kokeneemmat",
+            "resultId": "tulos-041157",
+            "athleteId": "painija-000891"
+          },
+          {
+            "place": 1,
+            "name": "Tim Paasonen",
+            "club": "Kilparyhmät",
+            "weight": "27",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041158",
+            "athleteId": "painija-000613"
+          },
+          {
+            "place": 2,
+            "name": "Voitto Kaskinen",
+            "club": "Kilparyhmät",
+            "weight": "27",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041159",
+            "athleteId": "painija-000887"
+          },
+          {
+            "place": 1,
+            "name": "Elias Ehsan",
+            "club": "Kilparyhmät",
+            "weight": "31",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041160",
+            "athleteId": "painija-000889"
+          },
+          {
+            "place": 2,
+            "name": "Khamzat Meserbiev",
+            "club": "Kilparyhmät",
+            "weight": "31",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041161",
+            "athleteId": "painija-000920"
+          },
+          {
+            "place": 3,
+            "name": "Roope Savola",
+            "club": "Kilparyhmät",
+            "weight": "31",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041162",
+            "athleteId": "painija-000896"
+          },
+          {
+            "place": 1,
+            "name": "Amis Hadis",
+            "club": "Kilparyhmät",
+            "weight": "36",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041163",
+            "athleteId": "painija-040773"
+          },
+          {
+            "place": 2,
+            "name": "Nietos Nikkilä",
+            "club": "Kilparyhmät",
+            "weight": "36",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041164",
+            "athleteId": "painija-008353"
+          },
+          {
+            "place": 3,
+            "name": "Mikail Imani",
+            "club": "Kilparyhmät",
+            "weight": "36",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041165",
+            "athleteId": "painija-000898"
+          },
+          {
+            "place": 1,
+            "name": "Kaleb Dean",
+            "club": "Kilparyhmät",
+            "weight": "38",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041166",
+            "athleteId": "painija-000925"
+          },
+          {
+            "place": 2,
+            "name": "Aroandes Strengell",
+            "club": "Kilparyhmät",
+            "weight": "38",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041167",
+            "athleteId": "painija-000586"
+          },
+          {
+            "place": 3,
+            "name": "Mykhailo Hirzhu",
+            "club": "Kilparyhmät",
+            "weight": "38",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041168",
+            "athleteId": "painija-000931"
+          },
+          {
+            "place": 1,
+            "name": "Damir Korotkov",
+            "club": "Kilparyhmät",
+            "weight": "44",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041169",
+            "athleteId": "painija-000588"
+          },
+          {
+            "place": 2,
+            "name": "Omar Abdul Wahab",
+            "club": "Painikoulut",
+            "weight": "44",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041170",
+            "athleteId": "painija-040780"
+          },
+          {
+            "place": 3,
+            "name": "Abdullakh Ekazhev",
+            "club": "Painikoulut",
+            "weight": "44",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041171",
+            "athleteId": "painija-040781"
+          },
+          {
+            "place": 1,
+            "name": "Shania Kangaslaakso",
+            "club": "Kilparyhmät",
+            "weight": "49",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041172",
+            "athleteId": "painija-000608"
+          },
+          {
+            "place": 2,
+            "name": "Omar Tajik",
+            "club": "Painikoulut",
+            "weight": "49",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041173",
+            "athleteId": "painija-040783"
+          },
+          {
+            "place": 3,
+            "name": "Luukas Nousimaa",
+            "club": "Painikoulut",
+            "weight": "49",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041174",
+            "athleteId": "painija-014436"
+          },
+          {
+            "place": 1,
+            "name": "Valtteri Kotilainen",
+            "club": "Kilparyhmät",
+            "weight": "58",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041175",
+            "athleteId": "painija-000032"
+          },
+          {
+            "place": 2,
+            "name": "Aino Setälä",
+            "club": "Kilparyhmät",
+            "weight": "58",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041176",
+            "athleteId": "painija-000573"
+          },
+          {
+            "place": 3,
+            "name": "Sayfullah Tasukhanov",
+            "club": "Kilparyhmät",
+            "weight": "58",
+            "category": "Seuramestaruus",
+            "resultId": "tulos-041177",
+            "athleteId": "painija-040787"
+          },
+          {
+            "place": 1,
+            "name": "Luka Kuivanen",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041178",
+            "athleteId": "painija-040788"
+          },
+          {
+            "place": 2,
+            "name": "Eemeli Paunonen",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041179",
+            "athleteId": "painija-014382"
+          },
+          {
+            "place": 1,
+            "name": "Reino Kaarto",
+            "club": "Painikoulut",
+            "weight": "22",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041180",
+            "athleteId": "painija-015810"
+          },
+          {
+            "place": 2,
+            "name": "Edvin Koskivirta",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041181",
+            "athleteId": "painija-014379"
+          },
+          {
+            "place": 3,
+            "name": "Viljo Jäkärä",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041182",
+            "athleteId": "painija-040792"
+          },
+          {
+            "place": 4,
+            "name": "Emil Leimuvirta",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041183",
+            "athleteId": "painija-033083"
+          },
+          {
+            "place": 1,
+            "name": "Arian Rosta",
+            "club": "Painikoulut",
+            "weight": "24",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041184",
+            "athleteId": "painija-040794"
+          },
+          {
+            "place": 2,
+            "name": "Konsta Purola",
+            "club": "Painikoulut",
+            "weight": "24",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041185",
+            "athleteId": "painija-014401"
+          },
+          {
+            "place": 3,
+            "name": "Edvin Juslin",
+            "club": "Painikoulut",
+            "weight": "24",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041186",
+            "athleteId": "painija-014390"
+          },
+          {
+            "place": 1,
+            "name": "Leo Jaarinen",
+            "club": "Painikoulut",
+            "weight": "27",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041187",
+            "athleteId": "painija-040797"
+          },
+          {
+            "place": 2,
+            "name": "Riku Savola",
+            "club": "Painikoulut",
+            "weight": "27",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041188",
+            "athleteId": "painija-040798"
+          },
+          {
+            "place": 3,
+            "name": "Jooa Salmenkannas",
+            "club": "Painikoulut",
+            "weight": "27",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041189",
+            "athleteId": "painija-033107"
+          },
+          {
+            "place": 1,
+            "name": "Sisu Savolainen",
+            "club": "Kilparyhmät",
+            "weight": "37",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041190",
+            "athleteId": "painija-014425"
+          },
+          {
+            "place": 2,
+            "name": "Artagnes Strengell",
+            "club": "Kilparyhmät",
+            "weight": "37",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041191",
+            "athleteId": "painija-016040"
+          },
+          {
+            "place": 3,
+            "name": "Jonathan Sirkiä",
+            "club": "Kilparyhmät",
+            "weight": "37",
+            "category": "TP kokemusta",
+            "resultId": "tulos-041192",
+            "athleteId": "painija-040802"
+          }
+        ],
+        "skipped": 0,
+        "importNotes": [
+          {
+            "category": "Seuramestaruus",
+            "weight": "70",
+            "included": 0,
+            "excluded": 1,
+            "unranked": 1,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+            "reason": "Osallistujilta puuttuu numeerinen sijoitus; vahvistetut sijoitukset on tuotu"
+          }
+        ],
+        "categoryStyles": {
+          "Aloittalijat": "freestyle",
+          "Kokeneemmat": "freestyle",
+          "Seuramestaruus": "freestyle",
+          "TP kokemusta": "freestyle"
+        },
+        "styleSources": {
+          "Aloittalijat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436724tlges.htm",
+          "Kokeneemmat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436723tlges.htm",
+          "Seuramestaruus": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+          "TP kokemusta": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436722tlges.htm"
+        },
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+        "textSource": "",
+        "fileInfo": "LigaDB · ajastettu haku · 2026-12-19"
+      },
+      "after": {
+        "title": "HPM Puuropainit 2026",
+        "details": "Helsinki, 19/12/2026",
+        "rows": [
+          {
+            "place": 1,
+            "name": "Tim Paasonen",
+            "club": "Kilparyhmät",
+            "weight": "27",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Voitto Kaskinen",
+            "club": "Kilparyhmät",
+            "weight": "27",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Elias Ehsan",
+            "club": "Kilparyhmät",
+            "weight": "31",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Khamzat Meserbiev",
+            "club": "Kilparyhmät",
+            "weight": "31",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 3,
+            "name": "Roope Savola",
+            "club": "Kilparyhmät",
+            "weight": "31",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Amis Hadis",
+            "club": "Kilparyhmät",
+            "weight": "36",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Nietos Nikkilä",
+            "club": "Kilparyhmät",
+            "weight": "36",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 3,
+            "name": "Mikail Imani",
+            "club": "Kilparyhmät",
+            "weight": "36",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Kaleb Dean",
+            "club": "Kilparyhmät",
+            "weight": "38",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Aroandes Strengell",
+            "club": "Kilparyhmät",
+            "weight": "38",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 3,
+            "name": "Mykhailo Hirzhu",
+            "club": "Kilparyhmät",
+            "weight": "38",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Damir Korotkov",
+            "club": "Kilparyhmät",
+            "weight": "44",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Omar Abdul Wahab",
+            "club": "Painikoulut",
+            "weight": "44",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 3,
+            "name": "Abdullakh Ekazhev",
+            "club": "Painikoulut",
+            "weight": "44",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Shania Kangaslaakso",
+            "club": "Kilparyhmät",
+            "weight": "49",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Omar Tajik",
+            "club": "Painikoulut",
+            "weight": "49",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 3,
+            "name": "Luukas Nousimaa",
+            "club": "Painikoulut",
+            "weight": "49",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Valtteri Kotilainen",
+            "club": "Kilparyhmät",
+            "weight": "58",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 2,
+            "name": "Aino Setälä",
+            "club": "Kilparyhmät",
+            "weight": "58",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 3,
+            "name": "Sayfullah Tasukhanov",
+            "club": "Kilparyhmät",
+            "weight": "58",
+            "category": "Seuramestaruus"
+          },
+          {
+            "place": 1,
+            "name": "Luka Kuivanen",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 2,
+            "name": "Eemeli Paunonen",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 1,
+            "name": "Reino Kaarto",
+            "club": "Painikoulut",
+            "weight": "22",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 2,
+            "name": "Edvin Koskivirta",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 3,
+            "name": "Viljo Jäkärä",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 4,
+            "name": "Emil Leimuvirta",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 1,
+            "name": "Edvin Juslin",
+            "club": "Painikoulut",
+            "weight": "24",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 2,
+            "name": "Arian Rosta",
+            "club": "Painikoulut",
+            "weight": "24",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 3,
+            "name": "Konsta Purola",
+            "club": "Painikoulut",
+            "weight": "24",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 1,
+            "name": "Leo Jaarinen",
+            "club": "Painikoulut",
+            "weight": "27",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 2,
+            "name": "Riku Savola",
+            "club": "Painikoulut",
+            "weight": "27",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 3,
+            "name": "Jooa Salmenkannas",
+            "club": "Painikoulut",
+            "weight": "27",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 1,
+            "name": "Sisu Savolainen",
+            "club": "Kilparyhmät",
+            "weight": "37",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 2,
+            "name": "Artagnes Strengell",
+            "club": "Kilparyhmät",
+            "weight": "37",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 3,
+            "name": "Jonathan Sirkiä",
+            "club": "Kilparyhmät",
+            "weight": "37",
+            "category": "TP kokemusta"
+          },
+          {
+            "place": 1,
+            "name": "Suleiman Ehsan",
+            "club": "Painikoulut",
+            "weight": "25",
+            "category": "Kokeneemmat"
+          },
+          {
+            "place": 2,
+            "name": "Oliver Westerlund",
+            "club": "Painikoulut",
+            "weight": "25",
+            "category": "Kokeneemmat"
+          },
+          {
+            "place": 3,
+            "name": "Levi Kamyab",
+            "club": "Nassikkapaini",
+            "weight": "25",
+            "category": "Kokeneemmat"
+          },
+          {
+            "place": 1,
+            "name": "Aurora Dean",
+            "club": "Kilparyhmät",
+            "weight": "29",
+            "category": "Kokeneemmat"
+          },
+          {
+            "place": 2,
+            "name": "Oliver Bäck",
+            "club": "Kilparyhmät",
+            "weight": "29",
+            "category": "Kokeneemmat"
+          },
+          {
+            "place": 1,
+            "name": "Saima Kaarto",
+            "club": "Nassikkapaini",
+            "weight": "17",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Atlas Löppönen",
+            "club": "Nassikkapaini",
+            "weight": "17",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 1,
+            "name": "Ellen Bäck",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Arsames Strengell",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 3,
+            "name": "Armas Kauppinen",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 4,
+            "name": "Amalia Westman",
+            "club": "Nassikkapaini",
+            "weight": "20",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 1,
+            "name": "David Odzeli",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Mark Mäkelä",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Dominic Mäkelä",
+            "club": "Nassikkapaini",
+            "weight": "22",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 1,
+            "name": "Kasperi Laurikainen",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Hugo Haverinen",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 3,
+            "name": "Alim Rasuev",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 4,
+            "name": "Eino Erkkilä",
+            "club": "Nassikkapaini",
+            "weight": "23",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 1,
+            "name": "Aleksi Iho",
+            "club": "Nassikkapaini",
+            "weight": "26",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Aamos Haataja",
+            "club": "Nassikkapaini",
+            "weight": "26",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 3,
+            "name": "Oliver Räty",
+            "club": "Nassikkapaini",
+            "weight": "26",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 1,
+            "name": "Viljami Iho",
+            "club": "Painikoulut",
+            "weight": "31",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 2,
+            "name": "Vili Vertanen",
+            "club": "Painikoulut",
+            "weight": "31",
+            "category": "Aloittelijat"
+          },
+          {
+            "place": 3,
+            "name": "Jaakko Peltonen",
+            "club": "Painikoulut",
+            "weight": "31",
+            "category": "Aloittelijat"
+          }
+        ],
+        "skipped": 0,
+        "categoryStyles": {
+          "Seuramestaruus": "freestyle",
+          "TP kokemusta": "freestyle",
+          "Kokeneemmat": "freestyle",
+          "Aloittelijat": "freestyle"
+        },
+        "styleSources": {
+          "Seuramestaruus": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721tlges.htm",
+          "TP kokemusta": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436722tlges.htm",
+          "Kokeneemmat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436723tlges.htm",
+          "Aloittelijat": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436724tlges.htm"
+        },
+        "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+        "textSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367_tab.txt",
+        "fileInfo": "LigaDB · ajastettu haku · 2026-12-23"
+      }
+    },
+    {
+      "id": "675a13985d9366fb64628e4a183138a1e2d738558102b11d2d54cbcdc98238c1",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "beforeHash": "1bac79c5ce42931c012f55ea3c428555c214956343a942cd3ad77aa5a909fad0",
+      "afterHash": "65ea575f8685a85a97648ccfd5f5cd32d3659764404bb5289cc0bf1224888687",
+      "status": "pending",
+      "createdAt": "2026-12-23T07:32:10.745Z",
+      "lastSeen": "2026-12-23T07:32:10.745Z",
+      "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
+      "before": {
+        "meta": {
+          "key": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+          "title": "HPM Puuropainit 2026",
+          "details": "Helsinki, 19/12/2026",
+          "year": 2026,
+          "stats": {
+            "candidateMatches": 68,
+            "accepted": 49,
+            "excluded": 19,
+            "unmatchedNumbered": 0,
+            "unreadable": 3
+          },
+          "comparisonMethod": "numbered-list",
+          "checkedAt": "2026-12-20T08:39:33.939421+00:00"
+        },
+        "participants": [
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041134",
+            "athleteId": "painija-040744",
+            "category": "Aloittalijat",
+            "weight": "17"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041135",
+            "athleteId": "painija-040745",
+            "category": "Aloittalijat",
+            "weight": "17"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041136",
+            "athleteId": "painija-040746",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041137",
+            "athleteId": "painija-040747",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041138",
+            "athleteId": "painija-040748",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041139",
+            "athleteId": "painija-040749",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041140",
+            "athleteId": "painija-040750",
+            "category": "Aloittalijat",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041141",
+            "athleteId": "painija-040751",
+            "category": "Aloittalijat",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041142",
+            "athleteId": "painija-040752",
+            "category": "Aloittalijat",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041143",
+            "athleteId": "painija-040753",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041144",
+            "athleteId": "painija-040754",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041145",
+            "athleteId": "painija-040755",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041146",
+            "athleteId": "painija-040756",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041147",
+            "athleteId": "painija-040757",
+            "category": "Aloittalijat",
+            "weight": "26"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041148",
+            "athleteId": "painija-040758",
+            "category": "Aloittalijat",
+            "weight": "26"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041149",
+            "athleteId": "painija-040759",
+            "category": "Aloittalijat",
+            "weight": "26"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041150",
+            "athleteId": "painija-040760",
+            "category": "Aloittalijat",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041151",
+            "athleteId": "painija-040761",
+            "category": "Aloittalijat",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041152",
+            "athleteId": "painija-040762",
+            "category": "Aloittalijat",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041153",
+            "athleteId": "painija-040763",
+            "category": "Kokeneemmat",
+            "weight": "25"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041154",
+            "athleteId": "painija-015827",
+            "category": "Kokeneemmat",
+            "weight": "25"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041155",
+            "athleteId": "painija-033096",
+            "category": "Kokeneemmat",
+            "weight": "25"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041156",
+            "athleteId": "painija-000911",
+            "category": "Kokeneemmat",
+            "weight": "29"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041157",
+            "athleteId": "painija-000891",
+            "category": "Kokeneemmat",
+            "weight": "29"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041158",
+            "athleteId": "painija-000613",
+            "category": "Seuramestaruus",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041159",
+            "athleteId": "painija-000887",
+            "category": "Seuramestaruus",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041160",
+            "athleteId": "painija-000889",
+            "category": "Seuramestaruus",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041161",
+            "athleteId": "painija-000920",
+            "category": "Seuramestaruus",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041162",
+            "athleteId": "painija-000896",
+            "category": "Seuramestaruus",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041163",
+            "athleteId": "painija-040773",
+            "category": "Seuramestaruus",
+            "weight": "36"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041164",
+            "athleteId": "painija-008353",
+            "category": "Seuramestaruus",
+            "weight": "36"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041165",
+            "athleteId": "painija-000898",
+            "category": "Seuramestaruus",
+            "weight": "36"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041166",
+            "athleteId": "painija-000925",
+            "category": "Seuramestaruus",
+            "weight": "38"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041167",
+            "athleteId": "painija-000586",
+            "category": "Seuramestaruus",
+            "weight": "38"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041168",
+            "athleteId": "painija-000931",
+            "category": "Seuramestaruus",
+            "weight": "38"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041169",
+            "athleteId": "painija-000588",
+            "category": "Seuramestaruus",
+            "weight": "44"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041170",
+            "athleteId": "painija-040780",
+            "category": "Seuramestaruus",
+            "weight": "44"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041171",
+            "athleteId": "painija-040781",
+            "category": "Seuramestaruus",
+            "weight": "44"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041172",
+            "athleteId": "painija-000608",
+            "category": "Seuramestaruus",
+            "weight": "49"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041173",
+            "athleteId": "painija-040783",
+            "category": "Seuramestaruus",
+            "weight": "49"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041174",
+            "athleteId": "painija-014436",
+            "category": "Seuramestaruus",
+            "weight": "49"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041175",
+            "athleteId": "painija-000032",
+            "category": "Seuramestaruus",
+            "weight": "58"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041176",
+            "athleteId": "painija-000573",
+            "category": "Seuramestaruus",
+            "weight": "58"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041177",
+            "athleteId": "painija-040787",
+            "category": "Seuramestaruus",
+            "weight": "58"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041178",
+            "athleteId": "painija-040788",
+            "category": "TP kokemusta",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041179",
+            "athleteId": "painija-014382",
+            "category": "TP kokemusta",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041180",
+            "athleteId": "painija-015810",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041181",
+            "athleteId": "painija-014379",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041182",
+            "athleteId": "painija-040792",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041183",
+            "athleteId": "painija-033083",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041184",
+            "athleteId": "painija-040794",
+            "category": "TP kokemusta",
+            "weight": "24"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041185",
+            "athleteId": "painija-014401",
+            "category": "TP kokemusta",
+            "weight": "24"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041186",
+            "athleteId": "painija-014390",
+            "category": "TP kokemusta",
+            "weight": "24"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041187",
+            "athleteId": "painija-040797",
+            "category": "TP kokemusta",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041188",
+            "athleteId": "painija-040798",
+            "category": "TP kokemusta",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041189",
+            "athleteId": "painija-033107",
+            "category": "TP kokemusta",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041190",
+            "athleteId": "painija-014425",
+            "category": "TP kokemusta",
+            "weight": "37"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041191",
+            "athleteId": "painija-016040",
+            "category": "TP kokemusta",
+            "weight": "37"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041192",
+            "athleteId": "painija-040802",
+            "category": "TP kokemusta",
+            "weight": "37"
+          }
+        ],
+        "matches": [
+          {
+            "id": "ottelu-d3997837b23be9bd1756",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "17",
+            "round": "N 1. Kierros",
+            "red": "tulos-041134",
+            "blue": "tulos-041135",
+            "winner": "tulos-041134",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672417beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0003.htm"
+          },
+          {
+            "id": "ottelu-2d6392dbf0c15c64c8fa",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "17",
+            "round": "N 2. Kierros",
+            "red": "tulos-041134",
+            "blue": "tulos-041135",
+            "winner": "tulos-041134",
+            "code": "PV",
+            "points": [
+              6,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672417beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0006.htm"
+          },
+          {
+            "id": "ottelu-cccab837b38741c4ea2d",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "17",
+            "round": "N 3. Kierros",
+            "red": "tulos-041134",
+            "blue": "tulos-041135",
+            "winner": "tulos-041134",
+            "code": "PV",
+            "points": [
+              4,
+              1
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672417beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-816fa73d452a80cb8744",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "20",
+            "round": "N 1. Kierros",
+            "red": "tulos-041137",
+            "blue": "tulos-041138",
+            "winner": "tulos-041137",
+            "code": "PV",
+            "points": [
+              6,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0003.htm"
+          },
+          {
+            "id": "ottelu-8caf4a49a568edddb117",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "20",
+            "round": "N 2. Kierros",
+            "red": "tulos-041136",
+            "blue": "tulos-041138",
+            "winner": "tulos-041136",
+            "code": "PV",
+            "points": [
+              8,
+              3
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0006.htm"
+          },
+          {
+            "id": "ottelu-f2ef480869a35c05ce49",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "20",
+            "round": "N 3. Kierros",
+            "red": "tulos-041136",
+            "blue": "tulos-041137",
+            "winner": "tulos-041136",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-816ba23c58ff192d312e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "23",
+            "round": "N 1. Kierros",
+            "red": "tulos-041146",
+            "blue": "tulos-041143",
+            "winner": "tulos-041143",
+            "code": "YPV",
+            "points": [
+              0,
+              10
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0003.htm"
+          },
+          {
+            "id": "ottelu-96ba325fad96faaf72cb",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "23",
+            "round": "N 2. Kierros",
+            "red": "tulos-041144",
+            "blue": "tulos-041146",
+            "winner": "tulos-041144",
+            "code": "PV",
+            "points": [
+              8,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0006.htm"
+          },
+          {
+            "id": "ottelu-c50e4578086ea1da464a",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "23",
+            "round": "N 3. Kierros",
+            "red": "tulos-041144",
+            "blue": "tulos-041143",
+            "winner": "tulos-041143",
+            "code": "YPV",
+            "points": [
+              2,
+              12
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-3e91ace21c1058c295c1",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "23",
+            "round": "N 3. Kierros",
+            "red": "tulos-041145",
+            "blue": "tulos-041146",
+            "winner": "tulos-041145",
+            "code": "PV",
+            "points": [
+              7,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-91457a1f8590ca492414",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "26",
+            "round": "N 1. Kierros",
+            "red": "tulos-041149",
+            "blue": "tulos-041148",
+            "winner": "tulos-041148",
+            "code": "PV",
+            "points": [
+              0,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672426beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0003.htm"
+          },
+          {
+            "id": "ottelu-9fd1c22cd66b7a43b4a3",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "26",
+            "round": "N 2. Kierros",
+            "red": "tulos-041147",
+            "blue": "tulos-041149",
+            "winner": "tulos-041147",
+            "code": "PV",
+            "points": [
+              6,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672426beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0006.htm"
+          },
+          {
+            "id": "ottelu-3345c309eddb7def89d2",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "26",
+            "round": "N 3. Kierros",
+            "red": "tulos-041148",
+            "blue": "tulos-041147",
+            "winner": "tulos-041147",
+            "code": "PV",
+            "points": [
+              0,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672426beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-4a915e740c1ad8e5261f",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Aloittalijat",
+            "weight": "31",
+            "round": "N 2. Kierros",
+            "red": "tulos-041150",
+            "blue": "tulos-041151",
+            "winner": "tulos-041150",
+            "code": "YPV",
+            "points": [
+              10,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672431beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0006.htm"
+          },
+          {
+            "id": "ottelu-58e3a78d5c1d221307f9",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "25",
+            "round": "N 3. Kierros",
+            "red": "tulos-041154",
+            "blue": "tulos-041153",
+            "winner": "tulos-041153",
+            "code": "SV",
+            "points": [
+              0,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672325beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-efc9b6a6aebbc226b476",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "29",
+            "round": "N 1. Kierros",
+            "red": "tulos-041157",
+            "blue": "tulos-041156",
+            "winner": "tulos-041157",
+            "code": "SV",
+            "points": [
+              4,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672329beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0003.htm"
+          },
+          {
+            "id": "ottelu-6c1541d7a7e8e38cf753",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "29",
+            "round": "N 2. Kierros",
+            "red": "tulos-041157",
+            "blue": "tulos-041156",
+            "winner": "tulos-041156",
+            "code": "PV",
+            "points": [
+              6,
+              8
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672329beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-7b4f24dc553d8702cf6f",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "29",
+            "round": "N 3. Kierros",
+            "red": "tulos-041157",
+            "blue": "tulos-041156",
+            "winner": "tulos-041156",
+            "code": "PV",
+            "points": [
+              1,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672329beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-0c1881f8f5a5db54363e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "27",
+            "round": "N 1. Kierros",
+            "red": "tulos-041158",
+            "blue": "tulos-041159",
+            "winner": "tulos-041158",
+            "code": "PV",
+            "points": [
+              10,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672127beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-3e8c64cc3d2af1cbbffa",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "27",
+            "round": "N 2. Kierros",
+            "red": "tulos-041158",
+            "blue": "tulos-041159",
+            "winner": "tulos-041158",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672127beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-44f78436ef0206f15195",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "31",
+            "round": "N 1. Kierros",
+            "red": "tulos-041161",
+            "blue": "tulos-041162",
+            "winner": "tulos-041161",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672131beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-3d4d1d0eb3b606bbeb65",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "31",
+            "round": "N 2. Kierros",
+            "red": "tulos-041160",
+            "blue": "tulos-041161",
+            "winner": "tulos-041160",
+            "code": "PV",
+            "points": [
+              9,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672131beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-d9cedd8b551a758b83fb",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "31",
+            "round": "N 3. Kierros",
+            "red": "tulos-041162",
+            "blue": "tulos-041160",
+            "winner": "tulos-041160",
+            "code": "YPV",
+            "points": [
+              0,
+              10
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672131beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-48d4a9d797c71447f9f8",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "36",
+            "round": "N 1. Kierros",
+            "red": "tulos-041164",
+            "blue": "tulos-041165",
+            "winner": "tulos-041164",
+            "code": "PV",
+            "points": [
+              11,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672136beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-e74088f18e8e3ee1ba51",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "36",
+            "round": "N 2. Kierros",
+            "red": "tulos-041163",
+            "blue": "tulos-041164",
+            "winner": "tulos-041163",
+            "code": "SV",
+            "points": [
+              2,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672136beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-83913e0d99fc8555d0df",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "36",
+            "round": "N 3. Kierros",
+            "red": "tulos-041165",
+            "blue": "tulos-041163",
+            "winner": "tulos-041163",
+            "code": "PV",
+            "points": [
+              2,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672136beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-ae8f038075a18f5c1656",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "38",
+            "round": "N 3. Kierros",
+            "red": "tulos-041166",
+            "blue": "tulos-041167",
+            "winner": "tulos-041166",
+            "code": "PV",
+            "points": [
+              12,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672138beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-b5fcd2137176d71c6ad1",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "44",
+            "round": "N 1. Kierros",
+            "red": "tulos-041169",
+            "blue": "tulos-041170",
+            "winner": "tulos-041169",
+            "code": "SV",
+            "points": [
+              8,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672144beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-2687d2f2613592d5db38",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "44",
+            "round": "N 2. Kierros",
+            "red": "tulos-041171",
+            "blue": "tulos-041169",
+            "winner": "tulos-041169",
+            "code": "SV",
+            "points": [
+              0,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672144beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-0390ca4fd48281b0cf8e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "44",
+            "round": "N 3. Kierros",
+            "red": "tulos-041170",
+            "blue": "tulos-041171",
+            "winner": "tulos-041170",
+            "code": "SV",
+            "points": [
+              6,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672144beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-b21f017e77b408f4ffbd",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "49",
+            "round": "N 1. Kierros",
+            "red": "tulos-041174",
+            "blue": "tulos-041172",
+            "winner": "tulos-041172",
+            "code": "YPV",
+            "points": [
+              0,
+              10
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672149beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-dd54fb0819c824cbee31",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "49",
+            "round": "N 2. Kierros",
+            "red": "tulos-041173",
+            "blue": "tulos-041174",
+            "winner": "tulos-041173",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672149beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-80b4cef43b43e5442d07",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "49",
+            "round": "N 3. Kierros",
+            "red": "tulos-041172",
+            "blue": "tulos-041173",
+            "winner": "tulos-041172",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672149beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-02cc7a9a83433860ce00",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "58",
+            "round": "N 2. Kierros",
+            "red": "tulos-041176",
+            "blue": "tulos-041175",
+            "winner": "tulos-041175",
+            "code": "PV",
+            "points": [
+              0,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672158beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-978fc9e27415c81e6617",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "20",
+            "round": "N 1. Kierros",
+            "red": "tulos-041179",
+            "blue": "tulos-041178",
+            "winner": "tulos-041179",
+            "code": "PV",
+            "points": [
+              9,
+              8
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672220beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-7c4f68f0e3df692fe2d7",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "20",
+            "round": "N 2. Kierros",
+            "red": "tulos-041179",
+            "blue": "tulos-041178",
+            "winner": "tulos-041178",
+            "code": "SV",
+            "points": [
+              10,
+              9
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672220beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-aa38329906343d6fbf0c",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "20",
+            "round": "N 3. Kierros",
+            "red": "tulos-041179",
+            "blue": "tulos-041178",
+            "winner": "tulos-041178",
+            "code": "SV",
+            "points": [
+              12,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672220beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-ae165e9e5a646fe8379c",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 1. Kierros",
+            "red": "tulos-041182",
+            "blue": "tulos-041181",
+            "winner": "tulos-041181",
+            "code": "PV",
+            "points": [
+              4,
+              7
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-1f7dfc07b11e4b154f0e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 2. Kierros",
+            "red": "tulos-041182",
+            "blue": "tulos-041180",
+            "winner": "tulos-041182",
+            "code": "PV",
+            "points": [
+              10,
+              8
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-7dfe7305f855ee8ba3cc",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 2. Kierros",
+            "red": "tulos-041181",
+            "blue": "tulos-041183",
+            "winner": "tulos-041181",
+            "code": "SV",
+            "points": null,
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-530c3022200ba670260e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "22",
+            "round": "N 3. Kierros",
+            "red": "tulos-041181",
+            "blue": "tulos-041180",
+            "winner": "tulos-041180",
+            "code": "YPV",
+            "points": [
+              2,
+              12
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-a77562c67e0195cb6852",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "24",
+            "round": "N 1. Kierros",
+            "red": "tulos-041186",
+            "blue": "tulos-041184",
+            "winner": "tulos-041186",
+            "code": "PV",
+            "points": [
+              8,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672224beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-15cabc257638649bc9ed",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "24",
+            "round": "N 3. Kierros",
+            "red": "tulos-041184",
+            "blue": "tulos-041185",
+            "winner": "tulos-041184",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672224beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-9bfe428df8f591028e8a",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "27",
+            "round": "N 1. Kierros",
+            "red": "tulos-041187",
+            "blue": "tulos-041189",
+            "winner": "tulos-041187",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672227beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-2819b7182aa18df3ae17",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "27",
+            "round": "N 2. Kierros",
+            "red": "tulos-041188",
+            "blue": "tulos-041187",
+            "winner": "tulos-041187",
+            "code": "PV",
+            "points": [
+              0,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672227beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-b6ff132af72f9de0617d",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "27",
+            "round": "N 3. Kierros",
+            "red": "tulos-041189",
+            "blue": "tulos-041188",
+            "winner": "tulos-041188",
+            "code": "PV",
+            "points": [
+              2,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672227beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-4a165251414279c4b3e1",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "37",
+            "round": "N 1. Kierros",
+            "red": "tulos-041192",
+            "blue": "tulos-041191",
+            "winner": "tulos-041191",
+            "code": "PV",
+            "points": [
+              4,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672237beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0002.htm"
+          },
+          {
+            "id": "ottelu-8d8aa270fdf75bc1587b",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "37",
+            "round": "N 2. Kierros",
+            "red": "tulos-041190",
+            "blue": "tulos-041192",
+            "winner": "tulos-041190",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672237beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-a06dc7bb80e92e232834",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "TP kokemusta",
+            "weight": "37",
+            "round": "N 3. Kierros",
+            "red": "tulos-041191",
+            "blue": "tulos-041190",
+            "winner": "tulos-041190",
+            "code": "PV",
+            "points": [
+              3,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672237beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          }
+        ],
+        "excluded": [
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041139",
+              "tulos-041136"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041139",
+              "tulos-041137"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041139",
+              "tulos-041138"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672420beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041140",
+              "tulos-041142"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672422beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041141",
+              "tulos-041140"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672422beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041142",
+              "tulos-041141"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672422beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041144",
+              "tulos-041145"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041145",
+              "tulos-041143"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672423beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041151",
+              "tulos-041152"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672431beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041152",
+              "tulos-041150"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672431beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041155",
+              "tulos-041154"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672325beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041153",
+              "tulos-041155"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672325beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041168",
+              "tulos-041166"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672138beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041167",
+              "tulos-041168"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672138beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041175",
+              "tulos-041177"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672158beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041177",
+              "tulos-041176"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672158beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041180",
+              "tulos-041183"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041182",
+              "tulos-041183"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672222beg.htm",
+            "reason": "Voittotavan lyhenne vaatii tarkistamista: KL"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "people": [
+              "tulos-041185",
+              "tulos-041186"
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672224beg.htm",
+            "reason": "Lähdeluetteloiden nimet tai ottelutulokset eroavat"
+          }
+        ],
+        "issues": [
+          {
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672127beg.htm",
+            "reason": "Ottelutulos puuttuu tai on epäselvä",
+            "position": 8
+          },
+          {
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721NR0540.htm",
+            "reason": "Ottelutulos puuttuu tai on epäselvä",
+            "position": 11
+          },
+          {
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN137975436721NR0541.htm",
+            "reason": "Ottelutulos puuttuu tai on epäselvä",
+            "position": 11
+          }
+        ]
+      },
+      "after": {
+        "meta": {
+          "key": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+          "title": "HPM Puuropainit 2026",
+          "details": "Helsinki, 19/12/2026",
+          "year": 2026,
+          "stats": {
+            "candidateMatches": 68,
+            "accepted": 36,
+            "excluded": 32,
+            "unmatchedNumbered": 0,
+            "unreadable": 1
+          },
+          "comparisonMethod": "numbered-list"
+        },
+        "participants": [
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041134",
+            "athleteId": "painija-040744",
+            "category": "Aloittalijat",
+            "weight": "17"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041135",
+            "athleteId": "painija-040745",
+            "category": "Aloittalijat",
+            "weight": "17"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041136",
+            "athleteId": "painija-040746",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041137",
+            "athleteId": "painija-040747",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041138",
+            "athleteId": "painija-040748",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041139",
+            "athleteId": "painija-040749",
+            "category": "Aloittalijat",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041140",
+            "athleteId": "painija-040750",
+            "category": "Aloittalijat",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041141",
+            "athleteId": "painija-040751",
+            "category": "Aloittalijat",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041142",
+            "athleteId": "painija-040752",
+            "category": "Aloittalijat",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041143",
+            "athleteId": "painija-040753",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041144",
+            "athleteId": "painija-040754",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041145",
+            "athleteId": "painija-040755",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041146",
+            "athleteId": "painija-040756",
+            "category": "Aloittalijat",
+            "weight": "23"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041147",
+            "athleteId": "painija-040757",
+            "category": "Aloittalijat",
+            "weight": "26"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041148",
+            "athleteId": "painija-040758",
+            "category": "Aloittalijat",
+            "weight": "26"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041149",
+            "athleteId": "painija-040759",
+            "category": "Aloittalijat",
+            "weight": "26"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041150",
+            "athleteId": "painija-040760",
+            "category": "Aloittalijat",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041151",
+            "athleteId": "painija-040761",
+            "category": "Aloittalijat",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041152",
+            "athleteId": "painija-040762",
+            "category": "Aloittalijat",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041153",
+            "athleteId": "painija-040763",
+            "category": "Kokeneemmat",
+            "weight": "25"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041154",
+            "athleteId": "painija-015827",
+            "category": "Kokeneemmat",
+            "weight": "25"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041155",
+            "athleteId": "painija-033096",
+            "category": "Kokeneemmat",
+            "weight": "25"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041156",
+            "athleteId": "painija-000911",
+            "category": "Kokeneemmat",
+            "weight": "29"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041157",
+            "athleteId": "painija-000891",
+            "category": "Kokeneemmat",
+            "weight": "29"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041158",
+            "athleteId": "painija-000613",
+            "category": "Seuramestaruus",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041159",
+            "athleteId": "painija-000887",
+            "category": "Seuramestaruus",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041160",
+            "athleteId": "painija-000889",
+            "category": "Seuramestaruus",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041161",
+            "athleteId": "painija-000920",
+            "category": "Seuramestaruus",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041162",
+            "athleteId": "painija-000896",
+            "category": "Seuramestaruus",
+            "weight": "31"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041163",
+            "athleteId": "painija-040773",
+            "category": "Seuramestaruus",
+            "weight": "36"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041164",
+            "athleteId": "painija-008353",
+            "category": "Seuramestaruus",
+            "weight": "36"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041165",
+            "athleteId": "painija-000898",
+            "category": "Seuramestaruus",
+            "weight": "36"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041166",
+            "athleteId": "painija-000925",
+            "category": "Seuramestaruus",
+            "weight": "38"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041167",
+            "athleteId": "painija-000586",
+            "category": "Seuramestaruus",
+            "weight": "38"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041168",
+            "athleteId": "painija-000931",
+            "category": "Seuramestaruus",
+            "weight": "38"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041169",
+            "athleteId": "painija-000588",
+            "category": "Seuramestaruus",
+            "weight": "44"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041170",
+            "athleteId": "painija-040780",
+            "category": "Seuramestaruus",
+            "weight": "44"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041171",
+            "athleteId": "painija-040781",
+            "category": "Seuramestaruus",
+            "weight": "44"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041172",
+            "athleteId": "painija-000608",
+            "category": "Seuramestaruus",
+            "weight": "49"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041173",
+            "athleteId": "painija-040783",
+            "category": "Seuramestaruus",
+            "weight": "49"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041174",
+            "athleteId": "painija-014436",
+            "category": "Seuramestaruus",
+            "weight": "49"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041175",
+            "athleteId": "painija-000032",
+            "category": "Seuramestaruus",
+            "weight": "58"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041176",
+            "athleteId": "painija-000573",
+            "category": "Seuramestaruus",
+            "weight": "58"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041177",
+            "athleteId": "painija-040787",
+            "category": "Seuramestaruus",
+            "weight": "58"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041178",
+            "athleteId": "painija-040788",
+            "category": "TP kokemusta",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041179",
+            "athleteId": "painija-014382",
+            "category": "TP kokemusta",
+            "weight": "20"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041180",
+            "athleteId": "painija-015810",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041181",
+            "athleteId": "painija-014379",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041182",
+            "athleteId": "painija-040792",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041183",
+            "athleteId": "painija-033083",
+            "category": "TP kokemusta",
+            "weight": "22"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041184",
+            "athleteId": "painija-040794",
+            "category": "TP kokemusta",
+            "weight": "24"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041185",
+            "athleteId": "painija-014401",
+            "category": "TP kokemusta",
+            "weight": "24"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041186",
+            "athleteId": "painija-014390",
+            "category": "TP kokemusta",
+            "weight": "24"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041187",
+            "athleteId": "painija-040797",
+            "category": "TP kokemusta",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041188",
+            "athleteId": "painija-040798",
+            "category": "TP kokemusta",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041189",
+            "athleteId": "painija-033107",
+            "category": "TP kokemusta",
+            "weight": "27"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041190",
+            "athleteId": "painija-014425",
+            "category": "TP kokemusta",
+            "weight": "37"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041191",
+            "athleteId": "painija-016040",
+            "category": "TP kokemusta",
+            "weight": "37"
+          },
+          {
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "resultId": "tulos-041192",
+            "athleteId": "painija-040802",
+            "category": "TP kokemusta",
+            "weight": "37"
+          }
+        ],
+        "matches": [
+          {
+            "id": "ottelu-58e3a78d5c1d221307f9",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "25",
+            "round": "N 3. Kierros",
+            "red": "tulos-041154",
+            "blue": "tulos-041153",
+            "winner": "tulos-041153",
+            "code": "SV",
+            "points": [
+              0,
+              4
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672325beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-efc9b6a6aebbc226b476",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "29",
+            "round": "N 1. Kierros",
+            "red": "tulos-041157",
+            "blue": "tulos-041156",
+            "winner": "tulos-041157",
+            "code": "SV",
+            "points": [
+              4,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672329beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0003.htm"
+          },
+          {
+            "id": "ottelu-6c1541d7a7e8e38cf753",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "29",
+            "round": "N 2. Kierros",
+            "red": "tulos-041157",
+            "blue": "tulos-041156",
+            "winner": "tulos-041156",
+            "code": "PV",
+            "points": [
+              6,
+              8
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672329beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0005.htm"
+          },
+          {
+            "id": "ottelu-7b4f24dc553d8702cf6f",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Kokeneemmat",
+            "weight": "29",
+            "round": "N 3. Kierros",
+            "red": "tulos-041157",
+            "blue": "tulos-041156",
+            "winner": "tulos-041156",
+            "code": "PV",
+            "points": [
+              1,
+              6
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672329beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0008.htm"
+          },
+          {
+            "id": "ottelu-0c1881f8f5a5db54363e",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "27",
+            "round": "N 1. Kierros",
+            "red": "tulos-041158",
+            "blue": "tulos-041159",
+            "winner": "tulos-041158",
+            "code": "PV",
+            "points": [
+              10,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672127beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-3e8c64cc3d2af1cbbffa",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "27",
+            "round": "N 2. Kierros",
+            "red": "tulos-041158",
+            "blue": "tulos-041159",
+            "winner": "tulos-041158",
+            "code": "PV",
+            "points": [
+              4,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672127beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-44f78436ef0206f15195",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "31",
+            "round": "N 1. Kierros",
+            "red": "tulos-041161",
+            "blue": "tulos-041162",
+            "winner": "tulos-041161",
+            "code": "SV",
+            "points": [
+              4,
+              0
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672131beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-3d4d1d0eb3b606bbeb65",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "31",
+            "round": "N 2. Kierros",
+            "red": "tulos-041160",
+            "blue": "tulos-041161",
+            "winner": "tulos-041160",
+            "code": "PV",
+            "points": [
+              9,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672131beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0004.htm"
+          },
+          {
+            "id": "ottelu-d9cedd8b551a758b83fb",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "31",
+            "round": "N 3. Kierros",
+            "red": "tulos-041162",
+            "blue": "tulos-041160",
+            "winner": "tulos-041160",
+            "code": "YPV",
+            "points": [
+              0,
+              10
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672131beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0007.htm"
+          },
+          {
+            "id": "ottelu-48d4a9d797c71447f9f8",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "36",
+            "round": "N 1. Kierros",
+            "red": "tulos-041164",
+            "blue": "tulos-041165",
+            "winner": "tulos-041164",
+            "code": "PV",
+            "points": [
+              11,
+              2
+            ],
+            "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN13797543672136beg.htm",
+            "comparisonSource": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/FIN1379754367KF0001.htm"
+          },
+          {
+            "id": "ottelu-e74088f18e8e3ee1ba51",
+            "competition": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+            "category": "Seuramestaruus",
+            "weight": "36",
+            "round": "N 2. Kierros",
+            "red": "tulos-041163",
+            "blue": "tulos-041164",
+            "winner": "tulos-041163",
+            "code": "PV",
             "points": [
               2,
               0
