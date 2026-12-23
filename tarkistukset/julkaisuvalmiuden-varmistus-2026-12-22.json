@@ -540,5 +540,28 @@
     "functionalBrowser": 78,
     "reviewBrowser": 21,
     "fetchCache": 2
+  },
+  "followup20261223": {
+    "failedRun": 50997951928,
+    "cause": "Profile counter style prevented long labels from wrapping at double text size in iPhone WebKit",
+    "fix": "Bound counter labels to card width and allow long words to wrap; assert text rectangles as well as document width",
+    "athleteNavigation": {
+      "fi": [
+        "Sijoitukset",
+        "Ottelut"
+      ],
+      "en": [
+        "Placements",
+        "Bouts"
+      ],
+      "sv": [
+        "Placeringar",
+        "Matcher"
+      ]
+    },
+    "browserTests": 54,
+    "browserRetries": 0,
+    "nodeTests": 34,
+    "published": false
   }
 }

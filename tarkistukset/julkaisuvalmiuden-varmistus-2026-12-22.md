@@ -57,3 +57,19 @@ Commit-viesti: `Fix full-data restoration, incomplete source reviews and enlarge
 - Seuranta ja tulokset: suunnitelmat/julkaisua-edeltava-varmistus-2026-12-22.md sekä tämä raportti ja samanniminen JSON.
 
 Edellinen iPhone-/työnkulkukorjaus on commitissa 853d3d27, viesti `Fix iPhone profile taps and stabilize protected data publication`, yhdistetty PR:ssä #133. Sen tiedostot ovat nähtävissä commitin muutoksissa; tämän erän diff sisältää vain yllä listatut lisäkorjaukset. Molempien julkaisut varmistetaan pakollisilla testeillä ennen valmiiksi ilmoittamista.
+
+## Jatkokorjaus 23.12.2026
+
+PR:n #134 ensimmäinen pakollinen ajo [50997951928](https://github.com/oisparamia-sys/painijasivusto/actions/runs/50997951928) epäonnistui iPhone/WebKitin suurennetun tekstin testissä Profiili-näkymässä, myös uusintayrityksellä. Testin jäljityksen kuvakaappaus osoitti suosikkilaskurien tekstien ylivuodon. `profile-hub.css`-tiedoston tarkempi ulkoasusääntö kumosi aiemman `overflow-wrap:anywhere`-määrityksen. Se palautettiin ja tekstille annettiin kortin leveyden mukainen enimmäisleveys. Testi mittaa nyt erikseen laskurien tekstialueet ja odottaa myös viiveellä avautuvan suostumuskortin, joten suoritusnopeus ei jätä sitä satunnaisesti pois.
+
+Käyttäjän samana päivänä pyytämä Painija-valikon **Tulokset → Sijoitukset** toteutettiin. **Ottelut** säilyy toisena vaihtoehtona. Englanniksi uusi nimi on **Placements**, ruotsiksi **Placeringar**. Reittejä, hakuja tai kilpailujen tulosvälilehtiä ei muutettu. Valinta testataan myös ennen aineiston latauksen valmistumista.
+
+Jatkokorjauksen tiedostot: `index.html`, `translations.js`, `profile-hub.css`, `tools/browser-tests/athlete-navigation.spec.cjs`, `tools/browser-tests/prelaunch-accessibility.spec.cjs`, muodostetut `pwa-assets.json` ja `sw.js` sekä tämä raportti, sen JSON ja nykyinen suunnitelma. Commit-viesti: `Fix enlarged profile counters and rename athlete results to placements`.
+
+Ensimmäinen erä #133 on todistetusti julkaistu commitissa `6cf885d551533f35c51ccd0555d7d233a57678f6` (päähaaran testit ja julkaisu 50996842437). Julkisen sivun tarkistuksessa kaikki 81 ohjelmistotiedostoa ja 42 tulososaa täsmäsivät, neljä selainkokoonpanoa läpäisi profiililinkit, päivitystarkistuksen ja tallennettujen tietojen käytön ilman verkkoa. WebKitin julkinen offline-koe käytti varmennettua oikeaa välimuistia ja verkon estävää lataajaa; oikean pysäytetyn palvelimen offline-koe on erillisessä pysyvässä regressiosarjassa.
+
+Lisäksi olemassa oleva varmuuskopio nro 125 palautettiin eristetyssä harjoituksessa. Kaikki 41 244 sijoitusta, 58 183 ottelua, rekisteri ja 18 878 lähdeversiota säilyivät; SQLite-eheys oli `ok`, kaikki 42 tulososaa varmistettiin eikä alkuperäiseen aineistoon kirjoitettu.
+
+Uuden erän julkaisua ei päätellä paikallisista testeistä. Lopullinen julkaisutunnus ja julkisen sivun tarkistus ilmoitetaan erikseen vasta onnistuneen Pages-julkaisun jälkeen.
+
+Jatkokorjauksen paikalliset tarkistukset: **54/54 selainkoetta** (kolme kokoonpanoa, kolme toistoa, `retries=0`) ja **34/34 Node-testiä** onnistuivat. PWA-julkaisuluettelo muodostettiin vientityökalulla ja sen eheystarkistus onnistui. Epäonnistunutta GitHub-ajoa ei merkitty onnistuneeksi eikä tiukkaa testiasetusta muutettu.

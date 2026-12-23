@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "0fe5424e369a26ee617cee22e8931871936820b6ee61e3a8db102d50e06b78d0",
+  "release": "c4e90be15b5cc5fcca8ae638f09efa52029f04c3bd87e530b4b5eaf705fe82fa",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "a9b6d963f2ae8f916709fbba0eba276030ee87840b50e414c7b719ada12d04d7"
+      "sha256": "1d69f8d7cc28d4ab286ba42cfe4b5459d142fb124b5763d8611e04e293f7ad13"
     },
     {
       "file": "kisat-data.js",
@@ -249,7 +249,7 @@
     },
     {
       "file": "profile-hub.css",
-      "sha256": "362204e8f20e3313afad2d0ea1da9dd2b4a845844e0fd920e6624322c950b3ce"
+      "sha256": "b0bd9ecc65cfb99083f84bfe7fb9b745aee1c5fec1a4d8ba5c30050e95f5a265"
     },
     {
       "file": "profile-hub.js",
@@ -325,7 +325,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "cb0f74becf701a2c79bfbb5cbc20a169c4ed113986552af4797215f57089f6a8"
+      "sha256": "0a63e7d79828448cbd9913821382e446549e9f48add6447a783e2dece9a932df"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Julkaisua edeltävä varmistus
 
-Kirjattu ja päivitetty 22.12.2026. Toteutustila: Työn alla. Kohdat ovat tarkistettavia riskejä, eivät ennalta varmistettuja virheitä.
+Kirjattu 22.12.2026, päivitetty 23.12.2026. Toteutustila: Työn alla. Kohdat ovat tarkistettavia riskejä, eivät ennalta varmistettuja virheitä.
 
 ## P1 – ennen julkaisua
 
@@ -29,3 +29,9 @@ Hyödynnä nykyistä toteutusta. Älä muuta tietokannan käyttöoikeuksia tai t
 - Koko oikean aineiston palautuskoe onnistui eristetyssä kopiossa. Mittaus tehty myös julkisella sivulla hitaalla yhteydellä. Ei automaattisia kaksoisprofiileja nykyisessä nimiryhmittelyssä. Ylläpidon palvelinrajat tarkistettu ilman palautesisältöjen lukemista tai tuotantotestiviestejä.
 - Erittely: tarkistukset/julkaisuvalmiuden-varmistus-2026-12-22.md ja .json.
 - Vielä avoinna: kirjalliset lähde-/uudelleenjulkaisuluvat ja olennainen julkaisurajaus, ylläpitäjän henkilökohtainen toinen tekijä ja sitä tukevan kirjautumisen käyttöönotto, palautekanavan vahvemman lähettäjäkohtaisen suojan ratkaisu sekä fyysisten puhelinten / oikean ruudunlukijan kokeet. Suunnitelmaa ei poisteta keskeneräisenä.
+
+## Täsmennys ja jatkotesti 23.12.2026
+
+- Käyttäjän uusi pyyntö: Painija-valikon valinnat ovat **Sijoitukset** ja **Ottelut**. Muutos koskee valitsinta; kilpailuprofiilien Tulokset-välilehtiä ei nimetä uudelleen. Kielivastineet Placements / Placeringar. Prioriteetti: Avoin, toteutetaan tässä korjauserässä.
+- Pakollinen GitHub-koe 50997951928 pysäytti PR:n #134 julkaisun: iPhonen Profiili-laskureiden pitkä teksti ei rivittynyt kaksinkertaisella tekstikoolla. Korjataan yliajava tyylisääntö ja tarkistetaan myös laskuritekstien todelliset tekstirajat, ei vain sivun leveys.
+- Julkaise vasta uusien pakollisten testien jälkeen. Aiemman erän #133 julkaisu ja julkiset neljän selainkokoonpanon tarkistukset onnistuivat 22.12.2026. Käyttöluvat ja muut yllä listatut ulkoiset avoimet kohdat säilyvät keskeneräisinä.

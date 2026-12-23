@@ -6,11 +6,13 @@ async function doubledText(page){await page.evaluate(()=>{
  const sizes=elements.map(element=>[element,parseFloat(getComputedStyle(element).fontSize)]);for(const [element,size]of sizes)element.style.fontSize=size*2+'px';
  });}
 test('public views reflow at double text size and bottom navigation labels stay inside their buttons',async({page})=>{
+ await page.route('**/analytics-config.json*',r=>r.fulfill({json:{version:1,enabled:true}}));
  await ready(page);
+ await expect(page.locator('#stats-consent-panel')).toBeVisible();
  for(const [hash,id]of [['nakyma=home','home-view'],['nakyma=results','search-view'],['nakyma=bouts','bouts-view'],['nakyma=kisat&kisa=4744af6079e918ad070730b9&kisavalilehti=participants','kisat-view'],['nakyma=calendar','calendar-view'],['nakyma=account','account-view'],['nakyma=clubs','clubs-view']]){
   await page.evaluate(hash=>location.hash=hash,hash);await expect(page.locator('#'+id)).toBeVisible();await doubledText(page);
-  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),hash).toBe(true);await expect.poll(()=>page.evaluate(()=>parseFloat(getComputedStyle(document.body).paddingBottom)>=document.querySelector('.view-nav').getBoundingClientRect().height+8)).toBe(true);
-  const clipped=await page.locator('.view-nav button:visible').evaluateAll(buttons=>buttons.flatMap(button=>{const box=button.getBoundingClientRect(),labels=[...button.querySelectorAll('span')].filter(e=>e.getClientRects().length);return labels.flatMap(label=>{const range=document.createRange();range.selectNodeContents(label);return [...range.getClientRects()].some(r=>r.left<box.left-1||r.right>box.right+1||r.top<box.top-1||r.bottom>box.bottom+1)?[label.textContent]:[];});}));expect(clipped,hash).toEqual([]);
+  const overflow=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,elements:[...document.querySelectorAll('body *')].filter(e=>e.getClientRects().length&&e.getBoundingClientRect().right>innerWidth+2).map(e=>({tag:e.tagName,id:e.id,class:e.className,text:e.textContent.slice(0,100),right:e.getBoundingClientRect().right})).slice(-12)}));expect(overflow.scrollWidth,hash+' '+JSON.stringify(overflow)).toBeLessThanOrEqual(overflow.width+2);await expect.poll(()=>page.evaluate(()=>parseFloat(getComputedStyle(document.body).paddingBottom)>=document.querySelector('.view-nav').getBoundingClientRect().height+8)).toBe(true);
+  const clipped=await page.locator('.view-nav button:visible,.account-totals button:visible').evaluateAll(buttons=>buttons.flatMap(button=>{const box=button.getBoundingClientRect(),labels=[...button.querySelectorAll('span')].filter(e=>e.getClientRects().length);return labels.flatMap(label=>{const range=document.createRange();range.selectNodeContents(label);return [...range.getClientRects()].some(r=>r.left<box.left-1||r.right>box.right+1||r.top<box.top-1||r.bottom>box.bottom+1)?[label.textContent]:[];});}));expect(clipped,hash).toEqual([]);
  }
 });
 test('direct athlete and competition URLs survive reload and browser back without changing their target',async({page,context})=>{
