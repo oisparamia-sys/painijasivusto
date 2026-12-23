@@ -85,3 +85,9 @@ Tiedostot: `calendar.js`, `tools/browser-tests/calendar.spec.cjs` ja vientityök
 Päähaaran ajossa 51414486715 iPhone/WebKitin kalenteritesti onnistui toisella yrityksellä. Ensimmäisellä yrityksellä testi luki osoitteen heti sulkemispainalluksen jälkeen ennen selaimen asynkronista `close`-tapahtumaa. Testi odottaa nyt osoitteen päivittymistä Playwrightin ehdollisella tarkistuksella. Tapahtumaikkunan avaaminen, sisältö, sulkeminen ja osoitteen puhdistuminen tarkistetaan edelleen; aikarajaa tai satunnaisten virheiden hylkäämistä ei muutettu.
 
 Tiedostot: `tools/browser-tests/personal-tools.spec.cjs` ja tämä raportti. Commit-viesti: `Wait for calendar close event before checking the URL`.
+
+## Selainkokeiden kokonaisaikaraja 23.12.2026
+
+Korjauspyynnön ajo 51421534202 päättyi, koska koko selainkoesarjan 45 minuutin työnkulkuraja täyttyi testien yhä edetessä. Kyseessä ei ollut yksittäisen testin todettu aikakatkaisu. Kokonaisen sarjan enimmäisaika muutettiin 60 minuuttiin ja koko työn raja 95 minuuttiin, jotta selainten asennukselle ja kaikille kokeille jää erillinen aika. Yksittäisten kokeiden aikarajat, pakolliset kokeet, `failOnFlakyTests` ja haarasuojaus säilyvät. Aikarajan muutos ei korjaa aiemmin havaittua PWA:n satunnaista epäonnistumista, jonka juurisyy on edelleen avoin.
+
+Tiedostot: `.github/workflows/mobile-tests.yml` ja tämä raportti. Commit-viesti: `Allow the complete browser suite to finish on slower runners`.
