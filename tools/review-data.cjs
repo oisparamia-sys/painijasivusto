@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const Q=require('./review-core.cjs');
+const Q=require('./review-core.cjs'),{incompleteBoutChange}=require('../muutosjono.js');
 function loadUnlocked(root='.') {Q.recover(root);const ctx={window:{}};for(const file of ['athlete-registry.js','data.js','ottelut-data.js']){const p=path.join(root,file);if(fs.existsSync(p))vm.runInNewContext(fs.readFileSync(p,'utf8'),ctx,{timeout:15000});}return{R:ctx.window.PainiRegistry,data:ctx.window.PAINI_SHARED_DATA,bouts:ctx.window.PAINI_BOUTS_DATA};}
 function event(bouts,target){const meta=bouts?.competitions.find(c=>c.key===target);return meta?{meta,participants:bouts.participants.filter(p=>p.competition===target),matches:bouts.matches.filter(m=>m.competition===target),excluded:bouts.excluded.filter(e=>e.competition===target),issues:bouts.issues.filter(i=>(i.source||'').startsWith(target.slice(0,target.lastIndexOf('/')+1)))}:null;}
 function validateBouts(data,bouts,R){
@@ -46,6 +46,7 @@ function apply(state,queue,document){
     data=R.importCompetitions(data,[candidate],{autoMergeNames:true,matchBySource:true});
    }else if(p.kind==='bout-event'){
     if(Q.hash(event(bouts,p.target))!==p.beforeHash)throw Error('Ottelut ovat muuttuneet esikatselun jälkeen. Lataa uusi jono.');
+    if(incompleteBoutChange(p))throw Error('Lähdesivujen lataus epäonnistui. Puutteellisen haun ottelupoistoja tai tulosmuutoksia ei voi hyväksyä. Tarkista lähteet onnistuneella haulla.');
     const next=Q.copy(bouts),after=p.after;
     if(after.meta.key!==p.target||after.matches.some(m=>m.competition!==p.target)||after.participants.some(p2=>p2.competition!==p.target))throw Error('Ehdotuksen kilpailuviittaus ei kelpaa');
     next.competitions=next.competitions.filter(c=>c.key!==p.target).concat(after.meta);

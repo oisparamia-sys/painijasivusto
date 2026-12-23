@@ -137,7 +137,7 @@ def collect_event(competition,source):
  participant_index=collections.defaultdict(list)
  for row in competition['rows']:participant_index[(norm(row['category']),str(row['weight']),norm(row['name']),club_key(row['club']))].append(row)
  for pageurl,page,error in source.many(category_urls):
-  if error:issues.append({'source':pageurl,'reason':error});continue
+  if error:issues.append({'source':pageurl,'reason':error,'kind':'fetch-error'});continue
   try:
    check_header(page,competition);groups=html_results(page,participant_only=True)
    uncertain=set()
@@ -171,7 +171,7 @@ def collect_event(competition,source):
   except ValueError as error:issues.append({'source':pageurl,'reason':str(error)})
  weights=[];numbered=[]
  for pageurl,page,error in source.many(list(weight_info)+numbered_urls):
-  if error:issues.append({'source':pageurl,'reason':error});continue
+  if error:issues.append({'source':pageurl,'reason':error,'kind':'fetch-error'});continue
   try:
    check_header(page,competition);rows,failed=parse_bouts(page,pageurl);issues.extend(failed)
    if pageurl in weight_info:
@@ -189,7 +189,7 @@ def collect_event(competition,source):
    if not numbered_urls or person['profile'] in unranked_profiles or key not in roster and (norm(row['category']),row['weight'],norm(person['name']),club_key(person['club'])) in plain_roster:profile_urls.add(person['profile'])
  profiles={}
  for pageurl,page,error in source.many(sorted(profile_urls)):
-  if error:issues.append({'source':pageurl,'reason':error});continue
+  if error:issues.append({'source':pageurl,'reason':error,'kind':'fetch-error'});continue
   try:
    check_header(page,competition);info=profile_info(page);rows,failed=parse_bouts(page,pageurl);issues.extend(failed)
    by_key=collections.defaultdict(list)
@@ -325,11 +325,12 @@ def collect_auto(data,source,previous,year='auto',targets=None):
   match=re.search(r'/(\d{4})/FI/',url)
   selected=(year!='missing' or url not in oldmeta) and bool(match) and ((years is None and url.removeprefix(HOST) in SAMPLES) or (years is not None and int(match[1]) in years))
   selected=selected and (targets is None or url in targets)
-  status='unchanged';reason=None;event=old
+  status='unchanged';reason=None;event=old;source_errors=[]
   if selected:
    try:
     if len(current[url])!=1:raise ValueError('Kilpailua ei löytynyt yksikäsitteisesti')
     candidate=collect_event(current[url][0],source)
+    source_errors=[issue for issue in candidate[4] if issue.get('kind')=='fetch-error']
     if not candidate[2]:raise ValueError('Yhtään ottelua ei voitu vahvistaa')
     # A changed result for an old bout needs manual review, not an automatic overwrite.
     if old:
@@ -337,6 +338,7 @@ def collect_auto(data,source,previous,year='auto',targets=None):
      for m in old[2]:
       new=incoming.get(m['id'])
       if not new or any(new[k]!=m[k] for k in ['red','blue','winner','code','points','category','weight','round','source']):
+       if source_errors:raise ValueError('Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.')
        report['proposals'].append({'target':url,'before':dict(zip(['meta','participants','matches','excluded','issues'],old)),'after':dict(zip(['meta','participants','matches','excluded','issues'],candidate))})
        raise ValueError('Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon')
     meta,people,matches,excluded,issues=candidate
@@ -345,7 +347,7 @@ def collect_auto(data,source,previous,year='auto',targets=None):
    except Exception as error:
     reason=str(error);status='preserved' if old else 'failed'
     result['errors'].append({'source':url,'reason':reason})
-   report['events'].append({'source':url,'status':status,'matches':len(event[2]) if event else 0,'reason':reason})
+   report['events'].append({'source':url,'status':status,'matches':len(event[2]) if event else 0,'reason':reason,**({'sourceErrors':source_errors} if source_errors else {})})
    print(status,url,len(event[2]) if event else 0,reason or '',flush=True)
   if event:
    meta,people,matches,excluded,issues=event

@@ -263,6 +263,7 @@ const PAINI_TRANSLATIONS = [
   ["Valittuja hakuehtoja", "Selected search options", "Valda sökvillkor"],
   ["Rajaa ja järjestä tuloksia", "Filter and sort results", "Filtrera och sortera resultat"],
   ["Tulokset", "Results", "Resultat"],
+  ["Sijoitukset", "Placements", "Placeringar"],
   ["Asetukset", "Settings", "Inställningar"],
   ["Ei hakutuloksia.", "No search results.", "Inga sökresultat."],
   ["Suosikkilista on täynnä. Poista ensin jokin suosikki.", "Your favorites list is full. Remove a favorite first.", "Favoritlistan är full. Ta först bort en favorit."],

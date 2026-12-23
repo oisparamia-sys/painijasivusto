@@ -72,8 +72,8 @@
  .search-help>summary{padding:8px 0;font-size:14px;font-weight:500}
  #selection,#source-line,#result-range,#data-summary{font-size:14px;line-height:1.5;margin:12px 0}
  .result-pagination{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;margin:16px 0}
- .result-pagination button{padding:10px 5px;font-size:14px;white-space:nowrap;min-width:0}
- .result-page{font-size:14px;text-align:center;white-space:nowrap}
+ .result-pagination button{padding:10px 5px;font-size:14px;white-space:normal;overflow-wrap:anywhere;min-width:0}
+ .result-page{font-size:14px;text-align:center;white-space:normal;overflow-wrap:anywhere}
  :is(#results,#wrestler-results) tr{background:var(--phone-card);color:var(--phone-text);border-color:var(--phone-line);padding:16px;gap:10px 12px;border-radius:14px}
  :is(#results,#wrestler-results,#bouts-results) td{font-size:16px;line-height:1.45;min-width:0}
  :is(#results,#wrestler-results,#bouts-results) td::before{font-size:14px;line-height:1.35;color:var(--phone-muted);font-weight:500;margin-bottom:3px}
@@ -158,3 +158,13 @@ html[data-theme=dark] .favorite-star{color:#ffda70;background:#172337}html[data-
 @media(max-width:700px){#wrestler-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#wrestler-summary dt{font-size:14px;line-height:1.3}#wrestler-summary dd{font-size:23px}.notifications{padding:16px}.notifications .actions{display:grid;grid-template-columns:1fr 1fr}.notifications .actions button{font-size:14px;line-height:1.4;padding:10px 6px}.profile-disclosure .coverage-box{padding:0;border:0;margin:12px 0}.profile-year-filter{margin:16px 0}#wrestler-scope{font-size:14px;line-height:1.5}}
 /* Native WebKit menus can otherwise shrink to a 23 px control despite min-height. */
 @media(max-width:700px){select{-webkit-appearance:none;appearance:none;min-height:48px;padding:12px 36px 12px 12px;line-height:1.4;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23526176' stroke-width='1.8'/%3E%3C/svg%3E");background-position:right 12px center;background-size:12px 8px;background-repeat:no-repeat}html[data-theme=dark] select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23c0cde0' stroke-width='1.8'/%3E%3C/svg%3E");background-position:right 12px center;background-size:12px 8px;background-repeat:no-repeat}}
+
+/* Text resizing can make the navigation taller than its default phone size. */
+@media(max-width:700px){
+ html{scroll-padding-bottom:calc(var(--paini-navigation-height,86px) + 24px)}
+ body.public-site{padding-bottom:calc(var(--paini-navigation-height,86px) + 18px)}
+ .view-nav button{min-width:0;max-width:100%}
+ .view-nav .nav-mobile-label{max-width:100%;overflow-wrap:anywhere;white-space:normal;text-align:center}
+}
+/* Closed native disclosures must not contribute off-screen layout in WebKit. */
+.site-settings:not([open])>.header-preferences{display:none}

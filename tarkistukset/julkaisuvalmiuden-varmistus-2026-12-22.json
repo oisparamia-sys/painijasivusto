@@ -1,0 +1,567 @@
+{
+  "checkedAt": "2026-12-22",
+  "restore": {
+    "version": 1,
+    "sourceUntouched": true,
+    "restored": true,
+    "competitions": 354,
+    "integrity": "ok",
+    "foreignKeyErrors": 0,
+    "placements": 41244,
+    "matches": 58183,
+    "sourceVersions": 18878,
+    "sourceFingerprint": "ceaf8f9b6dffc0687802986f8af63a9c5aa61a851856b31f32587d6c3fcee975",
+    "resultPartsVerified": 42,
+    "allPlacementFieldsAndIdsEqual": true,
+    "entireRegistryEqual": true,
+    "allBoutFieldsAndIdsEqual": true,
+    "durationMs": 22207
+  },
+  "publicSlowNetwork": {
+    "version": 1,
+    "checkedAt": "2026-12-22T06:54:31.087Z",
+    "origin": "https://oisparamia-sys.github.io/painijasivusto/",
+    "simulated": true,
+    "physicalDevice": false,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "downloadMbps": 1.6,
+    "uploadMbps": 0.75,
+    "latencyMs": 150,
+    "cpuSlowdown": 6,
+    "cache": "cold browser HTTP cache; service workers disabled",
+    "coldHtmlMs": 2702,
+    "coldCompetitionReadyMs": 15659,
+    "competition": "Helsinki Open",
+    "competitionPlacements": 468,
+    "warmLargestProfileReadyMs": 512,
+    "largestProfilePlacements": 104,
+    "transferredBytes": 1956703
+  },
+  "uncompressedLocalReference": {
+    "version": 1,
+    "checkedAt": "2026-12-22T06:50:51.492Z",
+    "simulated": true,
+    "physicalDevice": false,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "downloadMbps": 1.6,
+    "uploadMbps": 0.75,
+    "latencyMs": 150,
+    "cpuSlowdown": 6,
+    "cache": "cold browser HTTP cache; service workers disabled",
+    "coldHtmlMs": 4103,
+    "coldCompetitionReadyMs": 125027,
+    "competition": "Helsinki Open",
+    "competitionPlacements": 468,
+    "warmLargestProfileReadyMs": 476,
+    "largestProfilePlacements": 104,
+    "transferredBytes": 22028775
+  },
+  "identityAudit": {
+    "checkedAt": "2026-12-22T06:47:49.788Z",
+    "competitions": 354,
+    "results": 41244,
+    "bouts": 58183,
+    "automaticIdentityMerges": [],
+    "renames": [],
+    "separatedNameGroups": [
+      {
+        "name": "Leo Heikkinen",
+        "reason": "Samannimisiä on erotettu eri henkilöiksi; uudet tulokset tarkistetaan."
+      }
+    ],
+    "reviewStatuses": {
+      "withdrawn": 281,
+      "superseded": 4,
+      "approved": 82,
+      "pending": 19
+    },
+    "pending": [
+      {
+        "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+        "kind": "competition",
+        "title": "",
+        "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin."
+      },
+      {
+        "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+        "kind": "competition",
+        "title": "",
+        "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin."
+      },
+      {
+        "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+        "kind": "bout-event",
+        "title": "Helsinki Open Wrestling Tournament 2026",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+        "kind": "competition",
+        "title": "",
+        "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin."
+      },
+      {
+        "id": "aa12cd6b90719940c279a308b85c9d641a2256f1a456fd69fd0daccfa70b6fe8",
+        "kind": "bout-event",
+        "title": "SM-KILPAILUTAPAHTUMA",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "e818e1bf884c2632ff95b260b06d7d129527ee077bb6ed13bbd2aa3dceca8bc1",
+        "kind": "bout-event",
+        "title": "U17 SM-KILPAILUT, NP-VP-KR",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "8c1301266a043bdc88e3136e1d6a8a0be9e86996d2f2c7681279874e628677c9",
+        "kind": "bout-event",
+        "title": "Nokian Pyryn Sarjapainit 2.osakilpailu 2020",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "a9f820e80e2b7368978e773ba61dacb37f7fc3d95e34ad4dc54e8109e3117953",
+        "kind": "bout-event",
+        "title": "Helsinki Open Wrestling Tournament 2021",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "7f4e0511a15c79303b3399b34b3aadc1d196aabdb42953d55e185af3688a8ee8",
+        "kind": "bout-event",
+        "title": "Finlandia Freestyle Cup",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "fcc331760b400ef4737a211086a9bc49ec0c4336d9ca67a598b3fef2bb33ac9a",
+        "kind": "bout-event",
+        "title": "Kotka-painit",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "f2d2ba0d5b8a37dc7339a6da10a20f0d684c7e1f88f044a26840d4d0a8ca0aa3",
+        "kind": "bout-event",
+        "title": "Nokian Pyryn Sarjapainit 4.osakilpailu 2023",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "06a8327b224269789e8472f24519d040edcbb4006ec5550bf67054f9f20ff908",
+        "kind": "bout-event",
+        "title": "Pertsan Painit",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "8f6ad1592bdcd14bd31984d6fd93f20b1c67b0c36dd34fcfd418b162112dbdfb",
+        "kind": "bout-event",
+        "title": "XXX Ollin painit",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "b9c574658b0ab18bacd76832e474a9f282eae55cf00cc413e74cf38b23e8f99e",
+        "kind": "bout-event",
+        "title": "VVV Cup",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "ee2efc48be484ace5df932a9fef73cdf3bfd8b6105a122635fda49830d963b06",
+        "kind": "bout-event",
+        "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2025",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "3930413f9a25a7791b5a068dd9f1293467bf71116bcb09374a93ecd0abc8a910",
+        "kind": "bout-event",
+        "title": "42. Kalle Mäkinen tournament",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "b2715cff3ddae0274b60e5a98eb4a712e2c274f67a0cc4a54138122bfea19ce6",
+        "kind": "bout-event",
+        "title": "Luoman Cup",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      },
+      {
+        "id": "9f454552ee0ba75476ad60e2a1fd4be9962603a2f41f1b2e615269038bfd1e66",
+        "kind": "competition",
+        "title": "",
+        "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin."
+      },
+      {
+        "id": "c48bca56894255682bd0a3834ea5f10154d2dd5ead1553971b28fb73e6cbaf54",
+        "kind": "bout-event",
+        "title": "HPM Puuropainit 2026",
+        "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä."
+      }
+    ]
+  },
+  "pendingProposals": [
+    {
+      "id": "dc2a4f9ea561471b88f849290bc26206c36e857f7c67ec373b77675390035b6c",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220528_Turku/indexFIN.htm",
+      "title": "Turun Voimamiesten ikäkausipainit",
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "metadata": [
+        "categoryStyles",
+        "textSource"
+      ],
+      "createdAt": "2026-12-13T01:27:58.681Z",
+      "lastSeen": "2026-12-20T08:39:30.164Z",
+      "incompleteSourceFetch": false
+    },
+    {
+      "id": "55671f2b350d08fe22ac70dbc935c7210713a0ec3130ec9c585114aa096d66bf",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250426_Vantaa/indexFIN.htm",
+      "title": "Symppispainit+Piirinmestaruuskisat",
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "metadata": [
+        "categoryStyles",
+        "textSource"
+      ],
+      "createdAt": "2026-12-13T01:27:58.808Z",
+      "lastSeen": "2026-12-20T08:39:30.254Z",
+      "incompleteSourceFetch": false
+    },
+    {
+      "id": "54ca20f7bf5690e41c3271f6d21b6d7fd6660a453c4b68dba66530a12d43caee",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "title": "Helsinki Open Wrestling Tournament 2026",
+      "added": 0,
+      "removed": 2,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-13T15:33:53.991Z",
+      "lastSeen": "2026-12-22T04:10:04.605Z",
+      "incompleteSourceFetch": false
+    },
+    {
+      "id": "9c2de6c4aaa182c4a4af1c6ec6a68cace643a02fbe6b1d2a78f14b40a8db7c33",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm",
+      "title": "Helsinki Open Wrestling Tournament 2026",
+      "added": 265,
+      "removed": 1,
+      "changed": 0,
+      "metadata": [
+        "categoryStyles",
+        "styleSources",
+        "importNotes"
+      ],
+      "createdAt": "2026-12-15T02:20:24.257Z",
+      "lastSeen": "2026-12-22T04:01:57.209Z",
+      "incompleteSourceFetch": false
+    },
+    {
+      "id": "aa12cd6b90719940c279a308b85c9d641a2256f1a456fd69fd0daccfa70b6fe8",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm",
+      "title": "SM-KILPAILUTAPAHTUMA",
+      "added": 0,
+      "removed": 17,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.651Z",
+      "lastSeen": "2026-12-20T09:30:34.651Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "e818e1bf884c2632ff95b260b06d7d129527ee077bb6ed13bbd2aa3dceca8bc1",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/DM/2024/FI/240309_Ilmajoki/indexFIN.htm",
+      "title": "U17 SM-KILPAILUT, NP-VP-KR",
+      "added": 0,
+      "removed": 17,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.654Z",
+      "lastSeen": "2026-12-20T09:30:34.654Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "8c1301266a043bdc88e3136e1d6a8a0be9e86996d2f2c7681279874e628677c9",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2020/FI/200215_Nokia/indexFIN.htm",
+      "title": "Nokian Pyryn Sarjapainit 2.osakilpailu 2020",
+      "added": 0,
+      "removed": 6,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.660Z",
+      "lastSeen": "2026-12-20T09:30:34.660Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "a9f820e80e2b7368978e773ba61dacb37f7fc3d95e34ad4dc54e8109e3117953",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2021/FI/211127_Helsinki/indexENG.htm",
+      "title": "Helsinki Open Wrestling Tournament 2021",
+      "added": 0,
+      "removed": 7,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.664Z",
+      "lastSeen": "2026-12-20T09:30:34.664Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "7f4e0511a15c79303b3399b34b3aadc1d196aabdb42953d55e185af3688a8ee8",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2022/FI/220618_Jaervenpaeae/indexFIN.htm",
+      "title": "Finlandia Freestyle Cup",
+      "added": 0,
+      "removed": 19,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.667Z",
+      "lastSeen": "2026-12-20T09:30:34.667Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "fcc331760b400ef4737a211086a9bc49ec0c4336d9ca67a598b3fef2bb33ac9a",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230218_Kotka/indexFIN.htm",
+      "title": "Kotka-painit",
+      "added": 0,
+      "removed": 3,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.669Z",
+      "lastSeen": "2026-12-20T09:30:34.669Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "f2d2ba0d5b8a37dc7339a6da10a20f0d684c7e1f88f044a26840d4d0a8ca0aa3",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230513_Nokia/indexFIN.htm",
+      "title": "Nokian Pyryn Sarjapainit 4.osakilpailu 2023",
+      "added": 0,
+      "removed": 13,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.670Z",
+      "lastSeen": "2026-12-20T09:30:34.670Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "06a8327b224269789e8472f24519d040edcbb4006ec5550bf67054f9f20ff908",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2023/FI/231028_Sodankylae/indexFIN.htm",
+      "title": "Pertsan Painit",
+      "added": 0,
+      "removed": 13,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.671Z",
+      "lastSeen": "2026-12-20T09:30:34.671Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "8f6ad1592bdcd14bd31984d6fd93f20b1c67b0c36dd34fcfd418b162112dbdfb",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2024/FI/240504_Kouvola/indexFIN.htm",
+      "title": "XXX Ollin painit",
+      "added": 0,
+      "removed": 3,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.673Z",
+      "lastSeen": "2026-12-20T09:30:34.673Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "b9c574658b0ab18bacd76832e474a9f282eae55cf00cc413e74cf38b23e8f99e",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2024/FI/241109_Botniahalli/indexFIN.htm",
+      "title": "VVV Cup",
+      "added": 0,
+      "removed": 20,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.676Z",
+      "lastSeen": "2026-12-20T09:30:34.676Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "ee2efc48be484ace5df932a9fef73cdf3bfd8b6105a122635fda49830d963b06",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250118_Nokia/indexFIN.htm",
+      "title": "Nokian Pyryn Sarjapainit 1.osakilpailu 2025",
+      "added": 0,
+      "removed": 3,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.678Z",
+      "lastSeen": "2026-12-20T09:30:34.678Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "3930413f9a25a7791b5a068dd9f1293467bf71116bcb09374a93ecd0abc8a910",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm",
+      "title": "42. Kalle Mäkinen tournament",
+      "added": 0,
+      "removed": 3,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.683Z",
+      "lastSeen": "2026-12-20T09:30:34.683Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "b2715cff3ddae0274b60e5a98eb4a712e2c274f67a0cc4a54138122bfea19ce6",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/251004_Ylistaro/indexFIN.htm",
+      "title": "Luoman Cup",
+      "added": 0,
+      "removed": 14,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T09:30:34.686Z",
+      "lastSeen": "2026-12-20T09:30:34.686Z",
+      "incompleteSourceFetch": true
+    },
+    {
+      "id": "9f454552ee0ba75476ad60e2a1fd4be9962603a2f41f1b2e615269038bfd1e66",
+      "kind": "competition",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "title": "HPM Puuropainit 2026",
+      "added": 19,
+      "removed": 19,
+      "changed": 3,
+      "metadata": [
+        "categoryStyles",
+        "styleSources",
+        "importNotes"
+      ],
+      "createdAt": "2026-12-20T18:41:48.320Z",
+      "lastSeen": "2026-12-22T04:01:57.209Z",
+      "incompleteSourceFetch": false
+    },
+    {
+      "id": "c48bca56894255682bd0a3834ea5f10154d2dd5ead1553971b28fb73e6cbaf54",
+      "kind": "bout-event",
+      "target": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm",
+      "title": "HPM Puuropainit 2026",
+      "added": 1,
+      "removed": 14,
+      "changed": 0,
+      "metadata": [
+        "stats",
+        "excluded",
+        "issues"
+      ],
+      "createdAt": "2026-12-20T18:47:43.436Z",
+      "lastSeen": "2026-12-22T04:10:04.606Z",
+      "incompleteSourceFetch": false
+    }
+  ],
+  "pendingWithFailedSourceFetch": 13,
+  "supabase": {
+    "health": "ACTIVE_HEALTHY",
+    "privateTablesRls": true,
+    "anonymousAndOrdinaryUsersNoDirectPrivateTableGrants": true,
+    "ordinaryAuthenticatedNonAdminRpcDenied": true,
+    "registeredMfaFactors": 0,
+    "feedbackQuota": {
+      "requests": 30,
+      "minutes": 5,
+      "scope": "global"
+    },
+    "productionTestFeedbackSent": false,
+    "permissionsChanged": false
+  },
+  "localTests": {
+    "node": 254,
+    "newBrowserScenarios": 9,
+    "collector": 16,
+    "boutSource": 17,
+    "scanPipeline": 3,
+    "localSecurity": 3,
+    "functionalBrowser": 78,
+    "reviewBrowser": 21,
+    "fetchCache": 2
+  },
+  "followup20261223": {
+    "failedRun": 50997951928,
+    "cause": "Profile counter style prevented long labels from wrapping at double text size in iPhone WebKit",
+    "fix": "Bound counter labels to card width and allow long words to wrap; assert text rectangles as well as document width",
+    "athleteNavigation": {
+      "fi": [
+        "Sijoitukset",
+        "Ottelut"
+      ],
+      "en": [
+        "Placements",
+        "Bouts"
+      ],
+      "sv": [
+        "Placeringar",
+        "Matcher"
+      ]
+    },
+    "browserTests": 54,
+    "browserRetries": 0,
+    "nodeTests": 34,
+    "published": false
+  }
+}

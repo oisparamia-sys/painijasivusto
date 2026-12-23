@@ -12,7 +12,10 @@
   const reset=document.getElementById('reset-filters');if(reset)reset.hidden=!count&&!document.getElementById('search')?.value;
  }
  document.addEventListener('keydown',event=>{if(event.key!=='Escape'||event.defaultPrevented||document.querySelector('dialog[open]'))return;const panel=document.getElementById('site-settings'),toggle=panel?.querySelector('summary');if(panel?.open&&toggle&&getComputedStyle(toggle).display!=='none'){panel.open=false;toggle.focus({preventScroll:true});event.preventDefault();}});
- layout();language();update();media.addEventListener('change',layout);window.addEventListener('paini-language-change',language);
+ const nav=document.querySelector?.('.view-nav');
+ function navigationSpace(){if(!nav)return;const style=document.documentElement.style;if(media.matches)style.setProperty('--paini-navigation-height',Math.ceil(nav.getBoundingClientRect().height)+'px');else style.removeProperty('--paini-navigation-height');}
+ if(nav&&typeof ResizeObserver==='function')new ResizeObserver(navigationSpace).observe(nav);
+ layout();language();update();navigationSpace();media.addEventListener('change',()=>{layout();navigationSpace();});window.addEventListener('paini-language-change',language);
  document.addEventListener('input',update);document.addEventListener('change',update);window.addEventListener('paini-data-ready',update);
  window.PAINI_MOBILE={update};
 })();

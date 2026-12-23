@@ -117,3 +117,10 @@ test('terminal country parentheses are formatting but country or club changes ar
 test('entry-marker parentheses compare equal but different marker numbers remain reviewable',()=>{const {sourceEquivalent}=require('./competition-comparison.cjs'),s=state(),a=s.data.competitions[0];a.rows[0].name='A Testi(1)';const b=clone(a);b.rows[0].name='A Testi1';assert.equal(sourceEquivalent(a,b),true);b.rows[0].name='A Testi2';assert.equal(sourceEquivalent(a,b),false);});
 
 test('equivalence never hides a swap of persistent row identifiers',()=>{const {sourceEquivalent}=require('./competition-comparison.cjs'),s=state(),before=s.data.competitions[0],after=clone(before);for(let i=0;i<2;i++){after.rows[i].resultId=before.rows[1-i].resultId;after.rows[i].athleteId=before.rows[1-i].athleteId;}assert.equal(sourceEquivalent(before,after),false);});
+
+test('partial source fetches cannot authorize old bout removals or score changes, but rejection remains possible',()=>{
+ for(const issue of [{kind:'fetch-error',reason:'unavailable'},{reason:'<urlopen error timed out>'}])for(const mode of ['remove','score']){
+  const s=state(),before=D.event(s.bouts,source),after=clone(before);after.issues=[issue];if(mode==='remove')after.matches=[];else after.matches[0].points=[7,0];const q=queue(),p=Q.propose(q,'bout-event',source,before,after,'partial');const saved=Q.hash(s.bouts);
+  assert.throws(()=>D.apply(s,q,decision(p)),/Puutteellisen haun/);assert.equal(Q.hash(s.bouts),saved);assert.equal(q.proposals[0].status,'pending');assert.equal(D.apply(s,q,decision(p,'reject')).queue.proposals[0].status,'rejected');
+ }
+});

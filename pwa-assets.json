@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "871c380fe9e3dfcfc910a091b0d497dcc549f6f79a843e64227872d62aae78fb",
+  "release": "5455c2beee4361dfaf3289eaa8a3ce349130ca88bd8b0980f023765bb9789212",
   "workerSha256": "8e62a005ef9a5de22f1a2a1c19121148408ab06fd69687ee2bb9d7731db200cd",
   "files": [
     {
@@ -137,11 +137,11 @@
     },
     {
       "file": "calendar.css",
-      "sha256": "d03a5e51a35f0bc68bf911dcd51833b12b6d16a4f5091dfcd936ab28ca1244b3"
+      "sha256": "6f139c944edb861a445ce284a6941f1d0a1c85de3fea05cb4bbbc9615b3519d0"
     },
     {
       "file": "calendar.js",
-      "sha256": "4798abc705f8f7d678f3132970fa9be2a001005aca86c3199cc475ee2cb4965a"
+      "sha256": "fc6ac3d79be9a4015d0acf3674cd2e5b73f97b7f2d03df7a925a0deb0b63edd1"
     },
     {
       "file": "champions.css",
@@ -157,7 +157,7 @@
     },
     {
       "file": "design.css",
-      "sha256": "f18ff1e4286759ff74bc1d2b771947e8cd6feaa18e8e65eec7cf4f7e93abf990"
+      "sha256": "89c78ace0517b4ed18050c8428ea2f8e78f95d462b63727f8833d5766f9e2d21"
     },
     {
       "file": "design.js",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "a9b6d963f2ae8f916709fbba0eba276030ee87840b50e414c7b719ada12d04d7"
+      "sha256": "1d69f8d7cc28d4ab286ba42cfe4b5459d142fb124b5763d8611e04e293f7ad13"
     },
     {
       "file": "kisat-data.js",
@@ -209,11 +209,11 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "cbc76761362257a6234181c4a033681908f22ad4b18fb2f6b0cdc78b82cbcf63"
+      "sha256": "8af1811f0f75bd8a425cf6a133c33f75a47dcfd6cffc87291ff3ca2d04d366fb"
     },
     {
       "file": "mobile.css",
-      "sha256": "d7405c9c20d7dba0fc55134519bd38ec2df1e19ad78354f95d5cee29cd97cc0e"
+      "sha256": "e5bf9c4455b432083089832d15f384b4233f9f3b890b58ca4277593fe0e26588"
     },
     {
       "file": "notices.css",
@@ -249,7 +249,7 @@
     },
     {
       "file": "profile-hub.css",
-      "sha256": "362204e8f20e3313afad2d0ea1da9dd2b4a845844e0fd920e6624322c950b3ce"
+      "sha256": "b0bd9ecc65cfb99083f84bfe7fb9b745aee1c5fec1a4d8ba5c30050e95f5a265"
     },
     {
       "file": "profile-hub.js",
@@ -325,7 +325,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "cb0f74becf701a2c79bfbb5cbc20a169c4ed113986552af4797215f57089f6a8"
+      "sha256": "0a63e7d79828448cbd9913821382e446549e9f48add6447a783e2dece9a932df"
     }
   ]
 }
