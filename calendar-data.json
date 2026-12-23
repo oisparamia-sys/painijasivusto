@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:44:21Z",
+  "updatedAt": "2026-12-23T23:37:27Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2304,10 +2304,16 @@
       "location": "Peräseinäjoki (PeTo)",
       "category": "cup",
       "tags": [],
-      "description": "Mannin Matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup",
+      "description": "Ritola-Halli, Saarentie 2, Peräseinäjoki. Punnitus klo 9–10, avajaiset klo 11.30. Sarjoja U11–U20; ilmoittautuminen 4.1. mennessä.",
       "sourceUrl": "https://www.painiliitto.fi/events/mannin-matsit-ja-lansi-suomen-aluemestaruuskilpailut-ei-viela-myonnetty/",
-      "links": [],
-      "status": "scheduled"
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/09012027_ManninMatsit2027_kilpailukutsu2.pdf"
+        }
+      ],
+      "status": "scheduled",
+      "verifiedAt": "2026-12-23T23:37:27Z"
     },
     {
       "id": "painiliitto-20376-0r",
