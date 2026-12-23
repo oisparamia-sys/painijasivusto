@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "test": "node --test tools/test*.cjs",
-    "test:mobile": "playwright test tools/browser-tests/pwa-update.spec.cjs --project=iphone-webkit --grep \"first migration\" --repeat-each=10 --retries=0 --workers=2"
+    "test:mobile": "playwright test --project=iphone-webkit --retries=0 --workers=2 --max-failures=1"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.1",
