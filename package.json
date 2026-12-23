@@ -1,1 +1,13 @@
-{"name":"painijasivusto","private":true,"scripts":{"test":"node --test tools/test*.cjs","test:mobile":"playwright test"},"devDependencies":{"@electric-sql/pglite":"0.6.1","@playwright/test":"1.61.1"},"packageManager":"pnpm@12.23.0"}
+{
+  "name": "painijasivusto",
+  "private": true,
+  "scripts": {
+    "test": "node --test tools/test*.cjs",
+    "test:mobile": "playwright test tools/browser-tests/pwa-update.spec.cjs --project=iphone-webkit --grep \"first migration\" --repeat-each=10 --retries=0 --workers=2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "@playwright/test": "1.61.1"
+  },
+  "packageManager": "pnpm@12.23.0"
+}

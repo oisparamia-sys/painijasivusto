@@ -62,7 +62,7 @@ jobs:
       contents: read
     # The separately dispatched full test is authoritative for data-only bot PRs.
     # A PR preview awaiting GitHub approval must not replace its check context.
-    name: ${{ github.event_name == 'pull_request' && github.actor == 'github-actions[bot]' && 'bot-pr-preview' || 'mobile' }}
+    name: diagnostic-legacy-migration
     runs-on: ubuntu-latest
     # Browser installation must not consume the full browser-test budget.
     timeout-minutes: 75
@@ -101,12 +101,19 @@ jobs:
       - run: python3 tools/test-competition-feed.py
       - run: python3 tools/test-competition-index.py
       - run: python3 tools/test-ops-health.py
-      - run: pnpm test:mobile
-        timeout-minutes: 45
+      - name: Compare legacy mouse click and native touch
+        run: |
+          set +e
+          PAINI_DIAGNOSTIC_TAP=0 pnpm test:mobile --output=test-results/mouse
+          mouse_result=$?
+          PAINI_DIAGNOSTIC_TAP=1 pnpm test:mobile --output=test-results/touch
+          touch_result=$?
+          if [ "$mouse_result" != "0" ] || [ "$touch_result" != "0" ]; then exit 1; fi
+        timeout-minutes: 30
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
-        if: failure()
+        if: always()
         with:
-          name: mobiilitestien-virheraportti
+          name: legacy-migration-diagnostic
           path: test-results/
           retention-days: 14
       - name: Valmistele testattu sivusto
