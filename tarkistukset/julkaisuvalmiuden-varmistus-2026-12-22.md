@@ -73,3 +73,9 @@ Lisäksi olemassa oleva varmuuskopio nro 125 palautettiin eristetyssä harjoituk
 Uuden erän julkaisua ei päätellä paikallisista testeistä. Lopullinen julkaisutunnus ja julkisen sivun tarkistus ilmoitetaan erikseen vasta onnistuneen Pages-julkaisun jälkeen.
 
 Jatkokorjauksen paikalliset tarkistukset: **54/54 selainkoetta** (kolme kokoonpanoa, kolme toistoa, `retries=0`) ja **34/34 Node-testiä** onnistuivat. PWA-julkaisuluettelo muodostettiin vientityökalulla ja sen eheystarkistus onnistui. Epäonnistunutta GitHub-ajoa ei merkitty onnistuneeksi eikä tiukkaa testiasetusta muutettu.
+
+## Kalenterin suoran linkin jatkokorjaus 23.12.2026
+
+Erillisessä iPhone-diagnostiikassa ajo 51284863253 pysähtyi kalenteritapahtuman jaetun linkin kokeeseen. Kun aiemmin suljetun tapahtumaikkunan viivästynyt `close`-tapahtuma toimitettiin uuden avauksen jälkeen, vanha käsittelijä saattoi poistaa uuden tapahtuman tunnisteen osoitteesta. Sulkemistapahtuma ohitetaan, jos sama ikkuna on ehditty avata uudelleen. Tavallinen sulkeminen poistaa edelleen tapahtuman osoitteesta. Lisätty regressio toistaa myöhäisen tapahtuman tarkoituksellisesti ja tarkistaa myös normaalin sulkemisen. Kalenterin ja henkilökohtaisten toimintojen selainkokeet onnistuivat 63/63 kolmessa selainkokoonpanossa ilman uusintayrityksiä.
+
+Tiedostot: `calendar.js`, `tools/browser-tests/calendar.spec.cjs` ja vientityökalun muodostamat `pwa-assets.json` ja `sw.js` sekä tämä raportti. Commit-viesti: `Keep reopened calendar events open after delayed close`.

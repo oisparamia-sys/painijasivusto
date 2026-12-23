@@ -59,3 +59,10 @@ test('January regional championship Cup stays visible in both filters in every l
  }
  await page.reload();await expect(page.locator('#calendar-type')).toHaveValue('regional');await expect(target).toHaveCount(1);await fits(page);
 });
+
+test('a delayed close event cannot close or erase a newly reopened shared event',async({page})=>{
+ await ready(page);await page.locator('#calendar-events button[data-event-id=sm]').click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();
+ await page.evaluate(()=>{const dialog=document.getElementById('calendar-event-dialog');dialog.close();location.hash='nakyma=calendar&kuukausi=2026-11&kalenteritapahtuma=sm';window.dispatchEvent(new HashChangeEvent('hashchange'));});
+ await expect(page.locator('#calendar-event-dialog')).toBeVisible();await page.waitForTimeout(100);await expect(page.locator('#calendar-event-dialog')).toBeVisible();await expect(page).toHaveURL(/kalenteritapahtuma=sm/);
+ await page.locator('#calendar-event-close').click();await expect(page.locator('#calendar-event-dialog')).toBeHidden();await expect(page).not.toHaveURL(/kalenteritapahtuma=sm/);
+});
