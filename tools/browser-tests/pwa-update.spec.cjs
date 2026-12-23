@@ -40,7 +40,7 @@ for(const failure of ['hash','disconnect'])test('failed '+failure+' update prese
  await page.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();await r.update();});await page.waitForFunction(()=>window.installFailed===true);expect(await page.evaluate(()=>window.installFailed)).toBe(true);await version(page,'A');await expect(page.locator('#pwa-update')).toBeHidden();await server.stop();await page.reload();await version(page,'A');await athleteView(page,'results');await page.locator('#search').fill('Tahir');await expect(page.locator('#results tr').first()).toBeVisible();
  }finally{await server.close();}
 });
-test('the first migration updates legacy tabs without closing them and retains saved preferences',async({context},testInfo)=>{
+for(let legacyCase=0;legacyCase<10;legacyCase++)test('the first migration updates legacy tabs without closing them and retains saved preferences '+legacyCase,async({context},testInfo)=>{
  const recorded=[];await context.exposeBinding('__legacyRecord',({page},value)=>recorded.push({page:context.pages().indexOf(page),...value}));
  await context.addInitScript(()=>{
   const record=value=>window.__legacyRecord({...value,time:Date.now()}).catch(()=>{});let input=false;
