@@ -32,10 +32,17 @@ test('a verified cached calendar stays available when a later source request fai
 test('an unverified update cannot replace the accepted calendar or its filters',async({page})=>{
  const control=await source(page);await page.goto('/index.html#nakyma=calendar&kuukausi=2026-11');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await filters(page);await page.locator('#calendar-search').fill('Rauman');await page.locator('#calendar-search').press('Escape');await page.locator('#calendar-search').blur();control.corrupt();await page.evaluate(()=>window.PAINI_CALENDAR.refresh());await expect(page.locator('#calendar-search')).toHaveValue('Rauman');await expect(page.locator('#calendar-events')).toContainText('Rauman SM-kilpailut');await expect(page.locator('#calendar-events')).not.toContainText('Unverified replacement');await expect(page.locator('#calendar-retry')).toBeVisible();
 });
-test('the calendar and event details fit all four selectable designs',async({page})=>{
- await source(page);for(const slug of ['nykyinen','sinikulta','kuulas','kupari']){
+test('the calendar and event details fit all four selectable designs',async({page,context},testInfo)=>{
+ const recorded=[];await context.exposeBinding('__calendarTrace',(_source,value)=>recorded.push(value));
+ await context.addInitScript(()=>{
+  const record=event=>window.__calendarTrace({...event,time:Date.now(),hash:location.hash}).catch(()=>{});
+  for(const name of ['pointerdown','pointerup','mousedown','mouseup','click'])window.addEventListener(name,event=>record({type:name,target:event.target.id||event.target.tagName,x:event.clientX,y:event.clientY}),true);
+  for(const method of ['close','showModal']){const fn=HTMLDialogElement.prototype[method];HTMLDialogElement.prototype[method]=function(...args){if(this.id==='calendar-event-dialog')record({type:method,open:this.open,stack:new Error().stack});return fn.apply(this,args);};}
+  window.addEventListener('hashchange',()=>record({type:'hashchange'}));window.addEventListener('popstate',()=>record({type:'popstate'}));document.addEventListener('close',event=>{if(event.target.id==='calendar-event-dialog')record({type:'close-event',open:event.target.open});},true);
+ });
+ try{await source(page);for(const slug of ['nykyinen','sinikulta','kuulas','kupari']){
   await page.goto('/index.html?ilme='+slug+'#nakyma=calendar&kuukausi=2026-11');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await fits(page);await page.locator('#calendar-events button').first().click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();expect(await page.locator('#calendar-event-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);await page.locator('#calendar-event-close').click();await page.waitForURL(url=>!url.hash.includes('kalenteritapahtuma'));await expect(page.locator('#calendar-event-dialog')).toBeHidden();
- }
+ }}finally{await testInfo.attach('calendar-event-trace',{body:Buffer.from(JSON.stringify(recorded,null,2)),contentType:'application/json'});}
 });
 test('language and full data refresh preserve the calendar view and selected month',async({page})=>{
  await ready(page,'2026-12');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.locator('#site-settings summary').click();await page.selectOption('#language','en');await page.locator('#site-settings summary').click();await expect(page.locator('#nav-calendar .nav-mobile-label')).toHaveText('Calendar');await expect(page.locator('#calendar-month-title')).toContainText('December');await filters(page);await page.selectOption('#calendar-type','boys-camp');
