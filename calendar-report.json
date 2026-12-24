@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-21909-0r",
+      "eventId": "painiliitto-19570-0r",
       "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "checkedAt": "2026-12-22T23:44:21Z",
+      "checkedAt": "2026-12-23T23:37:27Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -34,31 +34,43 @@
   ],
   "changes": [
     {
-      "id": "painiliitto-21909-0r",
-      "before": null,
-      "after": {
-        "id": "painiliitto-21909-0r",
-        "title": "Himberg-teamin leiri",
-        "start": "2027-01-03",
-        "end": "2027-01-06",
-        "location": "Kuortane OTC",
-        "category": "camp",
+      "id": "painiliitto-19570-0r",
+      "before": {
+        "id": "painiliitto-19570-0r",
+        "title": "Mannin Matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup",
+        "start": "2027-01-09",
+        "end": "2027-01-09",
+        "location": "Peräseinäjoki (PeTo)",
+        "category": "cup",
         "tags": [],
-        "description": "Himberg-teamin maajoukkueleiri. Ensimmäinen harjoitus 3.1. klo 16.30; leiri päättyy 6.1. lounaaseen.",
-        "sourceUrl": "https://www.painiliitto.fi/events/himberg-teamin-leiri-17/",
+        "description": "Mannin Matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup",
+        "sourceUrl": "https://www.painiliitto.fi/events/mannin-matsit-ja-lansi-suomen-aluemestaruuskilpailut-ei-viela-myonnetty/",
+        "links": [],
+        "status": "scheduled"
+      },
+      "after": {
+        "id": "painiliitto-19570-0r",
+        "title": "Mannin Matsit ja Länsi-Suomen aluemestaruuskilpailut - Nuorten Suomi Cup",
+        "start": "2027-01-09",
+        "end": "2027-01-09",
+        "location": "Peräseinäjoki (PeTo)",
+        "category": "cup",
+        "tags": [],
+        "description": "Ritola-Halli, Saarentie 2, Peräseinäjoki. Punnitus klo 9–10, avajaiset klo 11.30. Sarjoja U11–U20; ilmoittautuminen 4.1. mennessä.",
+        "sourceUrl": "https://www.painiliitto.fi/events/mannin-matsit-ja-lansi-suomen-aluemestaruuskilpailut-ei-viela-myonnetty/",
         "links": [
           {
-            "label": "Leirikutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/3.-6.1.2027_Himberg-team_leirikutsu.pdf"
+            "label": "Kilpailukutsu",
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/09012027_ManninMatsit2027_kilpailukutsu2.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-22T23:44:21Z"
+        "verifiedAt": "2026-12-23T23:37:27Z"
       }
     }
   ],
-  "checkedAt": "2026-12-22T23:44:21Z",
+  "checkedAt": "2026-12-23T23:37:27Z",
   "sourceCount": 1,
   "retainedEvents": 174,
-  "baseSha256": "22df5b4df7cb683c66e114cb21a3eaf37c8bf47b2988d2018bb515f49c1056a2"
+  "baseSha256": "98abe7449089e5961fa6e0ebdbdf3d323a9498e4b82da3262ea99f9c825e2d2f"
 }
