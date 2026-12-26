@@ -77,12 +77,70 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
  // Awaiting navigation here could deadlock its fetch on activation itself.
  await prune();
 })()));
+// A standalone window has no browser reload button. Keep this page independent
+// of CacheStorage and the app bundle, and use the normal verified update path.
+function recovery(){
+ const nonce=crypto.randomUUID();
+ const html=`<!doctype html><html lang="fi"><meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Painija.fi – Avaa uudelleen</title>
+ <style nonce="${nonce}">body{font:17px/1.5 system-ui;color:#17191d;background:#f3f3f4;margin:0;border-top:5px solid #bf1520}main{max-width:30rem;margin:10vh auto;padding:24px}button{background:#bf1520;color:white;border:0;border-radius:10px;font:inherit;padding:14px 20px}</style>
+ <main><strong>Painija.fi</strong><h1>Sivusto ei avautunut</h1>
+ <p>Tarkista verkkoyhteys ja yritä uudelleen. Sovellus tarkistaa samalla, onko uusi versio saatavilla.</p>
+ <button id="recover">Yritä uudelleen</button><p role="status" id="progress"></p></main>
+ <script nonce="${nonce}">
+ const button=document.getElementById('recover'),progress=document.getElementById('progress');
+ const sw=navigator.serviceWorker;
+ let pending=false;
+ function retry(){if(pending){pending=false;location.reload();}}
+ sw.addEventListener('controllerchange',retry);
+ sw.addEventListener('message',e=>{
+   if(e.data?.type==='PAINI_PREPARE_UPDATE')e.ports[0]?.postMessage({prepared:e.data.version});
+   if(e.data?.type==='PAINI_APPLY_UPDATE'||e.data?.type==='PAINI_UPDATE_FAILED')retry();
+ });
+ button.onclick=async()=>{
+   pending=button.disabled=true;
+   progress.textContent='Tarkistetaan sivustoversiota…';
+   setTimeout(retry,30000);
+   try{
+     const r=await sw.getRegistration();
+     if(!r.waiting&&!r.installing)await r.update();
+     const installing=r.installing;
+     if(installing)await new Promise(resolve=>{
+       const check=()=>{if(!['installing','parsed'].includes(installing.state))resolve();};
+       installing.addEventListener('statechange',check);check();
+     });
+     if(r.waiting&&pending)r.waiting.postMessage({type:'PAINI_ACTIVATE_UPDATE'});
+     else retry();
+   }catch{retry();}
+ };
+ </script></html>`;
+ return new Response(html,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store',
+   'Content-Security-Policy':"default-src 'none'; script-src 'nonce-"+nonce+"'; style-src 'nonce-"+nonce+"'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"}});
+}
 self.addEventListener('fetch',event=>{
  const request=event.request,url=new URL(request.url);if(request.method!=='GET'||url.origin!==BASE.origin||!url.pathname.startsWith(BASE.pathname))return;
  const relative=url.pathname.slice(BASE.pathname.length);
  if(request.mode==='navigate'){
   const publicPage=['','index.html','offline.html','tietosuoja.html'].includes(relative),file=relative||'index.html';
-  event.respondWith((async()=>{const cache=await caches.open(CACHE);if(publicPage){try{let saved=await cache.match(new URL(file,BASE));if(!saved){const entry=(await manifest()).find(e=>e.file===file);saved=await fetch(new URL(file,BASE),{cache:'no-store'});if(!entry||!saved.ok||await hash(await saved.clone().arrayBuffer())!==entry.sha256)throw Error('shell mismatch');await cache.put(new URL(file,BASE),saved.clone());}await pin(event.resultingClientId,{version:VERSION,protocol:0});return saved;}catch{return(await cache.match(new URL('offline.html',BASE)))||new Response('Sivustoversiota ei voitu ladata. Tarkista verkkoyhteys.',{status:503});}}try{return await fetch(request);}catch{return(await cache.match(new URL('offline.html',BASE)))||new Response('Ei verkkoyhteyttä',{status:503});}})());return;
+  event.respondWith((async()=>{
+   if(!publicPage){
+    try{return await fetch(request);}
+    catch{return (await caches.open(CACHE).then(c=>c.match(new URL('offline.html',BASE))).catch(()=>null))||new Response('Ei verkkoyhteyttä',{status:503});}
+   }
+   try{
+    const cache=await caches.open(CACHE),target=new URL(file,BASE);
+    let saved=await cache.match(target);
+    if(!saved){
+     const entry=(await manifest()).find(e=>e.file===file);
+     saved=await fetch(target,{cache:'no-store'});
+     if(!entry||!saved.ok||await hash(await saved.clone().arrayBuffer())!==entry.sha256)throw Error('shell mismatch');
+     await cache.put(target,saved.clone());
+    }
+    await pin(event.resultingClientId,{version:VERSION,protocol:0});
+    return saved;
+   }catch{return recovery();}
+  })());return;
  }
  // Dataset versions have their own verified loader and are never upgraded here.
  const staticFile=(relative==='manifest.webmanifest'||/^(?:[a-z0-9-]+\.(?:js|css)$|assets\/)/.test(relative))&&!['data.js','ottelut-data.js'].includes(relative);if(!staticFile)return;
