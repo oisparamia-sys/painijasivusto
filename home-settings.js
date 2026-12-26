@@ -69,7 +69,7 @@
   for(const saved of state.clubs){const club=hooks.clubs.find(club=>club.id===saved.id),card=node('article');card.className='feature-card';const title=node('h3'),open=button(club?.name||saved.label,()=>hooks.openClub(saved.id));open.translate='no';open.disabled=!club;title.append(open);card.append(title);
    if(club)card.append(resultList(club.entries));else card.append(node('p','Suosikkia tai sen tuloksia ei löydy nykyisestä aineistosta.'));parent.append(card);
   }
-  if(!parent.children.length)parent.append(node('p','Valitse suosikkipainijat ja -seurat Profiili-kohdasta.'));
+  if(!parent.children.length)parent.append(node('p',document.getElementById('account-view')?'Valitse suosikkipainijat ja -seurat Profiili-kohdasta.':'Valitse suosikkipainijat ja -seurat Muokkaa etusivua -kohdasta.'));
   if($('favorite-athlete')){$('favorite-athlete').hidden=!athleteId;const selected=hasAthlete(athleteId),label=selected?'Poista painija suosikeista':'Lisää painija suosikiksi';$('favorite-athlete').replaceChildren();const icon=node('span',selected?'★':'☆');icon.setAttribute('aria-hidden','true');$('favorite-athlete').append(icon);window.PAINI_CHAMPIONS?.favorite();$('favorite-athlete').setAttribute('aria-label',label);$('favorite-athlete').title=label;$('favorite-athlete').setAttribute('aria-pressed',String(hasAthlete(athleteId)));}
   if($('favorite-club')){$('favorite-club').hidden=!clubId;$('favorite-club').textContent=hasClub(clubId)?'Poista seura suosikeista':'Lisää seura suosikiksi';$('favorite-club').setAttribute('aria-pressed',String(hasClub(clubId)));}
  }

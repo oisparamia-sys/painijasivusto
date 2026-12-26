@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "6edf15ada43e11bd8124c588e27f7e305b6963af8b89a1841dc937b21f3e917e",
+  "release": "94d402ae75853532591693ae0a47db18cf8b7802191cfdc57ca17a75cca9cda4",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -181,7 +181,7 @@
     },
     {
       "file": "home-settings.js",
-      "sha256": "346fd949c79893840e4a97613f1ae7c2bc6725c7b93a1823c996247570a85d56"
+      "sha256": "25359ef68f1cf978649b853f7a396668caf71de18b8e7492cf2d332d95a6306e"
     },
     {
       "file": "i18n.js",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "1d69f8d7cc28d4ab286ba42cfe4b5459d142fb124b5763d8611e04e293f7ad13"
+      "sha256": "a13b737aa8bd950f3e7702a94dc3e6711a46005a9d9d7bc327dac77b240319d6"
     },
     {
       "file": "kisat-data.js",
@@ -197,7 +197,7 @@
     },
     {
       "file": "kisat.css",
-      "sha256": "7333b786653ad3772870687f2a555d17d5ccf1c8266822f572ed061e34f5c0c1"
+      "sha256": "efec959a8c36c19c0784d53954fbd6871fd5fc62cde03a741bf2fde4890fdd04"
     },
     {
       "file": "kisat.js",
@@ -209,7 +209,7 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "8af1811f0f75bd8a425cf6a133c33f75a47dcfd6cffc87291ff3ca2d04d366fb"
+      "sha256": "2093a3ffde2d0f5dcdaade217692f41d4549ca474cfa34225098c47bbae50a8b"
     },
     {
       "file": "mobile.css",
@@ -273,7 +273,7 @@
     },
     {
       "file": "script.js",
-      "sha256": "25c7d644615cbd75d5c9ce79ad4a093ad9fc20b1faaa9b4c8e05cd2f6b6bdb07"
+      "sha256": "39fa17041f8ea7abbfee5718bb5ed99a904d9b92235cdb22f85be17c53b88ef7"
     },
     {
       "file": "search-assist.js",
@@ -321,11 +321,11 @@
     },
     {
       "file": "tietosuoja.html",
-      "sha256": "d4b21b3a8b7bbbe4ff101cfd2ff7ddd189a4f730f9e105dbd19c01209986db7f"
+      "sha256": "70db34b6b422976b60bf3f5618f5c5208666f548368cde339ed7486cd0bcdd44"
     },
     {
       "file": "translations.js",
-      "sha256": "0a63e7d79828448cbd9913821382e446549e9f48add6447a783e2dece9a932df"
+      "sha256": "343ea8b878ee5760c7c77e8d0493c1203d3f2e39af2e99a722cd1febe8923401"
     }
   ]
 }
