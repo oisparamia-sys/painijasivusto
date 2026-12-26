@@ -79,3 +79,15 @@ Jatkokorjauksen paikalliset tarkistukset: **54/54 selainkoetta** (kolme kokoonpa
 Erillisessä iPhone-diagnostiikassa ajo 51284863253 pysähtyi kalenteritapahtuman jaetun linkin kokeeseen. Kun aiemmin suljetun tapahtumaikkunan viivästynyt `close`-tapahtuma toimitettiin uuden avauksen jälkeen, vanha käsittelijä saattoi poistaa uuden tapahtuman tunnisteen osoitteesta. Sulkemistapahtuma ohitetaan, jos sama ikkuna on ehditty avata uudelleen. Tavallinen sulkeminen poistaa edelleen tapahtuman osoitteesta. Lisätty regressio toistaa myöhäisen tapahtuman tarkoituksellisesti ja tarkistaa myös normaalin sulkemisen. Kalenterin ja henkilökohtaisten toimintojen selainkokeet onnistuivat 63/63 kolmessa selainkokoonpanossa ilman uusintayrityksiä.
 
 Tiedostot: `calendar.js`, `tools/browser-tests/calendar.spec.cjs` ja vientityökalun muodostamat `pwa-assets.json` ja `sw.js` sekä tämä raportti. Commit-viesti: `Keep reopened calendar events open after delayed close`.
+
+## Kalenterin linkkitestin ajoitus 23.12.2026
+
+Päähaaran ajossa 51414486715 iPhone/WebKitin kalenteritesti onnistui toisella yrityksellä. Ensimmäisellä yrityksellä testi luki osoitteen heti sulkemispainalluksen jälkeen ennen selaimen asynkronista `close`-tapahtumaa. Testi odottaa nyt osoitteen päivittymistä Playwrightin ehdollisella tarkistuksella. Tapahtumaikkunan avaaminen, sisältö, sulkeminen ja osoitteen puhdistuminen tarkistetaan edelleen; aikarajaa tai satunnaisten virheiden hylkäämistä ei muutettu.
+
+Tiedostot: `tools/browser-tests/personal-tools.spec.cjs` ja tämä raportti. Commit-viesti: `Wait for calendar close event before checking the URL`.
+
+## Selainkokeiden kokonaisaikaraja 23.12.2026
+
+Korjauspyynnön ajo 51421534202 päättyi, koska koko selainkoesarjan 45 minuutin työnkulkuraja täyttyi testien yhä edetessä. Kyseessä ei ollut yksittäisen testin todettu aikakatkaisu. Kokonaisen sarjan enimmäisaika muutettiin 60 minuuttiin ja koko työn raja 95 minuuttiin, jotta selainten asennukselle ja kaikille kokeille jää erillinen aika. Yksittäisten kokeiden aikarajat, pakolliset kokeet, `failOnFlakyTests` ja haarasuojaus säilyvät. Aikarajan muutos ei korjaa aiemmin havaittua PWA:n satunnaista epäonnistumista, jonka juurisyy on edelleen avoin.
+
+Tiedostot: `.github/workflows/mobile-tests.yml` ja tämä raportti. Commit-viesti: `Allow the complete browser suite to finish on slower runners`.
