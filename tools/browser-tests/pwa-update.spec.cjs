@@ -52,3 +52,20 @@ test('lost activation requests recover, stay bounded and retain the working offl
   await pages[0].evaluate(()=>{const original=ServiceWorker.prototype.postMessage;window.__painiBlockedActivations=0;ServiceWorker.prototype.postMessage=function(message,...args){if(message?.type==='PAINI_ACTIVATE_UPDATE'){window.__painiBlockedActivations++;return;}return original.call(this,message,...args);};});server.publish('C');await detect(pages[0]);await pages[0].locator('#pwa-update-now').click();await expect(pages[0].locator('#pwa-settings-status')).toContainText('Päivitys ei valmistunut');const blocked=await pages[0].evaluate(()=>window.__painiBlockedActivations);expect(blocked).toBeGreaterThan(0);expect(blocked).toBeLessThanOrEqual(3);await expect(pages[0].locator('#pwa-settings-apply')).toBeEnabled();await version(pages[0],'B');await pages[0].waitForFunction(()=>window.PAINI_OFFLINE_CACHE?.state==='ready');await server.stop();await pages[0].reload();await version(pages[0],'B');await expect(pages[0].locator('#home-view')).toBeVisible();
  }finally{await server.close();}
 });
+test('app icon can recover after shell eviction and a release change without losing local settings',async({browser})=>{
+ const server=await releases(),context=await browser.newContext({serviceWorkers:'allow',viewport:{width:390,height:844}});
+ try{
+  const page=await context.newPage();
+  await ready(page,server.address+'index.html');
+  await page.evaluate(async()=>{
+    localStorage.setItem('test-kept','yes');
+    for(const key of await caches.keys())if(key.startsWith('paini-shell-'))await caches.delete(key);
+  });
+  server.publish('B');
+  await page.reload();
+  await expect(page.locator('#recover')).toBeVisible();
+  await page.locator('#recover').click();
+  await version(page,'B');
+  expect(await page.evaluate(()=>localStorage.getItem('test-kept'))).toBe('yes');
+ }finally{await context.close();await server.close();}
+});
