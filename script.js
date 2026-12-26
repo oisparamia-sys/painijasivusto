@@ -429,6 +429,10 @@ function updatePageTitle(view) {
 window.addEventListener('paini-language-change',()=>updatePageTitle());
 function showView(view, focus = true, updateUrl = true) {
   clearProfileLinkError();
+  if(view === "account" && !document.getElementById("account-view")){
+    view="home";
+    writeSectionRoute(view,true);
+  }
   if(view === "compare") view = "home";
   if(view === "competitions") view = "results";
   if(view!=="results")clearMissingCompetition();

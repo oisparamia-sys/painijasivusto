@@ -23,3 +23,24 @@ test('clubs open directly from result rows and athlete profiles without losing t
 test('previously saved unavailable favourites remain counted and removable',async({page})=>{
  await page.addInitScript(()=>localStorage.setItem('paini-home-v1',JSON.stringify({version:1,athletes:[{id:'painija-999999',label:'Vanha suosikki'}],clubs:[{id:'poistunut seura',label:'Aiempi seura'}]})));await ready(page);await accountView(page);await page.locator('#account-favorites').evaluate(e=>e.open=true);await expect(page.locator('#account-athlete-count')).toHaveText('1');await expect(page.locator('#home-selected-favorites button').filter({hasText:'Vanha suosikki'})).toBeDisabled();await page.locator('#home-selected-favorites button[aria-label="Poista suosikeista: Vanha suosikki"]').click();await expect(page.locator('#account-athlete-count')).toHaveText('0');await expect(page.locator('#account-club-count')).toHaveText('1');expect((await page.evaluate(()=>window.PAINI_HOME.exportFavorites())).clubs[0].id).toBe('poistunut seura');
 });
+
+test('public navigation keeps favourites and notifications on Home without the account view',async({page})=>{
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ await page.route('https://public.example.test/**',async route=>{
+  const url=new URL(route.request().url());
+  const response=await route.fetch({url:'http://127.0.0.1:8875'+url.pathname+url.search});
+  await route.fulfill({response});
+ });
+ await page.goto('https://public.example.test/#nakyma=account');
+ await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
+ await expect(page.locator('#nav-account,#account-view')).toHaveCount(0);
+ await expect(page.locator('#home-view')).toBeVisible();
+ await expect(page.locator('.view-nav>button')).toHaveCount(4);
+ await expect(page.locator('#home-notifications summary')).toBeVisible();
+ await page.locator('#home-customize summary').first().click();
+ await expect(page.locator('#home-selected-favorites')).toBeVisible();
+ await page.locator('#nav-calendar').click();
+ await expect(page.locator('#calendar-view')).toBeVisible();
+ expect(errors).toEqual([]);
+});

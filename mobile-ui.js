@@ -1,5 +1,14 @@
 "use strict";
 (() => {
+ // Keep the personal dashboard available in local previews only.
+ const preview=location.protocol==='file:'||['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+ const account=document.getElementById('nav-account');
+ if(account&&preview)account.hidden=false;
+ if(account&&!preview){
+  document.getElementById('home-view').append(document.getElementById('home-notifications'));
+  document.getElementById('account-view').remove();
+  account.remove();
+ }
  const media=window.matchMedia('(max-width: 700px)');
  const panels=['kisat-filters','calendar-filter-panel','site-settings','result-filters','profile-share-details','result-help','bouts-help','profile-information','profile-charts','profile-coverage-details'];
  const navigation=['home','athlete','kisat','calendar','account'];
