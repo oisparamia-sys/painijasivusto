@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "22fe15618dfec1fc5653a4833f116eac2b804f8a0c89b4bc7a1a72bfa1bdc6e3",
+  "release": "971050db8af2ede8e5e6fddc35711eb694da6bc5e44f287f88c2404dccbb8538",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -141,7 +141,7 @@
     },
     {
       "file": "calendar.js",
-      "sha256": "2099eb242c172f95eeaa7b66f9bfe040b30efab4c5d4f4e718a3f83a1ccf8574"
+      "sha256": "ef1aa4b06595ff39519678b9350dc37e5477400b4e92236f937a4242c49829cb"
     },
     {
       "file": "champions.css",

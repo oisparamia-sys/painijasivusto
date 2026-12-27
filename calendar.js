@@ -131,7 +131,7 @@
  }
  function setMonth(value,push=true){if(!C.month(value))return;if(dialog.open)dialog.close();suggestions?.close();selected=value;showPast=false;render();if(push){const address=new URL(location.href);address.hash=hashFor(false);history.pushState(null,'',address.href);}window.scrollTo({top:view.offsetTop-16,behavior:'instant'});}
  function refreshCalendar(){lastCheck=0;return load(true);}
- function open(){showPast=false;const desired=route().get('kuukausi');if(C.month(desired))selected=desired;if(route().get('nakyma')==='calendar'){routedType=readFilters();if(loaded){$('calendar-type').value=routedType;routedType='';}}render();return load();}
+ function open(){const desired=route().get('kuukausi');if(C.month(desired))selected=desired;if(route().get('nakyma')==='calendar'){routedType=readFilters();if(loaded){$('calendar-type').value=routedType;routedType='';}}render();return load();}
  function pending(){if(pendingData&&!dialog.open&&!document.activeElement?.matches('#calendar-view input,#calendar-view select'))accept(pendingData);}
  $('calendar-past').addEventListener('click',()=>{showPast=!showPast;render();});
  $('calendar-prev').addEventListener('click',()=>setMonth(C.shift(selected,-1)));$('calendar-next').addEventListener('click',()=>setMonth(C.shift(selected,1)));$('calendar-today').addEventListener('click',()=>setMonth(C.today().slice(0,7)));$('calendar-month').addEventListener('change',e=>setMonth(e.target.value));
@@ -144,7 +144,7 @@
  window.addEventListener('paini-language-change',render);window.addEventListener('online',()=>checkVisible(true));window.addEventListener('focus',()=>checkVisible());document.addEventListener('visibilitychange',()=>checkVisible());
  setInterval(checkVisible,15*60*1000);
  let homeDay=C.today();setInterval(()=>{const day=C.today();if(day!==homeDay){homeDay=day;showPast=false;if(data)render();checkVisible();}},60000);
- window.PAINI_CALENDAR={event:id=>data?.events.find(e=>e.id===id),open,check:checkVisible,refresh:refreshCalendar,close:()=>{if(dialog.open)dialog.close();suggestions?.close();},hashFor,capture:()=>({month:selected,query:$('calendar-search').value,category:$('calendar-type').value}),restore:state=>{if(!state)return;if(C.month(state.month))selected=state.month;if(typeof state.query==='string')$('calendar-search').value=state.query;if(typeof state.category==='string')$('calendar-type').value=state.category;render();}};
+ window.PAINI_CALENDAR={event:id=>data?.events.find(e=>e.id===id),open,check:checkVisible,refresh:refreshCalendar,close:()=>{showPast=false;if(dialog.open)dialog.close();suggestions?.close();},hashFor,capture:()=>({month:selected,query:$('calendar-search').value,category:$('calendar-type').value}),restore:state=>{if(!state)return;if(C.month(state.month))selected=state.month;if(typeof state.query==='string')$('calendar-search').value=state.query;if(typeof state.category==='string')$('calendar-type').value=state.category;render();}};
  suggestions=window.PAINI_SEARCH_ASSIST?.attach('calendar-search',null,()=>data?C.events(data,selected,{category:$('calendar-type').value}).map(e=>({label:e.title+(e.location?' · '+e.location:''),value:e.title,searchValue:C.searchable(e,selected),words:window.PAINI_UTILS.searchWords(C.searchable(e,selected))})):[]);
  $('nav-calendar').addEventListener('click',open);
  if(route().get('nakyma')==='calendar')$('nav-calendar').click();else load();
