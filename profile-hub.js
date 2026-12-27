@@ -39,7 +39,7 @@
  function statusNotice(message){const status=$('account-local-status');status.hidden=false;status.textContent=message;const toast=$('favorite-notice');toast.textContent=message;toast.hidden=false;setTimeout(()=>{if(toast.textContent===message)toast.hidden=true;},5000);}
  addInterestButton($('calendar-share')?.parentElement);addInterestButton($('kisat-share')?.parentElement);
  function onView(name){
-  const inside=name==='account';if(inside!==settingsInside){settingsInside=inside;if(inside){$('account-settings-slot').append(settings);settings.open=false;}else{settingsHome.insertBefore(settings,settingsAnchor.nextSibling);settings.open=innerWidth>700;}}
+  const inside=name==='account';if(inside!==settingsInside){settingsInside=inside;if(inside){$('account-settings-slot').append(settings);settings.open=false;}else{settingsHome.insertBefore(settings,settingsAnchor.nextSibling);settings.open=!matchMedia('(max-width: 700px), (any-pointer: coarse)').matches;}}
   if(inside)render();
  }
  document.addEventListener('click',event=>{

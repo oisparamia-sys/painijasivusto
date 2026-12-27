@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "94d402ae75853532591693ae0a47db18cf8b7802191cfdc57ca17a75cca9cda4",
+  "release": "22fe15618dfec1fc5653a4833f116eac2b804f8a0c89b4bc7a1a72bfa1bdc6e3",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -141,7 +141,7 @@
     },
     {
       "file": "calendar.js",
-      "sha256": "fc6ac3d79be9a4015d0acf3674cd2e5b73f97b7f2d03df7a925a0deb0b63edd1"
+      "sha256": "2099eb242c172f95eeaa7b66f9bfe040b30efab4c5d4f4e718a3f83a1ccf8574"
     },
     {
       "file": "champions.css",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "a13b737aa8bd950f3e7702a94dc3e6711a46005a9d9d7bc327dac77b240319d6"
+      "sha256": "3cbf98787a3e734120351efbe13545b08c6bf3b57911d6f1286da125974a2c37"
     },
     {
       "file": "kisat-data.js",
@@ -209,11 +209,11 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "2093a3ffde2d0f5dcdaade217692f41d4549ca474cfa34225098c47bbae50a8b"
+      "sha256": "3246fcfd3165264c63043c56ed95fad20dedc5713293926afb5bcc8c5a4dbf84"
     },
     {
       "file": "mobile.css",
-      "sha256": "e5bf9c4455b432083089832d15f384b4233f9f3b890b58ca4277593fe0e26588"
+      "sha256": "4605e617d9744b93f888c2161ccf2cc1fe400e6932f9696c7485f6846ba76189"
     },
     {
       "file": "notices.css",
@@ -253,7 +253,7 @@
     },
     {
       "file": "profile-hub.js",
-      "sha256": "46d5bfbed2af78d7eb169c3a2d8f190c91f6dc1a18b123ef64fe00b275a0c9cd"
+      "sha256": "6870a0e6d3b87c506572e8daa2228e3414e07fcfeee258f461c4253b089d3501"
     },
     {
       "file": "pwa.css",

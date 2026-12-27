@@ -1,6 +1,10 @@
 const {test,expect}=require('./_fixtures.cjs'),crypto=require('node:crypto');
 const event=(id,title,start,end,category,links=[])=>({id,title,start,end,category,location:'Rauma',tags:['U17'],description:'Tapahtuman tiedot julkaistaan virallisessa kutsussa.',sourceUrl:'https://www.painiliitto.fi/events/'+id+'/',links,status:'scheduled'});
 const fixture={version:1,updatedAt:'2026-11-28T12:00:00Z',source:'https://www.painiliitto.fi/tapahtumia/',coverage:{complete:true,start:'2026-01-01',end:'2027-12-31'},events:[event('sm','Rauman SM-kilpailut','2026-11-28','2026-11-29','sm',[{label:'Kilpailukutsu',href:'https://www.painiliitto.fi/kutsu.pdf'}]),event('camp','Poikien painileiri','2026-11-30','2026-12-04','boys-camp',[{label:'Leirikutsu',href:'https://www.painiliitto.fi/leiri.pdf'}]),event('women','Naisten kilpailut','2026-12-12','2026-12-12','women-competition'),{...event('cancelled','Peruttu talvileiri','2026-12-30','2027-01-02','camp'),status:'cancelled'}]};
+// Keep the full November/December fixture available regardless of the run date.
+test.beforeEach(async({page})=>{
+ await page.clock.setFixedTime(new Date('2026-11-01T10:00:00Z'));
+});
 async function source(page){
  let payload=structuredClone(fixture),broken=false;
  await page.route('**/calendar-manifest.json',route=>{const raw=JSON.stringify(payload);return route.fulfill({contentType:'application/json',body:JSON.stringify({version:1,file:'calendar-data.json',sha256:broken?'0'.repeat(64):crypto.createHash('sha256').update(raw).digest('hex')})});});
@@ -65,4 +69,39 @@ test('a delayed close event cannot close or erase a newly reopened shared event'
  await page.evaluate(()=>{const dialog=document.getElementById('calendar-event-dialog');dialog.close();location.hash='nakyma=calendar&kuukausi=2026-11&kalenteritapahtuma=sm';window.dispatchEvent(new HashChangeEvent('hashchange'));});
  await expect(page.locator('#calendar-event-dialog')).toBeVisible();await page.waitForTimeout(100);await expect(page.locator('#calendar-event-dialog')).toBeVisible();await expect(page).toHaveURL(/kalenteritapahtuma=sm/);
  await page.locator('#calendar-event-close').click();await expect(page.locator('#calendar-event-dialog')).toBeHidden();await expect(page).not.toHaveURL(/kalenteritapahtuma=sm/);
+});
+
+test('touch tablets keep navigation at the bottom and settings closed',async({page})=>{
+ await page.setViewportSize({width:820,height:1180});
+ await page.route('https://public.example.test/**',async route=>{
+  const url=new URL(route.request().url());
+  const response=await route.fetch({url:'http://127.0.0.1:8875'+url.pathname+url.search});
+  await route.fulfill({response});
+ });
+ await page.goto('https://public.example.test/');
+ await expect(page.locator('.view-nav>button')).toHaveCount(4);
+ for(const [width,height] of [[820,1180],[1180,820],[1366,1024]]){
+  await page.setViewportSize({width,height});
+  await expect(page.locator('.view-nav')).toHaveCSS('position','fixed');
+  await expect(page.locator('#site-settings')).toHaveJSProperty('open',false);
+  await page.locator('#site-settings summary').first().click();
+  await expect(page.locator('#site-settings .header-preferences')).toBeVisible();
+  await page.locator('#site-settings summary').first().click();
+  await page.locator('#nav-calendar').click();
+  await expect(page.locator('#calendar-view')).toBeVisible();
+  await page.locator('#nav-home').click();
+ }
+});
+test('current month keeps ongoing events and offers ended ones separately',async({page})=>{
+ await page.clock.setFixedTime(new Date('2026-12-03T10:00:00Z'));
+ await ready(page,'2026-12');
+ await expect(page.locator('#calendar-events [data-event-id=camp]')).toBeVisible();
+ await page.clock.setFixedTime(new Date('2026-12-05T10:00:00Z'));
+ await page.locator('#calendar-today').click();
+ await expect(page.locator('#calendar-events [data-event-id=camp]')).toHaveCount(0);
+ await expect(page.locator('#calendar-events [data-event-id=women]')).toBeVisible();
+ await page.locator('#calendar-past').click();
+ await expect(page.locator('#calendar-events [data-event-id=camp]')).toBeVisible();
+ await page.locator('#calendar-prev').click();
+ await expect(page.locator('#calendar-events [data-event-id=sm]')).toBeVisible();
 });
