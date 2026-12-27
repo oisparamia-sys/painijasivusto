@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:26:45.172Z",
+  "updatedAt": "2026-12-27T21:20:46.373Z",
   "proposals": [
     {
       "id": "2b6579e5dc506e8a45a72f470c91d726366bcc6d878933176be60907485f7518",
@@ -15181,7 +15181,7 @@
       "afterHash": "45ec2fdbfcd4124558b1f309cbd1611434305b88491c7d378e842b73ce77a970",
       "status": "pending",
       "createdAt": "2026-11-22T03:16:17.229Z",
-      "lastSeen": "2026-12-27T07:36:55.650Z",
+      "lastSeen": "2026-12-27T20:55:10.933Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "TaPs painit 4.12.2025",
@@ -436205,7 +436205,7 @@
       "afterHash": "6e0ddf4441d1874f3d69d98f146e55ffcb2149052ee25a07a89c581db3db6854",
       "status": "pending",
       "createdAt": "2026-12-13T01:27:58.681Z",
-      "lastSeen": "2026-12-27T07:36:55.576Z",
+      "lastSeen": "2026-12-27T20:55:10.824Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Turun Voimamiesten ikäkausipainit",
@@ -686552,7 +686552,7 @@
       "afterHash": "ed4ac90cd6a9974ed3df58887e181cd3a56392bf181bee07c3d02bea1f3fb41c",
       "status": "pending",
       "createdAt": "2026-12-13T01:27:58.808Z",
-      "lastSeen": "2026-12-27T07:36:55.639Z",
+      "lastSeen": "2026-12-27T20:55:10.917Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Symppispainit+Piirinmestaruuskisat",
@@ -748776,7 +748776,7 @@
       "afterHash": "efd1aca0e0da5ebe9c5abfd63f45802c5db96cfa231959a2dec8c63028da11dc",
       "status": "pending",
       "createdAt": "2026-12-13T15:33:53.991Z",
-      "lastSeen": "2026-12-27T08:26:44.055Z",
+      "lastSeen": "2026-12-27T21:20:44.701Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {
@@ -784749,7 +784749,7 @@
       "afterHash": "f279062aaa8a76b8eae2437869f4106ea88cee86ecee02533ad20ba87885b94c",
       "status": "pending",
       "createdAt": "2026-12-15T02:20:24.257Z",
-      "lastSeen": "2026-12-27T07:36:55.679Z",
+      "lastSeen": "2026-12-27T20:55:10.975Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "Helsinki Open Wrestling Tournament 2026",
@@ -1047148,7 +1047148,7 @@
       "target": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250118_Nokia/indexFIN.htm",
       "beforeHash": "1b303cc528f06060a3007dc3c616a4a50db88caa3c991c483e85409ffdca98f0",
       "afterHash": "dedad6e5f15c65cbdb2d6e793972d70a7695f050577f869dcd193ba3a343ccb1",
-      "status": "pending",
+      "status": "withdrawn",
       "createdAt": "2026-12-20T09:30:34.678Z",
       "lastSeen": "2026-12-20T09:30:34.678Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
@@ -1120019,7 +1120019,7 @@
       "afterHash": "fe66e9cc833914de0626a8083f8ab0c0ce7b07f8877a20f53f9076893fc9ead0",
       "status": "pending",
       "createdAt": "2026-12-23T07:27:02.507Z",
-      "lastSeen": "2026-12-27T07:36:55.680Z",
+      "lastSeen": "2026-12-27T20:55:10.976Z",
       "reason": "Kilpailun sijoitukset tai tiedot muuttuivat. Vanhat tulokset säilytettiin.",
       "before": {
         "title": "HPM Puuropainit 2026",
@@ -1121029,7 +1121029,7 @@
       "afterHash": "65ea575f8685a85a97648ccfd5f5cd32d3659764404bb5289cc0bf1224888687",
       "status": "pending",
       "createdAt": "2026-12-23T07:32:10.745Z",
-      "lastSeen": "2026-12-27T08:26:44.055Z",
+      "lastSeen": "2026-12-27T21:20:44.702Z",
       "reason": "Ottelun tulos muuttui tai aiempi ottelu puuttuu lähteestä.",
       "before": {
         "meta": {

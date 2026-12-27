@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T07:36:55.882Z",
+  "checkedAt": "2026-12-27T20:55:11.267Z",
   "updatedAt": "2026-12-20T18:41:48.776Z",
   "competitions": 354,
   "results": 41244,
   "added": 0,
   "changed": 0,
-  "unchanged": 341,
-  "pending": 8,
+  "unchanged": 342,
+  "pending": 7,
   "changes": [],
   "partial": [
     {
@@ -2179,7 +2179,7 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm",
-      "error": "<urlopen error timed out>"
+      "error": "HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2023/FI/231014_Hyvinkaeae/indexFIN.htm",
@@ -2192,10 +2192,6 @@
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm",
       "error": "Tekstitiedoston kilpailuotsikko tai painoluokat puuttuvat"
-    },
-    {
-      "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260221_Sodankylae/indexFIN.htm",
-      "error": "<urlopen error timed out>"
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm",
