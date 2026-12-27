@@ -1,11 +1,11 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-27T07:36:59.374539+00:00
+Tarkistettu: 2026-12-27T15:35:34.584086+00:00
 
 ```json
 {
-  "updated": 336,
-  "preserved": 16,
+  "updated": 350,
+  "preserved": 2,
   "failed": 2,
   "attempted": 354,
   "competitions": 352,
@@ -30,22 +30,8 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/DM/2022/FI/221126_Jyvaeskylae/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/FT/2022/FI/220115_Kouvola/indexENG.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
 - https://turniereklassisch.ringerdb.de/VT/2020/FI/200229_Seinaejoki/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
 - https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — failed: Yhtään ottelua ei voitu vahvistaa
-- https://turniereklassisch.ringerdb.de/VT/2021/FI/211113_Vaasa/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2022/FI/220226_Kemi/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2022/FI/220910_Muhos/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2023/FI/230211_Nokia/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2023/FI/230902_Hyvinkaeae/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2024/FI/240302_Tampere/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2024/FI/240914_Jaervenpaeae/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2024/FI/241012_Hyvinkaeae/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2024/FI/241123_Rauma/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2025/FI/250118_Nokia/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260131_Laihia/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 

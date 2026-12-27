@@ -1,8 +1,8 @@
 # Kilpailuhaku
 
-Lisätty 0, päivitetty 0, ennallaan 341. Osittaisia kilpailuja 59. Hyväksyntäjonossa 8 ehdotusta.
+Lisätty 0, päivitetty 0, ennallaan 342. Osittaisia kilpailuja 59. Hyväksyntäjonossa 7 ehdotusta.
 
-Lähteestä puuttuvat vahvistetut tulokset: 5. Lähde ei lataudu: 4. Tiedot vaativat tarkistamista: 6.
+Lähteestä puuttuvat vahvistetut tulokset: 5. Lähde ei lataudu: 2. Tiedot vaativat tarkistamista: 7.
 
 ## Lisätyt ja päivitetyt (täydellinen tuonti)
 
@@ -80,16 +80,14 @@ Lähteessä on osallistujalista tai tulosluettelo ilman vahvistettuja sijoituksi
 - https://turniereklassisch.ringerdb.de/VT/2023/FI/231014_Hyvinkaeae/indexFIN.htm — Tulosluetteloissa ei ole vielä vahvistettuja sijoituksia
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Kotka/indexFIN.htm — Lähteessä on vain osallistujalistat, ei vahvistettuja tuloksia
 
-## Lähde ei lataudu (4)
+## Lähde ei lataudu (2)
 
 Lähdesivua ei saatu ladattua. Syynä voi olla esimerkiksi puuttuva sivu tai yhteysongelma.
 
 - https://turniereklassisch.ringerdb.de/VT/2020/FI/200125_Nokia/indexFIN.htm — HTTP Error 404: Not Found
-- https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm — <urlopen error timed out>
 - https://turniereklassisch.ringerdb.de/VT/2025/FI/250416_Tampere/indexFIN.htm — HTTP Error 404: Not Found
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260221_Sodankylae/indexFIN.htm — <urlopen error timed out>
 
-## Tiedot vaativat tarkistamista (6)
+## Tiedot vaativat tarkistamista (7)
 
 Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia.
 
@@ -97,5 +95,6 @@ Lähteen rakenne, määrät tai muut tiedot vaativat tarkistamista ennen tuontia
 - https://turniereklassisch.ringerdb.de/DM/2023/FI/230519_KuortaneOTC/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
 - https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
 - https://turniereklassisch.ringerdb.de/VT/2020/FI/200725_Kuortane/indexFIN.htm — Tekstitiedoston osallistujat tai sijoitukset ovat ristiriidassa HTML-tuloslistan kanssa; tarkista lähde
+- https://turniereklassisch.ringerdb.de/VT/2023/FI/230506_Tampere/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
 - https://turniereklassisch.ringerdb.de/VT/2025/FI/250906_Turku/indexENG.htm — Tekstitiedoston kilpailuotsikko tai painoluokat puuttuvat
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261031_Helsinki/indexFIN.htm — HTML-tuloslistan sijoitus ylittää lähteessä ilmoitetun osallistujamäärän
