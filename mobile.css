@@ -168,3 +168,17 @@ html[data-theme=dark] .favorite-star{color:#ffda70;background:#172337}html[data-
 }
 /* Closed native disclosures must not contribute off-screen layout in WebKit. */
 .site-settings:not([open])>.header-preferences{display:none}
+
+/* Keep the tablet content width while providing touch navigation. */
+@media(min-width:701px) and (any-pointer:coarse){
+ html[data-theme] body.public-site{padding-bottom:calc(var(--paini-navigation-height,88px) + 16px)}
+ html[data-theme] .public-site nav.view-nav{
+  position:fixed;inset:auto 0 0;z-index:40;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));margin:0;
+  background:var(--surface,#fff);box-shadow:0 -2px 12px #0002
+ }
+ html[data-theme] .public-site nav.view-nav:has(#nav-account){grid-template-columns:repeat(5,minmax(0,1fr))}
+ html[data-theme] .public-site nav.view-nav button{flex-direction:column;justify-content:center;min-height:60px;min-width:0}
+ html[data-theme] .public-site details#site-settings>summary{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
+ html[data-theme] .public-site details#site-settings>summary svg{display:block}
+}
