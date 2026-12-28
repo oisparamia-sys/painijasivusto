@@ -55,14 +55,25 @@ let restoreGeneration = 0;
 let restoringResults = false;
 let resetRestoreScroll = false;
 const resultUrlFields={haku:'search',vuosi:'result-year',painimuoto:'result-style',hakuseura:'club',sarja:'category',kilpailuvalinta:'competition',jarjestys:'result-sort'};
-function resultRoute(){const params=new URLSearchParams({nakyma:'results'});for(const [key,id] of Object.entries(resultUrlFields)){const value=document.getElementById(id).value;if(!resultDraft&&value&&(key!=='jarjestys'||value!=='newest'))params.set(key,value);}if(resultsPage)params.set('sivu',String(resultsPage+1));return params.toString();}
-function saveResultRoute(){if(restoringResults||profileState||$('#search-view').hidden||new URLSearchParams(location.hash.slice(1)).get('nakyma')!=='results')return;const url=new URL(location.href);url.hash=resultRoute();if(url.href!==location.href)try{history.replaceState(history.state,'',url.href);}catch{/* Search remains usable in restricted previews. */}}
+function resultRoute(){const params=new URLSearchParams({nakyma:'results'});for(const [key,id] of Object.entries(resultUrlFields)){const value=document.getElementById(id).value;if((!resultDraft||id!=='search')&&value&&(key!=='jarjestys'||value!=='newest'))params.set(key,value);}if(resultsPage)params.set('sivu',String(resultsPage+1));return params.toString();}
+function saveResultRoute(){
+  if(restoringResults || profileState || $('#search-view').hidden ||
+    new URLSearchParams(location.hash.slice(1)).get('nakyma')!=='results') return;
+  const url=new URL(location.href);
+  url.hash=resultRoute();
+  const draft=resultDraft ? $('#search').value : undefined;
+  if(url.href===location.href && history.state?.placementDraft===draft) return;
+  const state={...history.state};
+  if(resultDraft) state.placementDraft=draft;
+  else delete state.placementDraft;
+  try { history.replaceState(state,'',url.href); } catch { /* Restricted preview */ }
+}
 function clearMissingCompetition(){if($("#status").dataset.reason==="missing-competition"){$("#status").hidden=true;delete $("#status").dataset.reason;}}
 function missingCompetition(){status('Aiemmin valittua kilpailua ei enää löydy päivitetyistä tiedoista. Kilpailurajaus poistettiin; voit etsiä kilpailua uudelleen.','info');$('#status').dataset.reason='missing-competition';}
 function restoreResultRoute(params){
- resultDraft=false;
+ resultDraft=!params.has('haku') && typeof history.state?.placementDraft==='string';
  const previous=restoringResults;restoringResults=true;
- try{$('#competition-search').value='';for(const id of Object.values(resultUrlFields))document.getElementById(id).value=id==='result-sort'?'newest':'';const selected=params.get('kilpailuvalinta')||'';$('#competition').value=selected;$('#result-style').value=params.get('painimuoto')||'';refreshFilters();$('#result-year').value=params.get('vuosi')||'';refreshFilters();for(const key of ['haku','hakuseura','sarja','jarjestys'])if(params.has(key))document.getElementById(resultUrlFields[key]).value=params.get(key);if(!$('#result-sort').value)$('#result-sort').value='newest';resultsPage=/^[1-9]\d{0,5}$/.test(params.get('sivu')||'')?Number(params.get('sivu'))-1:0;render(true);if(selected&&!$('#competition').value){$('#competition-search').value='';missingCompetition();}}
+ try{$('#competition-search').value='';for(const id of Object.values(resultUrlFields))document.getElementById(id).value=id==='result-sort'?'newest':'';const selected=params.get('kilpailuvalinta')||'';$('#competition').value=selected;$('#result-style').value=params.get('painimuoto')||'';refreshFilters();$('#result-year').value=params.get('vuosi')||'';refreshFilters();for(const key of ['haku','hakuseura','sarja','jarjestys'])if(params.has(key))document.getElementById(resultUrlFields[key]).value=params.get(key);if(resultDraft)$('#search').value=history.state.placementDraft;if(!$('#result-sort').value)$('#result-sort').value='newest';resultsPage=/^[1-9]\d{0,5}$/.test(params.get('sivu')||'')?Number(params.get('sivu'))-1:0;render(true);if(selected&&!$('#competition').value){$('#competition-search').value='';missingCompetition();}}
  finally{restoringResults=previous;}
 }
 const defaultPageTitle = "Painija.fi – painijoiden tulokset, ottelut ja kisakalenteri";
@@ -473,6 +484,7 @@ function showView(view, focus = true, updateUrl = true, fromTab = false) {
   if(document.getElementById("search-intro"))$("#search-intro").hidden=view!=="results";
   featureViewNames.forEach(name=>{const el=document.getElementById(name+"-view");if(el)el.hidden=view!==name;});
   ["home","clubs","calendar","compare","kisat","account"].forEach(name=>document.getElementById("nav-"+name)?.setAttribute("aria-pressed",String(view===name||name==="clubs"&&view==="club"||name==="account"&&["clubs","club"].includes(view))));
+  if(view==='results' && updateUrl)saveResultRoute();
   updatePageTitle(view);
   window.PAINI_FEATURES?.onView(view);window.PAINI_ACCOUNT?.onView(view);
   if (view === "bouts") loadBouts();
