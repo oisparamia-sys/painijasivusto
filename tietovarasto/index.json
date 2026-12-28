@@ -440,6 +440,14 @@
       "blob": "tietovarasto/versiot/04aaef171943b6099e0f6c6615c434bd79a48b9603920c9cee2b5acc7134e568.gz",
       "createdAt": "2026-12-27T08:27:22.565Z",
       "bytes": 37419578
+    },
+    {
+      "file": "ottelut-data.js",
+      "semanticHash": "761068211190b1bf09dc10c202ebda16727cfca67973be39fa396c3d32819d47",
+      "sha256": "6fff4dc5382bdc7ab57d1f0ff83e68dba5066de200546fd3426ef039bf9bb302",
+      "blob": "tietovarasto/versiot/6fff4dc5382bdc7ab57d1f0ff83e68dba5066de200546fd3426ef039bf9bb302.gz",
+      "createdAt": "2026-12-28T10:08:37.802Z",
+      "bytes": 37416104
     }
   ],
   "runs": [
@@ -1656,6 +1664,24 @@
       "refs": {
         "data.js": "4a1cb336323aa2a5d24ead6bde0ad72c8bf7e9f981887bd57ff734e2cfc169f0",
         "ottelut-data.js": "04aaef171943b6099e0f6c6615c434bd79a48b9603920c9cee2b5acc7134e568"
+      }
+    },
+    {
+      "at": "2026-12-28T09:59:51.775Z",
+      "label": "before",
+      "run": "52271186515",
+      "refs": {
+        "data.js": "4a1cb336323aa2a5d24ead6bde0ad72c8bf7e9f981887bd57ff734e2cfc169f0",
+        "ottelut-data.js": "04aaef171943b6099e0f6c6615c434bd79a48b9603920c9cee2b5acc7134e568"
+      }
+    },
+    {
+      "at": "2026-12-28T10:08:37.803Z",
+      "label": "after",
+      "run": "52271186515",
+      "refs": {
+        "data.js": "4a1cb336323aa2a5d24ead6bde0ad72c8bf7e9f981887bd57ff734e2cfc169f0",
+        "ottelut-data.js": "6fff4dc5382bdc7ab57d1f0ff83e68dba5066de200546fd3426ef039bf9bb302"
       }
     }
   ],
