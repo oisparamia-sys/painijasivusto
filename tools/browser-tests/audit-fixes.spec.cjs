@@ -21,7 +21,7 @@ test('home year survives a prior single competition selection',async({page})=>{
  await expect(page.locator('#result-year')).toHaveValue('2026');await expect(page.locator('#competition-search')).toHaveValue('');
 });
 test('browser Back restores result scroll and data refresh keeps focus visible',async({page})=>{
- await ready(page);await athleteView(page,'results');await page.evaluate(()=>scrollTo(0,1000));
+ await ready(page);await athleteView(page,'results');await page.locator('#search').fill('Helsinki');await page.locator('#search').press('Enter');await page.evaluate(()=>scrollTo(0,1000));
  const before=await page.evaluate(()=>scrollY);await page.locator('#results .name-button').nth(15).evaluate(el=>el.click());await expect(page.locator('#wrestler-view')).toBeVisible();
  await page.goBack();await expect(page.locator('#search-view')).toBeVisible();await expect.poll(()=>page.evaluate(()=>scrollY)).toBeGreaterThan(before-10);
  await clubsView(page);await page.locator('#club-list button').first().click();await athleteView(page,'results');await page.locator('#search').focus();
@@ -34,7 +34,7 @@ test('club details keep the selected wrestling style',async({page})=>{
  await expect(page.locator('#club-competitions > li')).toHaveCount(count);
 });
 test('resetting the home layout preserves favorite athletes',async({page})=>{
- await ready(page);await athleteView(page,'results');await page.locator('#results .name-button').first().click();await page.locator('#favorite-athlete').click();
+ await ready(page);await athleteView(page,'results');await page.locator('#search').fill('Helsinki');await page.locator('#search').press('Enter');await page.locator('#results .name-button').first().click();await page.locator('#favorite-athlete').click();
  const before=await page.evaluate(()=>localStorage.getItem('paini-home-v1'));await page.locator('#nav-home').click();await accountView(page);await page.locator('#home-customize summary').first().click();await page.locator('#home-reset').click();
  const after=await page.evaluate(()=>localStorage.getItem('paini-home-v1'));expect(before).not.toBeNull();expect(JSON.parse(after).athletes).toEqual(JSON.parse(before).athletes);
 });

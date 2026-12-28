@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "0b61e29f27898df7caaaee8669a7b4a6eefd38d47cd4b54576cca376a326d741",
+  "release": "89fdc84d325772f90bb22d49404f23a2514be7c6fad4d9b679bb9c0dfd11b281",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "e3f3583f4d7966bbf5bc699af1d8048a6d3b12f7006c5bab0c81a9f491ed50fa"
+      "sha256": "2b6c26ce9dba26c388b955de1d65f00a45cfba7acc6cb8f07a90bab32c052345"
     },
     {
       "file": "home-preview.js",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "3cbf98787a3e734120351efbe13545b08c6bf3b57911d6f1286da125974a2c37"
+      "sha256": "b8fbf9bb64b227477b5289e005f6c79e91204f4c1f0e48e21bab81bb0d8204d6"
     },
     {
       "file": "kisat-data.js",
@@ -209,11 +209,11 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "3246fcfd3165264c63043c56ed95fad20dedc5713293926afb5bcc8c5a4dbf84"
+      "sha256": "7d265bd05c668237716d6ec4fb95080cfa78be0e456630c063ba6a3b4550427c"
     },
     {
       "file": "mobile.css",
-      "sha256": "4605e617d9744b93f888c2161ccf2cc1fe400e6932f9696c7485f6846ba76189"
+      "sha256": "1308413bdde936aa1e8da0767d71e2850affb64c1ccb603960c76d151cadc3d2"
     },
     {
       "file": "notices.css",
@@ -273,11 +273,11 @@
     },
     {
       "file": "script.js",
-      "sha256": "39fa17041f8ea7abbfee5718bb5ed99a904d9b92235cdb22f85be17c53b88ef7"
+      "sha256": "c31361a8961c517045c9661bc378c3f35e79e3b59f26ff72626022a41360d225"
     },
     {
       "file": "search-assist.js",
-      "sha256": "1cc329198b34e68ac7ae8c1799e690c2a86684493e756809f06a78cae475367d"
+      "sha256": "4224d83a0b1c789fcabe3ac1be652ca6aed1db3d710d4c51ade2ccaf1bdd5037"
     },
     {
       "file": "security.js",
@@ -285,7 +285,7 @@
     },
     {
       "file": "site-extras.js",
-      "sha256": "d8def4bb5b86f009d24f1b38398787243c55be0f38ef7716301ef8265f4c92c2"
+      "sha256": "a0cdd701d7249925adb71da7f70e95f25caaf55f5a53868e630a27ac7a2b2355"
     },
     {
       "file": "site-features.js",
@@ -325,7 +325,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "343ea8b878ee5760c7c77e8d0493c1203d3f2e39af2e99a722cd1febe8923401"
+      "sha256": "d6bf186edf0e6cef49d6555104403175f1ee5cebc548f796690ba4e63817a692"
     }
   ]
 }

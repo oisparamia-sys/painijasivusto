@@ -1,0 +1,49 @@
+const {test,expect}=require('./_fixtures.cjs');
+const {athleteView}=require('./_navigation.cjs');
+test('P2: placements wait for submit, sticky tabs restore scroll and clear removes results',async({page})=>{
+ await page.goto('/');
+ await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
+ await athleteView(page,'results');
+ const input=page.locator('#search'), rows=page.locator('#results tr');
+ await expect(rows).toHaveCount(0);
+ await input.fill('Helsinki');
+ await expect(page.locator('#search-suggestions')).toBeVisible();
+ await expect(rows).toHaveCount(0);
+ await input.press('Escape');
+ await page.locator('#run-search').click();
+ await expect(rows.first()).toBeVisible();
+ for(const width of [320,820,1280]){
+  await page.setViewportSize({width,height:760});
+  for(const appearance of ['current','arena','clarity','copper','champions']){
+   await page.locator('#site-settings').evaluate(e=>e.open=true);
+   await page.selectOption('#appearance',appearance);
+   for(const [lang,label] of [['fi','Hae'],['en','Search'],['sv','Sök']]){
+    await page.evaluate(lang=>window.PAINI_I18N.setLanguage(lang),lang);
+    await expect(page.locator('#run-search')).toHaveText(label,{timeout:2500});
+    const position=await page.evaluate(()=>{
+     scrollTo({top:1100,behavior:'instant'});
+     const nav=document.querySelector('.view-nav'),r=nav.getBoundingClientRect();
+     return {top:Math.round(r.top),scrolled:scrollY>500,buttons:[...nav.querySelectorAll('button')].every(b=>{
+      const rect=b.getBoundingClientRect();
+      return b.contains(document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2));
+     })};
+    });
+    expect(position,appearance+' '+lang+' '+width).toEqual({top:0,scrolled:true,buttons:true});
+   }
+  }
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{scrollTo({top:1100,behavior:'instant'});resolve();}))));
+  const before=await page.evaluate(()=>scrollY);
+  for(const id of ['nav-athlete','nav-bouts','nav-athlete','nav-results']){
+   const box=await page.locator('#'+id).boundingBox();
+   await page.mouse.click(box.x+box.width/2,box.y+box.height/2);
+  }
+  await expect(input).toHaveValue('Helsinki');
+  await expect(input).toBeVisible();
+  await expect.poll(()=>page.evaluate(()=>scrollY),{timeout:3000}).toBeGreaterThan(before-5);
+ }
+ await input.fill('');
+ await expect(rows).toHaveCount(0);
+ await input.fill('Tahir');
+ await page.locator('#search-suggestions button').first().click();
+ await expect(rows.first()).toBeVisible();
+});

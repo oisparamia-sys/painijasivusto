@@ -23,7 +23,7 @@
  }
  document.addEventListener('keydown',event=>{if(event.key!=='Escape'||event.defaultPrevented||document.querySelector('dialog[open]'))return;const panel=document.getElementById('site-settings'),toggle=panel?.querySelector('summary');if(panel?.open&&toggle&&getComputedStyle(toggle).display!=='none'){panel.open=false;toggle.focus({preventScroll:true});event.preventDefault();}});
  const nav=document.querySelector?.('.view-nav');
- function navigationSpace(){if(!nav)return;const style=document.documentElement.style;if(touchNav.matches)style.setProperty('--paini-navigation-height',Math.ceil(nav.getBoundingClientRect().height)+'px');else style.removeProperty('--paini-navigation-height');}
+ function navigationSpace(){if(!nav)return;const style=document.documentElement.style;style.setProperty('--paini-navigation-height',Math.ceil(nav.getBoundingClientRect().height)+'px');}
  if(nav&&typeof ResizeObserver==='function')new ResizeObserver(navigationSpace).observe(nav);
  touchNav.addEventListener("change",()=>{layout();navigationSpace();});
  layout();language();update();navigationSpace();media.addEventListener('change',()=>{layout();navigationSpace();});window.addEventListener('paini-language-change',language);

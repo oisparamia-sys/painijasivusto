@@ -82,7 +82,7 @@ test('touch tablets keep navigation at the bottom and settings closed',async({pa
  await expect(page.locator('.view-nav>button')).toHaveCount(4);
  for(const [width,height] of [[820,1180],[1180,820],[1366,1024]]){
   await page.setViewportSize({width,height});
-  await expect(page.locator('.view-nav')).toHaveCSS('position','fixed');
+  await expect(page.locator('.view-nav')).toHaveCSS('position','sticky');
   await expect(page.locator('#site-settings')).toHaveJSProperty('open',false);
   await page.locator('#site-settings summary').first().click();
   await expect(page.locator('#site-settings .header-preferences')).toBeVisible();
