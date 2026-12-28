@@ -29,8 +29,11 @@
   let returnFocus=false;
   function placeMenu(){
     if(!dialog.open)return;
-    const bottom=Math.ceil(button.closest('.view-nav').getBoundingClientRect().bottom);
-    dialog.style.setProperty('--menu-top',Math.max(0,bottom)+'px');
+    const rect=button.closest('.view-nav').getBoundingClientRect();
+    const above=rect.top>innerHeight-rect.bottom;
+    dialog.toggleAttribute('data-above',above);
+    const offset=above ? innerHeight-rect.top : rect.bottom;
+    dialog.style.setProperty('--menu-offset',Math.ceil(Math.max(0,offset))+'px');
   }
   window.addEventListener('scroll',placeMenu,{passive:true});
   window.addEventListener('resize',placeMenu);

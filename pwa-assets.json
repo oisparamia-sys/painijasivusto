@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "1792aad2397ff26550b6c3a2fab94a360b871a0ecd23ddeda87291c70053237a",
+  "release": "e2b1a97d378293fad98499dcb0f2ff0e5b99241f121d37e467ad20d4c9aa3f28",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -165,7 +165,7 @@
     },
     {
       "file": "early-navigation.js",
-      "sha256": "eb6eb23fcff08e500ea3f8e08e6009d49295f6b950e38407aa3ac2cf69e6752f"
+      "sha256": "7427c3ba78663948c35414fb2273f2a5108e3da19f802d73a62f532a068f5e3c"
     },
     {
       "file": "features.css",
@@ -213,7 +213,7 @@
     },
     {
       "file": "mobile.css",
-      "sha256": "ec7c83f18f2fb7642ead9d30eedb0604275101e6f6016a0ac2a684fc57ef71dd"
+      "sha256": "b99adec9cab761bb88d45ca88306f5fc64c51c228284a9daf6c5259c7ab0ac9b"
     },
     {
       "file": "notices.css",
