@@ -1,0 +1,28 @@
+#metrics{--ink:#271c21;--red:#b41531;--green:#107047;--amber:#916200;--line:#eadfe0;color:var(--ink);font:1rem/1.45 system-ui;text-align:left;margin:16px 0}
+#metrics details{border:1px solid var(--line);border-radius:16px;background:white;padding:0;margin:12px 0}
+#metrics summary{font-weight:750;color:var(--red);font-size:1.13rem;cursor:pointer;padding:16px}
+#metrics .mx-card{padding:0 clamp(10px,2vw,24px) 16px}
+#metrics .mx-pair,#mx-usage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#metrics .mx-pair div{background:#fff5f5;border:1px solid #f6dada;border-radius:14px;padding:clamp(7px,2vw,20px);font-size:.85rem;display:flex;flex-direction:column;justify-content:space-between;overflow-wrap:anywhere}
+#metrics .mx-pair strong{font-size:clamp(1.7rem,5vw,3rem);color:var(--red);font-variant-numeric:tabular-nums}
+#metrics p,#metrics small{font-size:.87rem;color:#61565b}
+#metrics button{background:white;border:1px solid var(--line);padding:6px;border-radius:10px;font:600 .85rem system-ui;min-height:44px;color:var(--red);width:auto}
+#metrics button[aria-pressed=true]{background:var(--red);color:white}
+#mx-range{display:flex;flex-wrap:wrap;gap:5px}
+#mx-range button{flex:1;min-width:76px}
+#mx-value{display:block;color:var(--red);font-weight:bold;min-height:2em;margin-top:16px}
+#mx-chart svg{width:100%;display:block;touch-action:pan-y;overflow:visible}
+#mx-chart text{font:12px system-ui;fill:#62545a}
+#metrics .mx-line{display:flex;align-items:center;justify-content:space-between;gap:8px;overflow-wrap:anywhere}
+#metrics .mx-line strong{display:flex;align-items:center;gap:8px;font-size:.95rem}
+#metrics .mx-line svg{width:22px;height:22px;flex:none;color:var(--red)}
+#metrics .mx-line b,#mx-refresh{white-space:nowrap;flex:none}
+#metrics .mx-track{height:7px;background:#f1edef;border-radius:12px;margin:8px 0 16px;overflow:hidden}
+#metrics .mx-track i{display:block;height:100%;border-radius:inherit}
+#metrics h3{margin:18px 0 12px;font-size:1.08rem}
+#metrics .mx-key{display:flex;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;font-size:.84rem}
+.mx-key span:before{content:'';display:inline-block;width:10px;height:10px;background:var(--green);border-radius:50%;margin-right:5px}
+.mx-key span:nth-child(2):before{background:#e5b020}
+.mx-key span:last-child:before{background:var(--red)}
+#analytics-admin-rows{max-height:18rem;overflow:auto;padding-left:18px}
+@media(max-width:700px){#mx-usage{grid-template-columns:1fr}#metrics summary{padding:12px;font-size:1rem}}

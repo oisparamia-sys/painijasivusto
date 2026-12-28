@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "971050db8af2ede8e5e6fddc35711eb694da6bc5e44f287f88c2404dccbb8538",
+  "release": "0b61e29f27898df7caaaee8669a7b4a6eefd38d47cd4b54576cca376a326d741",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -241,7 +241,7 @@
     },
     {
       "file": "palaute.js",
-      "sha256": "ae76e967c3efb07b88447902c87b795f6bcaff6f6041f7246cb4cac88fa2ffeb"
+      "sha256": "9f01fe3fb39047196c5b7f856907cd2c8f5a5408245ed321c0603d445fe4dc1c"
     },
     {
       "file": "personal-tools.js",
