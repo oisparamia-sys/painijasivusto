@@ -1,6 +1,6 @@
 const {test,expect}=require('./_fixtures.cjs');
 const {athleteView}=require('./_navigation.cjs');
-test('P2: placements wait for submit, sticky tabs restore scroll and clear removes results',async({page})=>{
+test('P2: placements wait for submit, bottom tabs restore scroll and clear removes results',async({page})=>{
  await page.goto('/');
  await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
  await athleteView(page,'results');
@@ -23,17 +23,23 @@ test('P2: placements wait for submit, sticky tabs restore scroll and clear remov
     const position=await page.evaluate(()=>{
      scrollTo({top:1100,behavior:'instant'});
      const nav=document.querySelector('.view-nav'),r=nav.getBoundingClientRect();
-     return {top:Math.round(r.top),scrolled:scrollY>500,buttons:[...nav.querySelectorAll('button')].every(b=>{
+     return {bottom:Math.round(innerHeight-r.bottom),scrolled:scrollY>500,buttons:[...nav.querySelectorAll('button')].every(b=>{
       const rect=b.getBoundingClientRect();
       return b.contains(document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2));
      })};
     });
-    expect(position,appearance+' '+lang+' '+width).toEqual({top:0,scrolled:true,buttons:true});
+    expect(position,appearance+' '+lang+' '+width).toEqual({bottom:0,scrolled:true,buttons:true});
    }
   }
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>{scrollTo({top:1100,behavior:'instant'});resolve();}))));
   const before=await page.evaluate(()=>scrollY);
   for(const id of ['nav-athlete','nav-bouts','nav-athlete','nav-results']){
+   if(id!=='nav-athlete'){
+    const menu=await page.locator('#athlete-navigation-dialog').boundingBox();
+    const nav=await page.locator('.view-nav').boundingBox();
+    expect(menu.y).toBeGreaterThanOrEqual(0);
+    expect(menu.y+menu.height).toBeLessThanOrEqual(nav.y);
+   }
    const box=await page.locator('#'+id).boundingBox();
    await page.mouse.click(box.x+box.width/2,box.y+box.height/2);
   }
@@ -46,4 +52,21 @@ test('P2: placements wait for submit, sticky tabs restore scroll and clear remov
  await input.fill('Tahir');
  await page.locator('#search-suggestions button').first().click();
  await expect(rows.first()).toBeVisible();
+});
+test('Desktop chooser remains in view after scrolling',async({browser})=>{
+ const page=await browser.newPage({viewport:{width:1366,height:850},hasTouch:false,isMobile:false});
+ try{
+  await page.goto('/');
+  await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
+  await athleteView(page,'results');
+  await page.locator('#search').fill('Helsinki');
+  await page.locator('#search').press('Enter');
+  await page.evaluate(()=>scrollTo({top:1200,behavior:'instant'}));
+  const box=await page.locator('#nav-athlete').boundingBox();
+  expect(box.y).toBeGreaterThanOrEqual(0);
+  await page.mouse.click(box.x+box.width/2,box.y+box.height/2);
+  await expect(page.locator('#nav-bouts')).toBeInViewport({ratio:1});
+  await page.locator('#nav-bouts').click();
+  await expect(page.locator('#bouts-view')).toBeVisible();
+ }finally{await page.close();}
 });

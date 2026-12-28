@@ -183,31 +183,19 @@ html[data-theme=dark] .favorite-star{color:#ffda70;background:#172337}html[data-
  html[data-theme] .public-site details#site-settings>summary svg{display:block}
 }
 
-/* Only the view switcher stays on screen. Keep focus and anchors below it. */
-html[data-theme]{scroll-padding-top:calc(var(--paini-navigation-height,74px) + 10px);scroll-padding-bottom:16px}
-html[data-theme] body.public-site main nav.view-nav{
- position:sticky!important;inset:0 auto auto!important;z-index:40;
- padding:5px 0!important;margin:0 0 12px;
- background-color:var(--surface,#fff);box-shadow:0 3px 8px #0001
-}
-html[data-theme] body.public-site main nav.view-nav>button{
- min-height:44px!important;padding-block:4px!important;gap:3px
-}
-html[data-theme] body.public-site main nav.view-nav .nav-icon{height:20px;width:20px}
 #search-view.waiting-search :is(.table-wrap,.result-pagination,#count,#result-range,#selection,#partial-results-note,#source-line,#empty,#data-summary){display:none!important}
 #run-search{margin:8px 0;min-height:44px;min-width:100px}
 html[data-theme] body.public-site main .athlete-navigation-dialog{
  position:fixed;inset:calc(var(--menu-offset,74px) + 10px) 12px auto;
  margin:0 auto;overflow:auto;max-height:calc(100dvh - var(--menu-offset,74px) - 24px)
 }
-@media(max-width:700px){html[data-appearance=current][data-theme] body.public-site main nav.view-nav{background:#0d0f13}}
-@media(max-width:700px){
- html[data-theme] body.public-site header .header-content:has(#site-settings[open]){display:grid;grid-template-columns:minmax(0,1fr)}
- html[data-theme] body.public-site header #site-settings[open]{min-width:0;width:100%;grid-column:1/-1}
- html[data-theme] body.public-site header #site-settings[open] .header-preferences{
-  position:static;width:100%;max-width:100%;box-sizing:border-box;margin-top:8px
- }
-}
 html[data-theme] body.public-site main .athlete-navigation-dialog[data-above]{
  top:auto;bottom:calc(var(--menu-offset,74px) + 10px)
+}
+/* Touch layouts keep their original bottom bar. */
+@media(min-width:701px) and (not (any-pointer:coarse)){
+ html[data-theme] body.public-site main nav.view-nav{
+  position:sticky;top:0;z-index:40;background-color:var(--surface,#fff)
+ }
+ html[data-theme]{scroll-padding-top:calc(var(--paini-navigation-height,74px) + 10px)}
 }

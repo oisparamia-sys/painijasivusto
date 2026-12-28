@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "e2b1a97d378293fad98499dcb0f2ff0e5b99241f121d37e467ad20d4c9aa3f28",
+  "release": "ceac0e066f108f9733cf413f50e1b1380dd60486d8444f946613156e6112ecb2",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "248ab2b0aa72d2a38d8652f38562fe1d242937f2c4e60105ef247c07fd1c894a"
+      "sha256": "fbae3898d99e3a76c34f982e8e032af23d3a4d8b29bf0ad893f8b2a6f0aed970"
     },
     {
       "file": "kisat-data.js",
@@ -209,11 +209,11 @@
     },
     {
       "file": "mobile-ui.js",
-      "sha256": "7d265bd05c668237716d6ec4fb95080cfa78be0e456630c063ba6a3b4550427c"
+      "sha256": "3246fcfd3165264c63043c56ed95fad20dedc5713293926afb5bcc8c5a4dbf84"
     },
     {
       "file": "mobile.css",
-      "sha256": "b99adec9cab761bb88d45ca88306f5fc64c51c228284a9daf6c5259c7ab0ac9b"
+      "sha256": "ce6ef3a0a08cc6bfad134ed8f0c6ac488fa3623a38060864aa82dda32b0f72ff"
     },
     {
       "file": "notices.css",
