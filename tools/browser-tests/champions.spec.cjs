@@ -2,7 +2,7 @@ const {clubsView}=require('./_navigation.cjs');
 const {test,expect}=require('./_fixtures.cjs');
 async function ready(page){await page.goto('/?ilme=mestarit');await page.waitForFunction(()=>window.PAINI_PAGE_STATE&&window.PAINI_CHAMPIONS);}
 async function fits(page){expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'page must fit viewport').toBe(true);}
-async function athlete(page){await page.locator('#champion-open-athlete').click();await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await page.locator('#search').press('Escape');await page.locator('#results .name-button').first().click();await expect(page.locator('#wrestler-title')).toContainText('Tahir');}
+async function athlete(page){await page.locator('#champion-open-athlete').click();await page.locator('#nav-results').click();await page.locator('#search').fill('Tahir');await page.locator('#search').press('Escape');await page.locator('#search').press('Enter');await page.locator('#results .name-button').first().click();await expect(page.locator('#wrestler-title')).toContainText('Tahir');}
 async function settings(page){const panel=page.locator('#site-settings');if(!await panel.evaluate(e=>e.open))await panel.locator('summary').click();}
 test('opt-in design preserves favorites, original statistics and legacy profile layout',async({page})=>{
  await ready(page);await expect(page.locator('#nav-home')).toHaveAttribute('aria-pressed','true');await expect(page.locator('.hero-shortcuts button:visible')).toHaveCount(3);await athlete(page);

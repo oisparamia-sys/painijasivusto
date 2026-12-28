@@ -133,6 +133,7 @@
   function signOut(message, kind = "") {
     const token = session, generation = ++loginGeneration;
     session = null;
+    window.painiMetrics?.clear();
     offset = 0;
     busy = false;
     clearTimeout(expiry);
@@ -222,8 +223,7 @@
       const rows = await request("/rest/v1/rpc/paini_list_feedback", {p_offset:target}, token);
       if (session !== token) return;
       if (!Array.isArray(rows)) throw new Error("Palautelista ei kelpaa");
-      const statsStatus=$("analytics-admin-status"),statsList=$("analytics-admin-rows");
-      if(statsStatus&&statsList)request("/rest/v1/rpc/paini_view_stats",{},token).then(values=>{if(session!==token)return;statsList.replaceChildren();if(!Array.isArray(values))throw Error();for(const row of values){if(!/^\d{4}-\d{2}-\d{2}$/.test(row.day)||!Number.isSafeInteger(Number(row.views)))continue;const li=document.createElement('li');li.textContent=row.day+' · '+row.view+' · '+row.views;statsList.append(li);}statsStatus.textContent=values.length?'Päivittäiset näkymäavaukset (ei yksittäisiä kävijöitä).':'Tilastotietoja ei vielä ole.';}).catch(()=>{if(session===token)statsStatus.textContent='Näkymälaskurien palvelua ei ole vielä otettu käyttöön.';});
+      window.painiMetrics?.start(() => request("/rest/v1/rpc/paini_view_stats", {}, token), () => request("/rest/v1/rpc/paini_admin_usage", {}, token));
       offset = target;
       const fragment = document.createDocumentFragment();
       for (const row of rows.slice(0,25)) {

@@ -27,8 +27,18 @@
  function athleteNavigation(){
   const button=document.getElementById('nav-athlete'),dialog=document.getElementById('athlete-navigation-dialog');if(!button||!dialog)return;
   let returnFocus=false;
+  function placeMenu(){
+    if(!dialog.open)return;
+    const rect=button.closest('.view-nav').getBoundingClientRect();
+    const above=rect.top>innerHeight-rect.bottom;
+    dialog.toggleAttribute('data-above',above);
+    const offset=above ? innerHeight-rect.top : rect.bottom;
+    dialog.style.setProperty('--menu-offset',Math.ceil(Math.max(0,offset))+'px');
+  }
+  window.addEventListener('scroll',placeMenu,{passive:true});
+  window.addEventListener('resize',placeMenu);
   const synchronize=()=>button.setAttribute('aria-pressed',String(['nav-results','nav-bouts'].some(id=>document.getElementById(id)?.getAttribute('aria-pressed')==='true')));
-  button.addEventListener('click',()=>{if(dialog.open){returnFocus=true;dialog.close();return;}returnFocus=false;dialog.show();button.setAttribute('aria-expanded','true');(dialog.querySelector('[aria-pressed="true"]')||document.getElementById('nav-results')).focus({preventScroll:true});});
+  button.addEventListener('click',()=>{if(dialog.open){returnFocus=true;dialog.close();return;}returnFocus=false;dialog.show();placeMenu();button.setAttribute('aria-expanded','true');(dialog.querySelector('[aria-pressed="true"]')||document.getElementById('nav-results')).focus({preventScroll:true});});
   const close=()=>{returnFocus=true;dialog.close();};
   document.getElementById('athlete-navigation-close').addEventListener('click',close);
   dialog.addEventListener('cancel',()=>{returnFocus=true;});

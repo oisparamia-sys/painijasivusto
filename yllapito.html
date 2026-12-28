@@ -14,6 +14,8 @@
 
 .admin-panel{padding:0;background:#fff;margin:12px 0}.admin-panel>summary{min-height:56px;padding:16px;list-style-position:inside}.admin-panel>summary h2{display:inline;font-size:19px;margin:0}.admin-panel>section{border:0;margin:0;padding:16px}.admin-panel>summary:focus-visible{outline:3px solid #95b9ff;outline-offset:3px;border-radius:10px}
 </style>
+<link rel="stylesheet" href="admin-metrics.css">
+<script src="admin-metrics.js" defer></script>
 
 <link rel="stylesheet" href="palaute.css?v=1">
 <link rel="stylesheet" href="responsive.css?v=20261130-athlete-menu1"><script src="responsive-tables.js?v=20261129-mobile1" defer></script></head>
@@ -47,7 +49,7 @@
 </details>
 </section>
 </details>
-<details class="admin-panel" id="admin-panel-palautteet"><summary><h2 id="feedback-admin-title">Sivuston palautteet</h2></summary>
+<details class="admin-panel" id="admin-panel-palautteet"><summary><h2 id="feedback-admin-title">Sivuston palautteet ja tilastot</h2></summary>
 <section id="palautteet" aria-labelledby="feedback-admin-title">
 
 <p id="feedback-admin-status" class="feedback-status" role="status" aria-live="polite">Palautelaatikko odottaa käyttöönottoa.</p>
@@ -63,7 +65,26 @@
     <button id="feedback-reload" type="button">Hae uusimmat</button>
     <button id="feedback-logout" type="button">Kirjaudu ulos</button>
   </div>
-  <ul id="feedback-list"></ul><h2>Koostetut näkymälaskurit</h2><p id="analytics-admin-status" role="status"></p><ul id="analytics-admin-rows"></ul>
+  <div id="metrics" hidden>
+    <details><summary>Kävijätilastot</summary>
+      <div class="mx-card">
+        <div class="mx-pair"><div>Tämän päivän käynnit<strong id="mx-day">–</strong></div><div>Kuluvan kuukauden käynnit<strong id="mx-month">–</strong></div></div>
+        <p>Käynnit ovat tilastoinnin sallineiden etusivun avauksia. Sama henkilö voi näkyä useasti.</p>
+        <div id="mx-range" role="group" aria-label="Aikaväli"></div>
+        <output id="mx-value"></output>
+        <div id="mx-chart"></div>
+        <h3>Laitetyypit</h3><div id="mx-devices"></div>
+        <details><summary>Kaikki näkymäavaukset</summary><p id="analytics-admin-status" role="status"></p><ul id="analytics-admin-rows"></ul></details>
+      </div>
+    </details>
+    <details><summary>Palveluiden käyttökiintiöt</summary>
+      <div class="mx-card"><div class="mx-line"><small id="mx-time" role="status"></small><button type="button" id="mx-refresh">↻ Päivitä</button></div>
+        <div id="mx-usage"></div>
+        <div class="mx-key"><span>0–69 % Normaali</span><span>70–89 % Koholla</span><span>≥ 90 % Korkea</span></div>
+      </div>
+    </details>
+  </div>
+  <ul id="feedback-list"></ul>
   <div class="actions" id="feedback-pages" hidden>
     <button id="feedback-newer" type="button">Uudemmat</button>
     <button id="feedback-older" type="button">Vanhemmat</button>

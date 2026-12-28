@@ -182,3 +182,20 @@ html[data-theme=dark] .favorite-star{color:#ffda70;background:#172337}html[data-
  html[data-theme] .public-site details#site-settings>summary{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
  html[data-theme] .public-site details#site-settings>summary svg{display:block}
 }
+
+#search-view.waiting-search :is(.table-wrap,.result-pagination,#count,#result-range,#selection,#partial-results-note,#source-line,#empty,#data-summary){display:none!important}
+#run-search{margin:8px 0;min-height:44px;min-width:100px}
+html[data-theme] body.public-site main .athlete-navigation-dialog{
+ position:fixed;inset:calc(var(--menu-offset,74px) + 10px) 12px auto;
+ margin:0 auto;overflow:auto;max-height:calc(100dvh - var(--menu-offset,74px) - 24px)
+}
+html[data-theme] body.public-site main .athlete-navigation-dialog[data-above]{
+ top:auto;bottom:calc(var(--menu-offset,74px) + 10px)
+}
+/* Touch layouts keep their original bottom bar. */
+@media(min-width:701px) and (not (any-pointer:coarse)){
+ html[data-theme] body.public-site main nav.view-nav{
+  position:sticky;top:0;z-index:40;background-color:var(--surface,#fff)
+ }
+ html[data-theme]{scroll-padding-top:calc(var(--paini-navigation-height,74px) + 10px)}
+}

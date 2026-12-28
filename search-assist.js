@@ -9,7 +9,7 @@
   input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-controls',list.id);input.setAttribute('aria-expanded','false');input.autocomplete='off';
   let selected=-1,found=[];
   function close(){list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');selected=-1;}
-  function choose(n){if(!found[n])return;input.value=found[n].value;close();input.dispatchEvent(new Event('input',{bubbles:true}));close();input.focus({preventScroll:true});}
+  function choose(n){if(!found[n])return;input.value=found[n].value;close();input.dispatchEvent(new Event('input',{bubbles:true}));close();input.focus({preventScroll:true});if(id==='search')input.dispatchEvent(new Event('paini-search'));}
   function render(){const query=input.value.trim();list.replaceChildren();selected=-1;input.removeAttribute('aria-activedescendant');if(query.length<2){close();return;}
    const tokens=U().searchWords(query,false),exact=query.toLocaleLowerCase('fi'),dateQuery=/\d{1,2}[./]\d{1,2}/.test(query);
    const scores=new Map(),rank=e=>{if(!scores.has(e))scores.set(e,U().searchScore(e.words,tokens));return scores.get(e);};
