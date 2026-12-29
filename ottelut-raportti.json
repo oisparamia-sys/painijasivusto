@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T10:01:41.703312+00:00",
+  "checkedAt": "2026-12-29T12:55:21.609164+00:00",
   "scope": "auto",
   "events": [
     {
@@ -17,9 +17,16 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/260321_Haukipudas/indexFIN.htm",
-      "status": "updated",
+      "status": "preserved",
       "matches": 129,
-      "reason": null
+      "reason": "Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.",
+      "sourceErrors": [
+        {
+          "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/260321_Haukipudas/FIN4276801282451beg.htm",
+          "reason": "<urlopen error timed out>",
+          "kind": "fetch-error"
+        }
+      ]
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/indexFIN.htm",
@@ -155,9 +162,16 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260322_Haukipudas/indexFIN.htm",
-      "status": "updated",
+      "status": "preserved",
       "matches": 221,
-      "reason": null
+      "reason": "Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.",
+      "sourceErrors": [
+        {
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260322_Haukipudas/FIN4458663681844beg.htm",
+          "reason": "<urlopen error timed out>",
+          "kind": "fetch-error"
+        }
+      ]
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/indexFIN.htm",
@@ -305,9 +319,16 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/indexFIN.htm",
-      "status": "updated",
+      "status": "preserved",
       "matches": 215,
-      "reason": null
+      "reason": "Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.",
+      "sourceErrors": [
+        {
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/FIN1636032896KF0012.htm",
+          "reason": "<urlopen error timed out>",
+          "kind": "fetch-error"
+        }
+      ]
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Hyvinkaeae/indexFIN.htm",
@@ -317,9 +338,16 @@
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm",
-      "status": "updated",
+      "status": "preserved",
       "matches": 279,
-      "reason": null
+      "reason": "Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.",
+      "sourceErrors": [
+        {
+          "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/FIN882860416KF0004.htm",
+          "reason": "<urlopen error timed out>",
+          "kind": "fetch-error"
+        }
+      ]
     },
     {
       "source": "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm",
@@ -437,8 +465,8 @@
     }
   ],
   "summary": {
-    "updated": 70,
-    "preserved": 2,
+    "updated": 66,
+    "preserved": 6,
     "failed": 0,
     "attempted": 72,
     "competitions": 352,
@@ -39141,7 +39169,6 @@
   "unchangedTargets": [
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/260123_Vaajakoski/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/260307_Kajaani/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/DM/2026/FI/260321_Haukipudas/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/261114_Jaervenpaeae/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/DM/2026/FI/261128_Rauma/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/FT/2026/FI/261205_Ilmajoki/indexENG.htm",
@@ -39164,7 +39191,6 @@
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260228_Hyvinkaeae/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260314_Kauhava/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260321_Karkkila/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/260322_Haukipudas/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260328_Nokia/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260411_Nurmo/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260415_Tampere/indexFIN.htm",
@@ -39189,9 +39215,7 @@
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260912_Ylistaro/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Muhos/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/260919_Tampere/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261010_Hyvinkaeae/indexFIN.htm",
-    "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Vaasa/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261022_Tampere/indexFIN.htm",
     "https://turniereklassisch.ringerdb.de/VT/2026/FI/261024_Lempaeaelae/indexFIN.htm",
