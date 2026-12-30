@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-20187-0r",
+      "eventId": "painiliitto-21931-0r",
       "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "checkedAt": "2026-12-28T23:38:32Z",
+      "checkedAt": "2026-12-30T23:40:01Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -27,54 +27,33 @@
   "sources": [
     {
       "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "requestedMonth": "2027-02",
-      "observedMonth": "2027-02",
+      "requestedMonth": "2027-03",
+      "observedMonth": "2027-03",
       "complete": false
     }
   ],
   "changes": [
     {
-      "id": "painiliitto-20187-0r",
-      "before": {
-        "id": "painiliitto-20187-0r",
-        "title": "Myhi-turnaus - Nuorten Suomi Cup",
-        "start": "2027-02-27",
-        "end": "2027-02-27",
-        "location": "Ilmajoki (IK)",
-        "category": "cup",
-        "tags": [],
-        "description": "Myhi-turnaus - Nuorten Suomi Cup",
-        "sourceUrl": "https://www.painiliitto.fi/events/myhi-turnaus-ei-viela-myonnetty-2/",
-        "links": [],
-        "status": "scheduled"
-      },
+      "id": "painiliitto-21931-0r",
+      "before": null,
       "after": {
-        "id": "painiliitto-20187-0r",
-        "title": "Myhi-turnaus - Nuorten Suomi Cup",
-        "start": "2027-02-27",
-        "end": "2027-02-27",
-        "location": "Ilmajoki (IK)",
-        "category": "cup",
+        "id": "painiliitto-21931-0r",
+        "title": "PowerPark-painit",
+        "start": "2027-03-26",
+        "end": "2027-03-26",
+        "location": "Kauhava (KvaPM)",
+        "category": "competition",
         "tags": [],
-        "description": "Ilmajoki-halli, Urheilutie 2. Punnitus klo 8.45–9.30; pojat kreikkalais-roomalainen, tytöt vapaapaini. Ilmoittautuminen 23.2. klo 21 mennessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/myhi-turnaus-ei-viela-myonnetty-2/",
-        "links": [
-          {
-            "label": "Kilpailukutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/27.2.2027_Myhi-turnaus_IK.pdf"
-          },
-          {
-            "label": "Invitation",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/27.2.2027_Myhi-tournament.pdf"
-          }
-        ],
+        "description": "",
+        "sourceUrl": "https://www.painiliitto.fi/events/powerpark-painit/",
+        "links": [],
         "status": "scheduled",
-        "verifiedAt": "2026-12-28T23:38:32Z"
+        "verifiedAt": "2026-12-30T23:40:01Z"
       }
     }
   ],
-  "checkedAt": "2026-12-28T23:38:32Z",
+  "checkedAt": "2026-12-30T23:40:01Z",
   "sourceCount": 1,
-  "retainedEvents": 174,
-  "baseSha256": "98abe7449089e5961fa6e0ebdbdf3d323a9498e4b82da3262ea99f9c825e2d2f"
+  "retainedEvents": 175,
+  "baseSha256": "688ff8a303d799f756690761deaa8defb4a4a553f78647feb22a3a747d834086"
 }

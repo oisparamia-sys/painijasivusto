@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:38:32Z",
+  "updatedAt": "2026-12-30T23:40:01Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2552,6 +2552,20 @@
         }
       ],
       "status": "scheduled"
+    },
+    {
+      "id": "painiliitto-21931-0r",
+      "title": "PowerPark-painit",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "location": "Kauhava (KvaPM)",
+      "category": "competition",
+      "tags": [],
+      "description": "",
+      "sourceUrl": "https://www.painiliitto.fi/events/powerpark-painit/",
+      "links": [],
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T23:40:01Z"
     },
     {
       "id": "painiliitto-21162-0r",
