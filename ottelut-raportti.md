@@ -1,11 +1,11 @@
 # Otteluhaun raportti
 
-Tarkistettu: 2026-12-29T12:55:21.609164+00:00
+Tarkistettu: 2026-12-30T09:39:38.604239+00:00
 
 ```json
 {
-  "updated": 66,
-  "preserved": 6,
+  "updated": 70,
+  "preserved": 2,
   "failed": 0,
   "attempted": 72,
   "competitions": 352,
@@ -30,10 +30,6 @@ Kaikki ottelukohtaiset huomiot: [JSON-raportti](ottelut-raportti.json).
 
 ## Tarkistettavat kilpailut
 
-- https://turniereklassisch.ringerdb.de/DM/2026/FI/260321_Haukipudas/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260322_Haukipudas/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/260926_Ilmajoki/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
-- https://turniereklassisch.ringerdb.de/VT/2026/FI/261017_Helsinki/indexFIN.htm — preserved: Lähdesivuja ei voitu ladata. Vanhat ottelut säilytettiin; puutteellisesta hausta ei tehdä poisto- tai tulosmuutosehdotusta.
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261211_Helsinki/indexENG.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 - https://turniereklassisch.ringerdb.de/VT/2026/FI/261219_Helsinki/indexFIN.htm — preserved: Aiempi ottelu puuttuu tai sen tulos muuttui; vanhat ottelut säilytettiin ja muutos vietiin hyväksyntäjonoon
 
