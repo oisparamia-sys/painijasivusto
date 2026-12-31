@@ -315,7 +315,7 @@ const PAINI_TRANSLATIONS = [
   ["Etusivu", "Home", "Startsida"],
   ["Seurat", "Clubs", "Föreningar"],
   ["Vertailu", "Compare", "Jämför"],
-  ["SUOMALAINEN PAINI · 2020–2026", "FINNISH WRESTLING · 2020–2026", "FINLÄNDSK BROTTNING · 2020–2026"],
+  ["SUOMALAINEN PAINI · 2020–2027", "FINNISH WRESTLING · 2020–2027", "FINLÄNDSK BROTTNING · 2020–2027"],
   ["Painin tulokset yhdessä paikassa", "Wrestling results in one place", "Brottningsresultat på ett ställe"],
   ["Kilpailusijoitukset, ottelut ja seurojen saavutukset. Tutustu tallennettuun aineistoon tai etsi oma painijasi.", "Placements, bouts and club achievements. Explore the collection or find a wrestler.", "Placeringar, matcher och föreningarnas framgångar. Utforska materialet eller hitta en brottare."],
   ["Etsi painijan tuloksia", "Find a wrestler's results", "Hitta en brottares resultat"],

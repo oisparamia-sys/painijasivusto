@@ -126,7 +126,7 @@ function refreshFilters() {
   $("#competition-report-error").hidden = !chosen || typeof window.PAINI_OPEN_FEEDBACK !== "function";
   if (chosen) $("#competition-search").value = chosen.title + (chosen.details ? " · " + chosen.details : "");
   const allItems = selectedCompetitions();
-  const years = allItems.map(resultYear);
+  const years = chosen ? allItems.map(resultYear) : window.PAINI_UTILS.seasonYears(allItems.map(resultYear));
   options($("#result-year"), years, "Kaikki vuodet");
   // Näytä vuodet uusimmasta vanhimpaan, päivämäärättömät lopussa.
   const yearSelect = $("#result-year");
