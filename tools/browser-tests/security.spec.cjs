@@ -1,3 +1,4 @@
+const {calendarWithEvents}=require('./_navigation.cjs');
 const {athleteView}=require('./_navigation.cjs');
 const {test,expect}=require('./_fixtures.cjs');
 const {useSmallAdminData}=require('./_admin-fixtures.cjs');
@@ -5,7 +6,7 @@ test('CSP blocks inline scripts and local administration sends real frame restri
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
  await page.evaluate(()=>{const script=document.createElement('script');script.textContent='window.UNTRUSTED_INLINE_RAN=true';document.head.append(script);});expect(await page.evaluate(()=>window.UNTRUSTED_INLINE_RAN)).toBeUndefined();
  const response=await request.get('/yllapito.html');expect(response.headers()['x-frame-options']).toBe('DENY');expect(response.headers()['content-security-policy']).toContain("frame-ancestors 'none'");
- await page.locator('#nav-calendar').click();await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await page.locator('#calendar-events button').first().click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();
+ await calendarWithEvents(page);await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await page.locator('#calendar-events button').first().click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();
 });
 test('a bad athlete link error disappears when leaving that view',async({page})=>{
  await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.evaluate(()=>location.hash='painija=painija-999999999');await expect(page.locator('#status')).toHaveAttribute('data-reason','profile-link');

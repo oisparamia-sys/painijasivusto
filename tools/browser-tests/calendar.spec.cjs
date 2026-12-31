@@ -105,3 +105,44 @@ test('current month keeps ongoing events and offers ended ones separately',async
  await page.locator('#calendar-prev').click();
  await expect(page.locator('#calendar-events [data-event-id=sm]')).toBeVisible();
 });
+
+test('calendar suggestions respect hidden past events',async({page})=>{
+ await page.clock.setFixedTime(new Date('2026-12-05T10:00:00Z'));
+ await ready(page,'2026-12');await filters(page);
+ const search=page.locator('#calendar-search'),options=page.locator('#calendar-search-suggestions');
+ await search.fill('Rauma');
+ await expect(options).toContainText('Naisten kilpailut');
+ await expect(options).not.toContainText('Poikien painileiri',{timeout:1500});
+ await search.press('Escape');
+ await expect(options).toBeHidden();
+ await page.locator('#calendar-past').press('Enter');
+ await expect(page.locator('#calendar-events [data-event-id=camp]')).toBeVisible({timeout:3000});
+ await search.fill('raumna');
+ await expect(options).toContainText('Poikien painileiri',{timeout:2500});
+});
+test('calendar refreshes ended events on resume after midnight in Finland',async({page})=>{
+ await page.clock.setFixedTime(new Date('2026-12-04T21:59:00Z'));
+ await ready(page,'2026-12');
+ const camp=page.locator('#calendar-events [data-event-id=camp]');
+ await expect(camp).toBeVisible();
+ await filters(page);await page.locator('#calendar-search').focus();
+ await page.route('**/calendar-manifest.json',route=>route.abort());
+ await page.clock.setFixedTime(new Date('2026-12-04T22:01:00Z'));
+ await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));
+ await expect(camp).toHaveCount(0,{timeout:1500});
+ await expect(page.locator('#calendar-past')).toBeVisible();
+});
+test('calendar back to the current month resets past-event visibility',async({page})=>{
+ await page.clock.setFixedTime(new Date('2026-12-05T10:00:00Z'));
+ await ready(page,'2026-12');
+ await page.click('#calendar-prev');
+ await page.click('#calendar-next');
+ await page.click('#calendar-past');
+ const camp=page.locator('#calendar-events [data-event-id=camp]');
+ await expect(camp).toBeVisible();
+ await page.goBack();
+ await expect(page.locator('#calendar-month')).toHaveValue('2026-11');
+ await page.goBack();
+ await expect(page.locator('#calendar-month')).toHaveValue('2026-12');
+ await expect(camp).toHaveCount(0,{timeout:1500});
+});

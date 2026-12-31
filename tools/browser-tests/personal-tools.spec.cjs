@@ -1,3 +1,4 @@
+const {calendarWithEvents}=require('./_navigation.cjs');
 const {test,expect}=require('./_fixtures.cjs');
 const {athleteView,clubsView,accountView}=require('./_navigation.cjs');
 const ready=async page=>{await page.goto('/');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE&&!!window.PAINI_HOME?.exportFavorites);};
@@ -8,7 +9,7 @@ test('favorite backup imports merge, reject invalid files and survive reload; re
  await page.evaluate(()=>localStorage.removeItem('paini-home-v1'));await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await accountView(page);await page.locator('#home-customize').evaluate(e=>e.open=true);await page.locator('#account-backup').evaluate(e=>e.open=true);await page.locator('#favorites-file').setInputFiles({name:'favorites.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(saved))});await expect(page.locator('#personal-status')).toContainText('yhdistetty');await page.reload();await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);expect(await page.evaluate(()=>window.PAINI_HOME.exportFavorites().athletes)).toHaveLength(1);
 });
 test('calendar downloads a valid all-day event and its direct share link opens the event',async({page})=>{
- await ready(page);await page.locator('#nav-calendar').click();await page.waitForFunction(()=>document.getElementById('calendar-view').dataset.loaded==='true');const button=page.locator('#calendar-events [data-event-id]').first();await button.click();const id=await page.locator('#calendar-event-dialog').getAttribute('data-event-id');const event=await page.evaluate(id=>window.PAINI_CALENDAR.event(id),id);
+ await ready(page);await calendarWithEvents(page);await page.waitForFunction(()=>document.getElementById('calendar-view').dataset.loaded==='true');const button=page.locator('#calendar-events [data-event-id]').first();await button.click();const id=await page.locator('#calendar-event-dialog').getAttribute('data-event-id');const event=await page.evaluate(id=>window.PAINI_CALENDAR.event(id),id);
  const download=page.waitForEvent('download');await page.locator('#calendar-save').click();expect((await download).suggestedFilename()).toMatch(/\.ics$/);await page.locator('#calendar-event-close').click();await page.goto('/#'+new URLSearchParams({nakyma:'calendar',kuukausi:event.start.slice(0,7),kalenteritapahtuma:id}));await expect(page.locator('#calendar-event-dialog')).toBeVisible();await expect(page.locator('#calendar-event-title')).toHaveText(event.title);await page.locator('#calendar-event-close').click();expect(new URL(page.url()).hash).not.toContain('kalenteritapahtuma');
 });
 test('missing competition and individual bout reports open the existing feedback with exact context',async({page})=>{

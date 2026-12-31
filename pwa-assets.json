@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ceac0e066f108f9733cf413f50e1b1380dd60486d8444f946613156e6112ecb2",
+  "release": "3e74f2abfdea064460dd45ea0318e0c7e7566b78881846dc8373b85b6f2b204f",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -141,7 +141,7 @@
     },
     {
       "file": "calendar.js",
-      "sha256": "ef1aa4b06595ff39519678b9350dc37e5477400b4e92236f937a4242c49829cb"
+      "sha256": "7ecaab90ba33bb83814fbd54f9cf1842394a36a6cb9eeb11c46ae908313336cd"
     },
     {
       "file": "champions.css",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "fbae3898d99e3a76c34f982e8e032af23d3a4d8b29bf0ad893f8b2a6f0aed970"
+      "sha256": "05840cda9e28cfb113393fec4ad600e211ad439c163fff1fbd6aab03710cd25a"
     },
     {
       "file": "kisat-data.js",
