@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "75dbba2041ecd15540e894e2e071e965d5100ad9b7a6eb9646238e6df7847313",
+  "release": "bcb61372a7ee30aa902002aed857fd209a1598243c0d1a6345119d0812673e33",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -173,7 +173,7 @@
     },
     {
       "file": "fresh-data.js",
-      "sha256": "2b6c26ce9dba26c388b955de1d65f00a45cfba7acc6cb8f07a90bab32c052345"
+      "sha256": "3bec917c9b5401c5f36db24e9dada22b9f2fa948581e567a32e1d69e06431ee4"
     },
     {
       "file": "home-preview.js",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "374febbfc233f2af941d831c1b04323e1b07d9eb17719042315d2d82a1a10193"
+      "sha256": "be0985edf045f519147530e86eaedd2ebf6699094e0cfc50a2f5df11dbf58485"
     },
     {
       "file": "kisat-data.js",
@@ -201,7 +201,7 @@
     },
     {
       "file": "kisat.js",
-      "sha256": "17bedca9d2c90d2f77567c27f4435d95c6fa21ddc2b19f30b2a5c7f7a4d5ded3"
+      "sha256": "c360a9ab5de8bb35768fcdd7c2abc46cbd3752217062aa988cc3294071b2f53a"
     },
     {
       "file": "manifest.webmanifest",
@@ -273,7 +273,7 @@
     },
     {
       "file": "script.js",
-      "sha256": "2f743fa0c6f8aca8b8977e2b5f2421a713ec7be0d9fbb9bb76f5f9392416f0ec"
+      "sha256": "45ebbc91a0c166c7a892d8d4ed4dff632d7b45508b6c1eb0d51c22fe704b9304"
     },
     {
       "file": "search-assist.js",
@@ -297,7 +297,7 @@
     },
     {
       "file": "site-utils.js",
-      "sha256": "2876f44114377ee1738b93a48be7a5ab3ef5d24a08be31729aba33667f4e34ca"
+      "sha256": "6ee454d1a8cd9e873cd76ddaf7e1e8ebea4e0f1407d76181c18ace9d84e363b6"
     },
     {
       "file": "stats-consent.css",
