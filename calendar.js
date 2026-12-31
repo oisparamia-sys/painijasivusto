@@ -146,10 +146,25 @@
  $('calendar-event-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});dialog.addEventListener('close',()=>{if(dialog.open)return;const address=new URL(location.href),params=new URLSearchParams(address.hash.slice(1));if(params.get('kalenteritapahtuma')===dialog.dataset.eventId){params.delete('kalenteritapahtuma');address.hash=params;history.replaceState(history.state,'',address.href);}pending();const target=opener?.isConnected?opener:[...$('calendar-events').querySelectorAll('button')].find(button=>button.dataset.eventId===dialog.dataset.eventId)||$('calendar-heading');if(!view.hidden)target.focus({preventScroll:true});opener=null;});
  document.addEventListener('focusout',()=>setTimeout(pending,0));
  const historyChanged=()=>{if(dialog.open)dialog.close();suggestions?.close();const desired=route().get('kuukausi');selectMonth(desired);if(route().get('nakyma')==='calendar'){routedType=readFilters();if(loaded){$('calendar-type').value=routedType;routedType='';}}render();};window.addEventListener('popstate',historyChanged);window.addEventListener('hashchange',historyChanged);
- function checkVisible(force=false){if(document.hidden||view.hidden&&$('home-view')?.hidden)return;if(data){homeNext();freshness();}if(force===true)lastCheck=0;return load(true);}
+ let homeDay=C.today();
+ function refreshDay(){
+  const day=C.today();
+  if(day===homeDay)return false;
+  homeDay=day;showPast=false;suggestions?.close();
+  if(data)render();
+  return true;
+ }
+ function checkVisible(force=false){
+  if(document.hidden)return;
+  refreshDay();
+  if(view.hidden&&$('home-view')?.hidden)return;
+  if(data){homeNext();freshness();}
+  if(force===true)lastCheck=0;
+  return load(true);
+ }
  window.addEventListener('paini-language-change',render);window.addEventListener('online',()=>checkVisible(true));window.addEventListener('focus',()=>checkVisible());document.addEventListener('visibilitychange',()=>checkVisible());
  setInterval(checkVisible,15*60*1000);
- let homeDay=C.today();setInterval(()=>{const day=C.today();if(day!==homeDay){homeDay=day;showPast=false;if(data)render();checkVisible();}},60000);
+ setInterval(()=>{if(refreshDay())checkVisible();},60000);
  window.PAINI_CALENDAR={event:id=>data?.events.find(e=>e.id===id),open,check:checkVisible,refresh:refreshCalendar,close:()=>{showPast=false;if(dialog.open)dialog.close();suggestions?.close();},hashFor,capture:()=>({month:selected,query:$('calendar-search').value,category:$('calendar-type').value}),restore:state=>{if(!state)return;selectMonth(state.month);if(typeof state.query==='string')$('calendar-search').value=state.query;if(typeof state.category==='string')$('calendar-type').value=state.category;render();}};
  suggestions=window.PAINI_SEARCH_ASSIST?.attach('calendar-search',null,()=>data?visibleEvents(C.events(data,selected,{category:$('calendar-type').value}),C.today()).map(e=>({label:e.title+(e.location?' · '+e.location:''),value:e.title,searchValue:C.searchable(e,selected),words:window.PAINI_UTILS.searchWords(C.searchable(e,selected))})):[]);
  $('nav-calendar').addEventListener('click',open);

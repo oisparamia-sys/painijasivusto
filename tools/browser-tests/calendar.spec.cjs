@@ -113,7 +113,10 @@ test('calendar suggestions respect hidden past events',async({page})=>{
  await search.fill('Rauma');
  await expect(options).toContainText('Naisten kilpailut');
  await expect(options).not.toContainText('Poikien painileiri',{timeout:1500});
- await search.press('Escape');await page.click('#calendar-past');
+ await search.press('Escape');
+ await expect(options).toBeHidden();
+ await page.locator('#calendar-past').press('Enter');
+ await expect(page.locator('#calendar-events [data-event-id=camp]')).toBeVisible({timeout:3000});
  await search.fill('raumna');
  await expect(options).toContainText('Poikien painileiri',{timeout:2500});
 });
