@@ -98,11 +98,11 @@ function identity(item) {
   return JSON.stringify([item.title, item.details].map(value =>
     value.trim().replace(/\s+/g, " ").toLocaleLowerCase("fi")));
 }
-function options(select, values, label) {
+function options(select, values, label, display = value => value) {
   const previous = select.value;
   select.replaceChildren(new Option(label, ""));
   [...new Set(values)].sort((a,b) => a.localeCompare(b,"fi"))
-    .forEach(value => select.add(new Option(value, value)));
+    .forEach(value => select.add(new Option(display(value), value)));
   if ([...select.options].some(option => option.value === previous)) {
     select.value = previous;
   }
@@ -138,7 +138,7 @@ function refreshFilters() {
   const items = yearFilteredCompetitions();
   const style = $("#result-style").value;
   const rows = items.flatMap(item => style ? item.rows.filter(row => resultStyle(item, row) === style) : item.rows);
-  options($("#club"), rows.map(row => row.club), "Kaikki seurat");
+  options($("#club"), rows.map(row => row.club), "Kaikki seurat", window.PAINI_UTILS.clubLabel);
   options($("#category"), rows.map(row => row.category), "Kaikki ikäluokat");
   $("#selection").dataset.single = String(items.length === 1);
   $("#selection").textContent = items.length === 1
@@ -261,7 +261,7 @@ function render(keepPage = false) {
       nameButton.disabled = !registryReady;
       nameButton.dataset.name = normalizePerson(result.name);
       nameButton.dataset.club = normalizePerson(result.club);
-      nameButton.setAttribute("aria-label", "Näytä tulokset: " + nameButton.textContent + ", " + result.club);
+      nameButton.setAttribute("aria-label", "Näytä tulokset: " + nameButton.textContent + ", " + window.PAINI_UTILS.clubLabel(result.club));
       nameButton.addEventListener("click", () => openProfile(result.athleteId, nameButton));
       nameCell.append(nameButton); row.append(nameCell);
       [result.club, result.category, result.weight + " kg", item.title, item.details || "–", styleLabel(item, result)]
@@ -300,7 +300,7 @@ function competitionDate(item) {
   return result;
 }
 function clubLink(name){
- const a=document.createElement('a');a.textContent=name;a.translate='no';a.className='club-link';a.href='#'+new URLSearchParams({seura:window.PAINI_METRICS.norm(name)});return a;
+ const a=document.createElement('a');a.textContent=window.PAINI_UTILS.clubLabel(name);a.translate='no';a.className='club-link';a.href='#'+new URLSearchParams({seura:window.PAINI_METRICS.norm(name)});return a;
 }
 document.addEventListener('click',event=>{const a=event.target.closest('a.club-link');if(!a||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;saveResultRoute();try{history.replaceState({...history.state,painiClubReturn:{hash:location.hash,x:scrollX,y:scrollY}},'',location.href);}catch{}});
 function setProfileBackLabel(){

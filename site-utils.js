@@ -119,7 +119,14 @@ function seasonYears(values=[],now=new Date()){
   for(let y=2020;y<=end;y++)years.add(String(y));
   return [...years].sort((a,b)=>a===b?0:a==='Ei päivämäärää'?1:b==='Ei päivämäärää'?-1:Number(b)-Number(a));
 }
-const api={finlandYear,seasonYears,categoryStyle,resultStyle,searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
+// Keep original source values for filtering and profile links.
+function clubLabel(value) {
+  const name = (value || '').replace(/\s*\(\s*\)\s*$/, '').trim();
+  if (name === '-?') return 'Seura tuntematon';
+  return name.replace(/\([A-Z]{3}$/, '$&)');
+}
+
+const api={clubLabel,finlandYear,seasonYears,categoryStyle,resultStyle,searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 else root.PAINI_UTILS=api;
 })(typeof window!=="undefined"?window:globalThis);

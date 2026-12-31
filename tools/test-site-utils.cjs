@@ -34,3 +34,10 @@ test('hyphenated first names and surnames match joined spellings in both directi
 test('AM competitions are regional championships, without matching incidental letters',()=>{assert.equal(tier('AM-kilpailut'),2);assert.equal(tier('AM painit'),2);assert.equal(tier('Tampereen painit'),3);assert.equal(tier('SM-kilpailut'),0);});
 
 test('hyphenated queries still match separately written club and given-name parts',()=>{assert.equal(matches('Helsingin Paini Miehet','paini-miehet'),true);assert.equal(matches('Anna Maria Laine','anna-maria laine'),true);assert.equal(matches('Oliver Iso-Korpi','oliver isokorpi'),true);assert.equal(matches('Oliver Isokorpi','oliver iso-korpi'),true);});
+test('club labels preserve country codes and repair incomplete source labels',()=>{
+ const {clubLabel}=require('../site-utils.js');
+ assert.equal(clubLabel('313 Wrestling Academy (GBR) ()'),'313 Wrestling Academy (GBR)');
+ assert.equal(clubLabel('A.I.R Roskilde Brydeklub (DEN'),'A.I.R Roskilde Brydeklub (DEN)');
+ assert.equal(clubLabel('-?'),'Seura tuntematon');
+ assert.equal(clubLabel('Seura (FIN)'),'Seura (FIN)');
+});
