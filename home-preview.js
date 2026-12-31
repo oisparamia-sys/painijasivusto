@@ -5,7 +5,7 @@ window.PAINI_HOME_PREVIEW={render(value){
  const el=(tag,text,cls)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node;};
  const stats=document.getElementById('home-stats');stats.replaceChildren();
  for(const [label,key]of [['Kilpailuja','competitions'],['Sijoituksia','results'],['Otteluita','matches']]){const card=el('div',undefined,'feature-stat');card.append(el('span',label),el('strong',String(value.total[key])));stats.append(card);}
- const years=document.getElementById('home-year'),chosen=years.value;years.replaceChildren(new Option('Kaikki vuodet',''));for(const year of value.years)years.add(new Option(year,year));years.value=chosen;
+ const years=document.getElementById('home-year'),chosen=years.value;years.replaceChildren(new Option('Kaikki vuodet',''));for(const year of window.PAINI_UTILS.seasonYears(value.years))years.add(new Option(year,year));years.value=chosen;
  const list=document.getElementById('home-latest');list.replaceChildren();
  for(const c of value.latest){
   const card=el('article',undefined,'feature-card');if(c.date>0){const date=new Date(c.date),badge=el('div',undefined,'competition-date');badge.setAttribute('aria-hidden','true');badge.append(el('strong',String(date.getUTCDate())),el('span',new Intl.DateTimeFormat('fi-FI',{month:'short',timeZone:'UTC'}).format(date)));card.append(badge);}

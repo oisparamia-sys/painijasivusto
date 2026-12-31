@@ -187,7 +187,7 @@ def merge_events(old, new, complete, start=None, end=None):
     # an explicit removed status so it cannot be presented as still scheduled.
     new_ids = {e['id'] for e in new}
     result = {}
-    today = dt.date.today().isoformat()
+    today = dt.datetime.now(ZoneInfo("Europe/Helsinki")).date().isoformat()
     for event in old:
         event = dict(event)
         if (start and end and event['id'] not in new_ids and event['end'] >= max(start, today)

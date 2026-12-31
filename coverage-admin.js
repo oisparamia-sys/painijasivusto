@@ -2,6 +2,9 @@
 (() => {
  const root=document.querySelector('#coverage-admin');if(!root)return;
  const $=id=>document.getElementById(id);let snapshot=null,coverage=null;
+ const yearSelect=$('coverage-year');
+ const lastYear=Math.max(2027,Number(new Intl.DateTimeFormat('fi-FI',{year:'numeric',timeZone:'Europe/Helsinki'}).format(new Date())));
+ for(let y=lastYear;y>=2020;y--)yearSelect.add(new Option(String(y),String(y)));
  const cell=(row,tag,value)=>{const node=document.createElement(tag);node.textContent=String(value);row.append(node);return node;};
  const norm=value=>String(value).normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('fi');
  function render(){

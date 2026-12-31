@@ -109,7 +109,17 @@ function yearlyPlacements(entries, yearOf) {
   return [...years.values()].sort((a,b) => /^\d{4}$/.test(a.year) ? (/^\d{4}$/.test(b.year) ? Number(a.year)-Number(b.year) : -1) : 1);
 }
 
-const api={categoryStyle,resultStyle,searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
+// Results may arrive later than the calendar. Do not invent competition rows.
+function finlandYear(now=new Date()){
+  return Number(new Intl.DateTimeFormat('fi-FI',{year:'numeric',timeZone:'Europe/Helsinki'}).format(now));
+}
+function seasonYears(values=[],now=new Date()){
+  const end=Math.max(2027,finlandYear(now));
+  const years=new Set(Array.from(values,String));
+  for(let y=2020;y<=end;y++)years.add(String(y));
+  return [...years].sort((a,b)=>a===b?0:a==='Ei päivämäärää'?1:b==='Ei päivämäärää'?-1:Number(b)-Number(a));
+}
+const api={finlandYear,seasonYears,categoryStyle,resultStyle,searchScore,prepareCompetitionText,compileCompetitionQuery,searchWords,matchesSearchWords,matchesCompetitionQuery,competitionTier,yearlyPlacements};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 else root.PAINI_UTILS=api;
 })(typeof window!=="undefined"?window:globalThis);

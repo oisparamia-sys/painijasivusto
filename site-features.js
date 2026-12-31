@@ -82,7 +82,7 @@
   parent.append(node('h4','Viimeisimmät tulokset'));const recent=node('ul',undefined,'feature-results');values.recent.forEach(e=>recent.append(rowLink(e)));parent.append(recent);coverageBox($('#profile-coverage'),coverage?.athletes[id]);
  }
  function refreshFeatureYears(){
-  const years=[...new Set(data.competitions.map(H.year))].sort((a,b)=>a==='Ei päivämäärää'?1:b==='Ei päivämäärää'?-1:Number(b)-Number(a));for(const id of ['club-year','club-list-year','home-year','bouts-year','favorite-year']){const el=$('#'+id);if(!el)continue;const selected=el.value;el.replaceChildren(new Option('Kaikki vuodet',''));for(const year of years)el.add(new Option(year,year));el.value=selected;}
+  const years=window.PAINI_UTILS.seasonYears(data.competitions.map(H.year));for(const id of ['club-year','club-list-year','home-year','bouts-year','favorite-year']){const el=$('#'+id);if(!el)continue;const selected=el.value;el.replaceChildren(new Option('Kaikki vuodet',''));for(const year of years)el.add(new Option(year,year));el.value=selected;}
  }
  function init(hooks){
   if(!$('#home-view'))return;H=hooks;data=hooks.data;clubList=M.clubs(data);

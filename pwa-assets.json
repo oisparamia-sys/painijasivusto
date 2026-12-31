@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "3e74f2abfdea064460dd45ea0318e0c7e7566b78881846dc8373b85b6f2b204f",
+  "release": "75dbba2041ecd15540e894e2e071e965d5100ad9b7a6eb9646238e6df7847313",
   "workerSha256": "91e7ed793333c7edb714321933b1f7759bb5d89c8fcdfd96e9ea2cc146aae31e",
   "files": [
     {
@@ -177,7 +177,7 @@
     },
     {
       "file": "home-preview.js",
-      "sha256": "913df97e23446f5a67ab8bc4e4a33ee8126e91d36e87e995c8985c71dc929580"
+      "sha256": "831c4bfbf36797f262a5ab4d339ee4f024bf7486e3732600a442545885dfa559"
     },
     {
       "file": "home-settings.js",
@@ -189,7 +189,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "05840cda9e28cfb113393fec4ad600e211ad439c163fff1fbd6aab03710cd25a"
+      "sha256": "374febbfc233f2af941d831c1b04323e1b07d9eb17719042315d2d82a1a10193"
     },
     {
       "file": "kisat-data.js",
@@ -273,7 +273,7 @@
     },
     {
       "file": "script.js",
-      "sha256": "4aa346893783b2e767d8a9ca7cb9a88ccaf6c00e61442c17ada93a15e7dbd05e"
+      "sha256": "2f743fa0c6f8aca8b8977e2b5f2421a713ec7be0d9fbb9bb76f5f9392416f0ec"
     },
     {
       "file": "search-assist.js",
@@ -289,7 +289,7 @@
     },
     {
       "file": "site-features.js",
-      "sha256": "678ec3c6cabd7352fa8b028f3290587869545745259b47c5b2d1782c0a650c92"
+      "sha256": "3bac8dc53b5f097a09f41a84f732cf8116289ba7e967185d87631bca11854fe9"
     },
     {
       "file": "site-metrics.js",
@@ -297,7 +297,7 @@
     },
     {
       "file": "site-utils.js",
-      "sha256": "e4f2441dd706ff25eadd65b0bc2b29472ebebf1582eb734992d38267a3fbafa7"
+      "sha256": "2876f44114377ee1738b93a48be7a5ab3ef5d24a08be31729aba33667f4e34ca"
     },
     {
       "file": "stats-consent.css",
@@ -325,7 +325,7 @@
     },
     {
       "file": "translations.js",
-      "sha256": "d6bf186edf0e6cef49d6555104403175f1ee5cebc548f796690ba4e63817a692"
+      "sha256": "2232f4c34f2910b1984954c4a7b9e00a3392c12a37f043a718d348d4a1a1ef9d"
     }
   ]
 }
