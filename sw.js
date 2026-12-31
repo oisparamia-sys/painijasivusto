@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='ceac0e066f108f9733cf413f50e1b1380dd60486d8444f946613156e6112ecb2',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
+const VERSION='cc6eb72e95cd0902a5d87c277190fed2cef42dd3474b54e44613871e6c4bc7cb',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
 let assets,upgrading;const pins=new Map(),legacyNavigations=new Map();
 const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
 async function validManifest(value){
