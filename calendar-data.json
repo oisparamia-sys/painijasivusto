@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:38:32Z",
+  "updatedAt": "2026-12-31T23:40:11Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2317,10 +2317,16 @@
       "location": "Järvenpää (JäVo)",
       "category": "competition",
       "tags": [],
-      "description": "Loppiaispainit",
+      "description": "Liikuntakeskus Piiroinen, Lukionkatu 3. Punnitus 8.30–9.00, kilpailu noin klo 10. Pojat kreikkalais-roomalainen, tytöt, naiset ja miehet vapaapaini. Ilmoittautuminen 6.1.2027 mennessä.",
       "sourceUrl": "https://www.painiliitto.fi/events/loppiaispainit-ei-viela-myonnetty/",
-      "links": [],
-      "status": "scheduled"
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/09012027_Loppiaispainit_JaVo.pdf"
+        }
+      ],
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T23:40:11Z"
     },
     {
       "id": "painiliitto-20242-0r",
