@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:40:11Z",
+  "updatedAt": "2027-01-01T23:40:58Z",
   "source": "https://www.painiliitto.fi/tapahtumia/",
   "events": [
     {
@@ -2411,10 +2411,16 @@
       "location": "Kemi (KI)",
       "category": "competition",
       "tags": [],
-      "description": "Raimo ja Esko Taskisen muistopainit",
+      "description": "Kemi Areena, Meripuistokatu 28 B, Kemi. Järjestäjä Kemin Into ry:n painijaosto.",
       "sourceUrl": "https://www.painiliitto.fi/events/raimo-ja-esko-taskisen-muistopainit-ei-viela-myonnetty-2/",
-      "links": [],
-      "status": "scheduled"
+      "links": [
+        {
+          "label": "Kilpailukutsu",
+          "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/06022027_Raimo_Esko_Taskisen_Muistopainit2027_kutsu.pdf"
+        }
+      ],
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T23:40:58Z"
     },
     {
       "id": "painiliitto-19569-0r",
