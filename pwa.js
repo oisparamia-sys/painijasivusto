@@ -1,8 +1,8 @@
 "use strict";
 (() => {
  const section=document.getElementById('pwa-install-options');if(!section)return;
- const $=id=>document.getElementById(id),base=new URL('.',document.currentScript.src),install=$('pwa-install'),status=$('pwa-install-status'),banner=$('pwa-update'),notice=$('pwa-settings-status'),buttons=[$('pwa-update-now'),$('pwa-settings-apply')].filter(Boolean),key='paini-pwa-update:'+base.pathname,deferKey='paini-pwa-deferred:'+base.pathname;
- let latestInstalling=null,initializing=null,prompt=null,registration=null,activating=false,reloading=false,current='',available='',activeVersion='',dismissed='',checking=null,browserOperation=null,activationRequest=null,last=0,activationTimer,activationRetryTimer,activationPort;
+ const $=id=>document.getElementById(id),base=new URL('.',document.currentScript.src),install=$('pwa-install'),status=$('pwa-install-status'),banner=$('pwa-update'),notice=$('pwa-settings-status'),buttons=[$('pwa-update-now'),$('pwa-settings-apply')].filter(Boolean),key='paini-pwa-update:'+base.pathname;
+ let latestInstalling=null,initializing=null,prompt=null,registration=null,activating=false,reloading=false,current='',available='',activeVersion='',checking=null,browserOperation=null,activationRequest=null,last=0,activationTimer,activationRetryTimer,activationPort;
  const storage=name=>{try{return window[name];}catch{return null;}},local=storage('localStorage'),session=storage('sessionStorage');
  const get=(store,k)=>{try{return store.getItem(k);}catch{return null;}},put=(store,k,v)=>{try{store.setItem(k,v);}catch{}};
  const say=text=>{if(notice)notice.textContent=text;};
@@ -44,15 +44,53 @@
   };finish();
  }
  async function identity(){if(!ownWorker(navigator.serviceWorker.controller))return;const info=await ask(navigator.serviceWorker.controller,'PAINI_CLIENT_HELLO');if(!info)return;
-  activeVersion=info.version;if(!current){current=info.documentVersion||info.version;if($('pwa-current-version'))$('pwa-current-version').textContent=current.slice(0,12);restore();}
-  if(info.version!==current){available=info.version;$('pwa-settings-apply').hidden=false;reloadTo(info.version);}
+  activeVersion=info.version;if(!current){current=info.documentVersion||info.version;if($('pwa-current-version'))$('pwa-current-version').textContent=current.slice(0,12);restore();if(get(session,receipt)===current)showNotice(current,true);}
+  if(info.version!==current){available=info.version;reloadTo(info.version);}
  }
  async function waiting(){
   const worker=registration?.waiting;if(!worker||!navigator.serviceWorker.controller)return;
-  const info=await ask(worker,'PAINI_GET_RELEASE');if(registration?.waiting!==worker)return;available=info?.version||'waiting';$('pwa-settings-apply').hidden=false;say('Uusi versio saatavilla');banner.hidden=dismissed===available||get(local,deferKey)===available;
+  const info=await ask(worker,'PAINI_GET_RELEASE');if(registration?.waiting!==worker)return;available=info?.version||'waiting';say('Uusi versio saatavilla');if(info?.version)showNotice(available,false);scheduleUpdate();
  }
+ // Only the foreground window initiates the shared, verified update.
+ let idleTimer,interacting=false,composing=false;
+ const receipt=key+':notice',closed=key+':closed',later=key+':later';
+ function showNotice(version,done){
+  if(!version||get(session,closed)===version||get(session,later)===version)return;
+  put(session,receipt,version);
+  $('pwa-update-now').hidden=true;
+  $('pwa-update-later').hidden=done;
+  $('pwa-update-message').textContent=done?'Sivusto on päivitetty.':'Sivusto päivittyy automaattisesti.';
+  banner.hidden=false;
+ }
+ $('pwa-update-close').addEventListener('click',()=>{
+  put(session,closed,get(session,receipt)||available);banner.hidden=true;
+ });
+ $('pwa-update-later').addEventListener('click',()=>{
+  put(session,later,available);clearTimeout(idleTimer);banner.hidden=true;
+ });
+ function scheduleUpdate(){
+  clearTimeout(idleTimer);
+  if(!available||get(session,later)===available||!registration?.waiting||activating||reloading||document.hidden)return;
+  idleTimer=setTimeout(()=>{
+   if(!registration?.waiting||document.hidden||!document.hasFocus?.()||interacting||composing)return;
+   if(document.readyState!=='complete'||$('feedback-dialog')?.open&&$('feedback-send')?.disabled){
+    scheduleUpdate();return;
+   }
+   update();
+  },2500);
+  idleTimer?.unref?.();
+ }
+ for(const name of ['keydown','input','scroll','wheel','pointerdown','pointerup','pointercancel','compositionstart','compositionend']){
+  document.addEventListener(name,()=>{
+   if(name==='pointerdown')interacting=true;
+   if(name==='pointerup'||name==='pointercancel')interacting=false;
+   if(name==='compositionstart'||name==='compositionend')composing=name==='compositionstart';
+   if(available&&!activating)scheduleUpdate();
+  },{capture:true,passive:true});
+ }
+ window.addEventListener('blur',()=>{interacting=composing=false;clearTimeout(idleTimer);});
  function stopActivationRetry(){clearTimeout(activationRetryTimer);activationPort?.close();activationPort=null;}
- function recover(){stopActivationRetry();clearTimeout(activationTimer);activating=false;buttons.forEach(b=>b.disabled=false);$('pwa-update-status').textContent='Päivitys ei valmistunut. Aiempi versio on käytössä. Voit yrittää uudelleen.';say('Päivitys ei valmistunut. Aiempi versio on käytössä.');}
+ function recover(){clearTimeout(idleTimer);available='';stopActivationRetry();clearTimeout(activationTimer);activating=false;buttons.forEach(b=>b.disabled=false);$('pwa-update-status').textContent='Päivitys ei valmistunut. Aiempi versio on käytössä. Voit yrittää uudelleen.';say('Päivitys ei valmistunut. Aiempi versio on käytössä.');}
  function activate(){if(activating)return;try{sessionStorage.removeItem(key+':reloaded');}catch{}if(!registration?.waiting){if(activeVersion&&activeVersion!==current)reloadTo(activeVersion);else recover();return;}activating=true;buttons.forEach(b=>b.disabled=true);$('pwa-update-status').textContent='Päivitetään avoimet näkymät…';clearTimeout(activationTimer);activationTimer=setTimeout(recover,20000);const worker=registration.waiting;let attempts=0;
   const send=()=>{stopActivationRetry();if(!activating||registration.waiting!==worker)return;attempts++;const channel=new MessageChannel();activationPort=channel.port1;let acknowledged=false;
    channel.port1.onmessage=event=>{const value=event.data;if(value?.type!=='PAINI_ACTIVATION_ACK'||! /^[a-f0-9]{64}$/.test(value.version||'')||available!=='waiting'&&value.version!==available)return;acknowledged=true;stopActivationRetry();};
@@ -68,8 +106,8 @@
   activationRequest=deadline(operation,20000).then(()=>{activationRequest=null;activate();},()=>{activationRequest=null;recover();});
   return activationRequest;
  }
- $('pwa-update-later').addEventListener('click',()=>{dismissed=available;put(local,deferKey,available);banner.hidden=true;});buttons.forEach(b=>b.addEventListener('click',update));
- window.addEventListener('storage',e=>{if(e.key===deferKey&&e.newValue===available)banner.hidden=true;if(e.key===timeKey){succeededAt=e.newValue||'';checkedTime();}});
+ buttons.forEach(b=>b.addEventListener('click',update));
+ window.addEventListener('storage',e=>{if(e.key===timeKey){succeededAt=e.newValue||'';checkedTime();}});
  navigator.serviceWorker.addEventListener('message',event=>{if(!ownWorker(event.source))return;const m=event.data;if(m?.type==='PAINI_PREPARE_UPDATE'&&typeof m.version==='string'&&/^[a-f0-9]{64}$/.test(m.version)){capture(m.version);event.ports?.[0]?.postMessage({prepared:m.version});}else if(m?.type==='PAINI_APPLY_UPDATE'){stopActivationRetry();clearTimeout(activationTimer);reloadTo(m.version);}else if(m?.type==='PAINI_UPDATE_FAILED'||m?.type==='PAINI_UPDATE_OTHER_TABS'){recover();}});
  navigator.serviceWorker.addEventListener('controllerchange',()=>{stopActivationRetry();clearTimeout(activationTimer);identity().then(()=>{if(!available&&!registration?.waiting)say('Käytössäsi on uusin versio');});});
  function deadline(promise,ms){return new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Object.assign(Error('Päivitystarkistus aikakatkaistiin'),{name:'TimeoutError'})),ms);timer?.unref?.();Promise.resolve(promise).then(value=>{clearTimeout(timer);resolve(value);},error=>{clearTimeout(timer);reject(error);});});}
@@ -93,8 +131,8 @@
    await installedWorker(value.installing||(latestInstalling!==previousInstalling?latestInstalling:null));
    if(!value.waiting&&!value.active)await deadline(navigator.serviceWorker.ready,60000);
    await identity();await waiting();
-   if(value.waiting){available=available||'waiting';$('pwa-settings-apply').hidden=false;say('Uusi versio saatavilla');}
-   else{const info=await ask(value.active||navigator.serviceWorker.controller,'PAINI_GET_RELEASE');if(!info||typeof info.version!=='string'||!/^[a-f0-9]{64}$/.test(info.version))throw Error('Version tarkistus ei valmistunut');if(current&&info.version!==current){available=info.version;$('pwa-settings-apply').hidden=false;say('Uusi versio saatavilla');}else{available='';$('pwa-settings-apply').hidden=true;banner.hidden=true;say('Käytössäsi on uusin versio');}}
+   if(value.waiting){available=available||'waiting';say('Uusi versio saatavilla');}
+   else{const info=await ask(value.active||navigator.serviceWorker.controller,'PAINI_GET_RELEASE');if(!info||typeof info.version!=='string'||!/^[a-f0-9]{64}$/.test(info.version))throw Error('Version tarkistus ei valmistunut');if(current&&info.version!==current){available=info.version;say('Uusi versio saatavilla');}else{available='';$('pwa-settings-apply').hidden=true;say('Käytössäsi on uusin versio');}}
    succeededAt=new Date().toISOString();put(local,timeKey,succeededAt);checkedTime();
   });
   browserOperation=task;
@@ -112,7 +150,7 @@
   }catch(error){checkError(error);}
   })().finally(()=>{checking=null;busy(false);});return checking;
  }
- checkButton?.addEventListener('click',()=>check(true,true));check(true,false,true);
+ checkButton?.addEventListener('click',()=>{put(session,later,'');return check(true,true);});check(true,false,true);
  window.addEventListener('paini-offline-cache',event=>{const n=$('pwa-offline-status');if(n)n.textContent=event.detail?.saved?'Kilpailutulokset ja ottelut on tallennettu tähän selaimeen offline-käyttöä varten.':'Kaikkea aineistoa ei voitu tallentaa tähän selaimeen. Aiempi kokonainen offline-aineisto säilytettiin, jos sellainen oli ladattu.';});
  window.addEventListener('online',()=>check(true));window.addEventListener('focus',()=>check(true));document.addEventListener('visibilitychange',()=>{if(!document.hidden)check(true);});setInterval(()=>check(),15*60*1000);
 })();
