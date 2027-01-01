@@ -3,7 +3,7 @@ import os,hashlib,tempfile,importlib.util
 import http.server, urllib.request, urllib.parse, json, re, html, pathlib, webbrowser, threading
 from html.parser import HTMLParser
 from source_archive import archive_response
-from years import available
+from years import available,today
 from source_http import open_source as checked_open,validate_url
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 HOST='turniereklassisch.ringerdb.de'
@@ -67,10 +67,15 @@ def catalog_page(s):
  records=len(re.findall(r'<tr\b[^>]*\bclass=["\'](?:rgRow|rgAltRow)["\']',s,re.I))
  return form,total,number,records
 
-def catalog(year):
+def catalog(year,*,allow_empty=False):
  if year not in available():raise ValueError('Vuosi ei kuulu aineiston aikarajaukseen')
  u=f'https://www.ringerdb.de/de/turniere/Turnieruebersicht.aspx?Saison={year}&land=FI&ZB=E'
  s=get(u);urls=[];expected=None;record_count=0;previous=0
+ # Only the current season can legitimately have no competitions yet.
+ if allow_empty and year==today().year:
+  grid=re.search(r'<table\b[^>]*\bid="[^"]*dgrTurnieruebersicht_ctl00"[^>]*>(.*?)</table>',s,re.S|re.I)
+  if grid and re.search(r'<tbody>\s*<tr class="rgNoRecords">\s*<td[^>]*>\s*<div>Keine Sätze zum Anzeigen</div>\s*</td>\s*</tr>\s*</tbody>',grid[1],re.I) and 'rgPager' not in s and 'rgInfoPart' not in s:
+   return []
  while True:
   form,total,pages,records=catalog_page(s)
   if form.current!=previous+1:raise ValueError('Luettelon sivutus ei edennyt; hakua ei merkitä täydelliseksi')
