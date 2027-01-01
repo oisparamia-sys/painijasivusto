@@ -1550,6 +1550,8 @@ const PAINI_TRANSLATIONS = [
   ["Rajaa tapahtumia","Filter events","Filtrera evenemang"],
   ["Tarkista mahdollinen kutsu alkuperäiseltä tapahtumasivulta.","Check the original event page for an invitation.","Kontrollera originalsidan för en eventuell inbjudan."],
   ["Uusi sivustoversio on valmis. Päivitä, kun olet valmis jatkamaan.", "A new site version is ready. Update when you are ready to continue.", "En ny webbplatsversion är klar. Uppdatera när du är redo att fortsätta."],
+  ["Sivusto päivittyy automaattisesti.", "The site will update automatically.", "Webbplatsen uppdateras automatiskt."],
+  ["Sivusto on päivitetty.", "The site has been updated.", "Webbplatsen har uppdaterats."],
   ["Päivitä sovellus", "Update app", "Uppdatera appen"],
   ["Myöhemmin", "Later", "Senare"],
   ["Asenna sovellus", "Install app", "Installera appen"],

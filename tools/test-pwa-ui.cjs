@@ -62,7 +62,7 @@ test('a timed-out native update remains one operation and a late success repairs
 function waitingWorker(f,onActivate=()=>{}){return {scriptURL:'https://example.test/paini/sw.js',state:'installed',postMessage(message,ports){if(message.type==='PAINI_ACTIVATE_UPDATE'){onActivate();ports[0]?.postMessage({type:'PAINI_ACTIVATION_ACK',version:'b'.repeat(64)});}else ports[0]?.postMessage({version:'b'.repeat(64),documentVersion:'a'.repeat(64)});}};}
 test('an automatic focus check does not start a competing native update while a verified release waits',async()=>{
  const f=registrationFixture(),p=page(new Map(),{serviceWorker:f.serviceWorker});await until(()=>!p.nodes.get('pwa-check-updates').disabled);f.registration.waiting=waitingWorker(f);
- await p.winEvents.focus();assert.equal(f.updates,1);assert.equal(p.nodes.get('pwa-settings-apply').hidden,false);
+ await p.winEvents.focus();assert.equal(f.updates,1);assert.equal(p.nodes.get('pwa-settings-apply').hidden,true);
  await p.nodes.get('pwa-check-updates').listeners.click();assert.equal(f.updates,2,'a manual check can still look for a newer release');
 });
 test('applying an update waits for the current native check and repeated clicks share one activation',async()=>{
