@@ -65,9 +65,45 @@ test('app icon can recover after shell eviction and a release change without los
   });
   server.publish('B');
   await page.reload();
-  await expect(page.locator('#recover')).toBeVisible();
-  await page.locator('#recover').click();
+  // A standalone window must recover without a toolbar or manual action.
   await version(page,'B');
   expect(await page.evaluate(()=>localStorage.getItem('test-kept'))).toBe('yes');
  }finally{await context.close();await server.close();}
+});
+test('standalone retry repairs a missing bootstrap after a broken response',async({page})=>{
+ const server=await releases();
+ try{
+  await ready(page,server.address+'index.html');
+  await page.evaluate(async()=>{
+   localStorage.setItem('test-kept','yes');
+   for(const name of await caches.keys())if(name.startsWith('paini-shell-'))await (await caches.open(name)).delete(new URL('pwa.js',location.href));
+  });
+  const script=path.join(server.root,'pwa.js'),original=fs.readFileSync(script);
+  fs.writeFileSync(script,'incomplete');
+  await page.reload();
+  await expect(page.locator('#recover')).toBeEnabled();
+  fs.writeFileSync(script,original);
+  await page.locator('#recover').click();
+  await version(page,'A');
+  expect(await page.evaluate(()=>localStorage.getItem('test-kept'))).toBe('yes');
+  await server.stop();await page.reload();await version(page,'A');
+ }finally{await server.close();}
+});
+test('connection return retries an interrupted cold launch without a second installation',async({page})=>{
+ const server=await releases();
+ try{
+  await ready(page,server.address+'index.html');
+  await page.evaluate(async()=>{
+   localStorage.setItem('test-kept','yes');
+   for(const name of await caches.keys())if(name.startsWith('paini-shell-'))await caches.delete(name);
+  });
+  const fault=path.join(server.root,'.pwa-test-disconnect');
+  fs.writeFileSync(fault,'index.html');
+  await page.reload();
+  await expect(page.locator('#recover')).toBeEnabled();
+  fs.unlinkSync(fault);
+  await page.evaluate(()=>window.dispatchEvent(new Event('online')));
+  await version(page,'A');
+  expect(await page.evaluate(()=>localStorage.getItem('test-kept'))).toBe('yes');
+ }finally{await server.close();}
 });

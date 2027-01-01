@@ -1,16 +1,34 @@
 'use strict';
-const VERSION='bcb61372a7ee30aa902002aed857fd209a1598243c0d1a6345119d0812673e33',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
-let assets,upgrading;const pins=new Map(),legacyNavigations=new Map();
+const VERSION='410ad4369bd20b02e909e56f82c068264ad55273ec0fc8827b90ff87b30540b3',BASE=new URL('./',self.location.href),PREFIX='paini-shell-'+encodeURIComponent(BASE.pathname)+'-',CACHE=PREFIX+VERSION,META='paini-release-meta-'+encodeURIComponent(BASE.pathname),MARKER=new URL('paini-shell-manifest',BASE).href;
+let assets,verifiedManifest,upgrading;const pins=new Map(),legacyNavigations=new Map();
 const hash=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
 async function validManifest(value){
  if(!Array.isArray(value?.files)||!/^[a-f0-9]{64}$/.test(value.workerSha256||'')||await hash(new TextEncoder().encode(JSON.stringify(value.files)+'\n'+value.workerSha256))!==VERSION)throw Error('shell version');
  for(const entry of value.files)if(!/^[a-zA-Z0-9/_.,-]+$/.test(entry.file)||entry.file.split('/').some(p=>p==='..')||!/^[a-f0-9]{64}$/.test(entry.sha256))throw Error('shell path');
  return value;
 }
+function shellFetch(url){
+ const options={cache:'no-store'};
+ if(typeof AbortSignal!=='undefined'&&AbortSignal.timeout)options.signal=AbortSignal.timeout(15000);
+ return fetch(url,options);
+}
 async function manifest(){
- if(assets)return assets;const cache=await caches.open(CACHE),saved=await cache.match(MARKER);
- const response=saved||await fetch(new URL('pwa-assets.json?v='+VERSION,BASE),{cache:'no-store'});if(!response.ok)throw Error('shell manifest');
- const value=await validManifest(await response.json());assets=value.files;return assets;
+ if(assets)return assets;
+ const cache=await caches.open(CACHE);
+ for(const read of [async()=> (await cache.match(MARKER))?.json(),()=>metadata('manifest:'+VERSION)]){
+  try{
+   const candidate=await read();
+   if(!candidate)continue;
+   verifiedManifest=await validManifest(candidate);
+   assets=verifiedManifest.files;return assets;
+  }catch{}
+ }
+ // Never use a newer release's manifest to repair a running document.
+ const response=await shellFetch(new URL('pwa-assets.json?v='+VERSION,BASE));
+ if(!response.ok)throw Error('shell manifest');
+ const value=await validManifest(await response.json());
+ verifiedManifest=value;
+ assets=value.files;return assets;
 }
 const metaURL=id=>new URL('paini-release-meta/'+encodeURIComponent(id),BASE).href;
 async function metadata(id){const r=await(await caches.open(META)).match(metaURL(id));return r?await r.json():null;}
@@ -26,15 +44,38 @@ async function pinExisting(){
 async function prune(){
  const keep=new Set([CACHE]);for(const c of await windows()){const p=await pinned(c.id);if(p?.version)keep.add(PREFIX+p.version);}
  const names=(await caches.keys()).filter(n=>n.startsWith(PREFIX)&&n!==CACHE);if(names.length)keep.add(names[names.length-1]);
- for(const name of names){const marker=await(await caches.open(name)).match(MARKER);if(!marker)keep.add(name);if(!keep.has(name))await caches.delete(name);}
+ for(const name of names){const marker=await(await caches.open(name)).match(MARKER);if(!marker)keep.add(name);if(!keep.has(name)){
+   await caches.delete(name);
+   const meta=await caches.open(META);
+   await meta.delete(metaURL('manifest:'+name.slice(PREFIX.length)));
+  }}
 }
-async function verifyReady(){
+async function checked(cache,entry){
+ const url=new URL(entry.file,BASE);
+ const matches=async r=>r?.ok&&await hash(await r.clone().arrayBuffer())===entry.sha256;
+ let r=await cache.match(url);
+ if(await matches(r))return r;
+ r=await shellFetch(url);
+ if(!await matches(r))throw Error('incomplete shell');
+ await cache.put(url,r.clone());
+ return r;
+}
+async function verifyReady(startup=false){
  const entries=await manifest(),cache=await caches.open(CACHE);
- for(const entry of entries){const url=new URL(entry.file,BASE);let r=await cache.match(url);if(!r||await hash(await r.clone().arrayBuffer())!==entry.sha256){r=await fetch(url,{cache:'no-store'});if(!r.ok||await hash(await r.clone().arrayBuffer())!==entry.sha256)throw Error('incomplete shell');await cache.put(url,r);}}
+ // Detect partial eviction before serving HTML that cannot run its updater.
+ const todo=entries.filter(e=>!startup||/\.(js|css)$/.test(e.file));
+ while(todo.length){
+  const batch=await Promise.allSettled(todo.splice(0,5).map(e=>checked(cache,e)));
+  const failure=batch.find(r=>r.status==='rejected');
+  if(failure)throw failure.reason;
+ }
 }
 self.addEventListener('install',event=>event.waitUntil((async()=>{
- const entries=await manifest(),cache=await caches.open(CACHE);
- try{for(const entry of entries){const url=new URL(entry.file,BASE),r=await fetch(url,{cache:'no-store'});if(!r.ok||await hash(await r.clone().arrayBuffer())!==entry.sha256)throw Error('incomplete shell');await cache.put(url,r);}const r=await fetch(new URL('pwa-assets.json?v='+VERSION,BASE),{cache:'no-store'});if(!r.ok)throw Error('shell manifest');const value=await validManifest(await r.json());await cache.put(MARKER,Response.json(value));}
+ try{
+  await verifyReady();
+  await (await caches.open(CACHE)).put(MARKER,Response.json(verifiedManifest));
+  await writeMeta('manifest:'+VERSION,verifiedManifest).catch(()=>{});
+ }
  catch(error){await caches.delete(CACHE);throw error;}
 })()));
 function prepare(client){return new Promise(resolve=>{
@@ -91,6 +132,7 @@ function recovery(){
  <script nonce="${nonce}">
  const button=document.getElementById('recover'),progress=document.getElementById('progress');
  const sw=navigator.serviceWorker;
+ const key='paini-retry-${VERSION}';
  let pending=false;
  function retry(){if(pending){pending=false;location.reload();}}
  sw.addEventListener('controllerchange',retry);
@@ -114,6 +156,14 @@ function recovery(){
      else retry();
    }catch{retry();}
  };
+ // One automatic attempt per release and window. Never loop on a bad deployment.
+ function resume(){if(!pending)button.click();}
+ window.addEventListener('online',resume);
+ try{
+   if(navigator.onLine&&sessionStorage.getItem(key)!=='1'){
+     sessionStorage.setItem(key,'1');resume();
+   }
+ }catch{}
  </script></html>`;
  return new Response(html,{status:503,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store',
    'Content-Security-Policy':"default-src 'none'; script-src 'nonce-"+nonce+"'; style-src 'nonce-"+nonce+"'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"}});
@@ -129,13 +179,15 @@ self.addEventListener('fetch',event=>{
     catch{return (await caches.open(CACHE).then(c=>c.match(new URL('offline.html',BASE))).catch(()=>null))||new Response('Ei verkkoyhteyttä',{status:503});}
    }
    try{
-    const cache=await caches.open(CACHE),target=new URL(file,BASE);
-    let saved=await cache.match(target);
-    if(!saved){
-     const entry=(await manifest()).find(e=>e.file===file);
-     saved=await fetch(target,{cache:'no-store'});
-     if(!entry||!saved.ok||await hash(await saved.clone().arrayBuffer())!==entry.sha256)throw Error('shell mismatch');
-     await cache.put(target,saved.clone());
+    const cache=await caches.open(CACHE);
+    const entry=(await manifest()).find(e=>e.file===file);
+    if(!entry)throw Error('shell mismatch');
+    const saved=await checked(cache,entry);
+    if(file==='index.html'){
+     await verifyReady(true);
+     // A live worker can retain the manifest in RAM after both stores were evicted.
+     // Restore its verified copy before the next offline process restart.
+     if(!await cache.match(MARKER))await cache.put(MARKER,Response.json(verifiedManifest));
     }
     await pin(event.resultingClientId,{version:VERSION,protocol:0});
     return saved;

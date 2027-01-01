@@ -57,3 +57,25 @@ test('legacy navigation finishes after activation and is owned by a live message
  const second=hello();await new Promise(resolve=>setTimeout(resolve,10));assert.equal(attempts,1,'concurrent hellos must not reload the same old page repeatedly');finish();await Promise.all([first,second]);
  await w.run('fetch',{resultingClientId:'tab1',request:{url:w.base,method:'GET',mode:'navigate'}});await hello();assert.equal(attempts,1,'an upgraded document is not migrated again');
 });
+const launch=w=>w.run('fetch',{resultingClientId:'cold',request:{url:w.base+'index.html',method:'GET',mode:'navigate'}});
+test('cold launch repairs stale HTML and missing boot scripts before returning a document',async()=>{
+ const w=worker();await w.run('install');const cache=w.stores.get(w.cacheName);
+ cache.set(w.base+'index.html',new Response('stale'));cache.delete(w.base+'script.js');
+ w.restart();assert.equal(await (await launch(w)).text(),'shell');
+ assert.equal(await cache.get(w.base+'script.js').clone().text(),'script');
+ w.restart();w.setOffline();assert.equal(await (await launch(w)).text(),'shell');
+});
+test('a damaged manifest marker alone does not break offline startup',async()=>{
+ const w=worker();await w.run('install');w.stores.get(w.cacheName).set(w.base+'paini-shell-manifest',new Response('{}'));
+ w.restart();w.setOffline();assert.equal(await (await launch(w)).text(),'shell');
+});
+test('a mismatched script never boots, but the next valid repair succeeds',async()=>{
+ const w=worker();await w.run('install');w.stores.get(w.cacheName).delete(w.base+'script.js');w.setBroken(true);
+ const response=await launch(w);assert.equal(response.status,503);assert.match(await response.text(),/Yritä uudelleen/);
+ w.setBroken(false);assert.equal(await (await launch(w)).text(),'shell');
+});
+test('a live worker rebuilds the manifest after full storage eviction before an offline restart',async()=>{
+ const w=worker();await w.run('install');w.stores.clear();
+ assert.equal(await (await launch(w)).text(),'shell');
+ w.restart();w.setOffline();assert.equal(await (await launch(w)).text(),'shell');
+});
