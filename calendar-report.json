@@ -6,9 +6,9 @@
   "inputVersion": 2,
   "checks": [
     {
-      "eventId": "painiliitto-20376-0r",
+      "eventId": "painiliitto-20234-0r",
       "sourceUrl": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "checkedAt": "2026-12-31T23:40:11Z",
+      "checkedAt": "2027-01-01T23:40:58Z",
       "confirmed": true,
       "verifiedFields": [
         "title",
@@ -27,50 +27,50 @@
   "sources": [
     {
       "url": "https://www.painiliitto.fi/tapahtumakalenteri/",
-      "requestedMonth": "2027-01",
-      "observedMonth": "2027-01",
+      "requestedMonth": "2027-02",
+      "observedMonth": "2027-02",
       "complete": false
     }
   ],
   "changes": [
     {
-      "id": "painiliitto-20376-0r",
+      "id": "painiliitto-20234-0r",
       "before": {
-        "id": "painiliitto-20376-0r",
-        "title": "Loppiaispainit",
-        "start": "2027-01-09",
-        "end": "2027-01-09",
-        "location": "Järvenpää (JäVo)",
+        "id": "painiliitto-20234-0r",
+        "title": "Raimo ja Esko Taskisen muistopainit",
+        "start": "2027-02-06",
+        "end": "2027-02-06",
+        "location": "Kemi (KI)",
         "category": "competition",
         "tags": [],
-        "description": "Loppiaispainit",
-        "sourceUrl": "https://www.painiliitto.fi/events/loppiaispainit-ei-viela-myonnetty/",
+        "description": "Raimo ja Esko Taskisen muistopainit",
+        "sourceUrl": "https://www.painiliitto.fi/events/raimo-ja-esko-taskisen-muistopainit-ei-viela-myonnetty-2/",
         "links": [],
         "status": "scheduled"
       },
       "after": {
-        "id": "painiliitto-20376-0r",
-        "title": "Loppiaispainit",
-        "start": "2027-01-09",
-        "end": "2027-01-09",
-        "location": "Järvenpää (JäVo)",
+        "id": "painiliitto-20234-0r",
+        "title": "Raimo ja Esko Taskisen muistopainit",
+        "start": "2027-02-06",
+        "end": "2027-02-06",
+        "location": "Kemi (KI)",
         "category": "competition",
         "tags": [],
-        "description": "Liikuntakeskus Piiroinen, Lukionkatu 3. Punnitus 8.30–9.00, kilpailu noin klo 10. Pojat kreikkalais-roomalainen, tytöt, naiset ja miehet vapaapaini. Ilmoittautuminen 6.1.2027 mennessä.",
-        "sourceUrl": "https://www.painiliitto.fi/events/loppiaispainit-ei-viela-myonnetty/",
+        "description": "Kemi Areena, Meripuistokatu 28 B, Kemi. Järjestäjä Kemin Into ry:n painijaosto.",
+        "sourceUrl": "https://www.painiliitto.fi/events/raimo-ja-esko-taskisen-muistopainit-ei-viela-myonnetty-2/",
         "links": [
           {
             "label": "Kilpailukutsu",
-            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/09012027_Loppiaispainit_JaVo.pdf"
+            "href": "https://www.painiliitto.fi/wp-content/uploads/2026/12/06022027_Raimo_Esko_Taskisen_Muistopainit2027_kutsu.pdf"
           }
         ],
         "status": "scheduled",
-        "verifiedAt": "2026-12-31T23:40:11Z"
+        "verifiedAt": "2027-01-01T23:40:58Z"
       }
     }
   ],
-  "checkedAt": "2026-12-31T23:40:11Z",
+  "checkedAt": "2027-01-01T23:40:58Z",
   "sourceCount": 1,
   "retainedEvents": 174,
-  "baseSha256": "688ff8a303d799f756690761deaa8defb4a4a553f78647feb22a3a747d834086"
+  "baseSha256": "fd8c7b9cdca48ddd65ed36945ce0a32d0bced02e9aa43d14cd577877a12291ae"
 }

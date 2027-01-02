@@ -36,11 +36,25 @@ test('a verified cached calendar stays available when a later source request fai
 test('an unverified update cannot replace the accepted calendar or its filters',async({page})=>{
  const control=await source(page);await page.goto('/index.html#nakyma=calendar&kuukausi=2026-11');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await filters(page);await page.locator('#calendar-search').fill('Rauman');await page.locator('#calendar-search').press('Escape');await page.locator('#calendar-search').blur();control.corrupt();await page.evaluate(()=>window.PAINI_CALENDAR.refresh());await expect(page.locator('#calendar-search')).toHaveValue('Rauman');await expect(page.locator('#calendar-events')).toContainText('Rauman SM-kilpailut');await expect(page.locator('#calendar-events')).not.toContainText('Unverified replacement');await expect(page.locator('#calendar-retry')).toBeVisible();
 });
-test('the calendar and event details fit all four selectable designs',async({page})=>{
- await source(page);for(const slug of ['nykyinen','sinikulta','kuulas','kupari']){
-  await page.goto('/index.html?ilme='+slug+'#nakyma=calendar&kuukausi=2026-11');await expect(page.locator('#calendar-view')).toHaveAttribute('data-loaded','true');await fits(page);await page.locator('#calendar-events button').first().click();await expect(page.locator('#calendar-event-dialog')).toBeVisible();expect(await page.locator('#calendar-event-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);await page.locator('#calendar-event-close').click();await page.waitForURL(url=>!url.hash.includes('kalenteritapahtuma'));await expect(page.locator('#calendar-event-dialog')).toBeHidden();
- }
-});
+for(const slug of ['nykyinen','sinikulta','kuulas','kupari']){
+ test('calendar and event details fit the '+slug+' design',async({page})=>{
+  await source(page);
+  await page.goto('/index.html?ilme='+slug+'#nakyma=calendar&kuukausi=2026-11');
+  // Startup can render the calendar again. Early interaction is covered separately.
+  await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);
+  const view=page.locator('#calendar-view'),dialog=page.locator('#calendar-event-dialog');
+  await expect(view).toBeVisible();
+  await expect(view).toHaveAttribute('data-loaded','true');
+  await fits(page);
+  await page.locator('#calendar-events button[data-event-id="sm"]').click();
+  await expect(dialog).toBeVisible();
+  await expect(page.locator('#calendar-event-title')).toHaveText('Rauman SM-kilpailut');
+  expect(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+  await page.locator('#calendar-event-close').click();
+  await expect(dialog).toBeHidden();
+  await page.waitForURL(url=>!url.hash.includes('kalenteritapahtuma'));
+ });
+}
 test('language and full data refresh preserve the calendar view and selected month',async({page})=>{
  await ready(page,'2026-12');await page.waitForFunction(()=>!!window.PAINI_PAGE_STATE);await page.locator('#site-settings summary').click();await page.selectOption('#language','en');await page.locator('#site-settings summary').click();await expect(page.locator('#nav-calendar .nav-mobile-label')).toHaveText('Calendar');await expect(page.locator('#calendar-month-title')).toContainText('December');await filters(page);await page.selectOption('#calendar-type','boys-camp');
  expect(await page.evaluate(async()=>{const api=window.PAINI_PAGE_STATE,state=api.capture();api.update(api.snapshot());await api.restore(state);return !document.querySelector('#calendar-view').hidden&&document.querySelector('#calendar-month').value==='2026-12'&&document.querySelector('#calendar-type').value==='boys-camp';})).toBe(true);await fits(page);
